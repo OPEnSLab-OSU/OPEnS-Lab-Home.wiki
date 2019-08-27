@@ -21,7 +21,7 @@ Be aware that once you create a page and save some content, that page will now e
 
 ### Where to start?
 
-Find your project in the sidebar to the left and create its page. If your project is not listed, add it to the [sidebar](sidebar). 
+Find your project in the sidebar to the left and create its page. If your project is not listed, click on the [New_Page](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/_new) button. 
  
 
 ### What should I add? 
