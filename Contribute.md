@@ -28,7 +28,7 @@ Find your project in the sidebar to the left and create its page. If your projec
 
 
 *  **Project Template**
-    * An example [Project Template](Project Template) can be found here.
+    * An example [Project_Template](Project_Template) can be found here.
 
 
 *  **Project Information**
