@@ -12,14 +12,14 @@ In the edit window, you have access to Markdown style formatting. The wiki also 
 
 ### Where to start?
 
-Find your project in the sidebar to the right and create its page. If your project is not listed, click on the [New_Page](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/_new) button. 
+Find your project in the sidebar to the right and create its page. If your project is not listed, click on the [New Page](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/_new) button. 
  
 
 ### What should I add? 
 
 
 *  **Project Template**
-    * An example [Project_Template](Project_Template) can be found here.
+    * An example [Project Template](Project_Template) can be found here.
 
 
 *  **Project Information**
