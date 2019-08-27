@@ -1,0 +1,47 @@
+# Project Name
+
+## Overview
+
+An overview of the project.
+
+### Description
+
+A more in-depth explanation of the purpose of the project. Only needed to go in further detail of the overview.
+
+### Objectives
+
+*  Objectives of the project.
+
+*  Objective #2
+
+*  Objective #3
+
+## Outcomes
+
+What are the results of the project? Include any graphs and pictures.
+
+## Future
+
+This section includes the future expectations of this project.
+
+## Resource List
+
+*  List of resources used
+
+*  ex. [Loom_GitHub](https///github.com/OPEnSLab-OSU/Loom)
+
+### Tutorials
+
+*  Tutorials helpful for the project
+
+*  ex. [Learning_About_Adafruit_Feathers](https///learn.adafruit.com/adafruit-feather)
+
+## (Name of Project) Updates
+
+The project updates can be found under the wiki page on the (Name of Project) page.
+
+## Refrences
+
+*  Example
+
+*  *Mariotte, E. (1679). Essais de Physique : ou Mémoires pour servir à la science des choses naturelles, Paris.*
