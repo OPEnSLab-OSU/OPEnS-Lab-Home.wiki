@@ -6,7 +6,7 @@
 
 ## Overview
 
-Loom is an IoT development framework implemented as an [Arduino Library](https///www.arduino.cc/en/Reference/Libraries). It aims to help creators working within the Arduino environment get their devices up and running as quickly as possible, and with as little additional programming as possible. It accomplishes this through a top-level manager class that automates all common device functions.
+Loom is an IoT development framework implemented as an [Arduino Library](https://www.arduino.cc/en/Reference/Libraries). It aims to help creators working within the Arduino environment get their devices up and running as quickly as possible, and with as little additional programming as possible. It accomplishes this through a top-level manager class that automates all common device functions.
 
 ### Description
 
@@ -24,26 +24,26 @@ A more in-depth explanation of the purpose of the project. Only needed to go in 
 
 ## Support
 
-It is currently inactive development and supports the [Adafruit Feather M0](https///www.adafruit.com/product/2772Adafruit) development boards.
-A full list of supported sensors, actuators, etc. can be found [here](https///github.com/OPEnSLab-OSU/Loom/blob/master/Readme_Hardware_Support.md).
+It is currently inactive development and supports the [Adafruit Feather M0](https://www.adafruit.com/product/2772Adafruit) development boards.
+A full list of supported sensors, actuators, etc. can be found [here](https://github.com/OPEnSLab-OSU/Loom/blob/master/Readme_Hardware_Support.md).
 
-For most up to date version check out [Loom GitHub](https///github.com/OPEnSLab-OSU/Loom). 
+For most up to date version check out [Loom GitHub](https://github.com/OPEnSLab-OSU/Loom). 
 
 ## Future
 
 This section includes the future expectations of this project.
 
 ## Resource List
-*  [Loom GitHub](https///github.com/OPEnSLab-OSU/Loom)
+*  [Loom GitHub](https://github.com/OPEnSLab-OSU/Loom)
 *  [Project Page](http://www.open-sensing.org/project-loom)
-*  [Loom Quick Start](https///github.com/OPEnSLab-OSU/Loom/Readme_Quick_Start.m[)
-*  [Loom Hardware Support](https///github.com/OPEnSLab-OSU/Loom/blob/master/Readme_Hardware_Support.md)
+*  [Loom Quick Start](https://github.com/OPEnSLab-OSU/Loom/Readme_Quick_Start.m[)
+*  [Loom Hardware Support](https://github.com/OPEnSLab-OSU/Loom/blob/master/Readme_Hardware_Support.md)
 *  [Doxygen code documentation](http://web.engr.oregonstate.edu/~goertzel/Loom_documentation/)
-*  [Contributing to Loom](https///github.com/OPEnSLab-OSU/Loom/blob/master/ReadMe_Contributing.md)
+*  [Contributing to Loom](https://github.com/OPEnSLab-OSU/Loom/blob/master/ReadMe_Contributing.md)
 ### Tutorials
 
 *  Tutorials helpful for the project
-*  ex. [Learning About Adafruit Feathers](https///learn.adafruit.com/adafruit-feather)
+*  ex. [Learning About Adafruit Feathers](https://learn.adafruit.com/adafruit-feather)
 
 ## Loom Updates
 
