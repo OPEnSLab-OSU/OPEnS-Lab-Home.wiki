@@ -20,7 +20,7 @@ First, navigate to the ''wiring.c'' file in the Adafruit SAMD core libraries ins
 
 *  **Windows**: Open an explorer window, and copy the following path into the address bar: 
  `HOMEPATH\AppData\Local\Arduino15\packages\adafruit\hardware\samd`
-Double click on the folder with the highest number (mine was named ''%%1.5.0%%'', yours might be lower), double click on the ''cores'' folder, and then the ''arduino'' folder. You should be in a folder full of ''.c'' and ''.h'' files with a path something like 
+   Double click on the folder with the highest number (mine was named ''%%1.5.0%%'', yours might be lower), double click on the ''cores'' folder, and then the ''arduino'' folder. You should be in a folder full of ''.c'' and ''.h'' files with a path something like 
    `C:\Users\Noah\AppData\Local\Arduino15\packages\adafruit\hardware\samd\1.5.0\cores\arduino`
 
 *  **Mac**: Open a terminal window (under ''Applications/Utilities/Terminal'') and run the command ''echo $USER''. Open a Finder window, and under the "Go" menu click "Go to Folder...". Paste in the following path, replacing ''`<your-username>`'' with the output from the terminal command we ran earlier: `<file>`/Users/`<your-username>`/Library/Arduino15/packages/adafruit/hardware/samd`</file>` Click "Go". Double click on the folder with the highest number (mine was named ''1.5.0'', yours might be lower), then the ''cores'' folder, and finally the ''arduino'' folder. You should be in a folder full of ''.c'' and ''.h'' files with a path something like `<file>`/Users/openslab/Library/Arduino15/packages/adafruit/hardware/samd/1.5.0/cores/arduino`</file>`
