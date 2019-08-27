@@ -39,7 +39,8 @@ This section includes the future expectations of this project.
 ## (Name of Project) Updates
 
 The project updates can be found under the wiki page on the (Name of Project) page.
-The project updates can be found under the [wiki](https://github.com/OPEnSLab-OSU/OPEnS-Power/wiki) on the [OPEnS-Power](https://github.com/OPEnSLab-OSU/OPEnS-Power)
+
+ex. The project updates can be found under the [wiki](https://github.com/OPEnSLab-OSU/OPEnS-Power/wiki) on the [OPEnS-Power](https://github.com/OPEnSLab-OSU/OPEnS-Power)
 
 ## Refrences
 
