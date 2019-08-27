@@ -1,4 +1,4 @@
- {{ :openslogo1d.png?300|}}
+<!--- {{ :openslogo1d.png?300|}} -->
 # OPEns Lab Wiki
 
 #### Welcome to the official wiki site for OPEnS Lab at Oregon State University.
