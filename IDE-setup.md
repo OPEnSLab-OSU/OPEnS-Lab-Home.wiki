@@ -4,9 +4,9 @@
 
 ## General Setup
 
-   - Download and install the latest version of [Arduino IDE](https///www.arduino.cc/en/Main/Software)
+   - Download and install the latest version of [Arduino IDE](https://www.arduino.cc/en/Main/Software)
 
-    * NOTE: If installing on Linux see the official [Linux install guide](https///www.arduino.cc/en/Guide/Linux) 
+    * NOTE: If installing on Linux see the official [Linux install guide](https://www.arduino.cc/en/Guide/Linux) 
    - Start the IDE and navigate to File->Preferences (Windows/Linux), Arduino->Preferences (MacOS/OSX)
    - Find "Additional Boards Manager URLs" dialog box and copy/paste the following url: 
 
@@ -20,16 +20,15 @@
    - Install Adafruit SAMD Package to add board file definitions. Type Arduino SAMD in the top search bar. Click install on the entry named "Adafruit SAMD Boards". The description of the package should mention support for feather M0
  1.  Close the board's manager and restart the IDE
  2.  Navigate to Tools->Board, the Adafruit Feather M0 boards should be listed, select Adafruit Feather M0
-----
 
 ## Libraries setup
 
 **This section describes how to integrate Loom into the Arduino IDE**  
 ####  Manual/Custom Dependencies
 
- 1.  Loom has a variety of dependencies, these can be found in the Dependencies folder in the [InternetOfAg](https///github.com/OPEnSLab-OSU/InternetOfAg). Download the InternetOfAg repo as a zip file.
+ 1.  Loom has a variety of dependencies, these can be found in the Dependencies folder in the [InternetOfAg](https://github.com/OPEnSLab-OSU/InternetOfAg). Download the InternetOfAg repo as a zip file.
  2.  Extract all zip files found in the Dependencies folder to the `<arduino/install/destination>`/libraries/ folder. The libraries folder should have no zip files, only regular folders.
- 3.  Download the [OPEnS_RTC](https://github.com/OPEnSLab-OSU/OPEnS_RTC) repo and extract it's contents to the same libraries folder as the previous step.
+ 3.  Download the [OPEnS RTC](https://github.com/OPEnSLab-OSU/OPEnS_RTC) repo and extract it's contents to the same libraries folder as the previous step.
 
 #### Official libraries
 
@@ -38,7 +37,7 @@
 
 #### Loom Library
 
- 1.  Download the [Loom library](https///github.com/OPEnSLab-OSU/Loom) and extract the Loom folder inside the zip file to the same libraries/ folder as steps 2 & 3.
+ 1.  Download the [Loom library](https://github.com/OPEnSLab-OSU/Loom) and extract the Loom folder inside the zip file to the same libraries/ folder as steps 2 & 3.
  2.  Restart the Arduino IDE and perform any library updates as necessary. The IDE should notify you at the bottom of the editor of any available updates.
  3.  Finally, navigate to Sketch->'Include Library' and select Loom. This will add the following line at the top of your sketch:
 
