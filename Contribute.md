@@ -4,20 +4,11 @@
 ### Editing existing pages
 
 <!--- {{ :edit-page-screenshot.png?300|Edit page button}} -->
-To begin editing an existing wiki page select the hover over the icons to the right of this page, and select "Edit this page". 
-If you do not have permissions to edit, click register in the top right corner of the window. 
+To begin editing an existing wiki page select the hover over the icons to the right of this page, and select "Edit". 
 
 
-In the edit window, you have access to standard Word style formatting, which means no wiki syntax required! (Although it supports it if you want to get fancy with the formatting) The wiki also supports HTML embedding, so feel free to customize the page with your own styling. 
+In the edit window, you have access to Markdown style formatting. The wiki also supports HTML embedding, so feel free to customize the page with your own styling. 
   
-
-### Making new pages
-
-A wiki page is simply a web address. So to make a new page, you must create a link to a page that doesn't exist yet. The wiki takes care of actually creating the page.
-Links are declared with "double brackets", and anything enclosed will become a new wiki page. Adding brackets to anything will create a link:  `<nowiki>`[dummy page](dummy page)`</nowiki>` -> [dummy page](dummy page). 
- 
-Be aware that once you create a page and save some content, that page will now exist regardless of whether there is a link to it or not. So if all links to a page are deleted, it will be difficult to find that page again.
-
 
 ### Where to start?
 
