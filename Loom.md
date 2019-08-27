@@ -1,8 +1,8 @@
 # Project Loom & The Internet of Things (IoT)
 
-`<html>`
+<!--- `<html>`
 `<a href="https://zenodo.org/badge/latestdoi/94259766">``<img src="https://zenodo.org/badge/94259766.svg">``</a>`
-`</html>`
+`</html>` -->
 
 ## Overview
 
