@@ -28,13 +28,13 @@ This section includes the future expectations of this project.
 
 *  List of resources used
 
-*  ex. [Loom_GitHub](https://github.com/OPEnSLab-OSU/Loom)
+*  ex. [Loom GitHub](https://github.com/OPEnSLab-OSU/Loom)
 
 ### Tutorials
 
 *  Tutorials helpful for the project
 
-*  ex. [Learning_About_Adafruit_Feathers](https://learn.adafruit.com/adafruit-feather)
+*  ex. [Learning About Adafruit Feathers](https://learn.adafruit.com/adafruit-feather)
 
 ## (Name of Project) Updates
 
