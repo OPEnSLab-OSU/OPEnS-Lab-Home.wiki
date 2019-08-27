@@ -34,7 +34,7 @@ This section includes the future expectations of this project.
 
 *  Tutorials helpful for the project
 
-*  ex. [Learning_About_Adafruit_Feathers](https///learn.adafruit.com/adafruit-feather)
+*  ex. [Learning_About_Adafruit_Feathers](https://learn.adafruit.com/adafruit-feather)
 
 ## (Name of Project) Updates
 
