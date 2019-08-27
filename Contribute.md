@@ -1,10 +1,10 @@
 # How to Contribute to the Wiki
 
-\\ 
+\ 
 ### Editing existing pages
 
 <!--- {{ :edit-page-screenshot.png?300|Edit page button}} -->
-To begin editing an existing wiki page select the hover over the icons to the right of this page, and select "Edit this page". \\ 
+To begin editing an existing wiki page select the hover over the icons to the right of this page, and select "Edit this page". \ 
 If you do not have permissions to edit, click register in the top right corner of the window.\\ 
 
 
