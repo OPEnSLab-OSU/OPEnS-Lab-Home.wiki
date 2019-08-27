@@ -28,7 +28,7 @@ This section includes the future expectations of this project.
 
 *  List of resources used
 
-*  ex. [Loom_GitHub](https///github.com/OPEnSLab-OSU/Loom)
+*  ex. [Loom_GitHub](https://github.com/OPEnSLab-OSU/Loom)
 
 ### Tutorials
 
