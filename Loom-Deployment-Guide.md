@@ -23,17 +23,18 @@ First, navigate to the ''wiring.c'' file in the Adafruit SAMD core libraries ins
    Double click on the folder with the highest number (mine was named ''%%1.5.0%%'', yours might be lower), double click on the ''cores'' folder, and then the ''arduino'' folder. You should be in a folder full of ''.c'' and ''.h'' files with a path something like 
    `C:\Users\Noah\AppData\Local\Arduino15\packages\adafruit\hardware\samd\1.5.0\cores\arduino`
 
-*  **Mac**: Open a terminal window (under ''Applications/Utilities/Terminal'') and run the command ''echo $USER''. Open a Finder window, and under the "Go" menu click "Go to Folder...". Paste in the following path, replacing ''`<your-username>`'' with the output from the terminal command we ran earlier: `/Users/`<your-username>`/Library/Arduino15/packages/adafruit/hardware/samd` Click "Go". Double click on the folder with the highest number (mine was named ''1.5.0'', yours might be lower), then the ''cores'' folder, and finally the ''arduino'' folder. You should be in a folder full of ''.c'' and ''.h'' files with a path something like `/Users/openslab/Library/Arduino15/packages/adafruit/hardware/samd/1.5.0/cores/arduino`
+*  **Mac**: Open a terminal window (under ''Applications/Utilities/Terminal'') and run the command ''echo $USER''. Open a Finder window, and under the "Go" menu click "Go to Folder...". Paste in the following path, replacing ''your-username'' with the output from the terminal command we ran earlier: `/Users/`<your-username>`/Library/Arduino15/packages/adafruit/hardware/samd` Click "Go". Double click on the folder with the highest number (mine was named ''1.5.0'', yours might be lower), then the ''cores'' folder, and finally the ''arduino'' folder. You should be in a folder full of ''.c'' and ''.h'' files with a path something like `/Users/openslab/Library/Arduino15/packages/adafruit/hardware/samd/1.5.0/cores/arduino`
 
 
 Once in the right directory, open ''wiring.c'' in your favorite text editor, find the lines below, and delete them from the file:
-`<code C++>`
+
+`code C++`
     // Setup all pins (digital and analog) in INPUT mode (default is nothing)
     for (uint32_t ul = 0 ; ul < NUM_DIGITAL_PINS ; ul++ )
     {
     pinMode( ul, INPUT ) ;
     }
-`</code>`
+
 These lines take the pins out of their lower-power initial state and into input by default, creating the undesirable current draw detailed above.
 
 Save ''wiring.c'', recompile your code, and pins will no longer default to input. Ensure that all components of your project are still functioning.
