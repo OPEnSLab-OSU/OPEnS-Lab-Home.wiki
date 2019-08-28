@@ -40,6 +40,7 @@ We are currently working on the filter unit assembly and the electronic side of 
 
 4/30/2019 eDNA TPIC and Programming Mode Switch
 
+The project updates can be found under the [wiki](https://github.com/OPEnSLab-OSU/eDNA/wiki) on the [eDNA](https://github.com/OPEnSLab-OSU/eDNA) page.
 
 
 
