@@ -23,7 +23,7 @@ A feather M0 and Adalogger Featherwing + RTC are used to store data collected by
 
 The frame was designed using Autodesk Fusion 360 and printed on Fusion3 F410 printer. Brass M2 Heat inserts provide hold for the screws and 30 mm long steel socket head screws are used to 
 
-<!--- {{ :dendrometer_prototype_1.jpg?300|}} -->
+![](https://user-images.githubusercontent.com/43661519/63887283-4feec600-c991-11e9-91b6-2835ca75be49.jpg)<!--- {{ :dendrometer_prototype_1.jpg?300|}} -->
 
 ## Citations
 
