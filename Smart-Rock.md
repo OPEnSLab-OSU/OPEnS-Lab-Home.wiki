@@ -2,7 +2,7 @@
 
 ## Overview
 Project Leads: **Samantha Edwards** and **Alicia Veach**
-<!--- {{:20190427_164150.jpg?400|}} -->
+![](https://user-images.githubusercontent.com/43661519/63890452-ddcdaf80-c997-11e9-937d-9e0137ba4f39.jpg)<!--- {{:20190427_164150.jpg?400|}} -->
 ### Description
 
 In situ monitoring of small streams as well as large ones are important for understanding entire hydrological systems. The ecological health of habitats for fish depends on the conditions of these small streams, yet monitoring can be expensive and exclusive to organizations that can afford to do so. Current barriers prevent current hydrological modeling being informed by small and seasonal streams.
