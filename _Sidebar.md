@@ -4,6 +4,6 @@
 * [eDNA Sampler](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eDNA-Sampler)
 * [Evaporometer](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Evaporometer)
 ### Resources
-
+* [IDE Setup] (https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/IDE-setup)
 ### About
 * [Contribute](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Contribute)
