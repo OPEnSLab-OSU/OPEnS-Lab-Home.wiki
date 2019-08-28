@@ -10,3 +10,4 @@
 * [IDE Setup](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/IDE-setup)
 ### About
 * [Contribute](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Contribute)
+  * [Project Template](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Project_Template)
