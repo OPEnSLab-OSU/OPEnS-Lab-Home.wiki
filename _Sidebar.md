@@ -6,6 +6,7 @@
 * [Evaporometer](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Evaporometer)
 * [Loom](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom)
   * [Loom Deployment Guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom-Deployment-Guide)
+* [SLide Sentinal](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Slide-Sentinal)
 ### Resources
 * [IDE Setup](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/IDE-setup)
 ### About
