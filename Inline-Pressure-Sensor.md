@@ -11,6 +11,7 @@ Contact email: nguyenb5@oregonstate.edu
 ## Background
 
 The first target when choosing a liquid media pressure sensor for the eDNA was being able to handle alcohol in high concentration. The second consideration is the pressure sensor casing (if there is one) would need to be easy to manufacture in the OpenSlab scale. The third consideration is the max pressure that the sensor read is above 15 PSI.
+
 ![](https://user-images.githubusercontent.com/43661519/63888189-436b6d00-c993-11e9-9325-ad5fc1d5e44b.png)<!--- {{ :ms5803-02ba.png?300|}} -->
 
 The first pressure sensor was suggested for the eDNA by the lab was the Non-Newtonian developed by Manuel and Luke. Detail about their publication can be found here. The design, use the [MS5803-02BA](https://www.te.com/commerce/DocumentDelivery/DDEController?Action=showdoc&DocId=Data+Sheet%7FMS5803-02BA%7FB3%7Fpdf%7FEnglish%7FENG_DS_MS5803-02BA_B3.pdf%7FMS580302BA01-00) SMD sensor that has up to 24 bits ADC which very accurate in eDNA concern. The pressure casing was printed out of resin, which also has a very high resolution for a watertight fit.
