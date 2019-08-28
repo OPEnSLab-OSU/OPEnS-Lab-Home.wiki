@@ -1,4 +1,4 @@
-![](https://user-images.githubusercontent.com/43661519/63886919-68aaac00-c990-11e9-9e9c-f61b330a8b90.png)<!--- {{ :openslogo1d.png?300|}} -->
+![](https://user-images.githubusercontent.com/43661519/63886919-68aaac00-c990-11e9-9e9c-f61b330a8b90.png)
 # OPEns Lab Wiki
 
 #### Welcome to the official wiki site for OPEnS Lab at Oregon State University.
