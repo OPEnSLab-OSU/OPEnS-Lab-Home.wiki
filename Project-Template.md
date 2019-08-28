@@ -39,9 +39,13 @@ This section includes the future expectations of this project.
 ## (Name of Project) Updates
 
 Updates for projects will go on the project's wiki page. They will have a format of:
+
 `#### Month/Day/Year
+
  The update on the project.
+
  Name of person updating`
+
 
 The project updates can be found under the wiki page on the (Name of Project) page.
 ex. The project updates can be found under the [wiki](https://github.com/OPEnSLab-OSU/OPEnS-Power/wiki) on the [OPEnS-Power](https://github.com/OPEnSLab-OSU/OPEnS-Power) page.
