@@ -56,5 +56,5 @@ This is the [Project Updates](Project Updates) form. Project updates will be on 
 
 New to Arduino programming, or just want to start from scratch? Our [IDE-setup](ide-setup) guide has you covered.
 
-Deploying a project using Loom? Check out the [Loom Deployment Guide](Loom Deployment Guide).
+Deploying a project using Loom? Check out the [Loom Deployment Guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom-Deployment-Guide).
 
