@@ -48,7 +48,7 @@ On the hardware side, we are able to run the TPIC and the WIFI at the same time.
 
 Future development on the hardware include rewiring the TPIC, and also the motor to free pin 13. Then we are planning to add one WAKE/NO SLEEP switch to manually wake up the Power Board while keeping the SQW of the RTC functional. The sketch is included below. We are also planning to use a latch valve for the water intake to reduce power consumption. This valve will need to be driven by an H-bridge. To reduce the number of pin use, this H-bridge would be driven by the first TPIC since we still have 6 more registers available. The sketch is also included below.
 
-<!--- {{ :4:30:edna_april1.jpg?550 |}}  {{ :4:30:edna_april2.jpg?550 |}} -->
+![](https://user-images.githubusercontent.com/43661519/63887809-782af480-c992-11e9-9a5d-a8e77a4c1a94.jpg) ![](https://user-images.githubusercontent.com/43661519/63887867-9133a580-c992-11e9-8b69-a031094d850c.jpg)<!--- {{ :4:30:edna_april1.jpg?550 |}}  {{ :4:30:edna_april2.jpg?550 |}} -->
 
 This post is development note. Actual product will depend on later update.
 
