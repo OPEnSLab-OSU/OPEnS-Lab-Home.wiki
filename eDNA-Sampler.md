@@ -36,7 +36,9 @@ We are currently working on the filter unit assembly and the electronic side of 
 
 ## eDNA Updates
 
-This is the [eDNA Updates](eDNA Updates) form. Project updates will be on its own separate page.
+[ 7/14/2019 eDNA New filter Update](7/14/2019)
+
+[ 4/30/2019 eDNA TPIC and Programming Mode Switch](4/30/2019)
 
 
 
