@@ -3,8 +3,7 @@
 ## Overview
 The dendrometer is a low-cost system to measure the diurnal change in grape trunk diameter for varying sizes of grapevines. Measurements of daily fluctuations in trunk size can be used to determine the amount of water stress a plant is under, as well as predict veraison of the fruit.
 
-<!--- {{ :assembly_1_pic2.png?400|}} -->
-
+![](https://user-images.githubusercontent.com/43661519/63887170-08683a00-c991-11e9-92d6-e267b45d84a0.png)<!--- {{ :assembly_1_pic2.png?400|}} -->
 
 Working with Dr. Alexander Levin, the base modular system is being developed to measure the radial trunk fluctuations for a grapevine with a diameter between 10 and 20 mm. 
 
