@@ -4,3 +4,4 @@
 ### Resources
 
 ### About
+* [Contribute](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Contribute)
