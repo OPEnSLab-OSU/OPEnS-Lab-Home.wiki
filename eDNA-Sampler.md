@@ -40,6 +40,20 @@ We are currently working on the filter unit assembly and the electronic side of 
 
 4/30/2019 eDNA TPIC and Programming Mode Switch
 
+#### eDNA April 30, 2019 Update
+
+We have made some solid process since week 4. Bugs on hardware and software are slowly identified and fixed.
+On the hardware side, we are able to run the TPIC and the WIFI at the same time. However, this requires separating the WIFI pins completely from the TPIC pins. This takes away two more pins from the Feather. The SPI pins slowly shows unusable when WIFI is activated in the system. With the rewiring, we have the WIFI, TPIC, and motor all working as expected.
+
+Future development on the hardware include rewiring the TPIC, and also the motor to free pin 13. Then we are planning to add one WAKE/NO SLEEP switch to manually wake up the Power Board while keeping the SQW of the RTC functional. The sketch is included below. We are also planning to use a latch valve for the water intake to reduce power consumption. This valve will need to be driven by an H-bridge. To reduce the number of pin use, this H-bridge would be driven by the first TPIC since we still have 6 more registers available. The sketch is also included below.
+
+<!--- {{ :4:30:edna_april1.jpg?550 |}}  {{ :4:30:edna_april2.jpg?550 |}} -->
+
+This post is development note. Actual product will depend on later update.
+
+Peace out,
+Bao Nguyen
+
 The project updates can be found under the [wiki](https://github.com/OPEnSLab-OSU/eDNA/wiki) on the [eDNA](https://github.com/OPEnSLab-OSU/eDNA) page.
 
 
