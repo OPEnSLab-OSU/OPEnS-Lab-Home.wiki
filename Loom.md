@@ -2,7 +2,7 @@
 
 <!--- `<html>`
 `<a href="https://zenodo.org/badge/latestdoi/94259766">``<img src="https://zenodo.org/badge/94259766.svg">``</a>`
-`</html>` -->![](https://zenodo.org/badge/94259766.svg)
+`</html>` -->
 
 ## Overview
 
@@ -47,7 +47,7 @@ This section includes the future expectations of this project.
 
 ## Loom Updates
 
-This is the [Project Updates](Project Updates) form. Project updates will be on its own seperate page.
+This is the [Project Updates](Project Updates) form. Project updates will be on its own separate page.
 
 ## Refrences
 
