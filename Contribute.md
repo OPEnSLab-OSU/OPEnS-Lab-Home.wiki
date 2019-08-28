@@ -3,7 +3,6 @@
  
 ### Editing existing pages
 
-![](https://user-images.githubusercontent.com/43661519/63890961-ec689680-c998-11e9-8b04-bab60e8ab2d3.png)<!--- {{ :edit-page-screenshot.png?300|Edit page button}} -->
 To begin editing an existing wiki page select the hover over the icons to the right of this page, and select "Edit". 
 
 
