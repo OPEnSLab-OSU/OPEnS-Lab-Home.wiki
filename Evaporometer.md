@@ -1,7 +1,7 @@
 
 # Overview
 
-This environmental sensor system aims to collect, store, and offer near-real-time visualization of the data. <!--- {{ :wiki:evaporometer.png?400|}} --> It collects relative humidity and temperature, rain and evaporation rates, and has an attachment for collecting albedo data. 
+This environmental sensor system aims to collect, store, and offer near-real-time visualization of the data. ![](https://user-images.githubusercontent.com/43661519/63888644-40bd4780-c994-11e9-8a5e-24c6dabd4350.png)<!--- {{ :wiki:evaporometer.png?400|}} --> It collects relative humidity and temperature, rain and evaporation rates, and has an attachment for collecting albedo data. 
 
 ## Description
 
@@ -9,10 +9,10 @@ The whole system is housed in a custom-made 3D printed case, runs on a 3.7V 2500
 
 The Evaporometer LITE is a variation of the Evaporometer which measures only rain and evaporation rates. It is designed to connect with another hub. For lab and field testing purposes, a feather M0 and a FeatherWing RTC + SD were used to record results. 
 
-<!--- {{:evaporometer_lite_cad.png?200|}} -->
+![](https://user-images.githubusercontent.com/43661519/63888721-65b1ba80-c994-11e9-9c5d-37468bfaa1b6.png)<!--- {{:evaporometer_lite_cad.png?200|}} -->
 # Outcomes
 
-Recent tests results to determine the robustness and resilience of the Evaporometer LITE have been collected outside of the OPEnS Lab. 
+Recent test results to determine the robustness and resilience of the Evaporometer LITE have been collected outside of the OPEnS Lab. 
 
 
 ## Test 1
@@ -20,6 +20,10 @@ Recent tests results to determine the robustness and resilience of the Evaporome
 #### 5/8-5/10
 
 Evaporometer LITEs #3, #7, #10, and #11 were set up outside the south-facing wall of the OPEnS Lab. The Evap LITES were sitting outside of a south-facing wall, with two trees southwest of the location of set up. Around 300 grams of water was added to evaporometer LITE #3 over the course of 20 minutes. Around 450 grams of water was added to #11 also over the course of 20 minutes, one day into the test. No water was added to evaporometer #10 and #7. The evaporometer LITEs were allowed to sit for two days, from May 8th at 11 am to May 10th, at 2:30 pm.
+![](https://user-images.githubusercontent.com/43661519/63888875-aa3d5600-c994-11e9-92e2-d531641f615a.png)
+![](https://user-images.githubusercontent.com/43661519/63888947-d35de680-c994-11e9-9e6e-d78fc0bcae28.png)
+![](https://user-images.githubusercontent.com/43661519/63888989-eb356a80-c994-11e9-8a4f-0b3be5032965.png)
+![](https://user-images.githubusercontent.com/43661519/63889040-0902cf80-c995-11e9-9231-8ae34a2d43b9.png)
 <!---{{:wiki:evaporometer_3_mass_reading.png?400|}}
 {{:wiki:evaporometer_7_mass_readings.png?400|}}
 {{:wiki:evaporometer_10_mass_readings.png?400|}}
@@ -33,7 +37,7 @@ As seen in the graphs, there is significant oscillation appearing in the data ev
 
 A longer test was conducted in order to determine how the Evaporometer LITEs would hold up under weather. The Evaporometer LITEs in test 2 were sitting west of a wall and had trees providing shade on all sides. No water was artificially added to the evaporometer LITEs. The trends in the data are all from naturally occurring rain and evaporation. Evaporometer LITE #5 and Evaporometer LITE #7 were set up outside the OPEnS Lab on the west-facing side. 
 
-<!--- {{:wiki:evaporometer_5_and_7_mass_readings.png?800|}} -->
+![](https://user-images.githubusercontent.com/43661519/63889083-22a41700-c995-11e9-84a3-ad49fa1459b9.png)<!--- {{:wiki:evaporometer_5_and_7_mass_readings.png?800|}} -->
 
 ### Test 3
 
@@ -41,11 +45,11 @@ A longer test was conducted in order to determine how the Evaporometer LITEs wou
 
 In addition to recording the raw ADC value, this test was set up to record specific voltages at different points in the circuit so that the trends could be compared. The goal of the test was to narrow down the point(s) at which temperature dependencies were affecting the output. Values were taken over the course of 5 days and processed in excel to produce the following graphs. 
 
-<!--- {{ :5-10_5-15_evap_test_data_all.jpg?800 |}} -->
+![](https://user-images.githubusercontent.com/43661519/63889137-436c6c80-c995-11e9-92c5-4fa4cf2225a4.jpg)<!--- {{ :5-10_5-15_evap_test_data_all.jpg?800 |}} -->
 
 Looking closer at the INA's value:
 
-<!--- {{ :5-10_5-15_evap_test_data._ina_series_4.jpg |}} -->
+![](https://user-images.githubusercontent.com/43661519/63889214-626afe80-c995-11e9-9fc3-2e86f5ae9099.jpg)<!--- {{ :5-10_5-15_evap_test_data._ina_series_4.jpg |}} -->
 
 A fourth test of the Evap LITE is currently being conducted to gather more data. 
 
