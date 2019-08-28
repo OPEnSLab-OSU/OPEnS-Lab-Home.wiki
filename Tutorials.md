@@ -6,6 +6,6 @@
 
 ## Troubleshoot
 
-*  [Laser cutter is not cutting through material](lasercutternotcutting)
+*  [Laser cutter is not cutting through material](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Laser-cutter-not-cutting)
 
 *  [Laser cutter head touch the floor and refuse to move](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Laser-cutter-head-stuck)
