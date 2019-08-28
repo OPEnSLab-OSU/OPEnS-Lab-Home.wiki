@@ -10,11 +10,11 @@ Working with Dr. Alexander Levin, the base modular system is being developed to 
 
 ## Description
 
-A BOM can be found [here](https///docs.google.com/spreadsheets/d/1jLklSs2wjnokgG-9Z9Yn7B-REX7bBFcVIsDoNeyyzog/edit?usp=sharing).
+A BOM can be found [here](https://docs.google.com/spreadsheets/d/1jLklSs2wjnokgG-9Z9Yn7B-REX7bBFcVIsDoNeyyzog/edit?usp=sharing).
 
 ### Sensor
 
-A 3048L linear potentiometer with a 12 mm stroke is used to measure the radial change in grapevine trunks over the course of 24 hours. The current precision is in increments of 12.5 microns. Based on previous research, Conesa et al. (2016) recorded a maximum daily trunk shrinkage (MDS) of up to 200 μm. While this research was conducted on significantly older grapes (an 11-year old drip-irrigated table grapes), the dendrometer project is starting with younger vines in greenhouses. 
+A 3048L linear potentiometer with a 12 mm stroke is used to measure the radial change in grapevine trunks over the course of 24 hours. The current precision is in increments of 12.5 microns. Based on previous research, Conesa et al. (2016) recorded a maximum daily trunk shrinkage (MDS) of up to 200 μm. While this research was conducted on significantly older grapes (11-year old drip-irrigated table grapes), the dendrometer project is starting with younger vines in greenhouses. 
 
 ### Board
 
