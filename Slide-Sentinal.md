@@ -42,7 +42,7 @@ All satellites send data over the L band of the radio spectrum (one to two GHz).
 
 <!--- {{:screen_shot_2019-07-29_at_10.18.52_pm.png?400|}} -->
 
-[https://myhub.autodesk360.com/ue285a638/shares/public/SH56a43QTfd62c1cd968d33aae0c9a6c2d80?mode=embed" width="800" height="600" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"]
+[https://myhub.autodesk360.com/ue285a638/shares/public/SH56a43QTfd62c1cd968d33aae0c9a6c2d80?mode=embed" width="800" height="600" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"](https://myhub.autodesk360.com/ue285a638/shares/public/SH56a43QTfd62c1cd968d33aae0c9a6c2d80?mode=embed" width="800" height="600" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0")
 
 
 DISCUSS POST PROCESS APPROACH VS RTK
