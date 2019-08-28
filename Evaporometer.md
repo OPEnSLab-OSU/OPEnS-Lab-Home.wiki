@@ -49,6 +49,6 @@ Looking closer at the INA's value:
 
 A fourth test of the Evap LITE is currently being conducted to gather more data. 
 
- ===== Future =====
+# Future
 Continued testing to determine the cause of the oscillations is required. Our current prediction is that the oscillations are due to a component being dependent on temperature, as the fluctuations are daily and seem to change with the rising and setting of the sun. Recent test 4 points that the temperature dependency may be happening either at the INA 1115 or before it. For future tests, we hope to collect data from Evaporometer LITEs in direct sunlight vs. shade, as well as in very hot temperatures. We plan on setting an Evaporometer LITE up in a greenhouse to simulate this. It is important that the Evaporometer is able to function outside for long periods of time, and we aim to fix temperature dependencies as soon as possible. 
 
