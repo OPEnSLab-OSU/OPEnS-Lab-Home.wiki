@@ -17,4 +17,4 @@
 * [Sample Code](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Sample-Code)
 ### About
 * [Contribute](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Contribute)
-  * [Project Template](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Project_Template)
+  * [Project Template](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Project-Template)
