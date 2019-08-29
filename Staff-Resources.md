@@ -11,8 +11,8 @@
 
 *[Federal W4 2019](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/files/3556771/Federal.2019.fw4.1.pdf)
 
-*[I-9 Form](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/files/3556766/i-9-1.1.pdf)
+* [I-9 Form](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/files/3556766/i-9-1.1.pdf)
 
-*[Personal Demographic Information](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/files/3556769/Personal.Demographic.information.1.pdf)
+* [Personal Demographic Information](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/files/3556769/Personal.Demographic.information.1.pdf)
 
-*[Instructions for opening fillable forms](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/files/3556791/Instructions.for.opening.fillable.forms.pdf)
+* [Instructions for opening fillable forms](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/files/3556791/Instructions.for.opening.fillable.forms.pdf)
