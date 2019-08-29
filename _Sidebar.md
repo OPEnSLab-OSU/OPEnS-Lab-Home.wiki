@@ -15,6 +15,7 @@
   * [Laser cutter head stuck](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Laser-cutter-head-stuck)
   * [Laser cutter not cutting](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Laser-cutter-not-cutting)
 * [Sample Code](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Sample-Code)
+* [Staff Resources](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-Resources)
 ### About
 * [Contribute](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Contribute)
   * [Project Template](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Project-Template)
