@@ -59,6 +59,9 @@ make a student account)
 * [RockBlock MK2](https://www.rock7.com/products-rockblock): Satellite
 
 ## 3D Printing, An Overview
+<details>
+<summary>Show More</summary>
+
 Also, find our guide [here](https://drive.google.com/file/d/1af60pUFlQdds9oe00LOOtc-Vhovs4OM2/view) or [click here](https://business.oregonstate.edu/DAMlab/guides/3d-printing-guide) for more info.
 There are two FREE programs we use mostly here. Fusion360 and OpenSCAD.
 
@@ -154,8 +157,12 @@ Cons:
 * [formlabs stereolithography](https://formlabs.com/resources/stereolithography-3d-printing/)
 * [formlabs tips and tricks](https://formlabs.com/resources/3d-printing-design-post-processing-tips/)
 * [formlabs tutorials](https://formlabs.com/resources/)
+</details>
 
 ## Laser Cutter
+<details>
+<summary>Show More</summary>
+
 ### Design in Fusion 360
 *  [Video from AutoDesk](https://knowledge.autodesk.com/support/fusion-360/learn-explore/caas/screencast/Main/Details/d149ab33-b095-4c66-9979-c89885b6c087.html)
 *  [sculpteo guide](https://www.sculpteo.com/blog/2017/06/14/use-fusion-360-cad-software-for-laser-cutting/)
@@ -170,8 +177,12 @@ Cons:
 ### Troubleshooting
 *  [Laser cutter is not cutting through material](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Laser-cutter-not-cutting)
 *  [Laser cutter head touch the floor and refuse to move](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Laser-cutter-head-stuck)
+</details>
 
 ## PCB Design
+<details>
+<summary>Show More</summary>
+
 ### Get Started with Eagle Cad
 * [Setup](https://learn.sparkfun.com/tutorials/how-to-install-and-setup-eagle/all)
 * [Schematic](https://learn.sparkfun.com/tutorials/using-eagle-board-layout/all)
@@ -181,6 +192,7 @@ Cons:
 
 ### Troubleshooting
 * [Hiding Air Wires](https://www.element14.com/community/thread/34994/l/how-do-i-hide-the-gnd-air-wires?displayFullThread=true)
+</details>
 
 ## New Staff Resources
 
