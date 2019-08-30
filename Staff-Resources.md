@@ -2,7 +2,21 @@
 Check out [learn our equipment](http://www.open-sensing.org/learn-our-equipment) on the OPEnS website!
 ## Sensors/Actuatos Commonly Used @ OPEnS Lab
 ### Sensors
-
+* [Liquid Flow Meter](https://www.adafruit.com/product/828)
+* [DFRobot PH Sensor](https://wiki.dfrobot.com/PH_meter_SKU__SEN0161_)
+* [DFRobot Turbidity Sensor](https://wiki.dfrobot.com/Turbidity_sensor_SKU__SEN0189)
+* [Thermocouple](https://learn.adafruit.com/thermocouple/arduino-code)
+* [24-bit ADC with Amplifier for Weigh Scales (HX711)](https://learn.adafruit.com/thermocouple/arduino-code)
+* [Temperature and humidity sensor (SHT31-D)](https://www.adafruit.com/product/2857)
+* [High Dynamic Range Digital Light Sensor (TSL2591)](https://www.adafruit.com/product/1980)
+* [Digital Luminosity/Lux/Light Sensor (TSL2561)](https://www.adafruit.com/product/439)
+* [Industrial Indoor Ultrasonic Sensor Component Module (MB1232)](https://www.maxbotix.com/Ultrasonic_Sensors/MB1232.htm)
+* [Triad Spectroscopy Sensor (AS7265x)](https://www.sparkfun.com/products/15050)
+* [Pressure Sensor (4.35 PSI ~ 15.95 PSI) (MS5803-02BA)](https://www.digikey.com/product-detail/en/te-connectivity-measurement-specialties/MS580302BA01-00/223-1624-5-ND/5277629)
+* [Pressure Sensor (0.15 PSI ~ 18.85 PSI) (MS5803-01BA)](https://www.digikey.com/product-detail/en/te-connectivity-measurement-specialties/MS580301BA01-00/223-1623-5-ND/5277628)
+* [Soil Moisture Sensor (SEN-13322)](https://www.sparkfun.com/products/13322)
+* [14-bit Accelerometer (MMA8451)](https://learn.adafruit.com/adafruit-mma8451-accelerometer-breakout)
+* 
 ### Actuators
 
 ### Communication
