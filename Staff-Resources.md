@@ -1,7 +1,7 @@
 # Staff Resources
 Check out [learn our equipment](http://www.open-sensing.org/learn-our-equipment) on the OPEnS website!
 
-## Sensors/Actuatos Commonly Used @ OPEnS Lab
+## Sensors/Actuators Commonly Used @ OPEnS Lab
 
 ### Sensors
 * [14-bit Accelerometer (MMA8451)](https://learn.adafruit.com/adafruit-mma8451-accelerometer-breakout)
