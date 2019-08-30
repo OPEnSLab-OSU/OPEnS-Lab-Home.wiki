@@ -43,7 +43,13 @@ Check out [learn our equipment](http://www.open-sensing.org/learn-our-equipment)
 
 ## 3D Printing, An Overview
 
-## Laser Cutter, Making your Design
+## Laser Cutter
+*  [Getting started](gettingstartedlasercutter)
+*  [Re-calibrate power/speed/distance](lasercuttercalibrating)
+
+### Troubleshooting
+*  [Laser cutter is not cutting through material](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Laser-cutter-not-cutting)
+*  [Laser cutter head touch the floor and refuse to move](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Laser-cutter-head-stuck)
 
 ## PCB Design
 
