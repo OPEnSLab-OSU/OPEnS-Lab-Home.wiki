@@ -1,5 +1,5 @@
 # Staff Resources
-Check out [learn our equipment](http://www.open-sensing.org/learn-our-equipment) on the OPEnS website!
+Check out [learn our equipment](http://www.open-sensing.org/learn-our-equipment) on the OPEnS Lab website!
 
 ## Sensors/Actuators Commonly Used @ OPEnS Lab
 
