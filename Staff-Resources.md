@@ -16,7 +16,18 @@ Check out [learn our equipment](http://www.open-sensing.org/learn-our-equipment)
 * [Pressure Sensor (0.15 PSI ~ 18.85 PSI) (MS5803-01BA)](https://www.digikey.com/product-detail/en/te-connectivity-measurement-specialties/MS580301BA01-00/223-1623-5-ND/5277628)
 * [Soil Moisture Sensor (SEN-13322)](https://www.sparkfun.com/products/13322)
 * [14-bit Accelerometer (MMA8451)](https://learn.adafruit.com/adafruit-mma8451-accelerometer-breakout)
-* 
+* [Visible Sensor (AS7262)](https://www.sparkfun.com/products/14347)
+* [NIR Sensor (AS7263)](https://www.sparkfun.com/products/14351)
+* [3-Axis Gyroscope (FXAS21002)](https://www.adafruit.com/product/3463)
+* [3-Axis Accelerometer/Magentometer (FXOS8700CQ)](https://www.adafruit.com/product/3463)
+* [Load Cell Amplifier (HX711)](https://www.sparkfun.com/products/13879)
+* [3-Axis "nano" Accelerometer (LIS3DH)](https://www.sparkfun.com/products/13963)
+* [3-Axis Analog Gyroscope/Accelerometer (MPU6050)](https://www.amazon.com/MPU-6050-MPU6050-Accelerometer-Gyroscope-Converter/dp/B008BOPN40/ref=asc_df_B008BOPN40/?tag=hyprod-20&linkCode=df0&hvadid=309773039951&hvpos=1o2&hvnetw=g&hvrand=3728702383655605371&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1024429&hvtargid=pla-366166873147&psc=1)
+* [Contact-less Infrared Thermopile Sensor (TMP007)](https://www.adafruit.com/product/2023)
+* [ZX Distance and Gesture Sensor (SEN-13162)](https://www.sparkfun.com/products/13162)
+* [Universal Thermocouple Amplifier (MAX31856)](https://www.adafruit.com/product/269)
+* [Decagon GS3 (GS3)](http://www.ictinternational.com/products/gs3/decagon-gs3-vwc-temp-ec/)
+* [Decagon 5TM (5TM)](http://www.ictinternational.com/products/5tm/decagon-5tm-vwc-temp/)
 ### Actuators
 
 ### Communication
