@@ -13,8 +13,9 @@ make a student account)
 </details>
 
 ## Sensors/Actuators Commonly Used @ OPEnS Lab
+<details>
+<summary>Sensors</summary>
 
-### Sensors
 * [14-bit Accelerometer (MMA8451)](https://learn.adafruit.com/adafruit-mma8451-accelerometer-breakout)
 * [24-bit ADC with Amplifier for Weigh Scales (HX711)](https://learn.adafruit.com/thermocouple/arduino-code)
 * [3-Axis "nano" Accelerometer (LIS3DH)](https://www.sparkfun.com/products/13963)
@@ -41,22 +42,29 @@ make a student account)
 * [Universal Thermocouple Amplifier (MAX31856)](https://www.adafruit.com/product/269)
 * [Visible Sensor (AS7262)](https://www.sparkfun.com/products/14347)
 * [ZX Distance and Gesture Sensor (SEN-13162)](https://www.sparkfun.com/products/13162)
+</details>
 
-### Actuators
+<details>
+<summary>Actuators</summary>
+
 * [8-Channel PWM or Servo FeatherWing (PCA9685)](https://www.adafruit.com/product/2928)
 * [DC Motor + Stepper FeatherWing (TB6612FNG)](https://www.adafruit.com/product/2927)
 * [Latching Mini Relay FeatherWing (EE2-3TNJUH)](https://www.adafruit.com/product/2923)
 * [N-Channel MOSFET + Diode (RFP30N06LE)](https://www.sparkfun.com/products/10213)
 * [Power Relay FeatherWing (G5LE)](https://www.adafruit.com/product/3191)
 * [PowerTail II (PN 80136)](https://www.adafruit.com/product/268)
+</details>
 
-### Communication
+<details>
+<summary>Communication</summary>
+
 * [2G FONA](https://www.adafruit.com/product/2468)
 * [Feather 32u4](https://www.adafruit.com/product/2771): LoRa, 2G FONA, Bluetooth
 * [Feather M0](https://www.adafruit.com/product/2772): WiFi, Bluetooth, LoRa
 * [FeatherWing](https://www.adafruit.com/product/2884): Ethernet
 * [FiPy](https://pycom.io/product/fipy/): WiFi, Bluetooth, LoRa, Sigfox and dual LTE-M (CAT M1 and NBIoT)
 * [RockBlock MK2](https://www.rock7.com/products-rockblock): Satellite
+</details>
 
 ## 3D Printing, An Overview
 <details>
