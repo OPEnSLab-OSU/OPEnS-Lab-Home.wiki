@@ -3,13 +3,13 @@ Check out [learn our equipment](http://www.open-sensing.org/learn-our-equipment)
 
 ## Electronics, An Overview
 <details>
-  <summary>SHOW MORE</summary>
+  <summary>SHOW MORE</summary><p>
   Where to buy electronic components:
   * [Sparkfun](https://www.sparkfun.com/account/make) (They offer an academic discount if you 
   make a student account)
   * [Adafruit](https://www.adafruit.com/)
   * [Fritzing](http://fritzing.org/home/)
-</details>
+</p></details>
 
 ## Sensors/Actuators Commonly Used @ OPEnS Lab
 
