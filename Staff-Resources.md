@@ -1,5 +1,17 @@
 # Staff Resources
-* [Battery-solar power basics](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/files/3556666/Battery-solar.power.basics.pptx)
+Check out [learn our equipment](http://www.open-sensing.org/learn-our-equipment) on the OPEnS website!
+## Sensors/Actuatos Commonly Used @ OPEnS Lab
+### Sensors
+
+### Actuators
+
+### Communication
+
+## 3D Printing, An Overview
+
+## Laser Cutter, Making your Design
+
+## PCB Design
 
 ## New Staff Resources
 
