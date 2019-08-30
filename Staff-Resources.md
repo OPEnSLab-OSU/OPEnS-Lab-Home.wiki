@@ -60,6 +60,15 @@ Check out [learn our equipment](http://www.open-sensing.org/learn-our-equipment)
 *  [Laser cutter head touch the floor and refuse to move](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Laser-cutter-head-stuck)
 
 ## PCB Design
+### Get Started with Eagle Cad
+* [Setup](https://learn.sparkfun.com/tutorials/how-to-install-and-setup-eagle/all)
+* [Schematic](https://learn.sparkfun.com/tutorials/using-eagle-board-layout/all)
+* [Board and Gerber](https://learn.sparkfun.com/tutorials/using-eagle-board-layout)
+* [Custom logos](https://learn.sparkfun.com/tutorials/importing-custom-images-into-eagle)
+* [Making footprints](https://learn.sparkfun.com/tutorials/designing-pcbs-smd-footprints)
+
+### Troubleshooting
+* [Hiding Air Wires](https://www.element14.com/community/thread/34994/l/how-do-i-hide-the-gnd-air-wires?displayFullThread=true)
 
 ## New Staff Resources
 
