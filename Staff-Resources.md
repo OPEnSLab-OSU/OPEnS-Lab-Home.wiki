@@ -40,6 +40,12 @@ Check out [learn our equipment](http://www.open-sensing.org/learn-our-equipment)
 * [PowerTail II (PN 80136)](https://www.adafruit.com/product/268)
 
 ### Communication
+* [2G FONA](https://www.adafruit.com/product/2468)
+* [Feather 32u4](https://www.adafruit.com/product/2771): LoRa, 2G FONA, Bluetooth
+* [Feather M0](https://www.adafruit.com/product/2772): WiFi, Bluetooth, LoRa
+* [FeatherWing](https://www.adafruit.com/product/2884): Ethernet
+* [FiPy](https://pycom.io/product/fipy/): WiFi, Bluetooth, LoRa, Sigfox and dual LTE-M (CAT M1 and NBIoT)
+* [RockBlock MK2](https://www.rock7.com/products-rockblock): Satellite
 
 ## 3D Printing, An Overview
 
