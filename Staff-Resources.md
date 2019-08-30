@@ -44,8 +44,16 @@ Check out [learn our equipment](http://www.open-sensing.org/learn-our-equipment)
 ## 3D Printing, An Overview
 
 ## Laser Cutter
-*  [Getting started](gettingstartedlasercutter)
-*  [Re-calibrate power/speed/distance](lasercuttercalibrating)
+### Design in Fusion 360
+*  [Video from AutoDesk](https://knowledge.autodesk.com/support/fusion-360/learn-explore/caas/screencast/Main/Details/d149ab33-b095-4c66-9979-c89885b6c087.html)
+*  [sculpteo guide](https://www.sculpteo.com/blog/2017/06/14/use-fusion-360-cad-software-for-laser-cutting/)
+
+### Steps after Finishing the Design
+* Acquire the materials you want to cut. See a list of approved materials on the Laser Cutter page. Also, purchase a sheet or two of cardboard to cut a test design to prove it will work on your desired material.
+* **Materials must have original labels and be approved by OPEnS technicians before use**
+* Schedule a cut time on our [OPEnS portal](http://www.open-sensing.org/schedule-lab-time)
+* Show up at your scheduled time with labeled materials and your design as a .DXF file
+* OPEnS technicians alone are authorized to operate the laser cutter
 
 ### Troubleshooting
 *  [Laser cutter is not cutting through material](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Laser-cutter-not-cutting)
