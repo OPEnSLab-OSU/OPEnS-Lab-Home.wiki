@@ -11,7 +11,7 @@
 * [Spool](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Spool)
 ### Resources
 * [IDE Setup](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/IDE-setup)
-* [Tutorials](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Tutorials)
+* [General Resources](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/General-Resources)
   * [Laser cutter head stuck](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Laser-cutter-head-stuck)
   * [Laser cutter not cutting](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Laser-cutter-not-cutting)
 * [Sample Code](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Sample-Code)
