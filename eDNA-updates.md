@@ -1,6 +1,7 @@
-## eDNA - PolyWAG update
+## eDNA - PolyWAG Updates
+#### July 14, 2019 eDNA New filter Update
 
-#### eDNA April 30, 2019 Update
+#### April 30, 2019 TPIC and Programming Mode Switch
 
 We have made some solid process since week 4. Bugs on hardware and software are slowly identified and fixed.
 On the hardware side, we are able to run the TPIC and the WIFI at the same time. However, this requires separating the WIFI pins completely from the TPIC pins. This takes away two more pins from the Feather. The SPI pins slowly shows unusable when WIFI is activated in the system. With the rewiring, we have the WIFI, TPIC, and motor all working as expected.
