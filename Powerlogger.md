@@ -13,7 +13,7 @@ Powerlogger has the ability to completely cut off power for peripherals while ke
 
 
 ### Specification
-* Ability fully control 3.3V rail and 5V rail (if powered from USB)
+* Ability to fully control 3.3V rail and 5V rail (if powered from USB)
 * Feature RTC DS3231 on I2C protocol
 * MicroSD card slot
 * Header row for stacking FeatherWing with same power control
