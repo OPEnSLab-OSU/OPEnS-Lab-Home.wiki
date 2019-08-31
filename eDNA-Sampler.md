@@ -3,7 +3,9 @@
 ### Overview
 
 Project leads: **Kawin Pechetratanapanit** and **Bao Nguyen**
+
 <img align="right" src="https://user-images.githubusercontent.com/48141945/64069186-6eef9100-cbf9-11e9-83eb-04731cd2a60e.jpg" width="300px">
+
 Organisms leave traces of DNA as they move through their environments. The extraction of these DNA traces is known as environmental DNA (eDNA). eDNA provides scientists and researchers a non-invasive and sensitive way to detect and quantify species. However, traditional eDNA sampling consists of manually filtering water, which is labor and cost-intensive for remote locations. Furthermore, commercialized solutions are expensive and require a field operator. This eDNA sampler project aims to provide an affordable, open-sourced, remotely deployable, fully automated, and customizable alternative. 
 
 ### Description
