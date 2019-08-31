@@ -8,7 +8,7 @@ Project leads: **James Yang** and **Bao Nguyen**
 ### Overview
 Long term power conservation is very important in remote sensor package deployment. Originally, the Feather M0 had a nonefficient deep sleep code and would require other sleep methods. The first solution was to completely cut the power to the Feather and its peripherals and only power back when back into operation. However, when Adafruit releases new firmware update for Feather M0 with very low sleep current, the power circuit can now be simplified and more add on is possible on the same footprint. The next version of OpenSPower is called Powerlogger.
 
-###Description
+### Description
 Powerlogger has the ability to completely cut off power for peripherals while keeping the feather awake to run deep sleep code. More than just a powerboard, the Powerlogger comes with high precision real-time clock DS3231 and a microSD card for logging data during operation.
 
 
