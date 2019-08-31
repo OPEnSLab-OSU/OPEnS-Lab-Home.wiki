@@ -16,7 +16,7 @@ Powerlogger has the ability to completely cut off power for peripherals while ke
 * Ability fully control 3.3V rail and 5V rail (if powered from USB)
 * Feature RTC DS3231 on I2C protocol
 * MicroSD card slot
-* Stacking row for FeatherWing with same power control
+* Header row for stacking FeatherWing with same power control
 
 ### Hardware
 Here is the repo on [GitHub](https://github.com/OPEnSLab-OSU/OPEnS-Power/tree/master/3.3%20Volt_V3)
