@@ -59,5 +59,5 @@ What problem we have encountered in the development of the series and the soluti
 
 Feel free to contact the lab/developer if you have other ideas to solve, improve, or upgrade the eDNA sampler.
 
-## Refrences
+## Refernces
 
