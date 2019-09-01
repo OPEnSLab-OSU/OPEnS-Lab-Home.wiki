@@ -28,6 +28,9 @@ We are currently working on the filter unit assembly and the electronic side of 
 | ------------- |:-------------:| -----|
 | <img src="https://user-images.githubusercontent.com/48141945/64069008-f2a77e80-cbf5-11e9-81c6-c91e283ac8ee.jpg" width="300px">     | <img src="https://user-images.githubusercontent.com/48141945/64069009-f509d880-cbf5-11e9-9ae9-12f29e508263.jpg" width="300px"> | <img src="https://user-images.githubusercontent.com/48141945/64069010-f76c3280-cbf5-11e9-8c5f-153d1fae30c0.jpg" width="300px"> |
 
+| Brand New Browser Application     |
+|:-------------:|
+| <img src="https://user-images.githubusercontent.com/48141945/64079473-c135be00-cc9c-11e9-970d-f40bbd2a448e.png" width="90%" /> |
 
 
 ## Resource List
