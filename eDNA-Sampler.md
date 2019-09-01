@@ -51,16 +51,13 @@ The project updates can be found under the [wiki](https://github.com/OPEnSLab-OS
 
 What problem we have encountered in the development of the series and the solution that we have come up with:
 
-*  [Reducing motor noise](Motor Noise Suppressor)
-
+*  Reducing motor noise
 
 *  Alcohol retention for unclogged filter
 
+*  Sending large website package
+
 Feel free to contact the lab/developer if you have other ideas to solve, improve, or upgrade the eDNA sampler.
 
-
-
 ## Refrences
-
-
 
