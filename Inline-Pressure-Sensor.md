@@ -18,11 +18,31 @@ The first pressure sensor was suggested for the eDNA by the lab was the Non-Newt
 
 The major drawback of this Non-Newtonian pressure sensor module is the casing material itself. All the resin that is sold by Form-Lab, the SLA printer manufacturer, cannot handle alcohol for a long period of time. The structural integrity of the print will degrade, the part will get swollen up and soften. Different printing material was tried with FDM printer using ASA and nylon, but the quality is not enough for the watertight device under pressure. Moreover, the pressure sensor range of 4.35PSI ~ 15.95PSI is absolute. With 1.0 atm = 14.70 psi, the sensor is only useful to read up to 1.25 PSI gauge pressure in the tubing, below the function target for the eDNA (15PSI).
 
-![](https://user-images.githubusercontent.com/43661519/63888267-6e55c100-c993-11e9-8343-823cd6b1560b.jpg)
-![](https://user-images.githubusercontent.com/43661519/63888350-9a714200-c993-11e9-810d-1399f2a24f08.jpg)
-![](https://user-images.githubusercontent.com/43661519/63888402-b4128980-c993-11e9-8d5f-ef2418edba3c.jpg)
-![](https://user-images.githubusercontent.com/43661519/63888480-dc9a8380-c993-11e9-8e37-2ccd36544cf5.jpg)
-<!--- {{ :20190508_093113.jpg?nolink&400 |}}
-{{ :20190508_093604.jpg?nolink&400 |}}
-{{ :20190508_093611.jpg?nolink&400 |}}
-{{ ::20190508_114843zoom.jpg?nolink&400 |}} -->
+## Method
+
+The alternative for pressure sensor in alcohol is Honeywell ABPDANT030PG0D3. From the specification sheet, the pressure sensor is rated for 0 psi to 30 psi gauge. This sensor comes with a barbed tube made out of polyamide, and adhesive made out of epoxy, silicone gel. Both of these materials are resistance to high concentration to pure ethyl alcohol, and isopropyl alcohol. The first design was to push the barbed tube, through a FET lined PVC pipe, to form an inline pressure sensor. However, this design leaked under pressure at a slow rate. 
+
+| Pressure sensor leak under pressure |
+|:-------------:|
+| <img src="https://user-images.githubusercontent.com/43661519/63888267-6e55c100-c993-11e9-8343-823cd6b1560b.jpg" width="70%" /> |
+
+In the next design, a 90-degree elbow tube connector from [McMaster-Carr](https://www.mcmaster.com/5117k74) was modified as the sensor mount. This 90-degree connector is made out of Polycarbonate, excellent for pure alcohols. A 3.5mm acetal spacer was added between the connector and the sensor to improve flow. Acetal, also known as Derlin, is excellent for a wide range of chemicals, including pure alcohol. The parts were later glued with epoxy for strength and water seal. 
+
+<img src="https://user-images.githubusercontent.com/43661519/63888350-9a714200-c993-11e9-810d-1399f2a24f08.jpg" width="60%" />
+
+<img src="https://user-images.githubusercontent.com/43661519/63888480-dc9a8380-c993-11e9-8e37-2ccd36544cf5.jpg" width="60%" />
+
+
+## Source code - Design Files
+
+## Wiring description
+
+## Parts list
+
+| Part                       | Amount | Link         | Price  |
+|----------------------------|--------|--------------|--------|
+| Honeywell ABPDANT030PG0D3  | 1      | [Mouser](https://www.mouser.com/ProductDetail/Honeywell/ABPDANT030PG0D3?qs=pAQS8nDEJVoSeFwiYbkoyQ%3D%3D)      | $15.60 |   |
+| 90-degree barbed connector | 1      | [McMasterCarr](https://www.mcmaster.com/5117k74)| $1.91  |
+| 0.1 uF 0850 capacitor      | 1      | [Mouser](https://www.mouser.com/ProductDetail/Walsin/0805B104J101CT?qs=sGAEpiMZZMs0AnBnWHyRQMn%2FQqKzLWmgKujE6GKwO4s%3D)| $0.10  | 
+|                            | Or     | [Digikey](https://www.digikey.com/product-detail/en/samsung-electro-mechanics/CL21F104ZBCNNNC/1276-1007-1-ND/3889093)| $0.10  | 
+| Epoxy                      | 1      |              |        | 
