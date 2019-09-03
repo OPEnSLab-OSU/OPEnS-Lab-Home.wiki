@@ -1,10 +1,53 @@
 ## eDNA - PolyWAG Updates
-#### July 14, 2019 eDNA New filter Update
+### July 19, 2019 Filter - New Filter Setup
+Author: Kawin P. and Bao Nguyen
+  * New design for inverted casing that will fully submerge filter in alcohol
+
+<details>
+<summary>Show More</summary>
+Kawin and I just completed a new filter set up and ready for more testing. Here are some development notes that had in the past month.
+ 
+#### Problem:
+The filter, when oriented in the upright position as shown below provides better air drying capability. However, as we have demonstrated, the alcohol would flow right through the unclogged filter. This problem motivated us to explore other alternatives. 
+
+One design adjustment we have come up with involves inverting the filtering unit.  However, this design consideration poses another challenge: The remaining water in the filter casing would dilute the high concentration of alcohol. So how exactly do you get water out of the filtering unit? 
+
+Our solution is to use a 3D printed mass to displace the unwanted volume inside the filtering unit. This reduces the amount of water retained in the filtering unit after the sample state, which ensures that the concentration of alcohol when injected in the preserve state is at its maximum.
+
+| Filter Orientation     |
+|:-------------:|
+| <img src="https://user-images.githubusercontent.com/48141945/64197186-3e4a6a00-ce3a-11e9-9e1a-a367b78b036e.png" width="60%" /> |
+
+#### Attempt 1: We try to fill the air gap with ABS printed design. A vial septum is also added to act as a weak check valve. It took us many fail designs to get to the tight fit version.
+
+
+
+</details>
+
+
+### June 29, 2019 Filter - Alcohol Issue
 Author: Bao Nguyen
+  * Low alcohol retention in upright unclogged filter
+
+<details>
+<summary>Show More</summary>
+
+#### Problem
+Dr. Taal and I just went on the first field test for the eDNA. The website and the tubing worked without any leak. We weren't able to reach 10 psi even though the total filtered volume was more than 1.3L. With the filter was not completely clogged, the alcohol did not retain in the filter. The filter used for the field test is also larger in pore size in comparison to the one we have before. 
+
+When the machine is first designed, we were always aiming for the filter getting clogged before injecting alcohol. However, in clear water, the filter failed to reach stop pressure and was stopped with a timeout. With little sediment on the filter, the alcohol just went through in preservation step. 
+
+#### Possible solution
+In the next week, we are planning to test a new filter orientation and design. Originally, I have an idea about inverting the filter, then the water/air/alcohol can be pushed from bottom up. However, this design does not allow us to dry the filter and the alcohol solution will get diluted. A solution to that problem is getting rid of all of the air gap in the filter casing. I have talked to Dr.John, and he suggested me to use silicone to fill the larger gap. The smaller gaps will be tested with just a straw and see if the design will perform well under pure ethanol. 
+
+So the plan for next week and the week after that is to made and test the new filter orientation/design. Inverting the filter will let us keep the filter fully submerged in alcohol and no contact with air.
+
+</details>
+
 
 <img align="right" src="https://user-images.githubusercontent.com/48141945/64194967-35a36500-ce35-11e9-890b-f9dd93e92ed3.jpg" width="25%">
 
-#### April 30, 2019 WIFI, TPIC and Programming Mode Switch
+### April 30, 2019 WIFI, TPIC and Programming Mode Switch
 
 Author: Bao Nguyen
 
