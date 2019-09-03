@@ -62,3 +62,5 @@ ex. The project updates can be found under the [wiki](https://github.com/OPEnSLa
 *  Example
 
 *  *Mariotte, E. (1679). Essais de Physique : ou Mémoires pour servir à la science des choses naturelles, Paris.*
+
+<a href="http://stackoverflow.com" target="_blank">Go</a>
