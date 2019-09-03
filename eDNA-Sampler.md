@@ -37,7 +37,7 @@ We are currently working on the filter unit assembly and the electronic side of 
 
 *  List of resources used
 
-*  [eDNA GitHub](https://github.com/OPEnSLab-OSU/eDNA)
+<!---*  [eDNA GitHub](https://github.com/OPEnSLab-OSU/eDNA) -->
 
 
 
