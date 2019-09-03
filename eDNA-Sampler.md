@@ -41,7 +41,7 @@ We are currently working on the filter unit assembly and the electronic side of 
 
 
 
-## [eDNA Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eDNA-updates)
+## [eDNA Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eDNA-updates) | [Github](https://github.com/OPEnSLab-OSU/eDNA)
 
 ## Problems & Solutions
 
