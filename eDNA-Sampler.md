@@ -1,8 +1,8 @@
 # eDNA Sampler | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eDNA-updates) | [Github](https://github.com/OPEnSLab-OSU/eDNA)
 
-### Overview
-
 Project leads: **Kawin Pechetratanapanit** and **Bao Nguyen**
+
+### Overview
 
 <img align="right" src="https://user-images.githubusercontent.com/48141945/64069186-6eef9100-cbf9-11e9-83eb-04731cd2a60e.jpg" width="30%">
 
