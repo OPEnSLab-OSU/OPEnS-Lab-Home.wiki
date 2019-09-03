@@ -1,4 +1,7 @@
 ## eDNA - PolyWAG Updates
+
+<img align="right" src="https://user-images.githubusercontent.com/48141945/64197186-3e4a6a00-ce3a-11e9-9e1a-a367b78b036e.png" width="16%">
+
 ### July 19, 2019 Filter - New Filter Setup
 Author: Kawin P. and Bao Nguyen
   * New design for inverted casing that will fully submerge filter in alcohol
@@ -18,13 +21,24 @@ Our solution is to use a 3D printed mass to displace the unwanted volume inside 
 |:-------------:|
 | <img src="https://user-images.githubusercontent.com/48141945/64197186-3e4a6a00-ce3a-11e9-9e1a-a367b78b036e.png" width="60%" /> |
 
-#### Attempt 1: We try to fill the air gap with ABS printed design. A vial septum is also added to act as a weak check valve. It took us many fail designs to get to the tight fit version.
+**Attempt 1:** We try to fill the air gap with ABS printed design. A vial septum is also added to act as a weak check valve. It took us many fail designs to get to the tight fit version.
 
+| Fails - Graveyard     | Bad Check Valve
+|:-------------:|:-------------:|
+| <img src="https://user-images.githubusercontent.com/48141945/64197394-dea08e80-ce3a-11e9-935f-9c8f0321dee1.jpg" width="70%" /> | <img src="https://user-images.githubusercontent.com/48141945/64197576-4525ac80-ce3b-11e9-9a43-a10d6d135da1.jpg" width="60%" />
 
+After getting the right fit, we tried 3 different cuts for the septum: one poke, one slit, cross-cut. The pressure built up for the one poke and one slit was too high and the cross was just too loose to hold alcohol in. 
 
+After more test will the 3D printed design and a real check valve that we have on hand, we found out that the check valve was bad. The solution wasn't staying in the system when the check valve supposed to close on its own.
+
+**Attempt 2:** We found a more expensive but better check valve on McMaster-Carr. This combine with the current 3D printed part seems to retain alcohol regardless of the orientation **after removal**. A small tube was inserted in the casing to control the thickness of the alcohol layer on top of the filter. Here is the final looks and parts:
+
+| Power Module       | Logic Module           | Sensor Module     |
+| ------------- |:-------------:| -----|
+| <img src="https://user-images.githubusercontent.com/48141945/64197846-ead91b80-ce3b-11e9-947b-967d8edb271c.jpg" width="450px">     | <img src="https://user-images.githubusercontent.com/48141945/64197847-ead91b80-ce3b-11e9-8650-d5dbe9ee2c1f.jpg" width="250px"> | <img src="https://user-images.githubusercontent.com/48141945/64197848-ead91b80-ce3b-11e9-99fb-7694e86f63d1.jpg" width="300px"> |
 </details>
 
-
+---
 ### June 29, 2019 Filter - Alcohol Issue
 Author: Bao Nguyen
   * Low alcohol retention in upright unclogged filter
@@ -44,7 +58,7 @@ So the plan for next week and the week after that is to made and test the new fi
 
 </details>
 
-
+---
 <img align="right" src="https://user-images.githubusercontent.com/48141945/64194967-35a36500-ce35-11e9-890b-f9dd93e92ed3.jpg" width="25%">
 
 ### April 30, 2019 WIFI, TPIC and Programming Mode Switch
