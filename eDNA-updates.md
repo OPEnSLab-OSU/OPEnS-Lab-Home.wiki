@@ -1,6 +1,6 @@
 ## eDNA - PolyWAG Updates
 
-<img align="right" src="https://user-images.githubusercontent.com/48141945/64197186-3e4a6a00-ce3a-11e9-9e1a-a367b78b036e.png" width="16%">
+<img align="right" src="https://user-images.githubusercontent.com/48141945/64197186-3e4a6a00-ce3a-11e9-9e1a-a367b78b036e.png" width="18%">
 
 ### July 19, 2019 Filter - New Filter Setup
 Author: Kawin P. and Bao Nguyen
