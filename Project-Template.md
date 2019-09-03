@@ -1,4 +1,4 @@
-# Project Name
+# Project Name | [Updates](https///github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eDNA-updates) | [Github](https///github.com/OPEnSLab-OSU/eDNA)
 
 ## Overview
 
