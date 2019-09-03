@@ -42,8 +42,14 @@ Updates for projects will go on the project's wiki page. They will have a format
 
  `#### Month/Day/Year
 
- The update on the project.
-
+ Summary/Abstract
+ Materials
+ Methods
+ Data/Results
+ Conclusion
+ Relevant files and links to other material
+ References if any were used to figure something out
+ 
  Name of person updating`
 
 
