@@ -39,7 +39,7 @@ make a student account)
 * [Soil Moisture Sensor (SEN-13322)](https://www.sparkfun.com/products/13322)
 * [Thermocouple](https://learn.adafruit.com/thermocouple/arduino-code)
 * [Triad Spectroscopy Sensor (AS7265x)](https://www.sparkfun.com/products/15050)
-* [Universal Thermocouple Amplifier (MAX31856)](https://www.adafruit.com/product/269)
+* [Universal Thermocouple Amplifier (MAX31856)](https://www.adafruit.com/product/3263)
 * [Visible Sensor (AS7262)](https://www.sparkfun.com/products/14347)
 * [ZX Distance and Gesture Sensor (SEN-13162)](https://www.sparkfun.com/products/13162)
 </details>
