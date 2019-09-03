@@ -1,4 +1,4 @@
-# eDNA Sampler
+# eDNA Sampler | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eDNA-updates) | [Github](https://github.com/OPEnSLab-OSU/eDNA)
 
 ### Overview
 
@@ -37,11 +37,9 @@ We are currently working on the filter unit assembly and the electronic side of 
 
 *  List of resources used
 
-<!---*  [eDNA GitHub](https://github.com/OPEnSLab-OSU/eDNA) -->
+<!---*  [eDNA GitHub](https://github.com/OPEnSLab-OSU/eDNA)
 
-
-
-## [eDNA Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eDNA-updates) | [Github](https://github.com/OPEnSLab-OSU/eDNA)
+## [eDNA Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eDNA-updates) | [Github](https://github.com/OPEnSLab-OSU/eDNA) -->
 
 ## Problems & Solutions
 
