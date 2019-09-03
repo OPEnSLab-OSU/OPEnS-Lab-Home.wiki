@@ -1,4 +1,5 @@
 # Project Name | [Updates](https///github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Project-Name-updates) | [Github](https///github.com/OPEnSLab-OSU/)
+Project Leads: __ and __
 
 ## Overview
 
