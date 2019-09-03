@@ -1,6 +1,6 @@
 ## eDNA - PolyWAG Updates
 
-<img align="right" src="https://user-images.githubusercontent.com/48141945/64197186-3e4a6a00-ce3a-11e9-9e1a-a367b78b036e.png" width="18%">
+<img align="right" src="https://user-images.githubusercontent.com/48141945/64197186-3e4a6a00-ce3a-11e9-9e1a-a367b78b036e.png" width="17%">
 
 ### July 19, 2019 Filter - New Filter Setup
 Author: Kawin P. and Bao Nguyen
@@ -41,7 +41,7 @@ After more test will the 3D printed design and a real check valve that we have o
 ---
 ### June 29, 2019 Filter - Alcohol Issue
 Author: Bao Nguyen
-  * Low alcohol retention in upright unclogged filter
+  * The filter, when oriented in the upright position as shown below provides better air drying capability. However the alcohol would flow right through the unclogged filter.
 
 <details>
 <summary>Show More</summary>
