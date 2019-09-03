@@ -3,8 +3,6 @@ Project Leads: **__** and **__**
 
 ## Overview
 
-Project Leads: **__** and **__**
-
 An overview of the project.
 
 ### Description
