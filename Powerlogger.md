@@ -1,4 +1,4 @@
-# Powerlogger
+# Powerlogger | [Github](https://github.com/OPEnSLab-OSU/OPEnS-Power/tree/master/3.3%20Volt_V3)
 
 Project leads: **James Yang** and **Bao Nguyen**
 
