@@ -12,7 +12,7 @@ This means staff, students, partners, or stakeholders can have one place to shar
 
 #### Usage
 
-The focus is on projects. In the sidebar to the left is a list of current and past projects. There you will find documentation on various aspects of the project's status, development, deployment, and usage. 
+The focus is on projects. In the sidebar to the right is a list of current and past projects. There you will find documentation on various aspects of the project's status, development, deployment, and usage. 
 
 
 ----
