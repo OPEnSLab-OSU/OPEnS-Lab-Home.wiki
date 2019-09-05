@@ -77,7 +77,7 @@ Author: Bao Nguyen
 <summary>Show More</summary>
 
 #### Problem
-<img align="right" src="https://user-images.githubusercontent.com/48141945/64368572-77681300-cfcf-11e9-99e4-1443c176ace3.jpg" width="20%">
+<img align="right" src="https://user-images.githubusercontent.com/48141945/64368830-f3625b00-cfcf-11e9-8078-188b5189de7e.jpg" width="20%">
 
 Dr. Taal and I just went on the first field test for the eDNA. The website and the tubing worked without any leak. We weren't able to reach 10 psi even though the total filtered volume was more than 1.3L. With the filter was not completely clogged, the alcohol did not retain in the filter. The filter used for the field test is also larger in pore size in comparison to the one we have before. 
 
