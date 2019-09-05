@@ -170,7 +170,7 @@ This post is development note. Actual product will depend on later update.
 ---
 ### April 24, 2019 Hardware update
 
-Author: Bao Nguyen and Kawin P.
+Author: Bao Nguyen
 
   * Motor noise, turn on when boot, WIFI fail when connected to PCBs
 
