@@ -91,6 +91,34 @@ So the plan for next week and the week after that is to made and test the new fi
 </details>
 
 ---
+<img align="right" src="https://user-images.githubusercontent.com/48141945/64375975-05e29180-cfdc-11e9-80e0-afe82944389a.jpg" width="19%">
+
+### April 30, 2019 I2C Communication and Motor
+
+Author: Bao Nguyen
+
+  * Noise from motor has corrupt pressure sensor communication. Adding suppression circuit and moving the motor away from pressure sensor help.
+
+<details>
+<summary>Show More</summary>
+
+As Kawin was mentioning in his post, our wire library is not robust enough to recover from broken I2C protocol. This leaves the I2C bus hanging and waiting for the response from the slave, thus just freezes the master.
+ 
+The interference was identified as from the motor electrical noise. This noise can affect the sensor reading and communication even if the motor is in its own isolated circuit. I did some research online and found some information about the suppressor circuit for DC motor. The first level is just adding capacitors, and the second level is adding a ferrite bead for the power cord.
+ 
+When we were looking at the failing of the pressure sensor, the motor wires were very close to the sensor (in space), but not on the PCB. Each test is running the motor over 3 intervals (sampling, dry, preserve), with the sensor constantly update its data. A fail run is when the feather fails to update the sensor data via the web interface and refuses to shut off the motor after 40 seconds.
+ 
+With only capacitor and motor wire near by the sensor, the success rate was nearly 0%. By moving the wires away, I was able to achieve a 50% success rate for the I2C bus. And by adding the ferrite bead across the terminals, the success rate is 100%. Each variation is tested for at least 10 times. The test report is included below.
+
+|Test result       | Pressure Sensor       |Motor with suppressor        |
+| ------------- |:-------------:|:-------------:|
+| <img src="https://user-images.githubusercontent.com/48141945/64376147-712c6380-cfdc-11e9-9bab-2cfdf44a6221.jpg" width="500px">     | <img src="https://user-images.githubusercontent.com/48141945/64376148-712c6380-cfdc-11e9-9b2e-edf5950d4e66.jpg" width="500px"> | <img src="https://user-images.githubusercontent.com/48141945/64376150-712c6380-cfdc-11e9-88f6-291328716dbf.jpg" width="500px">     |
+
+I got this idea from [StackExchange](https://electronics.stackexchange.com/questions/173085/motor-noise-interfering-with-i2c) , [GM3 Noise Suppressor](https://reprap.org/wiki/GM3_Noise_Suppressor_v1.0)
+
+</details>
+
+---
 ### May 9, 2019 I2C Freezes
 
 Author: Kawin P.
