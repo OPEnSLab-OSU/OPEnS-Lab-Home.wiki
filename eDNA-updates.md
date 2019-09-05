@@ -1,6 +1,6 @@
 ## eDNA - PolyWAG Updates
 
-<img align="right" src="https://user-images.githubusercontent.com/48141945/64386393-d3419480-cfed-11e9-83f3-03fd12bf95b2.jpg" width="25%">
+<img align="right" src="https://user-images.githubusercontent.com/48141945/64386580-611d7f80-cfee-11e9-8b12-2e18902e1d10.jpg" width="25%">
 
 ### July 26, 2019 Filter - 5th State
 Author: Bao Nguyen
