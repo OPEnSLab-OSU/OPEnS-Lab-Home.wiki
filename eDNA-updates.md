@@ -68,7 +68,6 @@ Kawin P
 
 </details>
 
-
 ---
 ### June 29, 2019 Filter - Alcohol Issue
 Author: Bao Nguyen
@@ -78,6 +77,8 @@ Author: Bao Nguyen
 <summary>Show More</summary>
 
 #### Problem
+<img align="right" src="https://user-images.githubusercontent.com/48141945/64368572-77681300-cfcf-11e9-99e4-1443c176ace3.jpg" width="20%">
+
 Dr. Taal and I just went on the first field test for the eDNA. The website and the tubing worked without any leak. We weren't able to reach 10 psi even though the total filtered volume was more than 1.3L. With the filter was not completely clogged, the alcohol did not retain in the filter. The filter used for the field test is also larger in pore size in comparison to the one we have before. 
 
 When the machine is first designed, we were always aiming for the filter getting clogged before injecting alcohol. However, in clear water, the filter failed to reach stop pressure and was stopped with a timeout. With little sediment on the filter, the alcohol just went through in preservation step. 
@@ -99,7 +100,9 @@ Author: Kawin P.
 <details>
 <summary>Show More</summary>
 
-From my research, I2C freezing is a big problem all-around, but for some reason, the problem doesn't get publicize that much unless you search for it. Here is a link to [StackOverflow post](https://arduino.stackexchange.com/questions/30353/i2c-connection-freezes-master-if-slave-disconnects?rq=1) (I have found 20+ websites and posts of the same problem all over the net). Specifically, there is an infinite loop in Wire.h that checks for the acknowledgment bit from the slave device. If the device is damaged for whatever reason, the loop will not break and hangs forever.
+Long wire in I2C line, or external interference can cause the I2C bus to have faulty communication thus keep the master waiting for response from slave devices. We start to have this issue when placing the sensor around 3 feet away from [brushed DC motor](https://www.amazon.com/Peristaltic-Dosing-Vacuum-Aquarium-Analytical/dp/B07HDQJT8P/ref=sr_1_4?keywords=peristaltic%2Bpump&qid=1552694540&s=gateway&sr=8-4&th=1).
+
+From my research, I2C freezing is a big problem all-around, but for some reason, the problem doesn't get publicize that much unless you search for it. Here is a link to [StackOverflow post](https://arduino.stackexchange.com/questions/30353/i2c-connection-freezes-master-if-slave-disconnects?rq=1) (I have found 20+ websites and posts of the same problem all over the net). Specifically, there is an infinite loop in `Wire.h` that checks for the acknowledgment bit from the slave device. If the device is damaged for whatever reason, the loop will not break and hangs forever.
 
 It seems like this is an [open problem](https://github.com/arduino/ArduinoCore-samd/issues/194) for Feather M0 which uses Atmel SAMD21. There is no non-wire.h dependent library for I2C protocol that implements timeout for Atmel SAMD21. So unless the hardware is super solid (which it's not), failure is is going to happen eventually.
 
@@ -109,7 +112,6 @@ Here is what I found on [Adafruit forum](https://forums.adafruit.com/viewtopic.p
 
 eDNA has not found a solution to recover the master from faulty I2C communication.
 </details>
-
 
 ---
 <img align="right" src="https://user-images.githubusercontent.com/48141945/64194967-35a36500-ce35-11e9-890b-f9dd93e92ed3.jpg" width="25%">
