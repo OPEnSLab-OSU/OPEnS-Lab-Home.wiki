@@ -1,5 +1,31 @@
 ## eDNA - PolyWAG Updates
 
+<img align="right" src="https://user-images.githubusercontent.com/48141945/64386393-d3419480-cfed-11e9-83f3-03fd12bf95b2.jpg" width="25%">
+
+### July 26, 2019 Filter - 5th State
+Author: Bao Nguyen
+  * Decontamination is crucial to reduce cross-contamination for different sample. The eDNA use pressure-depressure method
+
+<details>
+<summary>Show More</summary>
+
+Andrew and I were playing with pressure in the system as a whole and we have come up with some interesting behavior. If there is a tiny bit of air between the filter valve and the main pipe, the air would get squeezed to the left and the water would move in closer to the valve. When the main pipe is depressurized, the air would expand so fast that it would force the water out of the connector tube and down to the mainline.
+ 
+ In the current operation protocol, after preservation, the connector pipe would be filled with alcohol and may introduce contamination for the later run. **The first solution** we have come up with is creating a difference in height so that gravity and alcohol weak surface tension would slowly drain the alcohol down to the main pipe. However, the alcohol still remains in the pipe after the mainline is cleaned with air. **The second solution** adds extra steps to the first solution. We would inject a bit of air into the connector tube by pushing the alcohol up into the filter. The system is then pressurized and depressurized twice. This would force the alcohol out of the pipe into the mainline.
+
+<img align="right" src="https://user-images.githubusercontent.com/48141945/64386393-d3419480-cfed-11e9-83f3-03fd12bf95b2.jpg" width="100%">
+
+
+Proposed 5th step - Decontamination:
+1. Open flush valve, run air through the system.
+2. Close flush valve, open filter valve, pulse the motor for very short period of time
+3. Close all valve, run the pump for 4 seconds (pressurization) and wait for 3 seconds.
+4. Open flush valve
+5. Repeat step 3 and 4 twice
+
+</details>
+
+---
 <img align="right" src="https://user-images.githubusercontent.com/48141945/64197186-3e4a6a00-ce3a-11e9-9e1a-a367b78b036e.png" width="17%">
 
 ### July 19, 2019 Filter - New Filter Setup
