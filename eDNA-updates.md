@@ -61,10 +61,7 @@ Please feel free to request any feature that you guys think would be highly bene
 Peace out,
 Kawin P
 
-
-| More Detail       | 
-| :-------------: |
-| <img src="https://user-images.githubusercontent.com/48141945/64302721-7e444680-cf39-11e9-83f4-bc0d7b05366c.png" width="96%">     | 
+<img src="https://user-images.githubusercontent.com/48141945/64302721-7e444680-cf39-11e9-83f4-bc0d7b05366c.png" width="100%">
 </details>
 
 
