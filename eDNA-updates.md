@@ -39,7 +39,7 @@ After more test will the 3D printed design and a real check valve that we have o
 </details>
 
 ---
-<img align="right" src="https://user-images.githubusercontent.com/48141945/64302720-7d131980-cf39-11e9-906e-81a943aa6aae.png" width="19%">
+<img align="right" src="https://user-images.githubusercontent.com/48141945/64302720-7d131980-cf39-11e9-906e-81a943aa6aae.png" width="25%">
 
 ### July 8, 2019 Filter - Web Interface
 Author: Kawin P
