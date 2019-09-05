@@ -167,5 +167,42 @@ This post is development note. Actual product will depend on later update.
 
 </details>
 
+---
+### April 24, 2019 Hardware update
+
+Author: Bao Nguyen and Kawin P.
+
+  * Motor noise, turn on when boot, WIFI fail when connected to PCBs
+
+<details>
+<summary>Show More</summary>
+
+Hi team, it took us a while to find a different part for the eDNA filter module. The main goal is to find a product that exists on the shelves, affordable, and more important is alcohol tolerant.
+
+For the filter module, we are close to finalizing the design after one more lab test under pressure. The previous test showed that the failure point is at 15 psi with the filter rubber cover as the weakest link. This max pressure can be improved with tighter 2 inch PVC pipe coupler. The pressure sensor was hooked up directly to the main PVC tubing with a little leak at more than 15 psi. All the piping is considered to have high alcohol tolerance, except the peristaltic tubing inside the pump that has not been tested or looked at. 
+
+For the motor, it is the one we found on [Amazon](https://www.amazon.com/Peristaltic-Dosing-Vacuum-Aquarium-Analytical/dp/B07HDQJT8P/ref=sr_1_4?keywords=peristaltic%2Bpump&qid=1552694540&s=gateway&sr=8-4&th=1) and run on 12V. The max pressure the pump can generate is 30psi, more than what the system is rated for. This gives us more room to increase the max pressure as needed for the whole system. Upon order, the pump when running from a separate power supply, would shut off the feather M0 with pressure sensor if nearby. I was able to reduce this effect drastically by adding more capacitor between the motor leads.
+
+Valve mount is designed for 3d print with the Fusion 3. The T tube connector mount is laser cut. These design consideration will reduce the cost and time of manufacture.
+
+Problem arises when testing existing hardware:
+* Fields from the pump are enough to shut off the Feather with sensor
+  * Fixed: 5 capacitors were added. And motor went through constant run for 3 hours so that the brushes shaped into the roter.
+* H-Bridge get hot when driving 12V motor
+  * Fixed: Remove the biggest capacitor from the motor. Current from H-bridge was charging the capacitor instead of starting the pump
+* Wifi module send corrupted data with new PCB connected
+  * Fixed: Rewire the TPIC because the MOSI pin was interfering with the Wifi module
+  * Update: MOSI was only a part of the interference. The source has been identified as the SD card. Removing the SD card reader allows orignal WIFI and TPIC wiring
+* The motor turns on when system boot up
+  * Not fixed: The motor driver is connected to pin 13 - BUILD IN LED. This LED turns on at boot up, before the program start. This makes the motor runs for a short period of time. Rewiring needed
+
+Here is my plan for hardware design/improvement/testing for the next 2 weeks:
+* Find a latch solenoid valve for the water intake
+* Finish the water/alcohol/air intake tubing
+* Complete the bare minimum design for a demo that would include:
+* New electronic
+* Able to pump in water/alcohol/air selectively
+* Full feature filter module
+</details>
 
 
