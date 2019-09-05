@@ -33,7 +33,7 @@ After more test will the 3D printed design and a real check valve that we have o
 
 **Attempt 2:** We found a more expensive but better check valve on McMaster-Carr. This combine with the current 3D printed part seems to retain alcohol regardless of the orientation **after removal**. A small tube was inserted in the casing to control the thickness of the alcohol layer on top of the filter. Here is the final looks and parts:
 
-| Power Module       | Logic Module           | Sensor Module     |
+|        | Complete Filter Unit           | Parts     |
 | ------------- |:-------------:| -----|
 | <img src="https://user-images.githubusercontent.com/48141945/64197846-ead91b80-ce3b-11e9-947b-967d8edb271c.jpg" width="450px">     | <img src="https://user-images.githubusercontent.com/48141945/64197847-ead91b80-ce3b-11e9-8650-d5dbe9ee2c1f.jpg" width="250px"> | <img src="https://user-images.githubusercontent.com/48141945/64197848-ead91b80-ce3b-11e9-99fb-7694e86f63d1.jpg" width="300px"> |
 </details>
