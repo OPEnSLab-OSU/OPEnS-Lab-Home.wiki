@@ -90,6 +90,28 @@ So the plan for next week and the week after that is to made and test the new fi
 </details>
 
 ---
+### May 9, 2019 I2C Freezes
+
+Author: Kawin P.
+
+  * Fail communication will keep I2C line hanging and freeze the master
+
+<details>
+<summary>Show More</summary>
+
+From my research, I2C freezing is a big problem all-around, but for some reason, the problem doesn't get publicize that much unless you search for it. Here is a link to [StackOverflow post](https://arduino.stackexchange.com/questions/30353/i2c-connection-freezes-master-if-slave-disconnects?rq=1) (I have found 20+ websites and posts of the same problem all over the net). Specifically, there is an infinite loop in Wire.h that checks for the acknowledgment bit from the slave device. If the device is damaged for whatever reason, the loop will not break and hangs forever.
+
+It seems like this is an [open problem](https://github.com/arduino/ArduinoCore-samd/issues/194) for Feather M0 which uses Atmel SAMD21. There is no non-wire.h dependent library for I2C protocol that implements timeout for Atmel SAMD21. So unless the hardware is super solid (which it's not), failure is is going to happen eventually.
+
+Here is what I found on [Adafruit forum](https://forums.adafruit.com/viewtopic.php?f=25&t=28553):
+
+> You seem to have hit upon a dirty little secret of the arduino Wire library: it does not implement any sort of timeout in requestFrom. At a low level, the library uses an interrupt service routine to manage the I2C communication sequences. At a higher level, the library assumes that some sort of interrupt will always occur, notifying it of either a successful completion or an error. And so it simply loops and waits for that to happen.
+
+eDNA has not found a solution to recover the master from faulty I2C communication.
+</details>
+
+
+---
 <img align="right" src="https://user-images.githubusercontent.com/48141945/64194967-35a36500-ce35-11e9-890b-f9dd93e92ed3.jpg" width="25%">
 
 ### April 30, 2019 WIFI, TPIC and Programming Mode Switch
