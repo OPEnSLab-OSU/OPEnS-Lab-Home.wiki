@@ -91,9 +91,9 @@ So the plan for next week and the week after that is to made and test the new fi
 </details>
 
 ---
-<img align="right" src="https://user-images.githubusercontent.com/48141945/64375975-05e29180-cfdc-11e9-80e0-afe82944389a.jpg" width="19%">
+<img align="right" src="https://user-images.githubusercontent.com/48141945/64375975-05e29180-cfdc-11e9-80e0-afe82944389a.jpg" width="20%">
 
-### April 30, 2019 I2C Communication and Motor
+### May 16, 2019 I2C Communication and Motor
 
 Author: Bao Nguyen
 
@@ -114,7 +114,7 @@ With only capacitor and motor wire near by the sensor, the success rate was near
 | ------------- |:-------------:|:-------------:|
 | <img src="https://user-images.githubusercontent.com/48141945/64376147-712c6380-cfdc-11e9-9bab-2cfdf44a6221.jpg" width="500px">     | <img src="https://user-images.githubusercontent.com/48141945/64376148-712c6380-cfdc-11e9-9b2e-edf5950d4e66.jpg" width="500px"> | <img src="https://user-images.githubusercontent.com/48141945/64376150-712c6380-cfdc-11e9-88f6-291328716dbf.jpg" width="500px">     |
 
-I got this idea from [StackExchange](https://electronics.stackexchange.com/questions/173085/motor-noise-interfering-with-i2c) , [GM3 Noise Suppressor](https://reprap.org/wiki/GM3_Noise_Suppressor_v1.0)
+I got this idea from [StackExchange](https://electronics.stackexchange.com/questions/173085/motor-noise-interfering-with-i2c) , [GM3 Noise Suppressor](https://reprap.org/wiki/GM3_Noise_Suppressor_v1.0), [Polulu](https://www.pololu.com/docs/0J15/9)
 
 </details>
 
