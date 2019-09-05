@@ -39,6 +39,36 @@ After more test will the 3D printed design and a real check valve that we have o
 </details>
 
 ---
+<img align="right" src="https://user-images.githubusercontent.com/48141945/64302720-7d131980-cf39-11e9-906e-81a943aa6aae.png" width="19%">
+
+### July 8, 2019 Filter - Web Interface
+Author: Kawin P
+  * Sneak peak of the eDNA brand new web interface
+
+<details>
+<summary>Show More</summary>
+
+I'm in the process of writing up a new version of web interface and would like to ask you what functionalities I should prioritize first. Here are some things I have considered (some of these are already implemented):
+
+* **Set Real Time Clock via the Web Interface (UTC and Local):** This is to ensure that the sampler have accurate timings/date
+* **Display live status**
+* **State selection**
+* **Independent valve selection:** Being able to select individual valve (or batch) is useful for task planning
+* **Task planning:** The ability to schedule a task at the a specific date and time
+
+Please feel free to request any feature that you guys think would be highly beneficial to the eDNA and environment science communities. Also, what should be configurable for each state? Right now I have time-limit, pressure-limit, and volume-limit.
+
+Peace out,
+Kawin P
+
+
+| More Detail       | 
+| :-------------: |
+| <img src="https://user-images.githubusercontent.com/48141945/64302721-7e444680-cf39-11e9-83f4-bc0d7b05366c.png" width="96%">     | 
+</details>
+
+
+---
 ### June 29, 2019 Filter - Alcohol Issue
 Author: Bao Nguyen
   * The filter, when oriented in the upright position as shown below provides better air drying capability. However the alcohol would flow right through the unclogged filter.
