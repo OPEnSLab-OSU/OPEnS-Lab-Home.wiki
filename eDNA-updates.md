@@ -1,5 +1,5 @@
 ## eDNA - PolyWAG Updates
-### August 30, 2019 Latch Valve
+### August 30, 2019 - Latch Valve
 Author: Kawin Pechetratanapanit
   * Unexpected findings regarding our latch valve
 
