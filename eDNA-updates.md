@@ -10,7 +10,7 @@ We have been using a latch valve to lower the power consumption of eDNA sampler.
 
 Pulsing the red wire for 50 ms sets the latch valve to intake mode. Pulsing the black wire sets the valve to outtake mode.
 
-Note that you would never notice this problem unless you are reverse the pump direction, which is required as part of our decontamination procedure.
+Note that you would never notice this problem unless you reverse the pump direction, which is required as part of our decontamination procedure.
 
  `shift.writeLatchIn(), shift.writeLatchOut()`
 </details>
