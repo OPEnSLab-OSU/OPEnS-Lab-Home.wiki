@@ -1,4 +1,17 @@
 ## eDNA - PolyWAG Updates
+### August 30, 2019 Latch Valve
+Author: Kawin Pechetratanapanit
+  * Unexpected findings regarding our latch valve
+
+<details>
+<summary>Show More</summary>
+We have been using a latch valve to lower the power consumption of eDNA sampler. This type of valve can be opened/closed without a constant supply of power. However, this description is inaccurate. The latch valve in our system is actually directional one-way latch, not simply "open and close" like we previously thought. The manufacturer website doesn't mention anything about this behavior. Note that you would never notice this problem unless you are reverse the pump direction, which is required as part of our decontamination procedure.
+ 
+Pulsing the red wire for 50 ms sets the latch valve to intake mode. Pulsing the black wire sets the valve to outtake mode.
+`shift.writeLatchIn(), shift.writeLatchOut()`
+</details>
+
+---
 
 <img align="right" src="https://user-images.githubusercontent.com/48141945/64386580-611d7f80-cfee-11e9-8b12-2e18902e1d10.jpg" width="25%">
 
@@ -29,7 +42,7 @@ Proposed 5th step - Decontamination:
 <img align="right" src="https://user-images.githubusercontent.com/48141945/64197186-3e4a6a00-ce3a-11e9-9e1a-a367b78b036e.png" width="17%">
 
 ### July 19, 2019 Filter - New Filter Setup
-Author: Kawin P. and Bao Nguyen
+Author: Kawin Pechetratanapanit and Bao Nguyen
   * New design for inverted casing that will fully submerge filter in alcohol
 
 <details>
@@ -68,7 +81,7 @@ After more test will the 3D printed design and a real check valve that we have o
 <img align="right" src="https://user-images.githubusercontent.com/48141945/64302720-7d131980-cf39-11e9-906e-81a943aa6aae.png" width="25%">
 
 ### July 8, 2019 Filter - Web Interface
-Author: Kawin P
+Author: Kawin Pechetratanapanit
   * Sneak peak of the eDNA brand new web interface
 
 <details>
@@ -86,7 +99,7 @@ Please feel free to request any feature that you guys think would be highly bene
 
 Peace out,
 
-Kawin P
+Kawin Pechetratanapanit
 
 <img src="https://user-images.githubusercontent.com/48141945/64302721-7e444680-cf39-11e9-83f4-bc0d7b05366c.png" width="100%">
 
@@ -147,7 +160,7 @@ I got this idea from [StackExchange](https://electronics.stackexchange.com/quest
 ---
 ### May 9, 2019 I2C Freezes
 
-Author: Kawin P.
+Author: Kawin Pechetratanapanit
 
   * Fail communication will keep I2C line hanging and freeze the master
 
@@ -230,5 +243,3 @@ Here is my plan for hardware design/improvement/testing for the next 2 weeks:
 * Able to pump in water/alcohol/air selectively
 * Full feature filter module
 </details>
-
-
