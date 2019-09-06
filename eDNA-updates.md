@@ -1,7 +1,7 @@
 ## eDNA - PolyWAG Updates
 ### August 30, 2019 - Latch Valve
 Author: Kawin Pechetratanapanit
-  * Unexpected findings regarding our latch valve: It's a directional one-way valve???
+  * Unexpected findings regarding our latch valve: _It's a directional one-way valve???_
 
 <details>
 <summary>Show More</summary>
