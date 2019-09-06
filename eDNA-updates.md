@@ -5,10 +5,12 @@ Author: Kawin Pechetratanapanit
 
 <details>
 <summary>Show More</summary>
+
 We have been using a latch valve to lower the power consumption of eDNA sampler. This type of valve can be opened/closed without needing a constant supply of power. However, unbeknown to us, the latch valve in our system is actually directional one-way latch, not simply "open and close" like we previously thought. The manufacturer website doesn't mention anything about this behavior. Note that you would never notice this problem unless you are reverse the pump direction, which is required as part of our decontamination procedure.
  
 Pulsing the red wire for 50 ms sets the latch valve to intake mode. Pulsing the black wire sets the valve to outtake mode.
-`shift.writeLatchIn(), shift.writeLatchOut()`
+
+ `shift.writeLatchIn(), shift.writeLatchOut()`
 </details>
 
 ---
