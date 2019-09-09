@@ -1,7 +1,27 @@
 ## eDNA - PolyWAG Updates
+
+<img align="right" src="https://user-images.githubusercontent.com/48141945/64555851-143def80-d2f3-11e9-887f-5b773fd7da24.jpg" width="19%">
+
+### September 6, 2019 - Pressure Sensor
+Author: Bao Nguyen
+  * Flow sensor works only if the inline pressure sensor is disconnected. Fixed by swapping out another pressure sensor
+
+<details>
+<summary>Show More</summary>
+
+Flow sensor was tested before integrating the eDNA sensor system. However, issue arose yesterday when we try to integrate flow sensor with the rest of the system. The system did not hang like I2C issue but we always get max data from the flow sensor. The pressure sensor worked regardless of the flow sensor connection, but the flow sensor only worked if the pressure sensor is disconnected. We tested the flow sensor separately on a breadboard and was able to get normal data but fail immediately the pressure sensor is connected with the circuit.
+Unable to identify the source of conflict, we decided to swap the pressure out with an older one we have in stock. Everything works again as expected and we continue with the next cross-contamination test. The pressure sensor might fail due to multiple re-soldering.
+
+| Fail pressure sensor     |
+|:-------------:|
+| <img src="https://user-images.githubusercontent.com/48141945/64557655-e064c900-d2f6-11e9-81aa-722370b03796.jpg" width="80%" /> |
+
+</details>
+
+---
 ### August 30, 2019 - Latch Valve
 Author: Kawin Pechetratanapanit
-  * Unexpected findings regarding our latch valve: _It's a directional one-way valve???_
+  * Unexpected findings regarding our latch valve: _It's a directional one-way valve?_
 
 <details>
 <summary>Show More</summary>
