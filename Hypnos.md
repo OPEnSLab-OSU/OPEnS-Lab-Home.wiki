@@ -25,13 +25,15 @@ Here is the repo on [GitHub](https://github.com/OPEnSLab-OSU/OPEnS-Power/tree/ma
 <summary>How to use this board</summary>
 To control the power rails:
 
+<img align="right" src="https://user-images.githubusercontent.com/48141945/64663690-7b49ca00-d401-11e9-9214-7089663eca2c.png" width="30%">
+
 * **3v3 rail**: Set pin 5 of the Feather to **LOW **for close circuit (conduct), otherwise, the pin is pulled HIGH for open circuit (not conduct).
 
 * **5V rail**: Set pin 6 to **HIGH **for close circuit (conduct), the PIN is pulled LOW for open circuit
 
 SD card has Chip Select hooked up to pin 10, normal SPI communication.
 
-RTC DS3231 chip work on I2C protocol. 
+RTC DS3231 chip works on I2C protocol. 
 </details>
 
 ### Resource List
