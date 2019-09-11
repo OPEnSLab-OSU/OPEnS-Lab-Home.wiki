@@ -38,6 +38,33 @@ RTC DS3231 chip works on I2C protocol.
 
 ### Resource List
 * Soldering Guide
+<details>
+<summary> Using Hypno with Loom for Deep Sleep </summary>
 
-* How to use loom for deep sleep?
+Adding Hypno to your loom project is quite simple, and can be done in 3 easy steps:
+1. At the beginning of setup, insert the following code:
+`
+pinMode(5, OUTPUT);
+pinMode(6, OUTPUT);
+`
+2. Add the following to the components array in your config.json:
+`
+{\
+'name':'SD',\
+'params':'default'\
+},\
+`
+and
+`
+{\
+'name':'DS3231',\
+'params':'default'\
+}\
+`
+This tells loom that you have an SD card and a DS3231 connected, then automates the process of setting them up.
+3. Prior to running any power down or sleep functionality, insert: `digitalWrite(5, HIGH);
+  digitalWrite(6, LOW);` and immediately after powering or waking up, insert: `digitalWrite(5, LOW);
+  digitalWrite(6, HIGH);`
+
+</details>
 
