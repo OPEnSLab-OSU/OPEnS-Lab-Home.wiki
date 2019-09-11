@@ -7,7 +7,7 @@
 * [Evaporometer](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Evaporometer)
 * [Loom](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom)
   * [Loom Deployment Guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom-Deployment-Guide)
-* [Powerlogger](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Powerlogger)
+* [Hypnos](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos)
 * [Slide Sentinel](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Slide-Sentinal)
 * [Smart Rock](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Smart-Rock)
 * [Spool](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Spool)
