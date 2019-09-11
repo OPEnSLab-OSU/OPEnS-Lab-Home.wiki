@@ -21,6 +21,19 @@ Hypnos has the ability to completely cut off power for peripherals while keeping
 ### Hardware
 Here is the repo on [GitHub](https://github.com/OPEnSLab-OSU/OPEnS-Power/tree/master/3.3%20Volt_V3)
 
+<details>
+<summary>How to use this board</summary>
+To control the power rails:
+
+* **3v3 rail**: Set pin 5 of the Feather to **LOW **for close circuit (conduct), otherwise, the pin is pulled HIGH for open circuit (not conduct).
+
+* **5V rail**: Set pin 6 to **HIGH **for close circuit (conduct), the PIN is pulled LOW for open circuit
+
+SD card has Chip Select hooked up to pin 10, normal SPI communication.
+
+RTC DS3231 chip work on I2C protocol. 
+</details>
+
 ### Resource List
 * Soldering Guide
 
