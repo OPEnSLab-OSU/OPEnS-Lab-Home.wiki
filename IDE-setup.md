@@ -1,3 +1,5 @@
+_This page is outdated, see the similar page on the [Loom Wiki](https://github.com/OPEnSLab-OSU/Loom/wiki/Arduino-Setup) for a more maintained version._
+
 # Arduino IDE Setup for OPEnS Lab
 
 **Follow this guide to begin using the Loom library with Adafruit Feather M0 boards**
