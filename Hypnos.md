@@ -31,9 +31,9 @@ To control the power rails:
 
 * **5V rail**: Set pin 6 to **HIGH** for close circuit (conduct), the PIN is pulled LOW for open circuit
 
-SD card has Chip Select hooked up to pin 10, normal SPI communication.
+SD card has Chip Select hooked up to `PIN 10`, normal SPI communication.
 
-RTC DS3231 chip works on I2C protocol. 
+RTC DS3231 chip works on I2C protocol with interrupt hooked up to `PIN 12`
 </details>
 
 ### Resource List
