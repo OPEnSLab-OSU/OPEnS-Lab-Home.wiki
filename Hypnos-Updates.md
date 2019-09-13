@@ -13,7 +13,7 @@ The project that use Hypnos V1 for testing are:
 * Loom
 * SmartRock
 
-Once Hypnos V1 is tested for long term deployment, Hypnos V2 will be ordered for extra functionality.
+Once Hypnos V1 is tested for long term deployment, Hypnos V2 will be ordered + test for extra functionality.
 
 </details>
 
