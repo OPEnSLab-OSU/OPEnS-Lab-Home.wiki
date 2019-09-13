@@ -1,5 +1,19 @@
 ## Hypnos updates
 
+### September 11, 2019 - Hypnos V1 is stable
+Author: Bao Nguyen
+  * Hypnos V1 proves that it is fully functional
+
+<details>
+<summary>Show More</summary>
+Hypnos is sent out to 3 different projects for long term testing and also design feedback.
+
+The project that use Hypnos V1 for testing are:
+* Sitkanet
+* Loom
+* SmartRock
+
+Once Hypnos V1 is tested for long term deployment, Hypnos V2 will be ordered for extra functionality.
 
 </details>
 
