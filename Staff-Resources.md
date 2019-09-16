@@ -196,7 +196,8 @@ Cons:
 * [Schematic](https://learn.sparkfun.com/tutorials/using-eagle-board-layout/all)
 * [Board and Gerber](https://learn.sparkfun.com/tutorials/using-eagle-board-layout)
 * [Custom logos](https://learn.sparkfun.com/tutorials/importing-custom-images-into-eagle)
-* [Making footprints](https://learn.sparkfun.com/tutorials/designing-pcbs-smd-footprints)
+* [Making custom footprints](https://learn.sparkfun.com/tutorials/designing-pcbs-smd-footprints), [Youtube](https://www.youtube.com/watch?v=yvRGmltr_P8&t=399s)
+* [Footprint and 3D package generator](https://www.element14.com/community/events/5368/l/uncovering-the-mysteries-of-the-autodesk-eagle-library-editor)
 
 ### Troubleshooting
 * [Hiding Air Wires](https://www.element14.com/community/thread/34994/l/how-do-i-hide-the-gnd-air-wires?displayFullThread=true)
