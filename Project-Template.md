@@ -39,7 +39,7 @@ This section includes the future expectations of this project.
 
 ## (Name of Project) Updates
 
-Updates for projects will go on the project's wiki page. They will have a format of:
+Updates for projects will go on a separate project updates wiki page. They will have a format of:
 
  `#### Month/Day/Year
 
