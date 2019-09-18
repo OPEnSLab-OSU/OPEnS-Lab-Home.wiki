@@ -37,7 +37,7 @@ In the future, the green sensing algorithm will become a neural network to incre
 
 *  [TTL Weatherproof Camera Guide](https://learn.adafruit.com/ttl-serial-camera/)
 
-## (Name of Project) Updates
+## [WeedSeeker Updates](WeedSeeker-Updates)
 
 Updates for projects will go on the project's wiki page. They will have a format of:
 
