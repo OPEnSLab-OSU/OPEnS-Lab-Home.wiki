@@ -18,7 +18,7 @@ Find your project in the sidebar to the right and create its page. If your proje
 
 
 *  **Project Template**
-    * An example [Project Template](Project Template) can be found here.
+    * An example [Project Template](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Project-Template) can be found here.
 
 
 *  **Project Information**
