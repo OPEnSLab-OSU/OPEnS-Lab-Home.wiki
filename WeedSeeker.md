@@ -3,11 +3,11 @@ Project Leads: **Brendan Miller** and **Colton Shaw**
 
 ## Overview
 
-An overview of the project.
+The WeedSeeker projet was created to maintain weed growth on farms of any size. The device detects green then sets off a power relay for a set amount of time. Connected to the power relay will be something to remove the weeds, either a cutter or a chemical gas. The WeedSeeker devices can be set up three feet apart over any distance that is necessary to cover the area of any farm. The current cost of our competitor's device is $10,000 for two units, but our total cost is less than $200 per unit!
 
 ### Description
 
-A more in-depth explanation of the purpose of the project. Only needed to go in further detail of the overview.
+In its current condition, it consists of a camera, spectroscopy sensor, power relay, 5V battery, and Adafruit Feather M0 with SD storage. The sensor takes a measurement then determines if the area consists of green. If it does, the camera will take a picture and trigger the relay. The picture is saved to SD, and the data is saved to a spreadsheet for green data. If it does not, the data will be sent to a spreadsheet containing all spectroscopy readings. In its enclosure and using the weatherproof camera, the device is completely weatherproof and can be powered by a battery.
 
 ### Objectives
 
@@ -19,7 +19,7 @@ A more in-depth explanation of the purpose of the project. Only needed to go in 
 
 ## Outcomes
 
-The current outcomes of WeedSeeker are that every time the spectral triad sensor detects green, the camera takes a snapshot and the relay sets off for 5 seconds. However, during testing, the camera takes a snapshot every time the spectral sensor takes a measurement for we can make alterations to the algorithm as needed. 
+The current outcome of WeedSeeker is that every time the spectral triad sensor detects green, the camera takes a snapshot and the relay sets off for 5 seconds. However, during testing, the camera takes a snapshot every time the spectral sensor takes a measurement for we can make alterations to the algorithm as needed. 
 
 ## Future
 
@@ -39,22 +39,4 @@ In the future, the green sensing algorithm will become a neural network to incre
 
 ## [WeedSeeker Updates](WeedSeeker-Updates)
 
-Updates for projects will go on the project's wiki page. They will have a format of:
-
- `#### Month/Day/Year
-
- Summary/Abstract
- Materials
- Methods
- Data/Results
- Conclusion
- Relevant files and links to other material
- References if any were used to figure something out
- 
- Name of person updating`
-
-
-The project updates can be found under the wiki page on the (Name of Project) page.
-
-ex. The project updates can be found under the [wiki](https://github.com/OPEnSLab-OSU/OPEnS-Power/wiki) on the [OPEnS-Power](https://github.com/OPEnSLab-OSU/OPEnS-Power) page.
 
