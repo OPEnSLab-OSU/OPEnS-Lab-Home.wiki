@@ -11,31 +11,31 @@ A more in-depth explanation of the purpose of the project. Only needed to go in 
 
 ### Objectives
 
-*  Objectives of the project.
+*  Design a custom-built case
 
-*  Objective #2
+*  Enhance green algorithm
 
-*  Objective #3
+*  Trials, Trials, Trials
 
 ## Outcomes
 
-What are the results of the project? Include any graphs and pictures.
+The current outcomes of WeedSeeker are that every time the spectral triad sensor detects green, the camera takes a snapshot and the relay sets off for 5 seconds. However, during testing, the camera takes a snapshot every time the spectral sensor takes a measurement for we can make alterations to the algorithm as needed. 
 
 ## Future
 
-This section includes the future expectations of this project.
+In the future, the green sensing algorithm will become a neural network to increase the speed and functionality of the product. A custom-built case will also be designed to make mounting and use easier.
 
 ## Resource List
 
-*  List of resources used
+*  [Spectral Triad](https://www.sparkfun.com/products/15050)
 
-*  ex. [Loom GitHub](https://github.com/OPEnSLab-OSU/Loom)
+*  [TTL Weatherproof Camera](https://www.adafruit.com/product/613)
 
 ### Tutorials
 
-*  Tutorials helpful for the project
+*  [Spectral Triad Hookup Guide](https://learn.sparkfun.com/tutorials/spectral-triad-as7265x-hookup-guide/all)
 
-*  ex. [Learning About Adafruit Feathers](https://learn.adafruit.com/adafruit-feather)
+*  [TTL Weatherproof Camera Guide](https://learn.adafruit.com/ttl-serial-camera/)
 
 ## (Name of Project) Updates
 
@@ -58,8 +58,3 @@ The project updates can be found under the wiki page on the (Name of Project) pa
 
 ex. The project updates can be found under the [wiki](https://github.com/OPEnSLab-OSU/OPEnS-Power/wiki) on the [OPEnS-Power](https://github.com/OPEnSLab-OSU/OPEnS-Power) page.
 
-## Refrences
-
-*  Example
-
-*  *Mariotte, E. (1679). Essais de Physique : ou Mémoires pour servir à la science des choses naturelles, Paris.*
