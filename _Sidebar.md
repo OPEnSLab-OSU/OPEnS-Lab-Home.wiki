@@ -11,6 +11,7 @@
 * [Slide Sentinel](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Slide-Sentinal)
 * [Smart Rock](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Smart-Rock)
 * [Spool](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Spool)
+* [WeedSeeker](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/WeedSeeker)
 
 ### Resources
 * [General Resources](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/General-Resources)
