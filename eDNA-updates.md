@@ -1,6 +1,29 @@
 ## eDNA - PolyWAG Updates
 
+<img align="right" src="https://user-images.githubusercontent.com/48141945/65205621-870d4000-da42-11e9-9c04-6805ed8cd934.jpg" width="21%">
+
+### September 18, 2019 - New piping part
+Author: Bao Nguyen
+  * Newly installed main pipe with different connectors
+
+<details>
+<summary>Show More</summary>
+
+| Old design    |
+|:-------------:|
+| <img src="https://user-images.githubusercontent.com/48141945/65206549-9ccf3500-da43-11e9-9fa1-e2cac34292c4.jpg" width="80%" /> |
+
+The old design with parallel piping for the main pipe leaks a lot. Bao is tired of fixing the leak as it will randomly shift the leak elsewhere after replacing the part. Because of this, the main pipe is taken apart and replace with the cross connector that we found on Amazon. With this new connector, we are able to archive the highest pressure our pump can generate without any leak. Thanks to Hadi for your awesome assistance.
+
+| New design     |
+|:-------------:|
+| <img src="https://user-images.githubusercontent.com/48141945/65205537-7361d980-da42-11e9-9712-efec0222033a.jpg" width="80%" /> |
+
+</details>
+
 <img align="right" src="https://user-images.githubusercontent.com/48141945/64555851-143def80-d2f3-11e9-887f-5b773fd7da24.jpg" width="19%">
+
+---
 
 ### September 6, 2019 - Pressure Sensor
 Author: Bao Nguyen
