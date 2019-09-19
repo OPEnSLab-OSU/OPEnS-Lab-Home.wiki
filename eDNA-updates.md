@@ -1,6 +1,6 @@
 ## eDNA - PolyWAG Updates
 
-<img align="right" src="https://user-images.githubusercontent.com/48141945/65205621-870d4000-da42-11e9-9c04-6805ed8cd934.jpg" width="21%">
+<img align="right" src="https://user-images.githubusercontent.com/48141945/65205621-870d4000-da42-11e9-9c04-6805ed8cd934.jpg" width="25%">
 
 ### September 18, 2019 - New piping part
 Author: Bao Nguyen
