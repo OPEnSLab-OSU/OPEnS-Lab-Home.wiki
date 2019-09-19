@@ -21,9 +21,9 @@ The old design with parallel piping for the main pipe leaks a lot. Bao is tired 
 
 </details>
 
-<img align="right" src="https://user-images.githubusercontent.com/48141945/64555851-143def80-d2f3-11e9-887f-5b773fd7da24.jpg" width="19%">
-
 ---
+
+<img align="right" src="https://user-images.githubusercontent.com/48141945/64555851-143def80-d2f3-11e9-887f-5b773fd7da24.jpg" width="19%">
 
 ### September 6, 2019 - Pressure Sensor
 Author: Bao Nguyen
