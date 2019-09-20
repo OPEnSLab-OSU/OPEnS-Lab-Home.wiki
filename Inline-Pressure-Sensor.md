@@ -30,12 +30,31 @@ In the next design, a 90-degree elbow tube connector from [McMaster-Carr](https:
 
 <img src="https://user-images.githubusercontent.com/43661519/63888350-9a714200-c993-11e9-810d-1399f2a24f08.jpg" width="60%" />
 
+A 0.1 micro Farad surface mount capacitor was solder directly onto the sensor between GND and +3V3 to ensure stability I2C communication. Here is a picture of the sensor mounted on the eDNA. The sensor use 3.3V from the feather M0, and communication via I2C protocol.
+Note: There are no pulled up resistors on the sensor. Add at most 10k ohm resistor between SCL, SDA and 3V3 to pull up these two lines if there no other pull up in the system.
+
 <img src="https://user-images.githubusercontent.com/43661519/63888480-dc9a8380-c993-11e9-8e37-2ccd36544cf5.jpg" width="60%" />
+
 
 
 ## Source code - Design Files
 
+The code utilizes the [Arduino-SSC](https://code.google.com/archive/p/arduino-ssc/downloads) library which was designed for Honeywell TruStability™ SSC series. However, with some parameter modification, this library and its example code can work for Honeywell ABP pressure sensor series also. The code below has been modified to output correct data for only Honeywell ABPDANT030PG0D3.
+
+
+setMinPressure, and setMaxPressure is based on the Min/Max pressure on the datasheet for the ABPDANT030PG0D3. The max working pressure for ABPDANT030PG0D3 is 30 psi. 
+If want to see output:
+* Unit in psi: 		ssc.setMaxPressure(30.0);
+* Unit in kPa: 		ssc.setMaxPressure(206.8);
+* Unit in mbar: 		ssc.setMaxPressure(2068.4);
+
+What it would look like in the code:
+
+![image](https://user-images.githubusercontent.com/48141945/65361906-3ddffc00-dbba-11e9-9d06-bdd15542bcb9.png)
+
+
 ## Wiring description
+![](https://user-images.githubusercontent.com/48141945/65361861-02453200-dbba-11e9-87d0-be473cd6b9a0.png)
 
 ## Parts list
 
