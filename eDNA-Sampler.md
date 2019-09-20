@@ -45,7 +45,7 @@ We are currently working on the filter unit assembly and the electronic side of 
 
 What problem we have encountered in the development of the series and the solution that we have come up with:
 
-*  Reducing motor noise
+*  [Reducing motor noise](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Reducing-motor-noise)
 
 *  Alcohol retention for unclogged filter
 
