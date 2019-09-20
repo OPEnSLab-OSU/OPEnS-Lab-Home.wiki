@@ -1,7 +1,7 @@
 Content created by **Bao Nguyen**
 
 Date: September 20th, 2019
-# [Github + Code + PCB](https://github.com/OPEnSLab-OSU/eDNA/tree/master/Hardware/Electrical%20Components/Sensor%20-%20Flow)
+# [Github: Code + PCB](https://github.com/OPEnSLab-OSU/eDNA/tree/master/Hardware/Electrical%20Components/Sensor%20-%20Flow)
 
 We use this inline flow sensor to measure flow for eDNA. Flow is then translated to volume which is crucial for organism quantification with environmental DNA. We were looking at the [FS1012](https://www.mouser.com/ds/2/464/IDT_FS1012-Datasheet_DST_20170720-1143610.pdf) but this product requires external amplifier and analog-to-digital converter to effectively communicate with the Feather M0. Temperature compensation for ADC and amplifier also need to be considered. After amplifying the output, the sensor would required calibration with an industry-standard flow sensor. The output voltage is then mapped to flow rate for logging data.
 
