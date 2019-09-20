@@ -21,6 +21,10 @@ Another suggestion by Kawin and Dr.John S Selker is to use a Faraday cage to blo
 |:-------------:|:-------------:|
 | <img src="https://user-images.githubusercontent.com/48141945/64569094-4d855800-d311-11e9-9fb1-717ac98ee310.jpg" width="80%" /> | <img src="https://user-images.githubusercontent.com/48141945/64569469-6cd0b500-d312-11e9-8e75-3c03ac302506.jpg" width="80%" /> |
 
-By changing just the location of the sensor, it still did not work until we purchase [TitanRF](https://www.amazon.com/Shielding-Bluetooth-Blocking-Military-Conductive/dp/B01M294MGK/ref=cm_cr_arp_d_product_top?ie=UTF8) on Amazon. 3 layers of this material around the motor is good enough for us to have a stable connection. We have been running the machine for 1 week now without any slowdown or fail in I2C communication.
+By changing just the location of the sensor, it still did not work until we purchase [TitanRF](https://www.amazon.com/Shielding-Bluetooth-Blocking-Military-Conductive/dp/B01M294MGK/ref=cm_cr_arp_d_product_top?ie=UTF8) on Amazon. 3 layers of this material around the motor is good enough for us to have a stable connection. We have been running the machine for 1 weeks now without any slowdown or fail in I2C communication.
 
+| Added Faraday Fabric    |
+|:-------------:|
+| <img src="https://user-images.githubusercontent.com/48141945/65361046-01f76780-dbb7-11e9-8240-01cb568f2cbd.jpg" width="80%" /> |
 
+*update: System still works fine on September 20th, 2019
