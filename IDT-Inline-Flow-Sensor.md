@@ -9,6 +9,11 @@ For the time being and the hassle of calibrating the sensor, we have decided to 
 
 After reading the datasheet, the sensor works best at 5V while the I2C signal line to-and-from the Feather is only 3.3V. Here is where the [Sparkfun Logic Level Converter](https://www.digikey.com/product-detail/en/sparkfun-electronics/BOB-12009/1568-1209-ND/5673795?WT.srch=1&gclid=EAIaIQobChMIkJqT9r7g5AIVgsJkCh1T0wOSEAQYBCABEgKWxfD_BwE) comes to the rescue. This logic converter allows digital communication between a LOW and HIGH voltage system, in this case, is 5V and 3.3V. The pull up resistor for the I2C bus would only need to be on one side, either 3.3V line or 5V line but not both.
 
+| Flow Sensor on eDNA   |
+|:-------------:|
+| <img src="https://user-images.githubusercontent.com/48141945/65363545-60294800-dbc1-11e9-8334-1010b2b67ff0.jpg" width="70%" /> |
+
+
 | Sparkfun Logic Level Converter     |
 |:-------------:|
 | <img src="https://cdn.sparkfun.com//assets/parts/8/5/2/2/12009-06.jpg" width="70%" /> |
