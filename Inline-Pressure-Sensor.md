@@ -50,8 +50,7 @@ If want to see output:
 
 What it would look like in the code:
 
-![image](https://user-images.githubusercontent.com/48141945/65361906-3ddffc00-dbba-11e9-9d06-bdd15542bcb9.png)
-
+<img src="https://user-images.githubusercontent.com/48141945/65361906-3ddffc00-dbba-11e9-9d06-bdd15542bcb9.png" width="300px" />
 
 ## Wiring description
 ![](https://user-images.githubusercontent.com/48141945/65361861-02453200-dbba-11e9-87d0-be473cd6b9a0.png)
