@@ -23,6 +23,8 @@ Another suggestion by Kawin and Dr.John S Selker is to use a Faraday cage to blo
 
 By changing just the location of the sensor, it still did not work until we purchase [TitanRF](https://www.amazon.com/Shielding-Bluetooth-Blocking-Military-Conductive/dp/B01M294MGK/ref=cm_cr_arp_d_product_top?ie=UTF8) on Amazon. 3 layers of this material around the motor is good enough for us to have a stable connection. We have been running the machine for 1 weeks now without any slowdown or fail in I2C communication.
 
+Keep in mind when installing this material, the whole fabric is conductive. Tape the motor with Kapton tape to prevent short across the motor terminal.
+
 | Added Faraday Fabric    |
 |:-------------:|
 | <img src="https://user-images.githubusercontent.com/48141945/65361046-01f76780-dbb7-11e9-8240-01cb568f2cbd.jpg" width="80%" /> |
