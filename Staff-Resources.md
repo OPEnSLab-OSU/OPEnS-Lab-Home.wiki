@@ -156,6 +156,7 @@ Cons:
 * [Certified Materials](https://www.fusion3design.com/material-options/)
 * [Fusion3 F400 manuals](https://www.fusion3design.com/manuals/)
 * [Fusion3 3D printing tips](https://www.fusion3design.com/3d-printing-tips/)
+* [Free Training Classes](https://www.fusion3design.com/live-customer-training-classes/?utm_source=F410+Customers&utm_campaign=a3be1b0302-EMAIL_CAMPAIGN_2018_10_14_11_13_COPY_01&utm_medium=email&utm_term=0_e15ce5ef5a-a3be1b0302-337897269;)
 
 ### Printing with Form 2
 * [About the formlabs Form 2](https://formlabs.com/3d-printers/form-2/)
@@ -165,6 +166,11 @@ Cons:
 * [formlabs stereolithography](https://formlabs.com/resources/stereolithography-3d-printing/)
 * [formlabs tips and tricks](https://formlabs.com/resources/3d-printing-design-post-processing-tips/)
 * [formlabs tutorials](https://formlabs.com/resources/)
+
+### Maintenance for Fusion 3 F400
+* [Materials List](https://www.fusion3design.com/3d-printer-filament/?utm_source=F410+Customers&utm_campaign=a3be1b0302-EMAIL_CAMPAIGN_2018_10_14_11_13_COPY_01&utm_medium=email&utm_term=0_e15ce5ef5a-a3be1b0302-337897269;)
+* [Maintenance Guide](https://www.fusion3design.com/wp-content/uploads/2019/05/F410-Maintenance-Guide-2019.05.18.pdf?utm_source=F410+Customers&utm_campaign=a3be1b0302-EMAIL_CAMPAIGN_2018_10_14_11_13_COPY_01&utm_medium=email&utm_term=0_e15ce5ef5a-a3be1b0302-337897269;)
+* [Maintenance Checklist](https://fusion3design.us3.list-manage.com/track/click?u=545bfd195787bb7731e874a9b&id=f0b0fbcd5a&e=87f965d39a)
 </details>
 
 ## Laser Cutter
