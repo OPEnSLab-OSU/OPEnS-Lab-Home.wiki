@@ -11,6 +11,8 @@ In its current condition, it consists of a camera, spectroscopy sensor, power re
 
 ### Objectives
 
+*  Move over to LOOM 2
+
 *  Design a custom-built case
 
 *  Enhance green algorithm
