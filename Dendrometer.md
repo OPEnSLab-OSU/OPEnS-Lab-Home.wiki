@@ -1,4 +1,4 @@
-# Dendrometer
+# Dendrometer | [Updates]() | [Github](https://github.com/OPEnSLab-OSU/Dendrometer)
 
 ## Overview
 The dendrometer is a low-cost system to measure the diurnal change in grape trunk diameter for varying sizes of grapevines. Measurements of daily fluctuations in trunk size can be used to determine the amount of water stress a plant is under, as well as predict veraison of the fruit.
