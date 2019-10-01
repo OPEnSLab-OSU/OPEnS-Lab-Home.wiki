@@ -1,4 +1,4 @@
-# Sceptile | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/WeedSeeker-updates) | [Github](https://github.com/OPEnSLab-OSU/WeedSeeker)
+# Oddish | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/WeedSeeker-updates) | [Github](https://github.com/OPEnSLab-OSU/WeedSeeker)
 Project Leads: **Brendan Miller** and **Colton Shaw**
 
 ## Overview
