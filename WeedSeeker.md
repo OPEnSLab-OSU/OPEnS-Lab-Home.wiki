@@ -5,7 +5,7 @@ Project Leads: **Brendan Miller** and **Colton Shaw**
 
 The WeedSeeker projet was created to maintain weed growth on farms of any size. The device detects green then sets off a power relay for a set amount of time. Connected to the power relay will be something to remove the weeds, either a cutter or a chemical gas. The WeedSeeker devices can be set up three feet apart over any distance that is necessary to cover the area of any farm. The current cost of our competitor's device is $10,000 for two units, but our total cost is less than $200 per unit!
 
-![](https://user-images.githubusercontent.com/43661519/65984716-324fc900-e435-11e9-9c99-d86fe2972246.jpg)
+![](https://user-images.githubusercontent.com/43661519/65984914-9bcfd780-e435-11e9-82a5-3c97e9c1f548.jpg)
 
 ### Description
 
