@@ -5,6 +5,8 @@ Project Leads: **Brendan Miller** and **Colton Shaw**
 
 The WeedSeeker projet was created to maintain weed growth on farms of any size. The device detects green then sets off a power relay for a set amount of time. Connected to the power relay will be something to remove the weeds, either a cutter or a chemical gas. The WeedSeeker devices can be set up three feet apart over any distance that is necessary to cover the area of any farm. The current cost of our competitor's device is $10,000 for two units, but our total cost is less than $200 per unit!
 
+![](https://user-images.githubusercontent.com/43661519/65983841-53afb580-e433-11e9-8535-1faa93e4d24c.jpg)
+
 ### Description
 
 In its current condition, it consists of a camera, spectroscopy sensor, power relay, 5V battery, and Adafruit Feather M0 with SD storage. The sensor takes a measurement then determines if the area consists of green. If it does, the camera will take a picture and trigger the relay. The picture is saved to SD, and the data is saved to a spreadsheet for green data. If it does not, the data will be sent to a spreadsheet containing all spectroscopy readings. In its enclosure and using the weatherproof camera, the device is completely weatherproof and can be powered by a battery.
