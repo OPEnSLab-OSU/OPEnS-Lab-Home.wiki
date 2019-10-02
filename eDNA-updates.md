@@ -8,7 +8,6 @@ Author: Kawin Pechetratanapanit
 <details>
 <summary>Show More</summary>
 <p align="center"><img width="75%" src="https://user-images.githubusercontent.com/39807451/66074509-356ab800-e50e-11e9-870c-2012d561508e.png"></p>
-</details>
 
 We are pleased to introduce the next version of the eDNA interface, a browser-based application for programming the sampler. The interface is completely redesigned from the ground up with guaranteed supports for Chrome and Firefox. In this version, the user is now able to plan and schedule multiple tasks ahead of time, as well as, using task objects to configure state machines. The stability of the microcontroller is now much-improved thanks to hardware and software refinements.
 
@@ -28,6 +27,7 @@ We are pleased to introduce the next version of the eDNA interface, a browser-ba
 * REST APIs for task manipulations
 * Logging to SD card
 * Bug fixes and general refinements
+</details>
 ---
 <img align="right" src="https://user-images.githubusercontent.com/48141945/65205621-870d4000-da42-11e9-9c04-6805ed8cd934.jpg" width="25%">
 
