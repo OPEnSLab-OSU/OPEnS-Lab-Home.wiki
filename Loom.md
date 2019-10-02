@@ -1,4 +1,4 @@
-# Project Loom & The Internet of Things (IoT)
+# Project Loom & The Internet of Things (IoT) | [Updates](https://github.com/OPEnSLab-OSU/Loom/wiki) | [Github](https://github.com/OPEnSLab-OSU/Loom)
 
 <!--- `<html>`
 `<a href="https://zenodo.org/badge/latestdoi/94259766">``<img src="https://zenodo.org/badge/94259766.svg">``</a>`
