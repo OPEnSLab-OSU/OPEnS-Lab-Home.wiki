@@ -1,5 +1,25 @@
 ## Hypnos updates
 
+### October 2, 2019 - Hypnos V2 testing
+Author: Bao Nguyen
+  * LEDs, 5V current draw work as expected
+
+<details>
+<summary>Show More</summary>
+
+At the moment, V1 is still out for basic functionality tests like RTC and SD cards. Back in the lab, V2 PBCs have arrived but only the MOSFET circuitry is soldered. As the test to simplified the circuit in comparison to V1, two resistors are removed and shorted. With this new circuit, the LEDs light up as expected, good voltage output.
+
+To test the trace width and Mosfet capability, 15-ohm resistor is placed across GND and 5V rail. The current draw is recorded as 0.3A with voltage drop at 5Vrail -> 4.7 Volts. With the design, 0.3A should be the max current for the 5V rail. More tests will be performed on the 3Vrail for later updates.
+
+Extra: Shorting the EN and GND would shutdown the 3.3V regulator. This is a neat trick for "shipping mode". User once received the board can just remove the jumper and the system would boot up normally.
+
+<p align="center">
+<img width="205px" src="https://user-images.githubusercontent.com/48141945/66079339-b464ee00-e518-11e9-8174-33ffda789fe9.jpg">
+<img width="200px" src="https://user-images.githubusercontent.com/48141945/66079316-aca54980-e518-11e9-8e7d-7b0302031019.jpg"></p>
+
+</details>
+
+
 ### September 20, 2019 - Hypnos V2 Development
 Author: Bao Nguyen
   * Refine Hypnos V1 design with LEDs
