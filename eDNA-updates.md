@@ -1,5 +1,34 @@
 ## eDNA - PolyWAG Updates
+<img align="right" src="https://user-images.githubusercontent.com/39807451/66074509-356ab800-e50e-11e9-870c-2012d561508e.png" width="25%">
 
+### October 2, 2019 - eDNA Software Update 2
+Author: Kawin Pechetratanapanit
+  * Next version of our most popular eDNA control center and server software
+
+<details>
+<summary>Show More</summary>
+<p align="center"><img width="75%" src="https://user-images.githubusercontent.com/39807451/66074509-356ab800-e50e-11e9-870c-2012d561508e.png"></p>
+</details>
+
+We are pleased to introduce the next version of the eDNA interface, a browser-based application for programming the sampler. The interface is completely redesigned from the ground up with guaranteed supports for Chrome and Firefox. In this version, the user is now able to plan and schedule multiple tasks ahead of time, as well as, using task objects to configure state machines. The stability of the microcontroller is now much-improved thanks to hardware and software refinements.
+
+**User Interface**
+* Design overhaul
+* Task scheduling (currently up to 4 tasks)
+* Ability to configure state settings (flush, sample, dry, etc.)
+* Real-time status update with support for pressure, temperature, flow, and barometric sensors
+* Live display of onboard RTC time keeper 
+* Bug fixes and general refinements
+
+**Server**
+* Task scheduling (currently up to 4 tasks)
+* Automatic shutdown when not in use for energy saving
+* Web server now operated under power saving mode by default
+* Transfer speed improvement
+* REST APIs for task manipulations
+* Logging to SD card
+* Bug fixes and general refinements
+---
 <img align="right" src="https://user-images.githubusercontent.com/48141945/65205621-870d4000-da42-11e9-9c04-6805ed8cd934.jpg" width="25%">
 
 ### September 18, 2019 - New piping part
