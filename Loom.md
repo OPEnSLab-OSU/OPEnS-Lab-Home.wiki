@@ -36,10 +36,10 @@ This section includes the future expectations of this project.
 ## Resource List
 *  [Loom GitHub](https://github.com/OPEnSLab-OSU/Loom)
 *  [Project Page](http://www.open-sensing.org/project-loom)
-*  [Loom Quick Start](https://github.com/OPEnSLab-OSU/Loom/Readme_Quick_Start.m[)
+*  [Loom Quick Start](https://github.com/OPEnSLab-OSU/Loom/wiki/Quick-Start)
 *  [Loom Hardware Support](https://github.com/OPEnSLab-OSU/Loom/blob/master/Readme_Hardware_Support.md)
 *  [Doxygen code documentation](http://web.engr.oregonstate.edu/~goertzel/Loom_documentation/)
-*  [Contributing to Loom](https://github.com/OPEnSLab-OSU/Loom/blob/master/ReadMe_Contributing.md)
+*  [Contributing to Loom](https://github.com/OPEnSLab-OSU/Loom/wiki/Contributing-to-Loom)
 ### Tutorials
 
 *  Tutorials helpful for the project
