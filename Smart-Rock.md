@@ -1,7 +1,7 @@
 # Smart Rock
-
-## Overview
 Project Leads: **Samantha Edwards** and **Alicia Veach**
+## Overview
+
 ![](https://user-images.githubusercontent.com/43661519/63890452-ddcdaf80-c997-11e9-937d-9e0137ba4f39.jpg)<!--- {{:20190427_164150.jpg?400|}} -->
 ### Description
 
