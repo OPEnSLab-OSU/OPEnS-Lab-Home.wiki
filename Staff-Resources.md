@@ -177,6 +177,19 @@ Cons:
 <details>
 <summary>Show More</summary>
 
+### Saftey
+*  [OSU Saftey Training](https://ehs.oregonstate.edu/laser/training/introduction)
+*  [Fact Sheet](https://ehs.oregonstate.edu/sites/ehs.oregonstate.edu/files/pdf/si/lasercuttersi.pdf)
+
+### Access Protocols
+*  Laser will be operated by OPEnS Lab staff only.
+*  Follow time-sharing etiquette detailed above.
+*  Eye protection and other safety gear as appropriate shall be worn during laser operation
+*  Schedule an appointment on the [OPEnS portal](http://www.open-sensing.org/schedule-lab-time).
+*  Purchase and bring your own, LABELED materials. Materials must be labeled and approved by laser operator for use.
+*  Also purchase cardboard to prove your cut works before cutting your final material
+*  Only trained OPEnS staff may operate the laser cutter
+
 ### Design in Fusion 360
 *  [Video from AutoDesk](https://knowledge.autodesk.com/support/fusion-360/learn-explore/caas/screencast/Main/Details/d149ab33-b095-4c66-9979-c89885b6c087.html)
 *  [sculpteo guide](https://www.sculpteo.com/blog/2017/06/14/use-fusion-360-cad-software-for-laser-cutting/)
