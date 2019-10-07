@@ -59,13 +59,10 @@ Mechanical Targets:
 
 Current capabilities of Smart Rock sensors are depth measurement with accuracy within 0.13 mbar resolution as compared to an out of water pressure sensor, temperature accuracy of fewer than 0.01°C, turbidity measured in JTU, and a custom salinity measurement that increases accuracy to less than 5 parts per million. Future developments will have pH sensing and flow sensing from the use of multiple high-accuracy pressure sensors. Battery life for Smart Rock is up to two weeks with low power sleep, a function that limits power usage from the device when dormant. This can be extended by taking data less often than once every 20 minutes. The device currently costs ~ $200 with these specifications and custom parts and takes about 10 hours to assemble and program.
 
-
-
+## Future
 
 ## Resource List
 
 ## Smart Rock Updates
-
-## Problems & Solutions
 
 ## References
