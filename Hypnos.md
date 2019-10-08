@@ -1,4 +1,4 @@
-# Hypnos | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos-Updates) | [Github](https://github.com/OPEnSLab-OSU/OPEnS-Power/tree/master/3.3%20Volt_V3)
+# Hypnos | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos-Updates) | [Github](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos)
 
 Project leads: **James Yang** and **Bao Nguyen**
 
