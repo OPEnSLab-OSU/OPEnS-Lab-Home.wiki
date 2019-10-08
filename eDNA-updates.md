@@ -1,4 +1,20 @@
 ## eDNA - PolyWAG Updates
+
+### October 8, 2019 - Focusing on eDNA cross-contamination testing 
+Author: Bao Nguyen
+  * Getting help from senior capstone team for lab and field testing
+
+<details>
+<summary>Show More</summary>
+
+It is great news that a senior capstone team accepted to assist the project with testing. Due to the cost of testing the machine with real DNA, the first phase of lab testing would use fluorometer and dye to determine cross-contamination between filters. The testing plan and procedure will be updated later.
+
+In the meantime, the lab would make another copy of the machine to accommodate for testing and continuous development of eDNA. This would give us a chance to establish a good build guide for documentation.
+
+</details>
+
+---
+
 <img align="right" src="https://user-images.githubusercontent.com/39807451/66074509-356ab800-e50e-11e9-870c-2012d561508e.png" width="25%">
 
 ### October 2, 2019 - eDNA Software Update 2
