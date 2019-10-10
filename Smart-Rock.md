@@ -63,6 +63,6 @@ Current capabilities of Smart Rock sensors are depth measurement with accuracy w
 
 ## Resource List
 
-## [Smart Rock Updates](www.google.com)
+## [Smart Rock Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Smart-Rock-Updates)
 
 ## References
