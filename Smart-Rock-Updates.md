@@ -1,1 +1,4 @@
-Blank page
+# Smart Rock Updates
+
+# October 10, 2019
+In preparation for AGU in December, we are building two stable versions of Smart Rock. Both versions have pH, temperature, pressure, turbidity, and electrical conductivity sensing capabilities. One version uses our HydroPCB for low power sleep with a WiFi feather m0 and SD featherwing. The other version uses our HypnosPCB for low power sleep, SD logging, and Real Time Clock along with a WiFi feather m0. 
