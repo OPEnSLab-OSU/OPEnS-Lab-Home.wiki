@@ -1,9 +1,9 @@
-# Hypnos | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos-Updates) | [Github](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos)
+# Hypnos V2 | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos-Updates) | [Github](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos)
 
-Project leads: **James Yang** and **Bao Nguyen**
+Project leads: **Bao Nguyen**
 
-<img src="https://user-images.githubusercontent.com/48141945/64067055-9bde7c80-cbd6-11e9-88bb-171eb08b4e6d.PNG" width="170">    
-<img src="https://user-images.githubusercontent.com/48141945/64067140-89fdd900-cbd8-11e9-966b-3f5f697e30a0.PNG" width="168">
+<img src="https://user-images.githubusercontent.com/48141945/66612144-b14faa80-eb75-11e9-85df-bd5b130a5f56.PNG" width="170">    
+<img src="https://user-images.githubusercontent.com/48141945/66612143-b14faa80-eb75-11e9-81b0-203452248036.PNG" width="168">
 
 ### Overview
 Long term power conservation is very important in remote sensor package deployment. Originally, the Feather M0 had a non-efficient deep sleep code and would require other sleep methods. The first solution was to completely cut the power to the Feather and its peripherals and only power back when back into operation. However, when Adafruit releases new firmware update for Feather M0 with very low sleep current, the power circuit can now be simplified and more add on is possible on the same footprint. The next version of OpenSPower is called Hypnos.
@@ -11,15 +11,24 @@ Long term power conservation is very important in remote sensor package deployme
 ### Description
 Hypnos has the ability to completely cut off power for peripherals while keeping the feather awake to run deep sleep code. More than just a powerboard, the Hypnos board comes with high precision real-time clock DS3231 and a microSD card for logging data during operation.
 
-
 ### Specification
 * Ability to fully control 3.3V rail and 5V rail (if powered from USB)
 * Feature RTC DS3231 on I2C protocol
 * MicroSD card slot
 * Header row for stacking FeatherWing with same power control
+* Optional pull-up resistor for I2C line
+
+### Updates from V1
+* 2 LEDs with current limiting resistors
+* RTC is now powered from 3V3 instead of Vbat (using power from Vbat turns on Feather Battery Charger LED)
+* Pull up resistor for SD chip select just like adalogger
+* Rounded PCB corner
+* Move the reset button to the middle of the board - mechanically more stable
+* Add solder jumper for RTC-INT, normally connected
+* Use all logic MOSFET instead of one BJT for higher voltage signal control
 
 ### Hardware
-Here is the repo on [GitHub](https://github.com/OPEnSLab-OSU/OPEnS-Power/tree/master/3.3%20Volt_V3)
+Here is the repo on [GitHub](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos)
 
 <details>
 <summary>How to use this board</summary>
