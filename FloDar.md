@@ -1,44 +1,30 @@
-Project Leads: __ and __
+Project Leads: Andrew Walker and Hadi Al-Agele
 
-Overview
-An overview of the project.
+## Overview
+A remote sensing bundle measuring temperature, turbidity, and flow rate of water passing through a pipe and transmitting data via LoRa. 
 
-Description
-A more in-depth explanation of the purpose of the project. Only needed to go in further detail of the overview.
+## Description
+The FloDar project will be using Adafruit and industrial parts in order to accomplish the task of remotely monitoring a water reclamation site. There are three independent variables that will be measured by the project: temperature, turbidity, and flow rate of water. Temperature will be measured using a thermocouple acquired via Adafruit (MAX31856); turbidity measured using a "Gravity" analog turbidity sensor (SKU: SEN0189); and the flow of water will be measured using an ultrasonic flowmeter device (TUF-2000M). The data collected by the sensors will be stored on SD card - located on the OPEnS Hypnos project board - and transmitted via the Adafruit Feather M0 LoRa board, allowing for more remote transmission than that of WiFi.
 
-Objectives
-Objectives of the project.
+## Objectives
 
-Objective #2
 
-Objective #3
-
-Outcomes
+## Outcomes
 What are the results of the project? Include any graphs and pictures.
 
-Future
+## Future
 This section includes the future expectations of this project.
 
-Resource List
-List of resources used
+## Resource List
 
-ex. Loom GitHub
+### TUF-2000M Technical Manual
+https://images-na.ssl-images-amazon.com/images/I/91CvZHsNYBL.pdf
 
-Tutorials
-Tutorials helpful for the project
+## Tutorials
 
-ex. Learning About Adafruit Feathers
+### TUF-2000M Clamp-on Transducer Set-up
+https://www.youtube.com/watch?v=9Zi2DKarJZI&t=245s
 
-(Name of Project) Updates
-Updates for projects will go on a separate project updates page. They will have a format of:
+## FloDar Updates
 
-`### Month Day, Year - Name of Update
-
-Description Relevant files and links to other material References if any were used to figure something out
-
-Name of person updating`
-
-Refrences
-Example
-
-Mariotte, E. (1679). Essais de Physique : ou Mémoires pour servir à la science des choses naturelles, Paris.
+## Refrences
