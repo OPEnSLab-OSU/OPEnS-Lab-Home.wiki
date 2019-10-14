@@ -21,7 +21,7 @@ Please wait until your time sheet is setup to begin so that you can log hours us
 Print off this [Safety Acknowledgement form](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/files/3556747/safety.acknowledgement.form-OPEnS.staff.1.docx) and complete the training linked on it.
 Contact Chet at udellc@oregonstate.edu when you have completed all the training and need to be walked through the "Emergency Preparations" section of the document.
 
-You will also need to read through the [OPEnS Lab Safety Page](http://www.open-sensing.org/access-safety) and take this [Written Knowledge Survey](https://docs.google.com/forms/d/e/1FAIpQLScoTpm1507ci6YLGxz3pnyrdpBdVuaXsf0t_e6RNtvm7aBTdw/viewform?c=0&w=1) about it.
+You will also need to read through the [OPEnS Lab Safety Page](http://www.open-sensing.org/access-safety) and take this [Written Knowledge Survey](https://docs.google.com/forms/d/e/1FAIpQLScoTpm1507ci6YLGxz3pnyrdpBdVuaXsf0t_e6RNtvm7aBTdw/viewform?c=0&w=1) about it. If you do not get 100% on your first try, re-take the survey until you do.
 
 Lastly, Orient yourself with our specific Shop Safety Rules. [This document is still in development]
 
@@ -39,6 +39,14 @@ After you are hired and have completed all of your safety training, send Cara a 
 She will also Provide you with a project notebook.
 
 Take a peak at the project wiki pages to familiarize yourself with all the projects being worked on at the lab.
+
+### Setting Up a New Project
+If you are setting up a new Project at the lab as you are joining, you will also use this time to kick off your project documentation and set up a work space in the lab. Follow these steps:
+* Work with Chet to find a space in the lab for you to work and store materials for your project. 
+* Set up a Basecamp Project and add all your team members and necessary lab admins to it.
+* Add your project to our [Project Timelines](https://docs.google.com/spreadsheets/d/1EKgtxiW42MJTS9fxKUqQxDqJpVTz6Ej_yHETmcNo5OM/edit#gid=1615895505) document and fill it out.
+* Add a folder for your project in the OPEnS shared google drive.
+* Copy our Project Care Package into your drive folder so you are documentation ready. [This file is still in development]
 
 
 ## Step 4: Work Schedule and Lab Access
