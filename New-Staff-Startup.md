@@ -38,5 +38,7 @@ After you are hired and have completed all of your safety training, send Cara a 
 
 She will also Provide you with a project notebook.
 
+Take a peak at the project wiki pages to familiarize yourself with all the projects being worked on at the lab.
+
 
 ## Step 4: Work Schedule and Lab Access
