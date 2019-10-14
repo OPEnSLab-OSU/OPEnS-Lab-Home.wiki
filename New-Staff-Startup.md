@@ -11,7 +11,7 @@ In the meantime, read these documents:
 * [Information on Break Periods and leave for OSU Student workers](https://fa.oregonstate.edu/stu-manual/800-workplace-expectations-and-conduct/802-break-periods-and-leave)
 
 ## Step 2: Safety information/Training
-
+Print off this [Safety Acknowledgement form](
 
 
 ## Step 3: Get Oriented with OPEnS
