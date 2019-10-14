@@ -1,5 +1,13 @@
-# Staff Resources
-Check out [learn our equipment](http://www.open-sensing.org/learn-our-equipment) and [lab safety](http://www.open-sensing.org/access-safety) on the OPEnS Lab website!
+# New Staff Startup
+Welcome new OPEnS Lab staff member, We are excited to have you join our team!
 
-## Electronics, An Overview
-<details>
+## Step 1: Become an Employee
+
+
+## Step 2: Saftey information/Training
+
+
+## Step 3: Get Oriented with OPEnS
+
+
+## Step 4: Work Schedule and Lab Access
