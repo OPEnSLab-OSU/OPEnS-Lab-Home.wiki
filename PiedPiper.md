@@ -18,9 +18,9 @@ The PiedPiper is still in its developmental stage, but currently it is able to r
 
 ## Future
 
-This section includes the future expectations of this project.
+As development continues on, the sensitivity and accuracy of the PiedPiper will be improved upon. Currently, a new sound chip is being tested to remove noise and improve the quality of the incoming signal to the microcontroller. Additionally, the possibility of solar power is being considered in order to extend field battery life indefinitely.
 
-## Resource List
+//## Resource List
 
 *  List of resources used
 
@@ -44,7 +44,7 @@ Updates for projects will go on a separate project updates page. They will have 
  
  **Name of person updating**`
 
-## Refrences
+## References
 
 *  Example
 
