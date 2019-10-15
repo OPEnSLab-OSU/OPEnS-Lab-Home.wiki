@@ -5,20 +5,16 @@ Project Leads: **Elijah Shumway**
 
 The Pied Piper is a microcontroller based system that analyzes incoming vibration signals for the presence of insects on vines, and then plays back a matching mating call to lure the bugs into a trap.
 ### Description
-
-A more in-depth explanation of the purpose of the project. Only needed to go in further detail of the overview.
-
+The current system consists of a feather m4 express, a contact microphone, and a Linear Resonant Actuator(LRA). The PiedPiper "listens" to vibrations along the vine which the microphone is attached to, and then passes the resulting signal through a detection algorithm. If the algorithm determines that an insect is present, the LRA is activated and the matching female mating call is played back at the entrance to a trap.
 ### Objectives
 
-*  Objectives of the project.
+*  Effectively recognize when an insect is present
 
-*  Objective #2
-
-*  Objective #3
+*  Simultaneous playback and sampling 
 
 ## Outcomes
 
-What are the results of the project? Include any graphs and pictures.
+The PiedPiper is still in its developmental stage, but currently it is able to recognize audio playback of the male mating call. Further development and prototyping is needed before the system is ready for more field testing.
 
 ## Future
 
