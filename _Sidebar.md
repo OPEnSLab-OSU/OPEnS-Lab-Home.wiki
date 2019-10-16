@@ -24,7 +24,7 @@
 * [Smart Rock](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Smart-Rock)
 * [Spool](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Spool)
 * [VineSense](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/VineSense)
-* [WeedSeeker](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/WeedSeeker)
+* [Weed Warden](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/WeedWarden)
 
 ### Resources
 * [General Resources](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/General-Resources)
