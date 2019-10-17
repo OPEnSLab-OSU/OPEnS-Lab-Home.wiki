@@ -3,6 +3,8 @@ Welcome new OPEnS Lab staff member, We are excited to have you join our team! Fo
 
 Read our OPEnS Staff Expectations. [This document is still in development] 
 
+If you have any questions about the steps below, feel free to contact Sam at edwarsam@oregonstate.edu 
+
 ## Step 1: Become an Employee
 Before we can get you in the lab and working on a project, you need to become an OSU employee. Contact Jen at Jennifer.Cohen@oregonstate.edu and she will help you through all the necessary Paperwork.
 
@@ -50,3 +52,7 @@ If you are setting up a new Project at the lab as you are joining, you will also
 
 
 ## Step 4: Work Schedule and Lab Access
+There are just a couple steps left before you can get working!
+* Determine your weekly work schedule and send it to Cara at walterc@engr.orst.edu so she can add it to the [lab schedule](http://www.open-sensing.org/opens_scheduling#lab-calendar).
+* Send Cara a photo of yourself and a quick blurb about yourself so we can add it to our websites [staff page](http://www.open-sensing.org/team).
+* If you haven't gotten your key card programmed for lab access yet, contact Cara again and let her know you still need it done.
