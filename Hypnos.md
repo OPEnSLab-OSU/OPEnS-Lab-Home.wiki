@@ -45,6 +45,30 @@ SD card has Chip Select hooked up to `PIN 10`, normal SPI communication.
 RTC DS3231 chip works on I2C protocol with interrupt hooked up to `PIN 12`
 </details>
 
+
+<details>
+<summary>Quality Control</summary>
+
+<img align="right" src="https://user-images.githubusercontent.com/48141945/67117026-81685e80-f196-11e9-8e66-ba24c7a7dc99.jpg" width="170px">
+
+After stenciling, placed component need to be at the right location, check with picture to see if you have placed your components correctly.
+
+After baking, check for solder balls this size, smaller size solder balls can be ignored. Larger solder can fall off and short your circuit. Use a small tweezers to knock the ball off the board.
+
+
+|  |          |
+|----------------|-------------------|
+| <img src="https://user-images.githubusercontent.com/48141945/67117368-61856a80-f197-11e9-913a-52e57bb35387.JPG" width="500"> | Check for solder balls this size, smaller size solder balls can be ignored. Use a small tweezers to knock the ball off the board |
+| <img src="https://user-images.githubusercontent.com/48141945/67117371-61856a80-f197-11e9-8b9c-5d6fff91b5cd.JPG" width="500"> | Might be a cracked components or just scratched. Check value with multi-meter. If the value is good -> just a scratch, otherwise replace component |
+
+ 
+
+Last is to check the microSD card slot. This is a picture of a **passed solder**. If there are multiple small solder balls around the pad, rework with solder gun is required to meet quality control. Just run a solder gun with fine cone tip pass all of the pin a couple time. The lab use lead-free so the melting point is very low so the soldering iron can be set at lower temperature (~250C).
+
+<img src="https://user-images.githubusercontent.com/48141945/67117369-61856a80-f197-11e9-99ec-155c3279f8c4.JPG" width="400"> 
+
+</details>
+
 ### Resource List
 * Soldering Guide
 <details>
