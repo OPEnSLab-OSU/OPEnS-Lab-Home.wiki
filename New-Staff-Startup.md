@@ -36,7 +36,7 @@ After you are hired and have completed all of your safety training, send Cara a 
 
 Cara will also provide you with a project notebook.
 
-Take a peek at the [project wiki pages] (https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki) to familiarize yourself with all the projects being worked on at the lab.
+Take a peek at the [project wiki pages](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki) to familiarize yourself with all the projects being worked on at the lab.
 
 ### Setting Up a New Project
 If you are setting up a new project at the lab as you are joining, you will also use this time to kick off your project documentation and set up a work space in the lab. Follow these steps:
