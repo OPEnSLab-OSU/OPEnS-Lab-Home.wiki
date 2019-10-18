@@ -2,8 +2,8 @@
 
 Project leads: **Bao Nguyen**
 
-<img src="https://user-images.githubusercontent.com/48141945/66612144-b14faa80-eb75-11e9-85df-bd5b130a5f56.PNG" width="170">    
-<img src="https://user-images.githubusercontent.com/48141945/66612143-b14faa80-eb75-11e9-81b0-203452248036.PNG" width="168">
+<img src="https://user-images.githubusercontent.com/48141945/67116762-fbe4ae80-f195-11e9-9a96-2610e023e2e0.jpg" width="230">    
+<img src="https://user-images.githubusercontent.com/48141945/67116763-fc7d4500-f195-11e9-8e4b-1b0d26c35872.jpg" width="230">
 
 ### Overview
 Long term power conservation is very important in remote sensor package deployment. Originally, the Feather M0 had a non-efficient deep sleep code and would require other sleep methods. The first solution was to completely cut the power to the Feather and its peripherals and only power back when back into operation. However, when Adafruit releases new firmware update for Feather M0 with very low sleep current, the power circuit can now be simplified and more add on is possible on the same footprint. The next version of OpenSPower is called Hypnos.
