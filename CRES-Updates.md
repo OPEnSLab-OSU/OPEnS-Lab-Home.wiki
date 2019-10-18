@@ -1,6 +1,6 @@
 ## CRES Updates
 
- `### Month Day, Year - Name of Update
+ ### Month Day, Year - Name of Update
 
  Description
  Relevant files and links to other material
