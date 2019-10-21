@@ -1,4 +1,4 @@
-# Slide Sentinel
+# Slide Sentinel | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/slide-Sentinel-updates) | [Github](https://github.com/OPEnSLab-OSU/)
 
 Project Leads: **Kamron Ebrahimi** (ebrahimk@oregonstate.edu) and **Blake Hudson** (hudsonbl@oregonstate.edu)
 
