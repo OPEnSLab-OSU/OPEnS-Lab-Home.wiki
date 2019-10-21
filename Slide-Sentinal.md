@@ -30,7 +30,7 @@ As the Slide Sentinel has matured and garnered more interest, the team has ident
 
 #### Field Testing
 
-The first GNSS receiver used in the design was the Skytraq S2525F8-GL-RTK. While extremely low cost (~$70), this receiver required 30 minutes to produce a reliable, accurate positional reading. Over the course of this wake interval a substantial amount of power was consumed by the RF link, severely infringing on the devices power budget. The device also performed poorly in 15m canopied environments, sufficient grounds to halt development against the unit. While this receiver is not a viable solution to for rover units deployed to canopied environments, or rovers which need to wake frequently, this receiver would be ideal for a cheap, open-sky monitoring solution with 3 to 4-hour positional readings. 
+The first GNSS receiver used in the design was the Skytraq S2525F8-GL-RTK. While extremely low cost (~$70), this receiver required 30 minutes to produce a reliable, accurate positional reading. Over the course of this wake interval a substantial amount of power was consumed by the RF link, making frequent wake intervals difficult. The device also performed poorly in 15m canopied environments, sufficient grounds to halt development against the unit. While this receiver is not a viable solution for rover units deployed in canopied environments, or rovers which need to wake frequently, this receiver would be ideal for a cheap, open-sky monitoring solution with 3 to 4-hour positional readings. 
 
 While the Skytraq S2525F8-GL-RTK did not provide the required performance for the Slide Sentinel, field testing this receiver provided the team insight into what makes RTK possible and the different factors one must consider when selecting a GNSS receiver for high multi-path environments.  
 
@@ -42,7 +42,7 @@ All satellites send data over the L band of the radio spectrum (one to two GHz).
 
 ![](https://user-images.githubusercontent.com/43661519/63890294-86c7da80-c997-11e9-8f81-e9b4990b2c9b.png)<!--- {{:screen_shot_2019-07-29_at_10.18.52_pm.png?400|}} -->
 
-
+#### Receivers Currently Being Tested
 
 
 DISCUSS POST PROCESS APPROACH VS RTK
