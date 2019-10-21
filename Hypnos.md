@@ -56,10 +56,10 @@ After stenciling, placed component need to be at the right location, check with 
 After baking, check for solder balls this size, smaller size solder balls can be ignored. Larger solder can fall off and short your circuit. Use a small tweezers to knock the ball off the board.
 
 
-|               |          |
+|                 |          |
 |--------------------|---------------|
-| <img src="https://user-images.githubusercontent.com/48141945/67117368-61856a80-f197-11e9-913a-52e57bb35387.JPG" width="600"> | Check for solder balls this size, smaller size solder balls can be ignored. Use a small tweezers to knock the ball off the board |
-| <img src="https://user-images.githubusercontent.com/48141945/67117371-61856a80-f197-11e9-8b9c-5d6fff91b5cd.JPG" width="600"> | Might be a cracked components or just scratched. Check value with multi-meter. If the value is good -> just a scratch, otherwise replace component |
+| <img src="https://user-images.githubusercontent.com/48141945/67117368-61856a80-f197-11e9-913a-52e57bb35387.JPG" width="700"> | Check for solder balls this size, smaller size solder balls can be ignored. Use a small tweezers to knock the ball off the board |
+| <img src="https://user-images.githubusercontent.com/48141945/67117371-61856a80-f197-11e9-8b9c-5d6fff91b5cd.JPG" width="700"> | Might be a cracked components or just scratched. Check value with multi-meter. If the value is good -> just a scratch, otherwise replace component |
 
  
 
