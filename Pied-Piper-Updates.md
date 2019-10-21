@@ -1,4 +1,4 @@
-## PiedPiper Updates
+## Pied Piper Updates
 
  ### Month Day, Year - Name of Update
 
