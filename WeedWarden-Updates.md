@@ -1,3 +1,10 @@
+### October 21, 2019 - Loom 2 migration and second prototype
+
+We are currently in transition from Loom to Loom 2. This means we are reintegrating our TTL Weatherproof Camera and Triad Sensor into this new version. This implementation is an ongoing process.
+The second prototype of the WeedWarden is complete, aside from the enclosure which needs to be touched upon. This second WeedWarden will allow us to field test more effectively by doubling our ability to gathering data, allowing us to augment and tailor our software faster. It will also allow us to recreate the scenario in which there would be sensors on either side of a tractor. 
+
+**Colton Shaw**
+
 ### September 10, 2019 - TTL Weatherproof Camera not saving a picture to SD
 
 To resolve this issue, I looked at how I split the camera setup and the snapshot function. The issue was that no new pictures were actually being taken, and the pictures would either be repetitive or would not save properly. By splitting up the functions the camera would not reset after each picture and would send the same or corrupted image to be saved. Instead of keeping these split, combining the functions allowed the camera to reset properly in order to take a new picture.
