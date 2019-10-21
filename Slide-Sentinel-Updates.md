@@ -1,9 +1,9 @@
 ## Slide Sentinel Updates
 
- ### Month Day, Year - Name of Update
+ ### October 10th, 2019 - Rover PCB Hardware Analysis
 
  Description
  Relevant files and links to other material
  References if any were used to figure something out
  
- **Name of person updating**`
+ **Kamron Ebrahimi**`
