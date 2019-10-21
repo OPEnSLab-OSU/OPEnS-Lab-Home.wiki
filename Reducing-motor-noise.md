@@ -29,4 +29,4 @@ Keep in mind when installing this material, the whole fabric is conductive. Tape
 |:-------------:|
 | <img src="https://user-images.githubusercontent.com/48141945/65361046-01f76780-dbb7-11e9-8240-01cb568f2cbd.jpg" width="80%" /> |
 
-*update: System still works fine on September 20th, 2019
+*update: System still works fine on October 20th, 2019
