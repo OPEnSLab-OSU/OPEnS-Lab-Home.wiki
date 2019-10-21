@@ -7,7 +7,7 @@ Project Leads: **Kamron Ebrahimi** (ebrahimk@oregonstate.edu) and **Blake Hudson
 Landslides cost the United States an estimated $3.5 billion in infrastructural damage per year and claim the lives of 25-50 people annually. Regularly monitoring the activity of landslides (i.e. frequency and magnitude of deformations) with high spatio-temporal resolution and accuracy can provide valuable early warning information and aid in the interpretation of landslide kinematics. Traditional landslide monitoring techniques often require drilling, which is expensive, time-consuming, potentially dangerous, and limited in serviceability over time.
 
 
-### Description
+## Description
 
 The Slide Sentinel aims to create a low-cost, easily deployable, landslide monitoring system capable of producing centimeter-level positional readings using RTK GNSS. The system consists of a centralized base station and a network of rover units which may be deployed over the extents of active landslide terrain. Rover units on the network wake at configurable intervals, receive RTK correctional data from the local base station and produce a positional reading. Readings are sent to the base station and are uploaded via an Iridium satellite link to a Google spreadsheet for real-time monitoring of rover movement. Rover units come equipped with a 6 milliG-precision accelerometer capable of waking the device in the event of sudden movement and can be remotely configured from a client portal to increase wake frequency and verbosity. A single base station and rover unit designed to operate in an environment with a clear sky view for 3 months costs ~$1800 USD, and can provide positional readings every two to three hours. Development on the project is currently focused on reducing rover power consumption, improving network scalability and researching commercially available OEM GNSS receivers capable of getting RTK fixes in canopied environments.
 
@@ -26,7 +26,7 @@ The Slide Sentinel aims to create a low-cost, easily deployable, landslide monit
 *  Configure rover verbosity and wake interval remotely via [Iridium Satcom](Rockblock) link
 
 ----
-## Outcomes
+### Outcomes
 
 As the Slide Sentinel has matured and garnered more interest, the team has identified a need for a modular plug and play design. The Slide Sentinel is being developed to support a wide suite of GNSS receivers and communication links for better-tailored monitoring solutions.  
 
@@ -45,6 +45,18 @@ All satellites send data over the L band of the radio spectrum (one to two GHz).
 ![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/GNSSfrequency.png)
 
 #### Receivers Currently Being Tested
+
+##### Skytraq S2525F8-GL-RTK
+
+![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/skytraq.jpg)
+
+##### Swift Piksi Multi
+
+![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/piksiMulti.jpg)
+
+##### ZED-F9P
+
+![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/zed.jpg)
 
 
 DISCUSS POST PROCESS APPROACH VS RTK
