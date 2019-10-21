@@ -40,10 +40,7 @@ Recent investments in satellite infrastructure by the EU (Galileo), China (Beido
 
 All satellites send data over the L band of the radio spectrum (one to two GHz). This band is further sub-divided into three smaller "slices" each about 2 MHz wide over which same satellite signals are simultaneously transmitted. 
 
-![](https://user-images.githubusercontent.com/43661519/63890294-86c7da80-c997-11e9-8f81-e9b4990b2c9b.png)<!--- {{:screen_shot_2019-07-29_at_10.18.52_pm.png?400|}} -->
-
-
-![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/20190731_095941.jpg)
+![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/GNSSfrequency.png)
 
 #### Receivers Currently Being Tested
 
