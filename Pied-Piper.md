@@ -1,4 +1,4 @@
-# Project Name | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Project-Name-updates) | [Github](https://github.com/OPEnSLab-OSU/)
+# Pied Piper | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/PiedPiper-updates) | [Github](https://github.com/OPEnSLab-OSU/)
 Project Leads: **Elijah Shumway**
 
 ## Overview
@@ -32,17 +32,7 @@ As development continues on, the sensitivity and accuracy of the PiedPiper will 
 
 *  ex. [Learning About Adafruit Feathers](https://learn.adafruit.com/adafruit-feather)
 
-## (Name of Project) Updates
 
-Updates for projects will go on a separate project updates page. They will have a format of:
-
- `### Month Day, Year - Name of Update
-
- Description
- Relevant files and links to other material
- References if any were used to figure something out
- 
- **Name of person updating**`
 
 ## References
 
