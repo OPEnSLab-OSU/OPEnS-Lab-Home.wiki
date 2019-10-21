@@ -1,4 +1,4 @@
-# Spool
+# Spool | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/spool-updates) | [Github](https://github.com/OPEnSLab-OSU/)
 
 An application to manage your Loom devices and data.
 
