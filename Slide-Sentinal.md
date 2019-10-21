@@ -62,11 +62,6 @@ GAL E1B/C E5b, BDS B1I B2I, and QZSS L1C/A L2C. While this receiver has not yet 
 
 ![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/zed.jpg)
 
-
-DISCUSS POST PROCESS APPROACH VS RTK
-DISCUSS THE NEED FOR A PLUG AND PLAY SOLUTION FOR USING DIFFERENT RECEIVERS
-DISCUSS THE PCB, ANALOG SWITCH, POWER GRID, SATCOM, FREEWAVE
-
 ## Future
 
 Development on the project is currently focused on reducing rover power consumption, designing an efficient base station printed circuit board, improving network scalability and researching commercially available OEM GNSS receivers capable of getting RTK fixes in canopied environments.
