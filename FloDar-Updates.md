@@ -1,5 +1,13 @@
 # FloDar Updates
 
+### October 21, 2019 - 3D Printed Compartments
+
+ ## Description
+
+Hadi has created a great print to hold our flowmeter transducers. Installing the transducers has been a pain due to the awkward curve of the pipe and easy slippage. With the new compartments the transducers will be held in place while they are strapped down and set the exact distance apart thanks to the plastic spacing between them.
+
+![](![image](https://user-images.githubusercontent.com/54047049/67250763-84c34a80-f421-11e9-8e17-7df44ffbeda9.png))
+
  ### October 21, 2019 - Prototyping
 
  ## Description
