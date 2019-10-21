@@ -1,6 +1,10 @@
 # Staff Resources
 Check out [learn our equipment](http://www.open-sensing.org/learn-our-equipment) and [lab safety](http://www.open-sensing.org/access-safety) on the OPEnS Lab website!
 
+## Quick Safety References
+* [Shop Safety Rules](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Shop-Safety-Rules)
+* [OPEnS Lab Safety Page](http://www.open-sensing.org/access-safety)
+
 ## Electronics, An Overview
 <details>
 <summary>Show More</summary>
@@ -76,7 +80,7 @@ There are two FREE programs we use mostly here. Fusion360 and OpenSCAD.
 #### Fusion 360
 Start by making a free student account [here](https://www.autodesk.com/products/fusion-360/students-teachers-educators).
 Download the Fusion360 application.
-Learn to use, start with these [YouTube tutorials](https://www.youtube.com/watch?v=5ah_SXfcZus&list=PL40d7srwyc_Ob77ioP5314_klrB4E0W7x).
+Learn to use, start with these [YouTube tutorials](https://www.youtube.com/watch?v=5ah_SXfcZus&list=PL40d7srwyc_Ob77ioP5314_klrB4E0W7x) and watch Lessons 1-8 [here](https://f360ap.autodesk.com/courses/getting-started-in-fusion-360) to learn how files work in the program:.
 And watch this [3D printing specific tutorial for Fusion360](https://www.youtube.com/watch?v=tCoGArsjyco) to output your design as .stl files.
 Pros:
 * Industry-standard software platform
@@ -210,7 +214,9 @@ Cons:
 <details>
 <summary>Show More</summary>
 
-### Get Started with Eagle Cad
+### Get Started with Eagle CAD
+* [Get Eagle CAD](https://www.autodesk.com/education/free-software/eagle)
+* [Integrate Fusion 360 and Eagle](https://www.autodesk.com/products/eagle/blog/fusion-360-integration-eagle/)
 * [Setup](https://learn.sparkfun.com/tutorials/how-to-install-and-setup-eagle/all)
 * [Schematic](https://learn.sparkfun.com/tutorials/using-eagle-board-layout/all)
 * [Board and Gerber](https://learn.sparkfun.com/tutorials/using-eagle-board-layout)
@@ -222,12 +228,3 @@ Cons:
 * [Hiding Air Wires](https://www.element14.com/community/thread/34994/l/how-do-i-hide-the-gnd-air-wires?displayFullThread=true)
 </details>
 
-## New Staff Resources
-
-* [OPEnS Lab Safety Acknowledgement Form](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/files/3556747/safety.acknowledgement.form-OPEnS.staff.1.docx)
-
-* [Instructions for opening fillable forms](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/files/3556791/Instructions.for.opening.fillable.forms.pdf)
-
-* [Instructions for filling out OSU student worker timesheets](https://surplus.oregonstate.edu/sites/fa.oregonstate.edu/files/bc/aabc/documents/student_temp_timesheet_quick_reference_guide.pdf)
-
-* [Information on break periods and leave for OSU student workers](https://fa.oregonstate.edu/stu-manual/800-workplace-expectations-and-conduct/802-break-periods-and-leave)
