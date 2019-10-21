@@ -22,7 +22,7 @@ Contact Chet at udellc@oregonstate.edu when you have completed all the training 
 
 You will also need to read through the [OPEnS Lab Safety Page](http://www.open-sensing.org/access-safety) and take this [Written Knowledge Survey](https://docs.google.com/forms/d/e/1FAIpQLScoTpm1507ci6YLGxz3pnyrdpBdVuaXsf0t_e6RNtvm7aBTdw/viewform?c=0&w=1) about it. If you do not get 100% on your first try, re-take the survey until you do.
 
-Lastly, orient yourself with our specific Shop Safety Rules. [This document is still in development]
+Lastly, orient yourself with our specific Shop Safety Rules.
 
 If you have any questions about the safety acknowledgement form or the safety training, contact Cara at cara.walter@oregonstate.edu
 
