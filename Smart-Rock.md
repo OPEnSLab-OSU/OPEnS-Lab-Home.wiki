@@ -11,15 +11,17 @@ Smart Rock aims to create a low-cost device to monitor remote streams through ci
 
 The Smart Rock is a submersible sensor suite that monitors water depth, temperature, turbidity, pH, and salinity (EC) of a small stream over time and designed to be built by anyone with or without extensive experience in electronics.
 
-### Objectives
+## Objectives
 
-Overall Targets:
+### Overall Targets:
 
 *  Low cost
 
 *  Durable
 
-Electrical Targets:
+### Electrical Function Targets:
+<details>
+<summary>Show More</summary>
 
 *  Senses underwater pressure for depth
 
@@ -36,8 +38,11 @@ Electrical Targets:
 *  Keeps time for data collections
 
 *  Connects to user easily
+</details>
 
-Mechanical Targets:
+### Casing Function Targets:
+<details>
+<summary>Show More</summary>
 
 *  Waterproof
 
@@ -56,6 +61,7 @@ Mechanical Targets:
 *  Easy internal access
 
 *  Easy to retrieve and transport
+</details>
 
 ## Outcomes
 
@@ -64,6 +70,5 @@ Current capabilities of Smart Rock sensors are depth measurement with accuracy w
 ## Future
 
 ## Resource List
-
 
 ## References
