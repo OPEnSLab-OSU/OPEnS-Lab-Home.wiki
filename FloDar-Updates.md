@@ -2,7 +2,7 @@
 
  ### October 21, 2019 - Prototyping
 
- ##Description
+ ## Description
 
  We are working on completing the necessary circuitry for the FloDar computing. So far we have implemented a 150 
 Ohm resistor to convert the current analog from the flowmeter to voltage, implemented a voltage divider to step down the 5V from the turbidity sensor to 3V, and sending both signals to a 16 bit ADC for more accurate measurements. 
