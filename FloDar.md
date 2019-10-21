@@ -1,4 +1,4 @@
-FloDar | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/FloDar-updates) | [Github](https://github.com/OPEnSLab-OSU/)
+# FloDar | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/FloDar-updates) | [Github](https://github.com/OPEnSLab-OSU/)
 Project Leads: Andrew Walker and Hadi Al-Agele
 
 ## Overview
@@ -26,6 +26,5 @@ https://images-na.ssl-images-amazon.com/images/I/91CvZHsNYBL.pdf
 ### TUF-2000M Clamp-on Transducer Set-up
 https://www.youtube.com/watch?v=9Zi2DKarJZI&t=245s
 
-## FloDar Updates
 
 ## Refrences
