@@ -13,7 +13,7 @@
 * [Loom](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom)
   * [Loom Deployment Guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom-Deployment-Guide)
 * [OPEnSampler](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnSampler)
-* [PiedPiper](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/PiedPiper)
+* [PiedPiper](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Pied-Piper)
 * [PNNL](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/PNNL)
 * [Rain Gauge Calibrator](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Rain-Gauge-Calibrator)
 * [RFID Moisture](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/RFID-Moisture)
