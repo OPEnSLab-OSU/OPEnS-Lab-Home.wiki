@@ -4,7 +4,6 @@
 * [CRES](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/CRES)
 * [Dendrometer](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Dendrometer)
 * [eDNA Sampler](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eDNA-Sampler)
-  * [Inline Pressure Sensor](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Inline-Pressure-Sensor)
 * [eGreenhouse](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eGreenhouse)
 * [Evaporometer](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Evaporometer)
 * [FloDar](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/FloDar)
