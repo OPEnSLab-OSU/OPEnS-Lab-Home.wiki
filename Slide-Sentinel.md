@@ -79,13 +79,11 @@ Development on the project is currently focused on reducing rover power consumpt
 
 ### Tutorials
 
-*  Tutorials helpful for the project
+*  LINK TO FREEWAVE CONFIG
 
-*  ex. [Learning About Adafruit Feathers](https://learn.adafruit.com/adafruit-feather)
+*  LINK TO SWIFT PIKSI MULTI CONFIG
 
-## (Name of Project) Updates
-
-This is the [Project Updates](Project Updates) form. Project updates will be on its own seperate page.
+*  LINK TO SKYTRAQ CONFIG
 
 ## Refrences
 
