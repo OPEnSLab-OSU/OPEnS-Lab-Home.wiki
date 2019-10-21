@@ -1,5 +1,8 @@
 # Smart Rock | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/smart-rock-updates) | [Github](https://github.com/OPEnSLab-OSU/)
 Project Leads: **Samantha Edwards** and **Alicia Veach**
+
+Interest in the project? [Contact us](edwarsam@oregonstate.edu)
+
 ## Overview
 Current hydrological modelling is missing data from small and seasonal streams. Data collection on these streams is sparse with measurements, if any data is taken at all.  Small streams are often ignored in hydrological modelling by entities that generate public data of water resources. The ecological health of habitats for fish depends on the flow of these small streams during different seasons. monitoring can be expensive and exclusive to organizations that can afford to do so. Current barriers prevent current hydrological modeling being informed by small and seasonal streams.
 
@@ -70,5 +73,8 @@ Current capabilities of Smart Rock sensors are depth measurement with accuracy w
 ## Future
 
 ## Resource List
+
+## Key Words
+OPEnS, SmartRock, Smart Rock, Feather M0, Adalogger, Arduino, Stream, Water Monitor, Hydrological Data, Hydrological Monitoring, Pressure, Temperature, Electrical Conductivity, Dissolved Solids, Turbidity, pH, seasonal streams, small streams
 
 ## References
