@@ -1,4 +1,4 @@
-# Project Name | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/CRES-updates) | [Github](https://github.com/OPEnSLab-OSU/)
+# CRES | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/CRES-updates) | [Github](https://github.com/OPEnSLab-OSU/)
 Project Leads: **__** and **__**
 
 ## Overview
