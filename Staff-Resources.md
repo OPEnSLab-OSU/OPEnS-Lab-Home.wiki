@@ -1,5 +1,5 @@
 # Staff Resources
-Check out [learn our equipment](http://www.open-sensing.org/learn-our-equipment) and [lab safety](http://www.open-sensing.org/access-safety) on the OPEnS Lab website!
+Check out [learn our equipment](http://www.open-sensing.org/learn-our-equipment) on the OPEnS Lab website!
 
 ## Quick Safety References
 * [Shop Safety Rules](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Shop-Safety-Rules)
