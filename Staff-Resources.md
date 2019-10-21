@@ -2,8 +2,20 @@
 Check out [learn our equipment](http://www.open-sensing.org/learn-our-equipment) on the OPEnS Lab website!
 
 ## Quick Safety References
+<details>
+<summary>Show More</summary>
 * [Shop Safety Rules](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Shop-Safety-Rules)
 * [OPEnS Lab Safety Page](http://www.open-sensing.org/access-safety)
+</details>
+
+## Project Management Resources
+<details>
+<summary>Show More</summary>
+
+* [Project Tracking Whiteboard How to Guide](https://docs.google.com/document/d/1my7oF4pQ56UgXuu1NRsH5eWJrzBh2Fytemxv991NpC4/edit)
+
+*  [Guide to making a timeline on Google Sheets](https://www.officetimeline.com/make-timeline/google-docs#manually-google-docs)
+</details>
 
 ## Electronics, An Overview
 <details>
