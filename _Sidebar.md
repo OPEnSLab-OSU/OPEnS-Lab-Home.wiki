@@ -19,7 +19,7 @@
 * [RFID Moisture](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/RFID-Moisture)
 * [Sap Flow Meter](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Sap-Flow-Meter)
 * [SitkaNet](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/SitkaNet)
-* [Slide Sentinel](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Slide-Sentinal)
+* [Slide Sentinel](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Slide-Sentinel)
 * [Smart Rock](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Smart-Rock)
 * [Spool](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Spool)
 * [VineSense](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/VineSense)
