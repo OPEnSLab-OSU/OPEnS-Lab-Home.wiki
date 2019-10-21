@@ -1,6 +1,8 @@
 # FloDar | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/FloDar-updates) | [Github](https://github.com/OPEnSLab-OSU/)
 Project Leads: Andrew Walker and Hadi Al-Agele
 
+![](https://user-images.githubusercontent.com/54047049/67241665-afed7000-f408-11e9-908b-9d27522c13aa.png)
+
 ## Overview
 A remote sensing bundle measuring temperature, turbidity, and flow rate of water passing through a pipe and transmitting data via LoRa. 
 
