@@ -58,7 +58,7 @@ The Swift Piksi Multi is currently undergoing performance tests. The device can 
 
 ##### ZED-F9P
 The ZED-F9P is the most promising low-cost receiver, and sits between the Swift Piksi Multi and Skytraq S2525F8-GL-RTK. The device is low power (~1 Watt), is dual-frequency and supports GPS L1C/A L2C, GLO L1OF L2OF,
-GAL E1B/C E5b, BDS B1I B2I, and QZSS L1C/A L2C
+GAL E1B/C E5b, BDS B1I B2I, and QZSS L1C/A L2C. While this receiver has not yet undergone performance testing it is likely that its performance to cost ratio will out compete both the Skytraw and Swift receivers substantially. 
 
 ![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/zed.jpg)
 
