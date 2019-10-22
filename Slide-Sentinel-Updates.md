@@ -10,5 +10,5 @@ The only difference between the Freewave Z9-T and Z9-C is the communication inte
 
 When the Jumper blocks located at the bottom of the PCB are down, the communication lines from the Freewave radio are piped through an RS232 interface and the board can be used with the Z9-C. When the jumpers are up the RS232 interface is bypassed and disabled. The below routing diagram shows the two state the PCB can be configured in. 
 
-
+![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/routingRS232.png)
  **Kamron Ebrahimi**`
