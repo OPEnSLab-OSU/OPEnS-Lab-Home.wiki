@@ -1,4 +1,14 @@
 ## Hypnos updates
+### October 21, 2019 - Hypnos V2 Bug Found
+Author: Bao Nguyen
+  * 5V line for the final PCB does not work. Bug found and fixed.
+
+<details>
+<summary>Show More</summary>
+Bug found at N-MOSFET for the 5V rail. The footprint layout swap the Drain and Gate.
+The fix has been applied for the latest push.
+
+</details>
 
 ### October 2, 2019 - Hypnos V2 testing
 Author: Bao Nguyen
