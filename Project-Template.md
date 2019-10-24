@@ -37,17 +37,6 @@ This section includes the future expectations of this project.
 
 *  ex. [Learning About Adafruit Feathers](https://learn.adafruit.com/adafruit-feather)
 
-## (Name of Project) Updates
-
-Updates for projects will go on a separate project updates page. They will have a format of:
-
- `### Month Day, Year - Name of Update
-
- Description
- Relevant files and links to other material
- References if any were used to figure something out
- 
- **Name of person updating**`
 
 ## Keywords
 
