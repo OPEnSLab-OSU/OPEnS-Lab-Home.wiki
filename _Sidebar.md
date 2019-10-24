@@ -22,7 +22,6 @@
 * [Slide Sentinel](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Slide-Sentinel)
 * [Smart Rock](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Smart-Rock)
 * [Spool](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Spool)
-* [VineSense](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/VineSense)
 * [Weed Warden](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/WeedWarden)
 
 ### Resources
