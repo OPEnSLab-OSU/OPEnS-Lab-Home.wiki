@@ -240,3 +240,39 @@ Cons:
 * [Hiding Air Wires](https://www.element14.com/community/thread/34994/l/how-do-i-hide-the-gnd-air-wires?displayFullThread=true)
 </details>
 
+## Sensor Potting Guide
+<details>
+<summary>Show More</summary>
+
+Encasing sensors in potting compound helps increase their durability by protecting them from physical damage and water intrusion/corrosion. 
+
+### Materials Required:
+* Potting Compound- MG Chemical 832HD
+* Dispensing Gun- MG Chemical 8DG-50-1-1
+* Mixing Nozzle- MG Chemical 8MT-50
+* Mold
+
+### Mold Design
+The simplest design for a mold is a single piece with an open top. This minimizes the chance of a leak and is easy to 3D print without supports. Here are a couple of examples. 
+
+Adafruit Capacitive Soil Moisture Sensor
+
+![image](https://user-images.githubusercontent.com/12554159/67529838-3062d980-f672-11e9-9b36-8c2e647315ea.png)
+![image](https://user-images.githubusercontent.com/12554159/67529859-3c4e9b80-f672-11e9-8afb-c472dfff57c8.png)
+![image](https://user-images.githubusercontent.com/12554159/67530105-f34b1700-f672-11e9-94dd-8f372ee8d47a.png)
+
+
+MS5803 Pressure Sensor
+
+![image](https://user-images.githubusercontent.com/12554159/67530405-d95e0400-f673-11e9-85f6-645e08f500b8.png)
+![image](https://user-images.githubusercontent.com/12554159/67530157-17a6f380-f673-11e9-9957-06978efcabfc.png)
+![image](https://user-images.githubusercontent.com/12554159/67530162-1b3a7a80-f673-11e9-8af7-cb83b0aed1d3.png)
+
+The mold design must allow the potting compound to completely cover any exposed electronics without interfering with the sensing elements/areas of the sensor. Part of the wires leading to the sensor should also be covered by the potting compound. This provides some strain relief to the solder pads and ensures the wire won’t break at the connection point to the sensor. The mold must also be watertight so the potting compound doesn’t leak. Super glue can be used on the outside of the molds to seal the mold. 
+
+### Directions:
+1. Ensure molds and sensors are clean and dry. 
+2. Fit sensor and mold together and seal with superglue if necessary. 
+3. Dispense potting potting compound until sensor is covered. The potting compound has a working time of 45 minutes.
+4. Let the potting compound cure for 24 hours at room temperature. 
+
