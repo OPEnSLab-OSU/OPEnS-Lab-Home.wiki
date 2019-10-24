@@ -56,7 +56,7 @@ General Description/ How it works:
 	The featherwing RTC is an attachable precision  I2C integrated real time clock. A crystal is used to keep time and is temperature compensated inside the chip. A coin cell battery is plugged into the board to keep time even when the a feather battery is not connected.
 
 Smart Rock Use Validation:
-	The Smart Rock is using the RTC featherwing to keep temperature compensated time while in the stream bed. Smart Rock takes data every 10 minutes and this device allows such to happen. The RTC sends a square wave signal to a digital pin on the feather to wake the device from the power sleep to take data.
+	The Smart Rock is using the RTC featherwing to keep temperature compensated time while in the stream bed. Smart Rock takes data every 10 minutes and this device allows such to happen. The RTC sends a square wave signal to a digital pin on the feather to wake the device from the power sleep to take data. Having this RTC allows for the device to keep time even in a low-power sleep mode.
 
 
 **Reed Switch**
@@ -65,15 +65,20 @@ General Description/ How it works:
 	A reed switch is a small device that closes/open when interacting with a magnetic field. It can be used for keeping a device off until opened, for example, a laptop screen. Always open reed switches remain open until a magnet is nearby. Then, it closes and allows current to flow through as a closed wire. Inside the switch there are two wires that are separated and held within a plastic frame. When a magnet is near, the two wire touch and allow current to flow.
 
 Smart Rock Use Validation:
-	The always open Reed switch for the Smart Rock is used as an interrupt. The device remains asleep until a user interacts with it with a magnet. The device can then wake and collect data to be transferred. The reed switch allows the battery to be saved by keeping the device off until it is used to collect and transfer data. The switch costs $1.08 for one, cheap and easy to implement. With LOOM 2, an interrupt can be easily added to wake the device when current flows from the ground to a desired pin, when the reed switch is closed.
+	The always open Reed switch for the Smart Rock is used as an interrupt. The device remains asleep until a user interacts with it with a magnet. The device can then wake and collect data to be transferred. The reed switch allows the battery to be saved by keeping the device off until it is used to collect and transfer data. The switch costs $1.08 for one, cheap and easy to implement. With LOOM, an interrupt can be easily added to wake the device when current flows from the ground to a desired pin, when the reed switch is closed.
 
+**pH Sensor**
 
+General Description/ How it works:
+ pH is the measurement of hydrogen in a solution. This indicates the acidity of the water which is useful for the biological systems impacted by the stream. This pH sensor uses a pH composite electrode that gives a reading in millivolts that can be converted directly to pH using an analog reading. When calibrated, this probe has accuracy of +_ 0.1pH. 
 
+Smart Rock Use Validation: 
+This pH probe from DF robot comes with a pcb and the probe in standard solution. Although this probe is a lab grade probe and not meant for long-term submersion, this probe costs $29.50 and can give a good short term estimate of stream pH. Other probes tend to cost much more and are too bulky for the Smart Rock application. Having an estimate of pH can give information about the biological health of a stream. This pH sensor is also implemented into LOOM.
 ### Casing Design
 
-The **outer Case** is made of a piece of PVC with union fittings attached to either end. The union fittings are mounted to the PVC using a layer of primer, then a layer of PVC cement. The smaller diameter, unthreaded, section of the union fitting is discarded and replaced with a circular piece of acrylic. This piece of acrylic has holes drilled in it for the sensors to be mounted, then epoxied on to keep the end water tight. The o-ring in the union fitting is coated in silicone grease to ensure a waterproof seal when the end of the union fitting is screwed back on with the acrylic. This modded union fitting design is used so that the electronics may be accessed and so that we can have the sensors protruding from the ends without getting their wires twisted and tangled when the end is removed. 
+The **outer Case** is made of a piece of PVC with union fittings attached to either end. The union fittings are mounted to the PVC using a layer of primer, then a layer of PVC cement. The smaller diameter, unthreaded, section of the union fitting is discarded and replaced with a circular piece of acrylic. This piece of acrylic has laser-cut holes for the sensors to be epoxied to make water-tight. The o-ring in the union fitting is coated in silicone grease to ensure a waterproof seal when the end of the union fitting is screwed back on with the acrylic. This modded union fitting design is used so that the electronics may be accessed and so that we can have the sensors protruding from the ends without getting their wires twisted and tangled when the end is removed. 
 
-The **internal Structure** is made up of a 3D printed rail and an acrylic platform. One section of the rail is glued to the inside of the PVC, the other section is glued to a length of acrylic. The electronics are then mounted to this acrylic and slid into the case using the rail system. Using the rail and acrylic slide makes it easy to remove/access the electronics and holds everything in place. The electronics stack up on the slide allowing for a compact design
+The **internal Structure** is made up of a 3D printed rail and an acrylic platform. One section of the rail is glued to the inside of the PVC, the other section is glued to a length of acrylic. The electronics are then mounted using velcro to this acrylic and slide into the case using the rail system. Using the rail and acrylic slide makes it easy to remove/access the electronics and holds everything in place. The electronics stack up on the slide allowing for a compact design
 
 
 ## Objectives
