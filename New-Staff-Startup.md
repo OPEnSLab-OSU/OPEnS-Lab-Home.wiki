@@ -15,7 +15,7 @@ In the meantime, read these documents:
 * [Information on break periods and leave for OSU student workers](https://fa.oregonstate.edu/stu-manual/800-workplace-expectations-and-conduct/802-break-periods-and-leave)
 
 ## Step 2: Safety information/Training
-Please wait until your time sheet is setup to begin so that you can log hours used for training.
+Note that time spent on safety training may be logged as working hours.
 
 Print off this [Safety Acknowledgement form](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/files/3556747/safety.acknowledgement.form-OPEnS.staff.1.docx) and complete the training linked on it.
 Contact Chet at udellc@oregonstate.edu when you have completed all the training and need to be walked through the "Emergency Preparations" section of the document.
@@ -43,7 +43,7 @@ If you are setting up a new project at the lab as you are joining, you will also
 * Work with Chet to find a space in the lab for you to work and store materials for your project. 
 * Set up a Basecamp project and add all your team members and necessary lab admins to it.
 * Add your project to our [Project Timelines](https://docs.google.com/spreadsheets/d/1EKgtxiW42MJTS9fxKUqQxDqJpVTz6Ej_yHETmcNo5OM/edit#gid=1615895505) document and fill it out.
-* Add a folder for your project in the OPEnS shared Google Drive.
+* Add a folder for your project in the OPEnS shared Google Drive [here](https://drive.google.com/drive/u/1/folders/1uw3J3-EnVC9j4Cb0ZzqXxjUASn1yx62O).
 * Copy our Project Care Package into your Drive folder so you are documentation ready. [This file is still in development]
 
 ## Step 4: Work Schedule and Lab Access
