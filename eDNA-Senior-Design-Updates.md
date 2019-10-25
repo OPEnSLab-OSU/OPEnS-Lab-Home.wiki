@@ -10,5 +10,8 @@ Our senior design team members are Lillian Peters, Jessica Chaplen, Kathleen Lar
 
 This page will be updated biweekly with links to memos detailing our progress.
 ***
+[Biweekly Memo 2](https://docs.google.com/document/d/1ohD76jW7t_1Zf4hFE-AjP45_ZJ8XpBwJ8prlHcOqspM/edit?usp=sharing): In this memo we give information on the background research we have done, we make minor changes to our timeline for cross-contamination testing, and we list a few questions we have for Dr. Udell and Dr. Levi.
+
+***
 
 [Biweekly memo 1](https://docs.google.com/document/d/1tNqmf7dmnBNz8VbPuOui3mH0mpaxXmjlGfZCP5BH0nY/edit?usp=sharing): In this memo we include our formal problem statement and plans for background research
