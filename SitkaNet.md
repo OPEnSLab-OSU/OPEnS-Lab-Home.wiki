@@ -12,7 +12,7 @@ The electronics are enclosed in a waterproof PVC "control box" which is attached
 
 ## Outcomes
 
-We were able to successfully gather data from the nodes, but the battery life of the nodes were much shorter than expected. Additionally, the current enclosure design makes for a difficult install process. 
+We were able to successfully gather data from the nodes, but the battery life of the nodes were much shorter than expected. Additionally, some of the sensors have failed due to water exposure. 
 
 ## Future
 
