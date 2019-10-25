@@ -14,4 +14,4 @@ This page will be updated biweekly with links to memos detailing our progress.
 
 ***
 
-[Biweekly memo 1](https://docs.google.com/document/d/1tNqmf7dmnBNz8VbPuOui3mH0mpaxXmjlGfZCP5BH0nY/edit?usp=sharing): In this memo we include our formal problem statement and plans for background research
+[Biweekly Memo 1](https://docs.google.com/document/d/1tNqmf7dmnBNz8VbPuOui3mH0mpaxXmjlGfZCP5BH0nY/edit?usp=sharing): In this memo we include our formal problem statement and plans for background research
