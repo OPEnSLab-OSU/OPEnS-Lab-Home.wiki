@@ -39,17 +39,13 @@ This section includes the future expectations of this project.
 
 *  [RFID GitHub](https://github.com/stoddabr/SparkFun_Simultaneous_RFID_Tag_Reader_Library)
 
-*  [Simultaneous RFID Tag Reader Hookup Guide](https://learn.sparkfun.com/tutorials/simultaneous-rfid-tag-reader-hookup-guide)
-
 *  [RFID Dogbone Sandwich](http://www.open-sensing.org/rfidmoistureblog/2017/8/9/shield-sandwich-for-dogbone-tags)
 
 *  [ThingMagic Nano Datasheet](https://cdn.sparkfun.com/datasheets/Sensors/ID/Nano_Design_Guide_rev01E.pdf)
 
 ### Tutorials
 
-*  Tutorials helpful for the project
-
-*  ex. [Learning About Adafruit Feathers](https://learn.adafruit.com/adafruit-feather)
+*  [Simultaneous RFID Tag Reader Hookup Guide](https://learn.sparkfun.com/tutorials/simultaneous-rfid-tag-reader-hookup-guide)
 
 ## Keywords
 
