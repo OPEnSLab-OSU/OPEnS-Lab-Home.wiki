@@ -33,7 +33,7 @@ What are the results of the project? Include any graphs and pictures.
 
 ### Market Opportunity
 
-otal Available Market (TAM): International capital-intensive agriculture. Regions that use modern agricultural practices are more likely to adopt our sensor system. To realize the full water savings, it is necessary that the OPEnS RFID System work in tandem with high-precision irrigation systems. Places and industry segments which already use applied irrigation are more likely to adopt our system. For example, center pivots can be easily retrofitted with variable rate nozzles and variable rate rotation motors to provide high precision water application.
+Total Available Market (TAM): International capital-intensive agriculture. Regions that use modern agricultural practices are more likely to adopt our sensor system. To realize the full water savings, it is necessary that the OPEnS RFID System work in tandem with high-precision irrigation systems. Places and industry segments which already use applied irrigation are more likely to adopt our system. For example, center pivots can be easily retrofitted with variable rate nozzles and variable rate rotation motors to provide high precision water application.
 TAM.PNG
 
 Serviceable Available Market (SAM): Agriculture in California and the Pacific Northwest. Most US agricultural output occurs between the two aforementioned regions. OPEnS Sensors would be ideal for roughly $14 billion of agricultural output.
