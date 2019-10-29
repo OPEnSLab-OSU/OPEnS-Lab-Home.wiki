@@ -32,7 +32,16 @@ Here is the repo on [GitHub](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos)
 
 <details>
 <summary>How to use this board</summary>
-To control the power rails:
+
+**Which rail to which?**
+
+<img align="center" src="https://user-images.githubusercontent.com/48141945/67794045-3cb3b180-fa39-11e9-8b1f-e9f646836dad.PNG" width="50%">
+
+* **Feather Rail:** connect directly to your Feather. Anything connected to this rail will have their power constantly on and only turn off in **Shipment Mode**. Power Control will not work on this rail.
+
+* **Sensor/Power Rail:** connect directly to your sensor board which you wish to turn power on/off. The 5V and 3V outputs are controlled. Digital and Analog pin on this rail connect directly to the Feather.
+
+**To control the power rails:**
 
 <img align="right" src="https://user-images.githubusercontent.com/48141945/67118735-5ed84480-f19a-11e9-829d-0144a0476ff2.PNG" width="40%">
 
@@ -40,9 +49,13 @@ To control the power rails:
 
 * **5V rail**: Set pin 6 to **HIGH** for close circuit (conduct), the PIN is pulled LOW for open circuit
 
-SD card has Chip Select hooked up to `PIN 10`, normal SPI communication.
+SD card: Chip Select `PIN 10`, **required** 3.3Rail power, normal SPI communication.
 
-RTC DS3231 chip works on I2C protocol with interrupt hooked up to `PIN 12`
+RTC DS3231: INTerrupt `PIN 12`, **does not required** 3.3Rail power, normal I2C communication.
+
+**Shipment Mode**
+Short the GND and EN will turn off the 3.3V regulator temporary. Male header + Jumper cap is a great combination. Once jumper cap is removed, the Feather will boot up normally and resume operation.
+
 </details>
 
 
