@@ -27,7 +27,15 @@ OPEnS RFID aims to address these issues by providing a cheap, wireless, battery-
 
 ## Outcomes
 
-What are the results of the project? Include any graphs and pictures.
+### Proven Correlation with the 5TM Moisture Sensor
+
+After conducting 48 trials at 9 moisture levels, the data showed a correlation between the RFID tag's sensor values and the 5TM's measure of relative permittivity. This implies that SmarTrac's Dogbone RFID tags are sensitive enough to be used as a moisture sensor. Using the linear, empirically derived equation to map the RFID values to the 5TM,g(x), and then the Topp  equation (Topp et al 1980) to map from relative permittivity to volumetric water content (VWC),f(x), the equation relating the RFID to VWC is below:
+
+f(g(x)) = -8.82803×10^-8*x^3 -2.47337*10^-5*x^2 -3.88447*10^-3*x+0.306477
+
+### Field Testing
+
+After the correlation was proven in the lab, the team traveled up to OSU's Hermiston Agriculture Research Center to conduct field tests. Using a portable version of the RFID reader that sent data to a companion app over Bluetooth, we read the RFID tags and moisture values as a center pivot irrigation arm passed over. Using this app, we were able to visualize the water seeping down to the depth of the tag.
 
 ## Future
 
