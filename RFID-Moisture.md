@@ -44,6 +44,8 @@ It will be a priority for our company to get endorsed by the Potato Commission o
 
 ### RFID Irrigation Project
 
+This project paved the way for the RFID Irrigation Project that partners with Peoria Gardens. This project uses the RFID Soil Moisture Tags to control the irrigation boom at Peoria Gardens.
+
 ## Resource List
 
 *  [RFID GitHub](https://github.com/stoddabr/SparkFun_Simultaneous_RFID_Tag_Reader_Library)
