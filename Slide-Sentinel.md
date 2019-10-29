@@ -13,7 +13,7 @@ The Slide Sentinel aims to create a low-cost, easily deployable, landslide monit
 
 ![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/picture2.jpg)
 
-https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/picture1.jpg
+![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/picture1.jpg)
 
 ### Objectives
 
