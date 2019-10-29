@@ -47,8 +47,28 @@ This section includes the future expectations of this project.
 
 ## Keywords
 
-## Refrences
+## References
 
-*  Example
+*   Water Scarcity.” WWF, World Wildlife Fund, 2018, www.worldwildlife.org/threats/water-scarcity.
+
+*   Karthikeyan, L., et al. “Four Decades of Microwave Satellite Soil Moisture Observations: Part 1. A Review of Retrieval Algorithms.” Advances in Water Resources, vol. 109, 2017, pp. 106–120., doi:10.1016/j.advwatres.2017.09.006.
+
+*   “SMAP: Specifications.” NASA, NASA, 2 June 2015, smap.jpl.nasa.gov/observatory/specifications/.
+
+*   “ECH2O 5TM | Soil Moisture and Temperature Sensor | METER Environment.” METER, 2017, www.metergroup.com/environment/products/ech2o-5tm-soil-moisture/.
+
+*   “Gravity: Analog Capacitive Soil Moisture Sensor- Corrosion Resistant.” DFRobot, www.dfrobot.com/product-1385.html.
+
+*   Kelly, J. (2016). Addressing Data Resolution in Precision Agriculture (Doctoral dissertation). Retrieved from Oregon State University. (https://ir.library.oregonstate.edu/downloads/bv73c3274). Corvallis Oregon: Oregon State University.
+
+*   Gollehon, Noel, et al. Water Use and Pricing in Agriculture. Economic Research Service [US], www.ers.usda.gov/webdocs/publications/41964/30286_wateruse.pdf?v=41143.
+
+*   “US Water Supply and Distribution.” US Water Supply and Distribution Factsheet, University of Michigan Center for Sustainable Systems, Aug. 2017, css.umich.edu/sites/default/files/U.S._Water_Supply_and_Distribution_Factsheet_CSS05-17_e2017.pdf.
+
+*   Topp, G.C., J.L. David, and A.P. Annan 1980. Electromagnetic, Determination of Soil Water Content: Measurement in Coaxial Transmission Lines. Water Resources Research 16:3. p. 574-582.
+
+*   Meter Environment. ECH2O 5TM Soil Moisture and Temperature sensor. https://www.decagon.com/en/soils/volumetric-water-content-sensors/5tm-vwc-temp/
+
+*   SmartTrac. Sensor Dogbone. https://www.smartrac-group.com/sensor-dogbone.html
 
 *  *Mariotte, E. (1679). Essais de Physique : ou Mémoires pour servir à la science des choses naturelles, Paris.*
