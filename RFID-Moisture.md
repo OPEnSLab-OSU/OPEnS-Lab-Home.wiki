@@ -37,7 +37,13 @@ This section includes the future expectations of this project.
 
 *  List of resources used
 
-*  ex. [Loom GitHub](https://github.com/OPEnSLab-OSU/Loom)
+*  [RFID GitHub](https://github.com/stoddabr/SparkFun_Simultaneous_RFID_Tag_Reader_Library)
+
+*  [Simultaneous RFID Tag Reader Hookup Guide](https://learn.sparkfun.com/tutorials/simultaneous-rfid-tag-reader-hookup-guide)
+
+*  [RFID Dogbone Sandwich](http://www.open-sensing.org/rfidmoistureblog/2017/8/9/shield-sandwich-for-dogbone-tags)
+
+*  [ThingMagic Nano Datasheet](https://cdn.sparkfun.com/datasheets/Sensors/ID/Nano_Design_Guide_rev01E.pdf)
 
 ### Tutorials
 
