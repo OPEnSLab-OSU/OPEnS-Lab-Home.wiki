@@ -1,5 +1,5 @@
 # RFID Moisture | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/RFID-Moisture-updates) | [Github](https://github.com/OPEnSLab-OSU/)
-Project Leads: **__** and **__**
+Project Leads: Brett Stoddard
 
 ## Overview
 
@@ -11,11 +11,9 @@ A more in-depth explanation of the purpose of the project. Only needed to go in 
 
 ### Objectives
 
-*  Objectives of the project.
+OPEnS RFID aims to address these issues by providing a cheap, wireless, battery-less solution to large area moisture sensing. OPEnS RFID integrates the newest advances in ultra-high frequency (UHF) radio frequency identification (RFID) technology into our sensors, which make them a fraction of the cost of other sensors.
 
-*  Objective #2
-
-*  Objective #3
+A OPEnS Sensor costs under $0.43 to produce, has performance like that of a capacitance probe, are unobtrusive to regular field work, and can last years without maintenance. These features make OPEnS Sensors ideal for agricultural moisture sensor grids.
 
 ## Outcomes
 
