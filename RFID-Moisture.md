@@ -49,6 +49,12 @@ This section includes the future expectations of this project.
 
 ## Keywords
 
+* RFID
+
+* Dogbone
+
+* Soil Sensor
+
 ## References
 
 *   Water Scarcity.” WWF, World Wildlife Fund, 2018, www.worldwildlife.org/threats/water-scarcity.
