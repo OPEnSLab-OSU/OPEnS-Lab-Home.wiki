@@ -49,9 +49,9 @@ Here is the repo on [GitHub](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos)
 
 * **5V rail**: Set pin 6 to **HIGH** for close circuit (conduct), the PIN is pulled LOW for open circuit
 
-SD card: Chip Select `PIN 10`, **required** 3.3Rail power, normal SPI communication.
+**SD card:** Chip Select `PIN 10`, **required** 3.3Rail power, normal SPI communication.
 
-RTC DS3231: INTerrupt `PIN 12`, **does not required** 3.3Rail power, normal I2C communication.
+**RTC DS3231:** INT-errupt `PIN 12`, **does not required** 3.3Rail power, normal I2C communication.
 
 **Shipment Mode**
 Short the GND and EN will turn off the 3.3V regulator temporary. Male header + Jumper cap is a great combination. Once jumper cap is removed, the Feather will boot up normally and resume operation.
