@@ -18,5 +18,5 @@ Loom is an IoT development framework implemented as an [Arduino Library](https:/
 *  Interact with data and control signals on a network in realtime
 *  Make data transmitted from local and remote locations available instantly from anywhere around the world
 
-Check out the [Loom Github](https://github.com/OPEnSLab-OSU/Loom) for a more comprehensive overview of the project.
+For more details, check out the [Loom Github](https://github.com/OPEnSLab-OSU/Loom) for a comprehensive overview of the project.
 
