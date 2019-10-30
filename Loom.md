@@ -6,7 +6,7 @@
 
 ## Overview
 
-Loom is an IoT development framework implemented as an [Arduino Library](https://www.arduino.cc/en/Reference/Libraries). It aims to help creators working within the Arduino environment get their devices up and running as quickly as possible, and with as little additional programming as possible. It accomplishes this through a top-level manager class that automates all common device functions. Check out the [Loom Github](https://github.com/OPEnSLab-OSU/Loom) for more details.
+Loom is an IoT development framework implemented as an [Arduino Library](https://www.arduino.cc/en/Reference/Libraries). It aims to help creators working within the Arduino environment get their devices up and running as quickly as possible, and with as little additional programming as possible. It accomplishes this through a top-level manager class that automates all common device functions.
 
 ## Objectives
 *  Design a "plug and play" sensor/actuator system
@@ -18,11 +18,5 @@ Loom is an IoT development framework implemented as an [Arduino Library](https:/
 *  Interact with data and control signals on a network in realtime
 *  Make data transmitted from local and remote locations available instantly from anywhere around the world
 
-## Resource List
-*  [Loom GitHub](https://github.com/OPEnSLab-OSU/Loom)
-*  [Project Page](http://www.open-sensing.org/project-loom)
-*  [Loom Quick Start](https://github.com/OPEnSLab-OSU/Loom/wiki/Quick-Start)
-*  [Loom Hardware Support](https://github.com/OPEnSLab-OSU/Loom/blob/master/Readme_Hardware_Support.md)
-*  [Doxygen code documentation](http://web.engr.oregonstate.edu/~goertzel/Loom_documentation/)
-*  [Contributing to Loom](https://github.com/OPEnSLab-OSU/Loom/wiki/Contributing-to-Loom)
+Check out the [Loom Github](https://github.com/OPEnSLab-OSU/Loom) for a more comprehensive overview of the project.
 
