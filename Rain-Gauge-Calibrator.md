@@ -1,5 +1,5 @@
 # Rain Gauge Calibrator | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Rain-Gauge-Calibrator-updates) | [Github](https://github.com/OPEnSLab-OSU/)
-Project Leads: **__** and **__**
+Project Lead: **Manuel Lopez**
 
 ## Overview
 
