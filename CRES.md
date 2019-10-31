@@ -1,6 +1,8 @@
 # Cosmic Rays for Environmental Sensing (CRES) | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/CRES-updates) | [Github](https://github.com/spenceraxani/CosmicWatch-Desktop-Muon-Detector-v2)
 Project Lead: **Emre Akbulut**, **John Selker**, **Nick van de Giesen**
 
+![EJ-280](https://user-images.githubusercontent.com/55994278/67985990-45e28100-fbe7-11e9-84e9-23392000199d.jpg)
+
 ## Overview
 
 Cosmic Rays for Environmental Sensing aims to make use of the waves and subatomic particles that shower down on earth in cosmic rays, by radiation detection to obtain data about the environment. The current focuses of CRES are obtaining the snow water equivalency (SWE) through gamma ray detection, and the soil moisture content over a 100 meter radius through detecting high and low energy neutrons. These are well known techniques, however the current technologies for these methods can cost around $30,000, for example the [GMON3](https://www.campbellsci.com/gmon3-article) from Campbell science. We are currently focused on building neutron detection instruments. 
@@ -19,6 +21,8 @@ gamma_ray_flux_snow_image.png
 In the mountains rocks considered non-radioactive give off constant gamma rays for the location. When snow falls on these rocks, the water molecules in the snow absorb some of the gamma rays which is exemplified in the image to the right.
 
 Beer’s law is applied to calculate the maximum water content of the snow for forecasting. The equation used is: I(snow) = I(initial) × exp(α×Z). Where I is intensity of the waves, α is the attenuation coefficient, and Z is the path length or distance of the medium; which in this case Z will be the water content of the snow. With a gamma ray detector the only unknown variable we will have is the path length, so the equation is rearranged to be: Z = -ln( I(snow)/I(initial) ) × 1/α.
+
+![gamma_ray_flux_snow_image](https://user-images.githubusercontent.com/55994278/67985907-1af82d00-fbe7-11e9-804c-a6c958572682.png)
 
 **SOIL MOISTURE FOUND BY NEUTRON ENERGY RATIO**
 
