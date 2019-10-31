@@ -1,5 +1,5 @@
 # Cosmic Rays for Environmental Sensing (CRES) | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/CRES-updates) | [Github](https://github.com/spenceraxani/CosmicWatch-Desktop-Muon-Detector-v2)
-Project Lead: **Emre Akbulut**
+Project Lead: **Emre Akbulut**, **John Selker**, **Nick van de Giesen**
 
 ## Overview
 
@@ -35,9 +35,6 @@ Neutrons have an atomic mass of 1, and start off with a high energy level. In th
 ## Outcomes
 
 What are the results of the project? Include any graphs and pictures.
-
-## Future
-
 
 
 ## Resource List
