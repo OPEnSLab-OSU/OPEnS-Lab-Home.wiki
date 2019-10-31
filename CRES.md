@@ -1,5 +1,5 @@
 # Cosmic Rays for Environmental Sensing (CRES) | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/CRES-updates) | [Github](https://github.com/spenceraxani/CosmicWatch-Desktop-Muon-Detector-v2)
-Project Lead: **Emre Akbulut**, **John Selker**, **Nick van de Giesen**
+Project Leads: **Emre Akbulut**, **John Selker**, **Nick van de Giesen**
 
 ![EJ-280](https://user-images.githubusercontent.com/55994278/67985990-45e28100-fbe7-11e9-84e9-23392000199d.jpg)
 
