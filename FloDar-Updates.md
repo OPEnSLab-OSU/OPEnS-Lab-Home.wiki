@@ -1,4 +1,13 @@
 # FloDar Updates
+### October 21, 2019 - 3D Printed Compartments
+
+ ## Description
+
+We have been working to make a protoboard of the circuit we will be using. The breadboard was a bit difficult to handle! Hopefully we will be able to convert this board to a proper PCB soon so that we can begin working towards a final prototype. 
+
+![](https://user-images.githubusercontent.com/54047049/68059833-32a0e580-fcbb-11e9-8e98-6cf84d08f783.png)
+
+**Andrew**
 
 ### October 21, 2019 - 3D Printed Compartments
 
