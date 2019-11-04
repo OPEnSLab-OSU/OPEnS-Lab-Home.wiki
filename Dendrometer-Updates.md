@@ -7,6 +7,9 @@ We are moving away from the following design:
 
 to a single point attachment style. 
 
+![](https://github.com/OPEnSLab-OSU/Dendrometer/blob/master/Pictures/Assembly%20v6.jpg)<!--- {{ :assembly_1_pic2.png?400|}} -->
+
+
 The first iteration of the single point style:
 
 
