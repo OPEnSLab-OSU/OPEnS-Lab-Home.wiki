@@ -21,25 +21,18 @@ The PiedPiper is still in its developmental stage, but currently it is able to r
 
 As development continues on, the sensitivity and accuracy of the PiedPiper will be improved upon. Currently, a new sound chip is being tested to remove noise and improve the quality of the incoming signal to the microcontroller. Additionally, the possibility of solar power is being considered in order to extend field battery life indefinitely.
 
-## Updates
-11/4/19 PCB for Pied Piper package has been designed and ordered
-
 ## Resource List
 
 *  List of resources used
 
 *  ex. [Loom GitHub](https://github.com/OPEnSLab-OSU/Loom)
 
-### Tutorials
 
-*  Tutorials helpful for the project
-
-*  ex. [Learning About Adafruit Feathers](https://learn.adafruit.com/adafruit-feather)
 
 ## Keywords
 
 ## References
 
-*  Example
+*  
 
-*  *Mariotte, E. (1679). Essais de Physique : ou Mémoires pour servir à la science des choses naturelles, Paris.*
+*  *R. W. Mankin, D. K. Weaver, M. Grieshop, B. Larson, and W. L. Morrill, “Acoustic System for Insect Detection in Plant Stems: Comparisons of Cephus cinctus in Wheat and Metamasius callizona in Bromeliads1,2,” vol. 21, no. 4, p. 11, 2004.
