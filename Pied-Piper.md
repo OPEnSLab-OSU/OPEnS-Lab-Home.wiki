@@ -31,8 +31,6 @@ As development continues on, the sensitivity and accuracy of the PiedPiper will 
 
 ## Keywords
 
-## References
+## References  
 
-*  
-
-*  *R. W. Mankin, D. K. Weaver, M. Grieshop, B. Larson, and W. L. Morrill, “Acoustic System for Insect Detection in Plant Stems: Comparisons of Cephus cinctus in Wheat and Metamasius callizona in Bromeliads1,2,” vol. 21, no. 4, p. 11, 2004.
+*  R. W. Mankin, D. K. Weaver, M. Grieshop, B. Larson, and W. L. Morrill, “Acoustic System for Insect Detection in Plant Stems: Comparisons of Cephus cinctus in Wheat and Metamasius callizona in Bromeliads1,2,” vol. 21, no. 4, p. 11, 2004.
