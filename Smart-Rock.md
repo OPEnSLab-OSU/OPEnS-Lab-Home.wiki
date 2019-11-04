@@ -145,8 +145,18 @@ In January 2020 the Smart Rock team will be meeting to discuss the next steps fo
 ## Resource List
 
 ### Tutorials
-
+*  In progress
 ## Key Words
 OPEnS, SmartRock, Smart Rock, Feather M0, Adalogger, Arduino, Stream, Water Monitor, Hydrological Data, Hydrological Monitoring, Pressure, Temperature, Electrical Conductivity, Dissolved Solids, Turbidity, pH, seasonal streams, small streams
 
 ## References
+
+Websites
+
+*  https://crowdwater.ch/en/welcome-to-crowdwater/
+
+Software
+
+*  Fusion360. (2018). San Rafael, California: Autodesk.
+
+*  EAGLE CAD. (2018). San Rafael, California: Autodesk.
