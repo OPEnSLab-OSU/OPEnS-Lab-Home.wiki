@@ -140,6 +140,8 @@ Current capabilities of Smart Rock sensors are depth measurement with accuracy w
 
 ## Future
 
+In January 2020 the Smart Rock team will be meeting to discuss the next steps for this project.
+
 ## Resource List
 
 ### Tutorials
