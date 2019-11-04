@@ -15,6 +15,8 @@ Smart Rock aims to create a low-cost device to monitor remote streams through ci
 The Smart Rock is a submersible sensor suite that monitors water depth, temperature, turbidity, pH, and salinity (EC) of a small stream over time and designed to be built by anyone with or without extensive experience in electronics.
 
 ### Electronics
+<details>
+<summary>Show More</summary>
 
 **Adafruit Feather M0 Adalogger:**
 
@@ -74,6 +76,8 @@ General Description/ How it works:
 
 Smart Rock Use Validation: 
 This pH probe from DF robot comes with a pcb and the probe in standard solution. Although this probe is a lab grade probe and not meant for long-term submersion, this probe costs $29.50 and can give a good short term estimate of stream pH. Other probes tend to cost much more and are too bulky for the Smart Rock application. Having an estimate of pH can give information about the biological health of a stream. This pH sensor is also implemented into LOOM.
+</details>
+
 ### Casing Design
 
 The **outer Case** is made of a piece of PVC with union fittings attached to either end. The union fittings are mounted to the PVC using a layer of primer, then a layer of PVC cement. The smaller diameter, unthreaded, section of the union fitting is discarded and replaced with a circular piece of acrylic. This piece of acrylic has laser-cut holes for the sensors to be epoxied to make water-tight. The o-ring in the union fitting is coated in silicone grease to ensure a waterproof seal when the end of the union fitting is screwed back on with the acrylic. This modded union fitting design is used so that the electronics may be accessed and so that we can have the sensors protruding from the ends without getting their wires twisted and tangled when the end is removed. 
