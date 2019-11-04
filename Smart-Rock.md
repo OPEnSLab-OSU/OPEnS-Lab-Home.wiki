@@ -144,7 +144,7 @@ In January 2020 the Smart Rock team will be meeting to discuss the next steps fo
 
 ## Resource List
 
-The Bill of Materials for the current iteration of the Smart Rock can be found [here](https://github.com/OPEnSLab-OSU/SmartRock/blob/master/Smart%20Rock%20Rev%202.5%20Bill%20of%20Materials%20for%20GitHub.xlsx)
+The Bill of Materials for the current iteration of the Smart Rock can be found [here](https://github.com/OPEnSLab-OSU/SmartRock/blob/master/Smart%20Rock%20Rev%202.5%20Bill%20of%20Materials%20for%20GitHub.xlsx).
 
 ### Tutorials
 
@@ -154,8 +154,6 @@ The Bill of Materials for the current iteration of the Smart Rock can be found [
 OPEnS, SmartRock, Smart Rock, Feather M0, Adalogger, Arduino, Stream, Water Monitor, Hydrological Data, Hydrological Monitoring, Pressure, Temperature, Electrical Conductivity, Dissolved Solids, Turbidity, pH, seasonal streams, small streams
 
 ## References
-
-The Bill of Materials for the current iteration can be found [here](https://github.com/OPEnSLab-OSU/SmartRock/blob/master/Smart%20Rock%20Rev%202.5%20Bill%20of%20Materials%20for%20GitHub.xlsx)
 
 Websites
 
