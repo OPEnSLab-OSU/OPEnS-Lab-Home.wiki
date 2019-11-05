@@ -11,10 +11,10 @@ The 3D HyperRail moves in two directions moving over a 25-meter rail on the x-ax
 
 ### Objectives
 
-*  
-*  Objective #2
+*  To carry a sensor package throughout a greenhouse above plants.
 
-*  Objective #3
+*  To have an adjustable frame length and width.
+
 
 ## Outcomes
 
