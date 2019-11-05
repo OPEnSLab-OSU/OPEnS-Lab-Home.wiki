@@ -3,16 +3,15 @@ Project Leads: **__** and **__**
 
 ## Overview
 
-An overview of the project.
+This motor driven frame is built to move a sensor package(eGreenhouse) in three directions.
 
 ### Description
 
-A more in-depth explanation of the purpose of the project. Only needed to go in further detail of the overview.
+The 3D HyperRail moves in two directions moving over a 25-meter rail on the x-axis continuously,and two-meter on the y-axis with the sensor package attached on the z-axis in a 3D printed container. Nema 23 motors drive the sensor package along the rail with the use of a single belt system. The carriage can be programmed to visit a suite of locations to gather information from the on-board sensor package. 
 
 ### Objectives
 
-*  Objectives of the project.
-
+*  
 *  Objective #2
 
 *  Objective #3
