@@ -11,16 +11,17 @@ The 3D HyperRail moves in two directions moving over a 25-meter rail on the x-ax
 
 ### Objectives
 
-*  To carry a sensor package throughout a greenhouse above plants.
+*  Create a linear motion system that can have any length
 
-*  To have a frame that is adjustable by its length, width, and height.
+* Rail system should be able to mount on tripods or building structure or stand alone frame
 
-*  For the frame to be a stand alone frame so that it is not connected or built onto the greenhouse so that it can be moved around or adjusted as needed.
+
 
 
 ## Outcomes
 
-What are the results of the project? Include any graphs and pictures.
+The HyperRail idea came from the need to analyze a crop using hyperspectral imaging. The system needs to be able to go very slow and at a consistent speed. But also cover all areas of the greenhouse. The most logical way to do this was using a stepper motor and some kind of rail. I searched for linear railing and concluded that aluminum extrusion would be a good solution for this system.
+
 
 ## Future
 
