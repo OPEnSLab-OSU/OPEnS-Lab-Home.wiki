@@ -13,7 +13,9 @@ The 3D HyperRail moves in two directions moving over a 25-meter rail on the x-ax
 
 *  To carry a sensor package throughout a greenhouse above plants.
 
-*  To have an adjustable frame length and width.
+*  To have a frame that is adjustable by its length, width, and height.
+
+*  For the frame to be a stand alone frame so that it is not connected or built onto the greenhouse so that it can be moved around or adjusted as needed.
 
 
 ## Outcomes
