@@ -1,9 +1,8 @@
 ## SitkaNet Updates
 
- ### Month Day, Year - Name of Update
+ ### November 6, 2019 - Name of Update
 
  Description
- Relevant files and links to other material
- References if any were used to figure something out
+ 
  
  **Name of person updating**`
