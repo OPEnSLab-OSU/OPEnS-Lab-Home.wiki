@@ -15,6 +15,9 @@ Check out [learn our equipment](http://www.open-sensing.org/learn-our-equipment)
 * [Project Tracking Whiteboard How to Guide](https://docs.google.com/document/d/1my7oF4pQ56UgXuu1NRsH5eWJrzBh2Fytemxv991NpC4/edit)
 
 *  [Guide to making a timeline on Google Sheets](https://www.officetimeline.com/make-timeline/google-docs#manually-google-docs)
+
+*  [Ordering Guide](https://docs.google.com/document/d/1Z1Q1gteIotG0Ul7ixT4jTEZXGhDZROnQgfxBPnUYz-o/edit?usp=sharing)
+
 </details>
 
 ## Electronics, An Overview
