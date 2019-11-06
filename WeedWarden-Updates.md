@@ -1,3 +1,10 @@
+### November 6, 2019 - Extra functionality and testing
+
+Since the migration into Loom 2, we have developed a way to use infrared wave lengths in order to more accurately detect plants. Plants reflect green and near-infrared light, both of which our Weed Seeker has the ability to sense; instead of using only color to sense weeds, we will be testing out a combination of color sensing as well as the infrared, simultaneously. 
+With Weed Seeker back up and running for the first time since Loom 2 migration, we will be able to test the product in the field, collecting data in order to determine what wavelengths are sensed in terms of various types of soils and vegetation. 
+
+**Colton Shaw**
+
 ### October 21, 2019 - Loom 2 migration and second prototype
 
 We are currently in transition from Loom to Loom 2. This means we are reintegrating our TTL Weatherproof Camera and Triad Sensor into this new version. This implementation is an ongoing process.
