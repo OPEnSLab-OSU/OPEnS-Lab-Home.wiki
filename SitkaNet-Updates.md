@@ -1,6 +1,6 @@
 ## SitkaNet Updates
 
- ### November 6, 2019 - Name of Update
+ ### November 6, 2019 - V2 Development
 
  Description
  Version 2 is being developed. The first prototype should be done and ready to test by December 13. 
