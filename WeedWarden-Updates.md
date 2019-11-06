@@ -1,16 +1,20 @@
 ### November 6, 2019 - Extra functionality and testing
 
-Since the migration into Loom 2, we have developed a way to use infrared wave lengths in order to more accurately detect plants. Plants reflect green and near-infrared light, both of which our Weed Seeker has the ability to sense; instead of using only color to sense weeds, we will be testing out a combination of color sensing as well as the infrared, simultaneously. 
-With Weed Seeker back up and running for the first time since Loom 2 migration, we will be able to test the product in the field, collecting data in order to determine what wavelengths are sensed in terms of various types of soils and vegetation. 
+Plants reflect green and near-infrared light, both of which our Weed Seeker has the ability to sense. Instead of using only UV light to sense weeds, we will be collecting data to incorporate the visible and IR spectrums.
 
-**Colton Shaw**
+WeedWarden is now using Loom 2, and after every ten seconds a picture is taken and data is stored. Both the data and pictures are clearly labeled to distinguish them from the data taken every two seconds.
 
-### October 21, 2019 - Loom 2 migration and second prototype
+A wagon mount was built to easily use the two sensors side by side and remain at a constant height. The sensors are spread three feet apart and are two feet off the ground.
 
-We are currently in transition from Loom to Loom 2. This means we are reintegrating our TTL Weatherproof Camera and Triad Sensor into this new version. This implementation is an ongoing process.
-The second prototype of the WeedWarden is complete, aside from the enclosure which needs to be touched upon. This second WeedWarden will allow us to field test more effectively by doubling our ability to gathering data, allowing us to augment and tailor our software faster. It will also allow us to recreate the scenario in which there would be sensors on either side of a tractor. 
+**Brendan Miller and Colton Shaw**
 
-**Colton Shaw**
+### October 21, 2019 - Loom 2 migration and a second prototype
+
+We are currently in transition from Loom to Loom 2.
+
+The second prototype of the WeedWarden is complete. This second WeedWarden will allow us to field tests more effectively by doubling our ability to gathering data.
+
+**Brendan Miller and Colton Shaw**
 
 ### September 10, 2019 - TTL Weatherproof Camera not saving a picture to SD
 
