@@ -4,8 +4,11 @@ Check out [learn our equipment](http://www.open-sensing.org/learn-our-equipment)
 ## Quick Safety References
 <details>
 <summary>Show More</summary>
-* [Shop Safety Rules](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Shop-Safety-Rules)
-* [OPEnS Lab Safety Page](http://www.open-sensing.org/access-safety)
+
+*  [Shop Safety Rules](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Shop-Safety-Rules)
+
+*  [OPEnS Lab Safety Page](http://www.open-sensing.org/access-safety)
+
 </details>
 
 ## Project Management Resources
