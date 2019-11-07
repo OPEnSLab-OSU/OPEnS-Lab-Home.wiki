@@ -1,7 +1,7 @@
 # Spool | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/spool-updates) | [Github](https://github.com/OPEnSLab-OSU/)
 
-An application to manage your Loom devices and data.
-
+A web application that manages your Loom devices and data.
+Register your devices, log data to the internet, and create rich visualizations of device data.
 
 ## Getting Started
 
@@ -20,62 +20,9 @@ If you want to run your own instance of Spool, there are a few setup steps you n
 
 See the setup guide (ADD LINK) on the OPEnS Wiki.
 
-## Device API
+## Documentation
 
-These are endpoints for the device to interact with the application.
-Authentication: Mutual TLS Authentication will be used to authenticate devices. The authorized() middleware function will be used to verify the identity of the device.
-
-### Record Datapoint
-
-Records a datapoint sent from a registered device
-
-**post '/device/data'**
-
-Request Format:
-
-	
-	{
-	"device_id”: `<Device ID - string>`, (specific to each piece of hardware reporting data)
-	"data_run": `<Data run ID - string>`, (specific to each set of data collection)
-	"data" : `<json data provide from loom Manager.package()>`
-	}
-
-
-Function: 
- 1.  Find device_type using device ID.
- 2.  Insert request data object into db.collection(device_type).
-
-Return: If successful, return created object. Otherwise, return error codes.
-
-### Get Configuration - Future
-
-Gets a new configuration for the device, if one exists.
-
-**post ‘/device/configuration’**
-
-Request Format: 
-
-	
-	{
-		“device_id”: <Device ID - string>
-		“current_config”: <the timestamp of the current config - int>
-	}
-
-
-Function:
- 1.  Check if there is a newer config by checking timestamps.
- 2.  If there is a new config, send it as the response. Otherwise, send None/0 (not sure what type of null json supports in javascript and arduino.)
-
-Response: 
-
-	
-	{
-		“config”: The newer config, or None/0
-	}
-
-
-## Authentication
-
+See the generated documentation and the spool API documentation.
 
 ## Extending Spool
 
