@@ -3,6 +3,13 @@
 A web application that manages your Loom devices and data.
 Register your devices, log data to the internet, and create rich visualizations of device data.
 
+## Objectives
+* Log data to a central internet location securely.
+* Easily create rich visualizations of data from sensor deployments.
+* Access device logs (errors and console) online. (Coming soon)
+* Allow users to change a device's loom configuration online. (Coming soon)
+* Integrate devices with other online services without writing more device code through a web hook/action system. (Coming eventually)
+
 ## Getting Started
 
 ### Using the OPEnS Lab Spool
@@ -25,4 +32,3 @@ See the setup guide (ADD LINK) on the OPEnS Wiki.
 See the generated documentation and the spool API documentation (coming soon!).
 
 ## Extending Spool
-
