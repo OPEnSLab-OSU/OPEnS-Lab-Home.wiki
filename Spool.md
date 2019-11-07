@@ -1,4 +1,4 @@
-# Spool | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/spool-updates) | [Github](https://github.com/OPEnSLab-OSU/)
+# Spool | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/spool-updates) | [Github](https://github.com/OPEnSLab-OSU/Spool)
 
 A web application that manages your Loom devices and data.
 Register your devices, log data to the internet, and create rich visualizations of device data.
