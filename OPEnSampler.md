@@ -10,24 +10,18 @@ The OPEnSampler is an openly published water sampler capable of sampling from va
 ![Screen+Shot+2017-11-06+at+9 21 45+AM](https://user-images.githubusercontent.com/55994278/68428175-7fc00400-0160-11ea-9a07-9ba3990eec64.png)
 
 ### Description
+The first concept focused on including as many sample containers as possible in a given space. Bottles were arranged in a foam grid, a cheap peristaltic dosing pump was used to move water, and solenoid valves were controlled by an Arduino to direct the flow.
 
-Features include:
+The current design uses a rigid frame made with aluminum extrusion cut to length by an online supplier. SLA printed bag caps hold and seal foil-lined mylar bags. Custom PCBs were ordered and hand-soldered. Arduino code was optimized and improved, allowing the user to enter simple Serial commands to perform tasks such as opening a specific valve, powering the pump forward or reverse, and setting the sample interval. An operator interface consists of simple buttons and switches, as well as a USB port. The user is able to set up the settings ahead of time such that field initialization consists of switching the power on and pressing a button, though changing settings with a laptop in the field is possible.
 
-*  24+ individually addressable sample containers
-*  Configurable sampling intervals and timing
-*  Capable of 60+cm/s flow velocity
-*  Openly published, modular design and PCB
-*  Customizable dimensions and components
-*  GSM communications enabled
-*  Follows the EPA's qualities of an ideal sampling device discussed in multiple studies [1] [2] [3], including but not limited to sample velocity, configurable sample intervals, number of sample containers, and device portability and adaptability.
+The OPEnSampler is equipped with 24 foil-lined bags, each storing up to 250mL of sampled water for a maximum of 5.80 L of sample water. The pumps can draw water at a rate of 1L/ min and solenoid valves, controlled by an Arduino Uno microcontroller, direct the flow into each bag. The pump can be operated in reverse if the bags are oriented upside-down to draw water from specific sample bags for testing. 3D printed mates for mounting components to the aluminum extrusion as well as 3D printed bag caps were designed. 
+
 
 ### Objectives
 
-*  Objectives of the project.
+*  The OPEnSampler was designed to allow direct customization by the user both when choosing parts for assembly and before field use
+*  preserve the low cost of DIY samplers in addition to the wide range of applications of many commercial samplers. 
 
-*  Objective #2
-
-*  Objective #3
 
 ## Outcomes
 
@@ -38,6 +32,14 @@ We have recently shipped the first OPEnSampler to Zurich, Switzerland, where it 
 ## Future
 
 The goal of this project is to have it grow on its own; we want you to help develop it. By publishing the design, code, and instructions, we will enable others to add their own modifications to fit their applications with minimal effort. We will serve as the hub of activity, sharing new developments publicly so that a database of ways to use the OPEnSampler and how to modify it to fit specific needs can be viewed by anyone working on similar projects around the world.
+
+Future upgrades for the newer version will include:
+*  Adafruit M0 Feather Wi-Fi board
+*  OLED screen for displaying information
+*  Spread out PCB design for easier assembly
+*  Ability to communicate and upload scripts wirelessly
+*  Implement OPEnS Power Control Board – 641 days on 2000mAh 12V battery 
+
 
 ## Resource List
 
