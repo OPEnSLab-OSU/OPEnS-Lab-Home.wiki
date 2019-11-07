@@ -22,12 +22,12 @@ The figure above shows time series results from a five-day deployment in an OSU 
 
 ## Future
 
-The eGreenhouse is being deployed with the new 2 and 3-dimensional HyperRail. This will allow the collection of multi dimensional spatial data and coverage of a larger greenhouse area with one sensor package. This along with the addition of new sensors to measure ndvi and soil moisture will allow for fine-grained health metrics for individual plants.
-Finally, integration with [Spool](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Spool) and [Loom](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom) will simplify the code base and allow online data visualization and remote device logging and settings management.
+The eGreenhouse is being deployed with the new 2 and 3-dimensional HyperRail. This will allow the collection of multi dimensional spatial data and coverage of a larger greenhouse area with one sensor package. The addition of new sensors to measure ndvi and soil moisture will allow for fine-grained health metrics for individual plants.
+Finally, integration with [Spool](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Spool) and [Loom](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom) will simplify the code base and allow online data visualization and remote device logging and device management for greater ease of use.
 
 ## Resource List
 
-*  See the [eGreenhouse GitHub](https://github.com/OPEnSLab-OSU/eGreenhouse) for technical information.
+See the [eGreenhouse GitHub](https://github.com/OPEnSLab-OSU/eGreenhouse) for technical information.
 
 ### Tutorials
 
