@@ -22,7 +22,7 @@ See the setup guide (ADD LINK) on the OPEnS Wiki.
 
 ## Documentation
 
-See the generated documentation and the spool API documentation.
+See the generated documentation and the spool API documentation (coming soon!).
 
 ## Extending Spool
 
