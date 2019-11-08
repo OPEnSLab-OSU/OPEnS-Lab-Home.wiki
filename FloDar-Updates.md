@@ -1,4 +1,15 @@
 # FloDar Updates
+### November 8, 2019 - Board Prototype Completed?
+
+ ## Description
+
+I think I have finally finished a completely integrated board for the FloDar project. It is currently being critiqued by the Chet and Cara, but it was a quite fulfilling project so far. We hope to know soon if it is good enough to get printed, populated, and implemented in the testing phase. Another large step toward finishing the first prototype of the project, but still many finishing touches to go!
+
+![](https://user-images.githubusercontent.com/54047049/68517940-8b81f800-023e-11ea-82b1-892c91ebd4c6.png)
+
+![](https://user-images.githubusercontent.com/54047049/68517950-976dba00-023e-11ea-901b-5624f63320af.png)
+
+**Andrew**
 
 ### November 1, 2019 - Turbidity and Thermocouple Inserted
 
