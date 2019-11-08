@@ -113,11 +113,14 @@ This pH probe from DF robot comes with a pcb and the probe in standard solution.
 
 The **outer Case** is made of a piece of PVC with union fittings attached to either end. The union fittings are mounted to the PVC using a layer of primer, then a layer of PVC cement. The smaller diameter, unthreaded, section of the union fitting is discarded and replaced with a circular piece of acrylic. This piece of acrylic has laser-cut holes for the sensors to be epoxied to make water-tight. The o-ring in the union fitting is coated in silicone grease to ensure a waterproof seal when the end of the union fitting is screwed back on with the acrylic. This modded union fitting design is used so that the electronics may be accessed and so that we can have the sensors protruding from the ends without getting their wires twisted and tangled when the end is removed. 
 
+![IMG_20190507_130956](https://user-images.githubusercontent.com/55994278/67985469-28f97e00-fbe6-11e9-97a4-13c144b51437.jpg)
+Note that the image above does not include full electronics or official electronics layout.
+
 The **internal Structure** is made up of a 3D printed rail and an acrylic platform. One section of the rail is glued to the inside of the PVC, the other section is glued to a length of acrylic. The electronics are then mounted using velcro to this acrylic and slide into the case using the rail system. Using the rail and acrylic slide makes it easy to remove/access the electronics and holds everything in place. The electronics stack up on the slide allowing for a compact design
 
-![IMG_20190507_130956](https://user-images.githubusercontent.com/55994278/67985469-28f97e00-fbe6-11e9-97a4-13c144b51437.jpg)
-
+![IMG_20190507_130937](https://user-images.githubusercontent.com/55994278/68500128-b012ab80-020f-11ea-8b0a-d02c0db7b87d.jpg)
 Note that the image above does not include full electronics or official electronics layout.
+
 
 ## Objectives
 
