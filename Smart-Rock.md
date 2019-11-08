@@ -38,6 +38,9 @@ The pressure sensor runs on 3 volts from a microcontroller or direct source. The
 
 Smart Rock Use Validation:
 	The pressure and temperature gives a two for one. Costing $10.72, this sensor provides the two primary measurements we need with one sensor. Measuring temperature and depth of a stream are the most useful in determining basic data about a remote and unknown stream. With a custom PCB designed for this sensor, connecting the sensor to the microcontroller is made easier. Following I2C protocol, the sensor is already implemented into LOOM_Library. This allows for the programming of the system to be simple. The sensor gives accurate and useful data within our budget. The size of the sensor is also fairly small and easy to make water proof.
+
+![pressure](https://user-images.githubusercontent.com/55994278/68499563-51006700-020e-11ea-9e18-eb9015dd35ad.png)
+
 </details>
 
 **Turbidity Sensor**
@@ -50,6 +53,9 @@ General Description/ How it works:
 
 Smart Rock Use Validation:
 	Turbidity in a stream can indicate the overall quality of the water and gives an idea for the amount of erosion occurring. Adding this sensor to the Smart Rock is both cheap and simple. The sensor from DF Robot costs $9.90, making it easy to keep Smart Rock inexpensive.  The sensor can be hooked up to the Smart Rock through three easy connections, 3V power, GND, and an analog port. Implementing the sensor board to the electronics is relatively simple because it comes with a PCB that can be wired to the Smart Rock base PCB.
+
+![Turbidity](https://user-images.githubusercontent.com/55994278/68499653-92911200-020e-11ea-93e1-7fa27406e73d.png)
+
 </details>
 
 **Salinity Sensor**
@@ -98,6 +104,9 @@ General Description/ How it works:
 
 Smart Rock Use Validation: 
 This pH probe from DF robot comes with a pcb and the probe in standard solution. Although this probe is a lab grade probe and not meant for long-term submersion, this probe costs $29.50 and can give a good short term estimate of stream pH. Other probes tend to cost much more and are too bulky for the Smart Rock application. Having an estimate of pH can give information about the biological health of a stream. This pH sensor is also implemented into LOOM.
+
+![ph](https://user-images.githubusercontent.com/55994278/68499450-1ac2e780-020e-11ea-8a1e-4b88694d1a3e.png)
+
 </details>
 
 ### Casing Design
@@ -107,6 +116,8 @@ The **outer Case** is made of a piece of PVC with union fittings attached to eit
 The **internal Structure** is made up of a 3D printed rail and an acrylic platform. One section of the rail is glued to the inside of the PVC, the other section is glued to a length of acrylic. The electronics are then mounted using velcro to this acrylic and slide into the case using the rail system. Using the rail and acrylic slide makes it easy to remove/access the electronics and holds everything in place. The electronics stack up on the slide allowing for a compact design
 
 ![IMG_20190507_130956](https://user-images.githubusercontent.com/55994278/67985469-28f97e00-fbe6-11e9-97a4-13c144b51437.jpg)
+
+Note that the image above does not include full electronics or official electronics layout.
 
 ## Objectives
 
