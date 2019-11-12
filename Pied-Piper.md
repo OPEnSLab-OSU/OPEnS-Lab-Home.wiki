@@ -7,18 +7,21 @@ The Pied Piper is a microcontroller based system that analyzes incoming vibratio
 ### Description
 The current system consists of a feather m4 express, a contact microphone, and a Linear Resonant Actuator(LRA). The PiedPiper "listens" to vibrations along the vine which the microphone is attached to, and then passes the resulting signal through a detection algorithm. If the algorithm determines that an insect is present, the LRA is activated and the matching female mating call is played back at the entrance to a trap.
 
-**Pied Piper PCB**
 
-![PiedPiperBoard](https://user-images.githubusercontent.com/48225440/68719813-02323480-0562-11ea-9556-7572dbf2d991.PNG)
-
-**Pied Piper Schematic**
-![PiedPiperSchematic](https://user-images.githubusercontent.com/48225440/68719817-065e5200-0562-11ea-9b65-47df3a4cf232.PNG)
 ### Objectives
 
 *  Effectively recognize when an insect is present
 
 *  Simultaneous playback and sampling 
 
+## PCB
+**Pied Piper PCB**
+
+![PiedPiperBoard](https://user-images.githubusercontent.com/48225440/68719813-02323480-0562-11ea-9556-7572dbf2d991.PNG)
+
+**Pied Piper Schematic**
+![PiedPiperSchematic](https://user-images.githubusercontent.com/48225440/68719817-065e5200-0562-11ea-9b65-47df3a4cf232.PNG)
+The PCB for the Pied Piper consists of a Feather m4 express for controlling the board, an Audio FX board for controlling playback of mating calls, an SSM2166S Preamp and compressor for adjusting the incoming signal, and a MAX9744 20W amplifier for amplifying the output for the vibration motor. The PCB connects all of the hardware into one condensed package.
 ## Outcomes
 
 The PiedPiper is still in its developmental stage, but currently it is able to recognize audio playback of the male mating call. Further development and prototyping is needed before the system is ready for more field testing.
