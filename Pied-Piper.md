@@ -16,6 +16,7 @@ The current system consists of a feather m4 express, a contact microphone, and a
 
 ## PCB
 The PCB for the Pied Piper consists of a Feather m4 express for controlling the board, an Audio FX board for controlling playback of mating calls, an SSM2166S Preamp and compressor for adjusting the incoming signal, and a MAX9744 20W amplifier for amplifying the output for the vibration motor. The PCB connects all of the hardware into one condensed package.
+
 **Pied Piper PCB**
 
 ![PiedPiperBoard](https://user-images.githubusercontent.com/48225440/68719813-02323480-0562-11ea-9556-7572dbf2d991.PNG)
