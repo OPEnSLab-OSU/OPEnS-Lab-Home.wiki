@@ -15,13 +15,14 @@ The current system consists of a feather m4 express, a contact microphone, and a
 *  Simultaneous playback and sampling 
 
 ## PCB
+The PCB for the Pied Piper consists of a Feather m4 express for controlling the board, an Audio FX board for controlling playback of mating calls, an SSM2166S Preamp and compressor for adjusting the incoming signal, and a MAX9744 20W amplifier for amplifying the output for the vibration motor. The PCB connects all of the hardware into one condensed package.
 **Pied Piper PCB**
 
 ![PiedPiperBoard](https://user-images.githubusercontent.com/48225440/68719813-02323480-0562-11ea-9556-7572dbf2d991.PNG)
 
 **Pied Piper Schematic**
 ![PiedPiperSchematic](https://user-images.githubusercontent.com/48225440/68719817-065e5200-0562-11ea-9b65-47df3a4cf232.PNG)
-The PCB for the Pied Piper consists of a Feather m4 express for controlling the board, an Audio FX board for controlling playback of mating calls, an SSM2166S Preamp and compressor for adjusting the incoming signal, and a MAX9744 20W amplifier for amplifying the output for the vibration motor. The PCB connects all of the hardware into one condensed package.
+
 ## Outcomes
 
 The PiedPiper is still in its developmental stage, but currently it is able to recognize audio playback of the male mating call. Further development and prototyping is needed before the system is ready for more field testing.
