@@ -1,6 +1,16 @@
+### November 13, 2019 - Extra functionality and testing
+
+A schematic for the WeedWarden is being developed in order to produce a PCB to consolidate wiring for our sensors. 
+
+Field tests have been conducted successfully and the data collected has been added to our database which will be used for further tailoring of sensing. 
+
+The near-infrared sensor is still in development.
+
+**Brendan Miller and Colton Shaw**
+
 ### November 6, 2019 - Extra functionality and testing
 
-Plants reflect green and near-infrared light, both of which our Weed Seeker has the ability to sense. Instead of using only UV light to sense weeds, we will be collecting data to incorporate the visible and IR spectrums.
+Plants reflect green and near-infrared light, both of which our Weed Seeker has the ability to sense. Instead of using only UV light to sense weeds, we will be collecting data to incorporate the visible and IR spectrum.
 
 WeedWarden is now using Loom 2, and after every ten seconds a picture is taken and data is stored. Both the data and pictures are clearly labeled to distinguish them from the data taken every two seconds.
 
@@ -20,10 +30,10 @@ The second prototype of the WeedWarden is complete. This second WeedWarden will 
 
 To resolve this issue, I looked at how I split the camera setup and the snapshot function. The issue was that no new pictures were actually being taken, and the pictures would either be repetitive or would not save properly. By splitting up the functions the camera would not reset after each picture and would send the same or corrupted image to be saved. Instead of keeping these split, combining the functions allowed the camera to reset properly in order to take a new picture.
 
-**Brendan Miller**
+**Brendan Miller and Colton Shaw**
 
 ### September 20, 2019 - Weather Proof Container
 
 We have migrated from our cardboard box to a more professional plastic container that houses all the nonwaterproof components of WeedWarden. On top of the box is the mounted TTL Weatherproof camera, and connected to the sides is a power switch and a 5V power source. Given that the front of the container is clear plastic, the triad sensor will be able to detect color with no issue.
 
-**Brendan Miller**
+**Brendan Miller and Colton Shaw**
