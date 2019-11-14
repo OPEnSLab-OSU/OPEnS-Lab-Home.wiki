@@ -2,7 +2,7 @@
 Project Leads: **__** and **__**
 
 ## Overview
-
+https://user-images.githubusercontent.com/48937995/68827283-43a40c00-0656-11ea-855b-1db43658c3ab.png
 This motor driven frame is built to move a sensor package(eGreenhouse) in three directions.
 
 ### Description
