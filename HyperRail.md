@@ -53,6 +53,8 @@ In 2020 the HyperRail team will be working to add a third dimension so that the 
 
 *  Hardware Article: (https://www.sciencedirect.com/science/article/pii/S2468067219300483?via%3Dihub)
 
+*  Initial Belt Idea Reference: (https://www.revolvecamera.com/collections/all/products/ram-motorized-slider-add-on-kit)
+
 ### Tutorials
 
 * In progress
