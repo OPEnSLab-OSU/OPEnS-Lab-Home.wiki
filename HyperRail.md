@@ -54,14 +54,12 @@ This section includes the future expectations of this project.
 
 ### Tutorials
 
-*  Tutorials helpful for the project
+* In progress
 
 *  ex. [Learning About Adafruit Feathers](https://learn.adafruit.com/adafruit-feather)
 
 ## Keywords
+eGreenhouse
 
 ## Refrences
 
-*  Example
-
-*  *Mariotte, E. (1679). Essais de Physique : ou Mémoires pour servir à la science des choses naturelles, Paris.*
