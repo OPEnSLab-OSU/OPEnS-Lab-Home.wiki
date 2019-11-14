@@ -40,11 +40,12 @@ The changing of a stand alone frame to a tripod based frame is a simple change i
 
 
 
+This system is very versatile in its implementation and utility. It can be used for a variety of sensors such as C02, temperature, soil moisture, humidity, or any sensor system that you can imagine. It can also be used to just move an object very slowly and at a precise speed. The possibilities of the use for this system are endless. A big plus is that you can choose the user interface you want to use. If you want to get going, you can just use the application, and if you want to add more functionality you can use the Arduino interface and add/delete code you want, compile it, and run it. 
+
 ## Future
 
 In 2020 the HyperRail team will be working to add a third dimension so that the sensor package(eGreenhouse) will have the ability to move in position as well.
 
-This section includes the future expectations of this project.
 
 ## Resource List
 
