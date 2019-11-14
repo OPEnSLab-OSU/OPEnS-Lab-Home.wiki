@@ -1,4 +1,19 @@
 ## Hypnos updates
+### November 12, 2019 - Hypnos V2 Bug Found
+Author: Bao Nguyen
+  * 3VRail does not turn off completely if there is SD card.
+
+<details>
+<summary>Show More</summary>
+After some testing with the code, it seems that the CS (Chip Select) is leaking current back into the 3VRAIL after the rail has been cur off. The schematic shows that CS is pulled up to 3VRAIL => 3.3V from I/0 will source the 3VRAIL when released from communication protocol. Removing the 80k that pulls the system up to 3VRAIL seems to help if SD card is not initialized.
+
+The current leak is detected from MOSI, MISO, CLK when the SD card is initialized. One suggestion from Marshal Horn that a Schottky Diode with low forward voltage drop should be placed between the 3.3VRAIL and the SD card VCC. This can prevent current from flowing back to the rail and turn on the LED.
+
+PS: Dr.Chet wanted the LED for easier troubleshooting, and it really helped.
+
+
+</details>
+
 ### October 21, 2019 - Hypnos V2 Bug Found
 Author: Bao Nguyen
   * 5V line for the final PCB does not work. Bug found and fixed.
