@@ -8,6 +8,8 @@ This project intends to create a 2D system that can extend as long or short as n
 
 ### Description
 
+![](https://user-images.githubusercontent.com/48937995/68828608-1c9c0900-065b-11ea-9b94-d4b1f1f2594d.jpg)
+
 The 3D HyperRail moves in two directions moving over a 25-meter rail on the x-axis continuously,and two-meter on the y-axis with the sensor package attached on the z-axis in a 3D printed container. Nema 23 motors drive the sensor package along the rail with the use of a single belt system. The carriage can be programmed to visit a suite of locations to gather information from the on-board sensor package. The system will be able to be used using just the Arduino IDE or with the HyperGUI.
 
 ### Objectives
