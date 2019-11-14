@@ -3,11 +3,12 @@ Project Leads: **__** and **__**
 
 ## Overview
 ![](https://user-images.githubusercontent.com/48937995/68827283-43a40c00-0656-11ea-855b-1db43658c3ab.png)
-This motor driven frame is built to move a sensor package(eGreenhouse) in three directions.
+
+This project intends to create a 2D system that can extend as long or short as needed. The system consists of three stepper motors, two stepper motor drivers, microcontroller, aluminum extrusion and carriage assembly. The system is driven by two motors on each end moving the horizontal bar, and one motor on the center rail driving the sensor package(eGreenhouse). 
 
 ### Description
 
-The 3D HyperRail moves in two directions moving over a 25-meter rail on the x-axis continuously,and two-meter on the y-axis with the sensor package attached on the z-axis in a 3D printed container. Nema 23 motors drive the sensor package along the rail with the use of a single belt system. The carriage can be programmed to visit a suite of locations to gather information from the on-board sensor package. 
+The 3D HyperRail moves in two directions moving over a 25-meter rail on the x-axis continuously,and two-meter on the y-axis with the sensor package attached on the z-axis in a 3D printed container. Nema 23 motors drive the sensor package along the rail with the use of a single belt system. The carriage can be programmed to visit a suite of locations to gather information from the on-board sensor package. The system will be able to be used using just the Arduino IDE or with the HyperGUI.
 
 ### Objectives
 
