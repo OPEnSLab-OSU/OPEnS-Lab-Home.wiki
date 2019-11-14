@@ -25,6 +25,18 @@ If you want to run your own instance of Spool, there are a few setup steps you n
 2. Install NodeJS and MongoDB
 3. Configuring Auth0 for User Authentication
 
+### Setting up a development environment for spool
+
+Dependencies: nodejs 12.x lts, docker-compose 3.7
+
+1. Make a folder called Spool on your machine
+2. Clone Spool from the github repository inside this folder.
+3. (TODO) Add docker-compose stuff to github hierarchy.
+4. Run npm install inside the src directory to install node modules. (Important)
+5. To run: Run docker-compose -f docker-compose.yml -f docker-compose.dev.yml up --build
+
+The web application will be at localhost:3001 and the API at localhost:3000.
+
 See the setup guide (ADD LINK) on the OPEnS Wiki.
 
 ## Documentation
