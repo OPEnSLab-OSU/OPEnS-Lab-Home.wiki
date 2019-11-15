@@ -2,7 +2,7 @@
 
 ### November 14, 2019 - OPEnSampler get revised using design from eDNA
 Author: Bao Nguyen
-  * OPEnSampler get designed based on the eDNA electronic and hydraulic
+  * OPEnSampler get re-modeled based on the eDNA electronic and hydraulic
 
 <details>
 <summary>Show More</summary>
