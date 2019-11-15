@@ -14,7 +14,7 @@ Here is a sneak peak of the new design. Hadi has been working hard on the projec
 
 ![20191115_101406](https://user-images.githubusercontent.com/48141945/68971701-f7b0ae80-079e-11ea-8707-8a8c7a817fd0.jpg)
 
-More update will come once later!!!
+More update will be posted later!!!
 </details>
 
 ### [Updates for previous development](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnSampler-updates)
