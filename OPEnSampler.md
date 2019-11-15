@@ -1,7 +1,7 @@
 # Project Name | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnSampler-updates) | [Github](https://github.com/OPEnSLab-OSU/OPEnSampler)
 Project Leads: **Hadi** and **Bao Nquyen**
 
-OPEnSampler@lists.oregonstate.edu
+Email: OPEnSampler@lists.oregonstate.edu
 
 ## Overview
 
@@ -19,8 +19,8 @@ The OPEnSampler is equipped with 24 foil-lined bags, each storing up to 250mL of
 
 ### Objectives
 
-*  The OPEnSampler was designed to allow direct customization by the user both when choosing parts for assembly and before field use
-*  preserve the low cost of DIY samplers in addition to the wide range of applications of many commercial samplers. 
+*  The OPEnSampler was designed to allow direct customization by the user when choosing different sensor for data logging purpose.
+*  Preserve the low cost of DIY samplers in addition to the wide range of applications of many commercial samplers. 
 
 
 ## Outcomes
@@ -29,16 +29,15 @@ The OPEnSampler is equipped with 24 foil-lined bags, each storing up to 250mL of
 
 We have recently shipped the first OPEnSampler to Zurich, Switzerland, where it will be field tested and compared to other samplers already in use. We are currently building two newer versions of the OPEnSampler: the bagged sampler shown in the CAD, and a larger bottled sampler.
 
-## Future
+## Current development
 
 The goal of this project is to have it grow on its own; we want you to help develop it. By publishing the design, code, and instructions, we will enable others to add their own modifications to fit their applications with minimal effort. We will serve as the hub of activity, sharing new developments publicly so that a database of ways to use the OPEnSampler and how to modify it to fit specific needs can be viewed by anyone working on similar projects around the world.
 
-Future upgrades for the newer version will include:
+The current update include:
 *  Adafruit M0 Feather Wi-Fi board
-*  OLED screen for displaying information
-*  Spread out PCB design for easier assembly
-*  Ability to communicate and upload scripts wirelessly
-*  Implement OPEnS Power Control Board – 641 days on 2000mAh 12V battery 
+*  Modular PCB design for easier troubleshoot and replacement
+*  Ability to communicate/set up/modify task wirelessly
+*  Implement OPEnSPower 7.3 – Low power sleep mode
 
 
 ## Resource List
@@ -59,7 +58,7 @@ Future upgrades for the newer version will include:
 
 ## Keywords
 
-OPEnSampler. Water Sampler. 3D Printing. Customizable Instrument. Arduino.
+OPEnSampler. Water Sampler. 3D Printing. Customizable Instrument. Arduino. eDNA. Power module. Logic Module
 
 ## Refrences
 
