@@ -8,6 +8,7 @@ The Pied Piper is a microcontroller based system that analyzes incoming vibratio
 The current system consists of a feather m4 express, a contact microphone, and a Linear Resonant Actuator(LRA). The PiedPiper "listens" to vibrations along the vine which the microphone is attached to, and then passes the resulting signal through a detection algorithm. If the algorithm determines that an insect is present, the LRA is activated and the matching female mating call is played back at the entrance to a trap.
 
 
+
 ### Objectives
 
 *  Effectively recognize when an insect is present
@@ -23,6 +24,9 @@ The PCB for the Pied Piper consists of a Feather m4 express for controlling the 
 
 **Pied Piper Schematic**
 ![PiedPiperSchematic](https://user-images.githubusercontent.com/48225440/68719817-065e5200-0562-11ea-9b65-47df3a4cf232.PNG)
+
+**Pied Piper PCB**
+![PPBoard](https://user-images.githubusercontent.com/48225440/68977639-8b897700-07ad-11ea-8698-a2ff384a400c.jpg)
 
 ## Outcomes
 
