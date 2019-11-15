@@ -17,6 +17,6 @@ Here is a sneak peak of the new design. Hadi has been working hard on the projec
 More update will come once later!!!
 </details>
 
+### [Updates for previous development](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnSampler-updates)
 
-[Updates] for previous development (https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnSampler-updates) 
 Thank you Mitch Nelke, for setting the ground work for the machine. He was the first hardware developer for the previous versions of the OPEnSampler before the OPEnSlab decided to migrate to GitHub.
