@@ -1,4 +1,32 @@
 ## Hypnos updates
+### November 14, 2019 - SDcard current test
+Author: Bao Nguyen
+  * Testing current from SD card to determine bug fix
+
+<details>
+<summary>Show More</summary>
+Here is the test with SD.h library:
+With Sandisk 16Gb Black
+| State      | Current |
+|------------|---------|
+| Idle       | 0.81 mA |
+| Read/Write | 23mA    |
+
+With Sandisk Ultra 16Gb
+
+| State      | Current |
+|------------|---------|
+| Idle       | 0.73 mA |
+| Read/Write | 20mA    |
+
+Here is the test with SDFat.h library:
+With Sandisk 16Gb Black
+
+
+PS: Thank you Max for his rigorous testing of the Hypnos V2. He helped identified the source of current leak.
+
+</details>
+
 ### November 12, 2019 - Hypnos V2 Bug Found
 Author: Bao Nguyen
   * 3VRail does not turn off completely if there is SD card.
