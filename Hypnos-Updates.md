@@ -7,6 +7,7 @@ Author: Bao Nguyen
 <summary>Show More</summary>
 Here is the test with SD.h library:
 With Sandisk 16Gb Black
+
 | State      | Current |
 |------------|---------|
 | Idle       | 0.81 mA |
