@@ -1,5 +1,5 @@
 ## Hypnos updates
-### November 14, 2019 - SDcard current test
+### November 14, 2019 - SDcard current draw test
 Author: Bao Nguyen
   * Testing current from SD card to determine bug fix
 
@@ -22,6 +22,19 @@ With Sandisk Ultra 16Gb
 Here is the test with SDFat.h library:
 With Sandisk 16Gb Black
 
+| State      | Current  |
+|------------|----------|
+| Idle       | 0.93 mA  |
+| Read/Write | 13.75 mA |
+| Sleep      | 0.18 mA  |
+
+With Sandisk Ultra 16Gb
+
+| State      | Current |
+|------------|---------|
+| Idle       | 0.86 mA |
+| Read/Write | 14.4 mA |
+| Sleep      | 0.17 mA |
 
 PS: Thank you Max for his rigorous testing of the Hypnos V2. He helped identified the source of current leak.
 
