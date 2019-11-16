@@ -1,6 +1,6 @@
 ## eDNA - PolyWAG Updates
 
-<img align="right" src="https://user-images.githubusercontent.com/48141945/68998977-3a8d8780-086e-11ea-9187-12e2da6b88a6.png" width="21%">
+<img align="right" src="https://user-images.githubusercontent.com/48141945/68998977-3a8d8780-086e-11ea-9187-12e2da6b88a6.png" width="24%">
 
 ### November 15, 2019 - Testing new voltage regulator for eDNA Logic Module 
 Author: Bao Nguyen
