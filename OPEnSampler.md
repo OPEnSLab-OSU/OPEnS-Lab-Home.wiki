@@ -25,9 +25,11 @@ The OPEnSampler is equipped with 24 foil-lined bags, each storing up to 250mL of
 
 ## Outcomes
 
-![opensampler+late+summer+goodbye](https://user-images.githubusercontent.com/55994278/68428109-5606dd00-0160-11ea-84e6-ad7c34872b54.jpeg)
+![20191115_101247](https://user-images.githubusercontent.com/48141945/68971699-f7181800-079e-11ea-9786-e22e98e155ee.jpg)
 
-We have recently shipped the first OPEnSampler to Zurich, Switzerland, where it will be field tested and compared to other samplers already in use. We are currently building two newer versions of the OPEnSampler: the bagged sampler shown in the CAD, and a larger bottled sampler.
+![20191115_101339](https://user-images.githubusercontent.com/48141945/68971700-f7181800-079e-11ea-93d4-460954d05b6d.jpg)
+
+![20191115_101406](https://user-images.githubusercontent.com/48141945/68971701-f7b0ae80-079e-11ea-8707-8a8c7a817fd0.jpg)
 
 ## Current development
 
