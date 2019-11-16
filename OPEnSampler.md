@@ -14,6 +14,9 @@ The first concept focused on including as many sample containers as possible in 
 
 The current design uses a rigid frame made with aluminum extrusion cut to length by an online supplier. Custom PCBs were designed and soldered using reflow oven. The code is redesigned by Kawin with local host web application, where user can access wirelessly with any decide. Operator can configure the machine via wifi without touching the code. Hardware interface is simplified down just to one switch to toggle between automation/manual operation.
 
+
+### Technical Specs
+
 The OPEnSampler is equipped with 24 foil-lined bags, each storing up to 250mL of sampled water for a maximum of 5.80 L of sample water. The pumps can draw water at a rate of 1L/ min and solenoid valves, controlled by an Feather M0 microcontroller, direct the flow into each bag. The pump can be operated in reverse if the bags are oriented upside-down to draw water from specific sample bags for testing. 3D printed mates for mounting components to the aluminum extrusion as well as additional mechanical support for each bag. 
 
 
