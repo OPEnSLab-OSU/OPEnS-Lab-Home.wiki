@@ -1,5 +1,26 @@
 ## eDNA - PolyWAG Updates
 
+<img align="right" src="https://user-images.githubusercontent.com/48141945/68998977-3a8d8780-086e-11ea-9187-12e2da6b88a6.png" width="21%">
+
+### November 15, 2019 - Testing new voltage regulator for eDNA Logic Module 
+Author: Bao Nguyen
+  * Reduce total height of the pcb
+
+<details>
+<summary>Show More</summary>
+
+The previous voltage regulator was a bit bulky and overpower. The LM2575Sx-5.0 was rated for 1A continuous, but provide less than 78% efficiency at 100mA normal draw from the Feather. The old design also use large inductor, as well as capacitors that increase the total height of the system.
+
+To fix this issue, a smaller regulator (LMR16006Y) is chosen for testing. It has smaller footprint and higher efficiency (> 85%) at 100mA load with 12V input. Switching frequency is also higher 2.1 MHz in comparison to 47 KHz for LM2575SX-5.0.  Higher frequency mean smaller package size, as well as improved load transient response.
+
+Reference: TI - [IT - Benefits and Challenges of High-Frequency Regulators](http://www.ti.com/lit/an/snva399a/snva399a.pdf)
+
+![image](https://user-images.githubusercontent.com/48141945/68998977-3a8d8780-086e-11ea-9187-12e2da6b88a6.png)
+
+</details>
+
+---
+
 ### October 8, 2019 - Focusing on eDNA cross-contamination testing 
 Author: Bao Nguyen
   * Getting help from senior capstone team for lab and field testing
