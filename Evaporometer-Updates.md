@@ -12,7 +12,7 @@ This update is the first in a series of "Back to Basics" updates, because it is 
 
 **A New Approach**
 
-Results after each Evaporometer deployment suffer from the common problem of unreliable of load cell data.  From the perspective of previous lab members, the solution depended upon a new enclosure design - a way to isolate the strain gauge element from the drastic diurnal temperature changes.  This resulted in significant design improvements in enclosure performance, production cost, and aesthetic appeal.  However the underlying issue persists... meanwhile the hardware has seldom changed from the original design.
+Results shown that each new Evaporometer suffers from the problem of unreliable of load cell data.  From the perspective of previous lab members, the solution depended upon a new enclosure design - a way to isolate the strain gauge element from the drastic diurnal temperature changes.  This resulted in significant design improvements in enclosure performance, production cost, and aesthetic appeal.  However the underlying issue persists... meanwhile the hardware has seldom changed from the original design.
 
 **Description**
 
