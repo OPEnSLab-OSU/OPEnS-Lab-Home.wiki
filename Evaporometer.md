@@ -1,4 +1,5 @@
 # Evaporometer | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Evaporometer-updates) | [Github](https://github.com/OPEnSLab-OSU/)
+
 # Overview
 
 This environmental sensor system aims to collect, store, and offer near-real-time visualization of the data. ![](https://user-images.githubusercontent.com/43661519/63888644-40bd4780-c994-11e9-8a5e-24c6dabd4350.png)<!--- {{ :wiki:evaporometer.png?400|}} --> It collects relative humidity and temperature, rain and evaporation rates, and has an attachment for collecting albedo data. 
@@ -54,5 +55,5 @@ Looking closer at the INA's value:
 A fourth test of the Evap LITE is currently being conducted to gather more data. 
 
 # Future
-Continued testing to determine the cause of the oscillations is required. Our current prediction is that the oscillations are due to a component being dependent on temperature, as the fluctuations are daily and seem to change with the rising and setting of the sun. Recent test 4 points that the temperature dependency may be happening either at the INA 1115 or before it. For future tests, we hope to collect data from Evaporometer LITEs in direct sunlight vs. shade, as well as in very hot temperatures. We plan on setting an Evaporometer LITE up in a greenhouse to simulate this. It is important that the Evaporometer is able to function outside for long periods of time, and we aim to fix temperature dependencies as soon as possible. 
+Continued testing to determine the cause of the ocillations in the measured data is required. Our current prediction is that the oscillations are due to a component being dependent on temperature, as the fluctuations are daily and seem to change with the rising and setting of the sun. Recent test 4 points that the temperature dependency may be happening either at the INA125P or before it. It is important that the Evaporometer is able to function outside for long periods of time, and we aim to fix temperature dependencies as soon as possible. 
 
