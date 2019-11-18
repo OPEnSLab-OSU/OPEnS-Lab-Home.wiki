@@ -1,7 +1,7 @@
 ## Evaporometer Updates
 ---
 
- ### November 17th, 2019 - Back to Basics Part 1: Beginning Load Cell Reliability Testing on EvapLite
+ ### November 17th, 2019 - Back to Basics: Part 1 - Beginning Load Cell Reliability Testing on EvapLite
 
 Author: Marissa Kwon
 
