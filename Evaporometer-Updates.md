@@ -19,8 +19,10 @@ Results after each Evaporometer deployment suffer from the common problem of unr
 This update aims to summarize possible solutions - not causes - related to inaccurate readings from sensors over long periods of time.  This assumes that the sensing equipment are of reliable quality and _added noise_ is to blame for unreliable readings at the level of precision required. 
 
 When additive noise to a signal causes the output to vary too much from the pure signal value these are two main approaches to the problem, from an electrical engineer's point of view:
-* When sampling: isolate the measurement system hardware from sources of noise.  In our case this could be a reference voltage with substantial ripple, or a consequence of not properly grounding the INA125P amplifier.  
-* After data is received by the uC: apply a Low Pass or other digital filter to give a higher weighted value to samples that statistically represent reasonable data.  Using a simple exponential filter, for example, will give more or less weight to each new sample.  This minimizes the impact of quickly changing sample values by design. This filter will also provide some lag before the input reaches the actual value.  A future post will discuss how this filter's performance can be adjusted to suit our application. 
+* When sampling: 
+Isolate the measurement system hardware from sources of noise.  In our case this could be a reference voltage with substantial ripple, or a consequence of not properly grounding the INA125P amplifier.  
+* After data is received by the uC: 
+Apply a Low Pass or other digital filter to give a higher weighted value to samples that statistically represent reasonable data.  Using a simple exponential filter, for example, will give more or less weight to each new sample.  This minimizes the impact of quickly changing sample values by design. This filter will also provide some lag before the input reaches the actual value.  A future post will discuss how this filter's performance can be adjusted to suit our application. 
 
 With a known measurement value (i.e. a load cell with no additional weight applied) we can observe how much the input signal changes with respect to time, temperature change, and other possible sources of noise we are trying to identify.  All of this information will be used to perform a series of tests on the redesigned EvapLite hardware and software.   
 </details>
