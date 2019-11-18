@@ -1,7 +1,7 @@
 ## Evaporometer Updates
 ---
 
- ### November 17th, 2019 - Back to Basics: Load Cell Reliability Testing on EvapLite
+ ### November 17th, 2019 - Back to Basics: Beginning Load Cell Reliability Testing on EvapLite
 
 Author: Marissa Kwon
 
@@ -9,11 +9,12 @@ This update is the first in a series of "Back to Basics" updates, because it is 
 
 <details>
 <summary>Show More</summary>
-A New Approach
+
+**A New Approach**
 
 The Evaporometer has undergone many a metamorphasis since the first proof of concept model was designed and deployed in the Summer of 2017.  Results after each deployment have brought back to light similar concerns about the reliability of load cell data.  From the perspective of previous lab members, the solution depended upon a new enclosure design - a way to isolate the strain gauge element from the drastic diurnal temperature changes.  This led significant design improvements in enclosure performance, production cost, and aesthetic appeal.  The underlying issue persists, meanwhile the hardware has seldom changed from the original design.
 
-Description
+**Description**
 
 This update aims to summarize possible solutions - not causes - related to inaccurate readings from sensors over long periods of time.  This assumes that the sensing equipment are of reliable quality and _added noise_ is to blame for unreliable readings at the level of precision required. 
 
