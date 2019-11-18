@@ -186,6 +186,8 @@ In January 2020 the Smart Rock team will be meeting to discuss the next steps fo
 
 The Bill of Materials for the current iteration of the Smart Rock can be found [here](https://github.com/OPEnSLab-OSU/SmartRock/blob/master/Smart%20Rock%20Rev%202.5%20Bill%20of%20Materials%20for%20GitHub.xlsx).
 
+Link to Github page can be found [here](https://github.com/OPEnSLab-OSU/SmartRock).
+
 ### Tutorials
 
 *  In progress
