@@ -5,7 +5,7 @@
 
 Author: Marissa Kwon
 
-This update is the first in a series of "Back to Basics" updates, because it is time to review the fundamentals of the load cell hardware. The EvapLite, an environmental sensing unit with only load cell measurements and an ambient temperature and humidity sensor, that was recently tested and deployed in the summer of 2019 will be redesigned using solutions that provide more accurate load cell readings over time.  
+This update is the first in a series of "Back to Basics" updates, because it is time to review the fundamentals of the load cell hardware. The EvapLite is an environmental sensing unit with only load cell measurements and an ambient temperature and humidity sensor. This version of Evaporometer was recently tested and deployed in the summer of 2019, and will be redesigned with hardware and software changes to provide more accurate load cell readings over time.  
 
 <details>
 <summary>Show More</summary>
