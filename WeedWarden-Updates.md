@@ -9,6 +9,7 @@ A set of LEDs will be mounted onto the outside of the enclosure in order to incr
 The aforementioned PCB design has been completed.
 The near-infrared sensor is still in development.
 </details>
+
 ### November 13, 2019 - PCB and Infrared Development
 Author: **Brendan Miller and Colton Shaw**
 
