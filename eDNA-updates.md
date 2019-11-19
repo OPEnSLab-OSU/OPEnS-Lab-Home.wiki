@@ -1,5 +1,40 @@
 ## eDNA - PolyWAG Updates
 
+<img align="right" src="https://user-images.githubusercontent.com/48141945/69107199-73bc2800-0a25-11ea-9a95-4245f6efa430.jpg" width="17%">
+
+### November 18, 2019 - Testing result for Logic Module - Power 7.3 
+Author: Bao Nguyen
+  * MicroSD , RTC, and power regulator work!
+
+<details>
+<summary>Show More</summary>
+
+Moving away from the bulky LM2575Sx-5.0, we just finished short term testing for LMR16006Y, with no load and near max load continuously. Providing the regulator with 12V power supply, we got 5.0V as expected at the output. 
+With 12V input, 5V output:
+* At no load    => I = 0.38mA , regulator switching frequency is 2.48KHz
+* At 12ohm load => I = 0.26A
+* At 10ohm load => I = 0.49A , regulator switching frequency is 1.96MHz
+
+The regulator response well with different load by changing its frequency up to 2.1MHz. Along with the D-flipflop design, the system shows lower sleep current in compare to OpenSPower V7.2
+
+| No load | Shutdown Mode |
+|---------|---------------|
+| ![20191118_131751](https://user-images.githubusercontent.com/48141945/69107745-4bcdc400-0a27-11ea-8493-e6ea75997a07.jpg)  | ![20191118_131928](https://user-images.githubusercontent.com/48141945/69107746-4bcdc400-0a27-11ea-99c6-3535ee115b6b.jpg)      |
+
+The board is later tested with SD card and RTC DS3231 example script, and passed with flying color.
+
+| Front | Back |
+|---------|---------------|
+| ![20191118_162652](https://user-images.githubusercontent.com/48141945/69107909-cf87b080-0a27-11ea-8c3d-b6fdffc2d380.jpg)  | ![20191118_162700](https://user-images.githubusercontent.com/48141945/69107910-cf87b080-0a27-11ea-990d-ca8c8e0e5c4d.jpg)      |
+
+![20191118_150804](https://user-images.githubusercontent.com/48141945/69107911-cf87b080-0a27-11ea-9a74-838b3a6a5719.jpg)
+
+Reference: [TI - Benefits and Challenges of High-Frequency Regulators](http://www.ti.com/lit/an/snva399a/snva399a.pdf)
+
+</details>
+
+---
+
 <img align="right" src="https://user-images.githubusercontent.com/48141945/68998977-3a8d8780-086e-11ea-9187-12e2da6b88a6.png" width="24%">
 
 ### November 15, 2019 - Testing new voltage regulator for eDNA Logic Module 
