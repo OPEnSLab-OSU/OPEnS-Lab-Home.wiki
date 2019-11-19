@@ -21,6 +21,10 @@ The regulator response well with different load by changing its frequency up to 
 |---------|---------------|
 | ![20191118_131751](https://user-images.githubusercontent.com/48141945/69107745-4bcdc400-0a27-11ea-8493-e6ea75997a07.jpg)  | ![20191118_131928](https://user-images.githubusercontent.com/48141945/69107746-4bcdc400-0a27-11ea-99c6-3535ee115b6b.jpg)      |
 
+### Improvements
+* >85% efficiency at with 12V input 100mA load (V7.2 was 77% eff)
+* Lower sleep current 104uA (V7.2 was 170uA), 38% improvement in power saving.
+
 The board is later tested with SD card and RTC DS3231 example script, and passed with flying color.
 
 | Front | Back |
