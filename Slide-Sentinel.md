@@ -11,9 +11,12 @@ Landslides cost the United States an estimated $3.5 billion in infrastructural d
 
 The Slide Sentinel aims to create a low-cost, easily deployable, landslide monitoring system capable of producing centimeter-level positional readings using RTK GNSS. The system consists of a centralized base station and a network of rover units which may be deployed over the extents of active landslide terrain. Rover units on the network wake at configurable intervals, receive RTK correctional data from the local base station and produce a positional reading. Readings are sent to the base station and are uploaded via an Iridium satellite link to a Google spreadsheet for real-time monitoring of rover movement. Rover units come equipped with a 6 milliG-precision accelerometer capable of waking the device in the event of sudden movement and can be remotely configured from a client portal to increase wake frequency and verbosity. A single base station and rover unit designed to operate in an environment with a clear sky view for 3 months costs ~$1800 USD, and can provide positional readings every two to three hours. 
 
-![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/picture2.jpg)
 
-![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/picture1.jpg)
+| Rover       | Base Station           |
+| ------------- |:-------------:|
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/picture2.jpg" width="300px">     | <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/picture1.jpg" width="300px"> | 
+
+
 
 ### Objectives
 
