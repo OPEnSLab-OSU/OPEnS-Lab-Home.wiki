@@ -22,6 +22,11 @@ The regulator response well with different load by changing its frequency up to 
 * >Lower sleep current 104uA (V7.2 was 170uA), 38% improvement in power saving.
 * >Less than 30% of previous footprint (in comparision to V7.2)
 
+Older version of Logic Module. Power 7.2
+
+<img src="https://user-images.githubusercontent.com/48141945/69108945-0a3f1800-0a2b-11ea-8d1c-da4856ee8715.jpg" width="60%" />
+
+
 | No load | Shutdown Mode |
 |---------|---------------|
 | ![20191118_131751](https://user-images.githubusercontent.com/48141945/69107745-4bcdc400-0a27-11ea-8493-e6ea75997a07.jpg)  | ![20191118_131928](https://user-images.githubusercontent.com/48141945/69107746-4bcdc400-0a27-11ea-99c6-3535ee115b6b.jpg)      |
