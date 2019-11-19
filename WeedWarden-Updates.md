@@ -1,12 +1,14 @@
 ### November 18, 2019 - Infrared Testing
 Author: **Brendan Miller and Colton Shaw**
+<details>
+<summary>Update</summary>
 * New software and hardware components are being implemented and await testing
 
 A set of LEDs will be mounted onto the outside of the enclosure in order to increase the detection of vegetation. With data collected from testing with these new lights, we will be able to calibrate our software. 
 
 The aforementioned PCB design has been completed.
 The near-infrared sensor is still in development.
-
+</details>
 ### November 13, 2019 - PCB and Infrared Development
 Author: **Brendan Miller and Colton Shaw**
 
