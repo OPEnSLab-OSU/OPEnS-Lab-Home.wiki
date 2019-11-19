@@ -12,25 +12,30 @@ The near-infrared sensor is still in development.
 
 ### November 13, 2019 - PCB and Infrared Development
 Author: **Brendan Miller and Colton Shaw**
-
+<details>
+<summary>Update</summary>
 A schematic for the WeedWarden is being developed in order to produce a PCB to consolidate wiring for our sensors. 
 
 Field tests have been conducted successfully and the data collected has been added to our database which will be used for further tailoring of sensing. 
 
 The near-infrared sensor is still in development.
+</details>
 
 ### November 6, 2019 - Extra functionality and testing
 Author: **Brendan Miller and Colton Shaw**
-
+<details>
+<summary>Update</summary>
 Plants reflect green and near-infrared light, both of which our Weed Seeker has the ability to sense. Instead of using only UV light to sense weeds, we will be collecting data to incorporate the visible and IR spectrum.
 
 WeedWarden is now using Loom 2, and after every ten seconds a picture is taken and data is stored. Both the data and pictures are clearly labeled to distinguish them from the data taken every two seconds.
 
 A wagon mount was built to easily use the two sensors side by side and remain at a constant height. The sensors are spread three feet apart and are two feet off the ground.
+</details>
 
 ### October 21, 2019 - Loom 2 migration and a second prototype
 Author: **Brendan Miller and Colton Shaw**
-
+<details>
+<summary>Update</summary>
 We are currently in transition from Loom to Loom 2.
 
 The second prototype of the WeedWarden is complete. This second WeedWarden will allow us to field tests more effectively by doubling our ability to gathering data.
@@ -39,8 +44,11 @@ The second prototype of the WeedWarden is complete. This second WeedWarden will 
 Author: **Brendan Miller and Colton Shaw**
 
 To resolve this issue, I looked at how I split the camera setup and the snapshot function. The issue was that no new pictures were actually being taken, and the pictures would either be repetitive or would not save properly. By splitting up the functions the camera would not reset after each picture and would send the same or corrupted image to be saved. Instead of keeping these split, combining the functions allowed the camera to reset properly in order to take a new picture.
+</details>
 
 ### September 20, 2019 - Weather Proof Container
 Author: **Brendan Miller and Colton Shaw**
-
+<details>
+<summary>Update</summary>
 We have migrated from our cardboard box to a more professional plastic container that houses all the nonwaterproof components of WeedWarden. On top of the box is the mounted TTL Weatherproof camera, and connected to the sides is a power switch and a 5V power source. Given that the front of the container is clear plastic, the triad sensor will be able to detect color with no issue.
+</details>
