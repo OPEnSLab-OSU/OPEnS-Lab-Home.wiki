@@ -1,8 +1,9 @@
 # FloDar Updates
 
 ---
-<img align="right" src="https://user-images.githubusercontent.com/54047049/68517940-8b81f800-023e-11ea-82b1-892c91ebd4c6.png" width="40%">
 
+<img align="right" src="https://user-images.githubusercontent.com/54047049/68517950-976dba00-023e-11ea-901b-5624f63320af.png" width="30%">
+ 
 ### November 8, 2019 - Board Prototype Completed?
 
 Author: Andrew Walker
@@ -24,7 +25,8 @@ I think I have finally finished a completely integrated board for the FloDar pro
 </details>
 
 ---
-<img align="right" src="https://user-images.githubusercontent.com/54047049/68060113-426cf980-fcbc-11e9-8a01-b0707d16d5e1.png" width="35%">
+
+<img align="right" src="https://user-images.githubusercontent.com/54047049/68060113-426cf980-fcbc-11e9-8a01-b0707d16d5e1.png" width="25%">
 
 ### November 1, 2019 - Turbidity and Thermocouple Inserted
 
@@ -44,7 +46,8 @@ Hadi and Bradley worked in the OPEnS Machine Shop to created a new pipe with the
 </details>
 
 ---
-<img align="right" src="https://user-images.githubusercontent.com/54047049/68059833-32a0e580-fcbb-11e9-8e98-6cf84d08f783.png" width="35%">
+
+<img align="right" src="https://user-images.githubusercontent.com/54047049/68059833-32a0e580-fcbb-11e9-8e98-6cf84d08f783.png" width="18%">
 
 ### November 1, 2019 - Protoboard
 
@@ -65,6 +68,8 @@ We have been working to make a protoboard of the circuit we will be using. The b
 
 ---
 
+<img align="right" src="https://user-images.githubusercontent.com/54047049/67250763-84c34a80-f421-11e9-8e17-7df44ffbeda9.png" width="20%">
+
 ### October 21, 2019 - 3D Printed Compartments
 
 Author: Andrew Walker
@@ -78,12 +83,15 @@ Author: Andrew Walker
 
 Hadi has created a great print to hold our flowmeter transducers. Installing the transducers has been a pain due to the awkward curve of the pipe and easy slippage. With the new compartments the transducers will be held in place while they are strapped down and set the exact distance apart thanks to the plastic spacing between them.
 
-![](https://user-images.githubusercontent.com/54047049/67250763-84c34a80-f421-11e9-8e17-7df44ffbeda9.png))
+![](https://user-images.githubusercontent.com/54047049/67250763-84c34a80-f421-11e9-8e17-7df44ffbeda9.png)
+
+</details>
 
 ---
-<img align="right" src="https://user-images.githubusercontent.com/54047049/67250479-70cb1900-f420-11e9-8a23-80efa7e4f4df.png" width="35%">
 
 ### October 21, 2019 - Prototyping
+
+<img align="right" src="https://user-images.githubusercontent.com/54047049/67250479-70cb1900-f420-11e9-8a23-80efa7e4f4df.png" width="20%">
 
 Author: Andrew Walker
 
