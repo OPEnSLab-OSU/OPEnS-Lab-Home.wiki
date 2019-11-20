@@ -1,6 +1,7 @@
 # FloDar Updates
 
 ---
+<img align="right" src="https://user-images.githubusercontent.com/54047049/68517940-8b81f800-023e-11ea-82b1-892c91ebd4c6.png" width="40%">
 
 ### November 8, 2019 - Board Prototype Completed?
 
@@ -11,7 +12,7 @@ Author: Andrew Walker
 <details>
 <summary>Show More</summary>
 
-Description
+### Description
 
 I think I have finally finished a completely integrated board for the FloDar project. It is currently being critiqued by the Chet and Cara, but it was a quite fulfilling project so far. We hope to know soon if it is good enough to get printed, populated, and implemented in the testing phase. Another large step toward finishing the first prototype of the project, but still many finishing touches to go!
 
@@ -23,6 +24,7 @@ I think I have finally finished a completely integrated board for the FloDar pro
 </details>
 
 ---
+<img align="right" src="https://user-images.githubusercontent.com/54047049/68060113-426cf980-fcbc-11e9-8a01-b0707d16d5e1.png" width="35%">
 
 ### November 1, 2019 - Turbidity and Thermocouple Inserted
 
@@ -33,7 +35,7 @@ Author: Andrew Walker
 <details>
 <summary>Show More</summary>
 
- ## Description
+### Description
 
 Hadi and Bradley worked in the OPEnS Machine Shop to created a new pipe with the turbidity and thermocouple sensors inserted and in contact with the water. Though it took two tries - the first pipe breaking due to the stress of the leveling process - the product turned out great and is ready to start testing! It has shown to be be water proof, now for accurate sensor measurements.
 
@@ -42,6 +44,7 @@ Hadi and Bradley worked in the OPEnS Machine Shop to created a new pipe with the
 </details>
 
 ---
+<img align="right" src="https://user-images.githubusercontent.com/54047049/68059833-32a0e580-fcbb-11e9-8e98-6cf84d08f783.png" width="35%">
 
 ### November 1, 2019 - Protoboard
 
@@ -52,7 +55,7 @@ Author: Andrew Walker
 <details>
 <summary>Show More</summary>
 
-Descrition
+### Description
 
 We have been working to make a protoboard of the circuit we will be using. The breadboard was a bit difficult to handle! Hopefully we will be able to convert this board to a proper PCB soon so that we can begin working towards a final prototype. 
 
@@ -71,13 +74,14 @@ Author: Andrew Walker
 <details>
 <summary>Show More</summary>
 
-Description
+### Description
 
 Hadi has created a great print to hold our flowmeter transducers. Installing the transducers has been a pain due to the awkward curve of the pipe and easy slippage. With the new compartments the transducers will be held in place while they are strapped down and set the exact distance apart thanks to the plastic spacing between them.
 
 ![](https://user-images.githubusercontent.com/54047049/67250763-84c34a80-f421-11e9-8e17-7df44ffbeda9.png))
 
 ---
+<img align="right" src="https://user-images.githubusercontent.com/54047049/67250479-70cb1900-f420-11e9-8a23-80efa7e4f4df.png" width="35%">
 
 ### October 21, 2019 - Prototyping
 
@@ -88,7 +92,7 @@ Author: Andrew Walker
 <details>
 <summary>Show More</summary>
 
-Description
+### Description
 
  We are working on completing the necessary circuitry for the FloDar computing. So far we have implemented a 150Ohm resistor to convert the current analog from the flowmeter to voltage, implemented a voltage divider to step down the 5V from the turbidity sensor to 3V, and sending both signals to a 16 bit ADC for more accurate measurements. 
 
