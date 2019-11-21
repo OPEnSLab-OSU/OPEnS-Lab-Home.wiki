@@ -14,7 +14,7 @@ The Slide Sentinel aims to create a low-cost, easily deployable, landslide monit
 
 | Rover       | Base Station           |
 | ------------- |:-------------:|
-| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/picture2.jpg" width="300px">     | <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/picture1.jpg" width="300px"> | 
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/rover.jpg" width="500px" height="180"> | <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/roverEmpty.jpg" width="500px"> | 
 
 
 
