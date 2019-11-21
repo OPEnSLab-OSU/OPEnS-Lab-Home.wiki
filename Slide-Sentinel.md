@@ -49,6 +49,7 @@ Recent investments in satellite infrastructure by the EU (Galileo), China (Beido
 
 All satellites send data over the L band of the radio spectrum (one to two GHz). This band is further sub-divided into three smaller "slices" each about 2 MHz wide over which same satellite signals are simultaneously transmitted. 
 
+
 ![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/GNSSfrequency.png)
 
 #### Receivers Currently Being Tested
@@ -56,18 +57,25 @@ All satellites send data over the L band of the radio spectrum (one to two GHz).
 ##### Skytraq S2525F8-GL-RTK
 The Skytraq S2525F8-GL-RTK was the first GNSS receiver tested with the Slide Sentinel, it is ideal for solution on a tight budget, with open sky environments and positional readings every 3 hours. 
 
-![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/skytraq.jpg)
+| Skytraq S2525F8-GL-RTK      |
+| ------------- |
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/skytraq.jpg" width="500px"> |
 
 ##### Swift Piksi Multi
 The Swift Piksi Multi is currently undergoing performance tests. The device can produce RTK fixes quickly (<60 seconds) and accurately in open sky environments, is a dual-frequency receiver, and supports the GPS L1/L2, GLONASS G1/G2, BeiDou B1/B2, Galileo E1/E5b and SBAS1. The downside of this GNSS receiver is its excessive power consumption (~2.9 Watts). 
 
-![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/piksiMulti.jpg)
+| Swift Piksi Multi      |
+| ------------- |
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/piksiMulti.jpg" width="500px"> |
+
 
 ##### ZED-F9P
 The ZED-F9P is the most promising low-cost receiver, and sits between the Swift Piksi Multi and Skytraq S2525F8-GL-RTK. The device is low power (~1 Watt), is dual-frequency and supports GPS L1C/A L2C, GLO L1OF L2OF,
 GAL E1B/C E5b, BDS B1I B2I, and QZSS L1C/A L2C. While this receiver has not yet undergone performance testing it is likely that its performance to cost ratio will out compete both the Skytraw and Swift receivers substantially. 
 
-![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/zed.jpg)
+| ZED-F9P      |
+| ------------- |
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/zed.jpg" width="500px"> |
 
 ## Future
 
