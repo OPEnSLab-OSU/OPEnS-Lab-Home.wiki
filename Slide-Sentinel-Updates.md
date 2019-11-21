@@ -28,7 +28,13 @@ Using a single pole double throw analog switch, we can multiplex data sent to an
 ---
 
 
+<img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/RS232%20Interface.png" width="24%">
+
  ### October 10th, 2019 - Rover PCB Freewave Z9-T or Z9-C Interface
+Author: Kamron Ebrahimi
+
+<details>
+<summary>Show More</summary>
 
 In order to dispatch large quantities of correctional RTK data (RTCM) for 1Hz centimeter-level positional updates from the rover a high powered radio is required. Last winter the team settled on using Freewave's 900MHz series of OEM radios, specifically the Z9-T and Z9-C. These radios are capable of sending data at link distances as far as 60 miles with clear line of sight with high throughput.  
 
@@ -40,3 +46,6 @@ When the Jumper blocks located at the bottom of the PCB are down, the communicat
 
 ![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/routingRS232.png)
  **Kamron Ebrahimi**`
+</details>
+
+---
