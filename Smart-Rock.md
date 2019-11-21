@@ -6,7 +6,7 @@ Interest in the project? Email us at: edwarsam@oregonstate.edu
 ## Overview
 Current hydrological modelling is missing data from small and seasonal streams. Data collection on these streams is sparse with measurements, if any data is taken at all.  Small streams are often ignored in hydrological modelling by entities that generate public data of water resources. The ecological health of habitats for fish depends on the flow of these small streams during different seasons. monitoring can be expensive and exclusive to organizations that can afford to do so. Current barriers prevent current hydrological modeling being informed by small and seasonal streams. 
 
-Smart Rock aims to create a low-cost device to monitor remote streams through citizen science. The device could be used as a learning tool for students, teachers, and other citizen scientists. Deploying Smart Rock in streams will allow for more accurate data collection of small and seasonal streams. Smart Rock is currently focused on providing a deployable sensor suite for [CrowdWater](https://crowdwater.ch/en/welcome-to-crowdwater/), a citizen science project that provides opportunities for both researchers and non-researchers to collect data on the quality of streams.
+Smart Rock aims to create a low-cost device to monitor remote streams through citizen science. The device could be used as a learning tool for students, teachers, and other citizen scientists. Deploying Smart Rock in streams will allow for more accurate data collection of small and seasonal streams.
 
 
 ![](https://user-images.githubusercontent.com/43661519/63890452-ddcdaf80-c997-11e9-937d-9e0137ba4f39.jpg)<!--- {{:20190427_164150.jpg?400|}} -->
@@ -196,10 +196,6 @@ Link to Github page with code and PCB design files can be found [here](https://g
 OPEnS, SmartRock, Smart Rock, Feather M0, Adalogger, Arduino, Stream, Water Monitor, Hydrological Data, Hydrological Monitoring, Pressure, Temperature, Electrical Conductivity, Dissolved Solids, Turbidity, pH, seasonal streams, small streams
 
 ## References
-
-Websites
-
-*  https://crowdwater.ch/en/welcome-to-crowdwater/
 
 Software
 
