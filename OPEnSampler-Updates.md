@@ -10,7 +10,7 @@ Check out our new design for the bag. User can now quickly swap the bag with onl
 
 The lock is 3D printed and the push-to-connect is off the shelf just like the bag cap.
 
-<img src="https://user-images.githubusercontent.com/48141945/69453014-e6741e80-0d17-11ea-86ac-e7ebb00a1f7d.jpg" width="70%" />
+<img src="https://user-images.githubusercontent.com/48141945/69453014-e6741e80-0d17-11ea-86ac-e7ebb00a1f7d.jpg" width="90%" />
 
 More information of the update can be found on [eDNA Update](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eDNA-updates#november-15-2019---testing-new-voltage-regulator-for-edna-logic-module)
 
