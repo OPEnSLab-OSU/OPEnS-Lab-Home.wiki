@@ -6,6 +6,7 @@ A component to better connect the contact mic to a substrate has been modeled an
 
  ### 11/15/2019 - Collective Update
 The Pied Piper has gone from components on a bread board, to a condensed PCB that houses all of the hardware for the system. A preamp and compressor IC has been installed on the PCB in order to increase the clarity of any incoming vibrations, hopefully allowing the Pied Piper to more effectively recognize insects on a substrate. Additionally, 3D printed parts to house the vibration motor and the contact mics have been modeled and printed. These parts allow for a solid contact between the components and the substrate, allowing for a stronger signal to be detected through the substrate.
+
  **Elijah Shumway**
 
  ### 11/12/2019 - Vibration Motor Enclosure Printed
