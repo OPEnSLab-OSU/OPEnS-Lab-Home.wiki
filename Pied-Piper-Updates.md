@@ -1,4 +1,4 @@
-## Pied Piper Updates
+## Pied Piper Updates | [Home](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Pied-Piper)
  ### 11/22/2019 - Contact Mic Enclosure Printed
 A component to better connect the contact mic to a substrate has been modeled and printed. This component will allow for the user to attach a contact mic securely to various widths of substrates and more effectively measure vibrations across the substrate.
 
