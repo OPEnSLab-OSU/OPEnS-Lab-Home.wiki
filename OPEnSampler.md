@@ -29,7 +29,7 @@ The current design uses a rigid frame made with aluminum extrusion cut to length
 | Brand New Browser Application     |
 |:-------------:|
 | <img src="https://user-images.githubusercontent.com/48141945/64079473-c135be00-cc9c-11e9-970d-f40bbd2a448e.png" width="90%" /> |
-* >Note: This is interface of eDNA Sampler. The OpenSampler interface will be modified for less sensor and steps
+* >Note: This is the interface of eDNA Sampler. The OpenSampler interface will be modified for less sensor and steps
 
 </details>
 
