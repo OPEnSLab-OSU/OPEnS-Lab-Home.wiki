@@ -1,8 +1,26 @@
 ## OPEnSampler Updates
 
+### November 22, 2019 - Push-to-connect bag + Lock
+Author: Bao Nguyen
+  * New bag connection design and mechanical support
+
+<details>
+<summary>Show More</summary>
+Check out our new design for the bag. User can now quickly swap the bag with only one pull and one push. 
+
+The lock is 3D printed and the push-to-connect is off the shelf just like the bag cap.
+
+<img src="https://user-images.githubusercontent.com/48141945/69453014-e6741e80-0d17-11ea-86ac-e7ebb00a1f7d.jpg" width="70%" />
+
+More information of the update can be found on [eDNA Update](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eDNA-updates#november-15-2019---testing-new-voltage-regulator-for-edna-logic-module)
+
+</details>
+
+---
+
 <img align="right" src="https://user-images.githubusercontent.com/48141945/69107199-73bc2800-0a25-11ea-9a95-4245f6efa430.jpg" width="20%">
 
-### November 22, 2019 - New Logic Module under testing
+### November 21, 2019 - New Logic Module under testing
 Author: Bao Nguyen
   * Testing new voltage regulator for Logic Module
 
