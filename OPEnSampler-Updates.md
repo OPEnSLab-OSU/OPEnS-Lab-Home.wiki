@@ -1,5 +1,23 @@
 ## OPEnSampler Updates
 
+<img align="right" src="https://user-images.githubusercontent.com/48141945/69107199-73bc2800-0a25-11ea-9a95-4245f6efa430.jpg" width="20%">
+
+### November 22, 2019 - New Logic Module under testing
+Author: Bao Nguyen
+  * Testing new voltage regulator for Logic Module
+
+<details>
+<summary>Show More</summary>
+The previous voltage regulator was a bit bulky and overpower. The LM2575Sx-5.0 was rated for 1A continuous, but provide less than 78% efficiency at 100mA normal draw from the Feather. The old design also use large inductor, as well as capacitors that increase the total height of the system.
+
+<img src="https://user-images.githubusercontent.com/48141945/69107909-cf87b080-0a27-11ea-8c3d-b6fdffc2d380.jpg" width="50%" />
+
+More information of the update can be found on [eDNA Update](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eDNA-updates#november-15-2019---testing-new-voltage-regulator-for-edna-logic-module)
+
+</details>
+
+---
+
 ### November 14, 2019 - OPEnSampler get revised using design from eDNA
 Author: Bao Nguyen
   * OPEnSampler get re-modeled based on the eDNA electronic and hydraulic
@@ -16,6 +34,8 @@ Here is a sneak peak of the new design. Hadi has been working hard on the projec
 
 More update will be posted later!!!
 </details>
+
+---
 
 ### [Updates for previous development](http://www.open-sensing.org/opensamplerblog/)
 
