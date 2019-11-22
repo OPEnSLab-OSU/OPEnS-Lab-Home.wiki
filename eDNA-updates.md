@@ -19,8 +19,8 @@ The regulator response well with different load by changing its frequency up to 
 
 ### Improvements
 * >85% efficiency with 12V input at 100mA load (V7.2 was 77% eff)
-* >Lower sleep current 104uA (V7.2 was 130uA), 20% improvement in power saving.
-** With Power Module attached: Sleep current 123uA (V7.2 was 170uA), 27% improvement in power saving 
+* >Without Power Module: Sleep current 104uA (V7.2 was 130uA), 20% improvement in power saving.
+* >With Power Module attached: Sleep current 123uA (V7.2 was 170uA), 27% improvement in power saving 
 * >Less than 30% of previous footprint (in comparision to V7.2)
 
 Older version of Logic Module. Power 7.2
