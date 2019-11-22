@@ -17,8 +17,16 @@ The current design uses a rigid frame made with aluminum extrusion cut to length
 
 ### Technical Specs
 
-The OPEnSampler is equipped with 24 foil-lined bags, each storing up to 250mL of sampled water for a maximum of 5.80 L of sample water. The pumps can draw water at a rate of 1L/ min and solenoid valves, controlled by an Feather M0 microcontroller, direct the flow into each bag. The pump can be operated in reverse if the bags are oriented upside-down to draw water from specific sample bags for testing. 3D printed mates for mounting components to the aluminum extrusion as well as additional mechanical support for each bag. 
+<details>
+<summary>Show More</summary>
 
+* Max pump rate: 1L/min
+* Microcontroller: [Feather M0 Wifi](https://www.adafruit.com/product/3010)
+* 24 foil-lined bags, store up to 250mL - 5.80L total
+* Mechanical support + Lock for bag
+* Push-to-connect action for bags and other hydraulic
+* Access Point - Web Server interface with any device (PC, MAC, Android, iOS) without extra App
+</details>
 
 ### Objectives
 
@@ -47,11 +55,11 @@ The current update include:
 
 ## Resource List
 
-*  [Bill of Materials](https://github.com/OPEnSLab-OSU/OPEnSampler/blob/master/2017%20Q4/OPEnSampler%20Bag%20Bill%20of%20Materials%20v1.xlsx)
+*  [Bill of Materials]( )
 
-*  [Code](https://github.com/OPEnSLab-OSU/OPEnSampler/tree/master/2017%20Q4/Code)
+*  [Code]( )
 
-*  [Video of operation](https://www.youtube.com/watch?v=T-VEwkAiAM0)
+*  [Video of operation]( )
 
 *  No external sensors are currently used
 
