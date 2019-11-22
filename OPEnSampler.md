@@ -14,8 +14,6 @@ The first concept focused on including as many sample containers as possible in 
 
 The current design uses a rigid frame made with aluminum extrusion cut to length by an online supplier. Custom PCBs were designed and soldered using reflow oven. The code is redesigned by Kawin with local host web application, where user can access wirelessly with any decide. Operator can configure the machine via wifi without touching the code. Hardware interface is simplified down just to one switch to toggle between automation/manual operation.
 
-The full sampler is estimated to be $2500 each.
-
 ### Technical Specs
 
 <details>
