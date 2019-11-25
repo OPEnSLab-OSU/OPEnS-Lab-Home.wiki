@@ -65,6 +65,8 @@ Embedded designers must often think about how to best optimize the use of microc
 | +3 VDC  | 843 mA  | 30 mA  | 13 mA  | 13 mA  | 0.09 W |
 | +5 VDC  | 680 mA  | 30 mA  | 13 mA  | 13 mA  | 0.15 W |
 
+Swift Piksi Multi Power Specifications
+
 | Voltage  | Power |
 | ------------- | ------------- |  
 | +5 - 15 VDC  | 2.9 W  |
