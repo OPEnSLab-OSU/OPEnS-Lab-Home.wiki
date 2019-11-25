@@ -8,7 +8,8 @@ Author: Kamron Ebrahimi
 
 <details>
 <summary>Show More</summary>
-
+ **Kamron Ebrahimi**`
+</details>
 ---
 
 <img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/MAX4280.png" width="19%">
@@ -58,7 +59,6 @@ We can use the MAX4820 to drive two latching relays to switch power to both the 
 
  **Kamron Ebrahimi**`
 </details>
-
 
 ---
 
@@ -111,7 +111,3 @@ Using a single pole double throw analog switch, we can multiplex data sent to an
 ---
 
 
- **Kamron Ebrahimi**`
-</details>
-
----
