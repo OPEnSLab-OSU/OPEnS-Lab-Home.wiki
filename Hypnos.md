@@ -87,30 +87,48 @@ Last is to check the microSD card slot. This is a picture of a **passed solder**
 <details>
 <summary> Using Hypno with Loom for Deep Sleep </summary>
 
-Adding Hypno to your loom project is quite simple, and can be done in 3 easy steps:
-1. At the beginning of setup, insert the following code:
+At this point in time, the easiest way to interface the Hypnos with Loom is externally though the Arduino Sketch:
+1. In setup, as close to the beginning as makes sense, insert the following.:
+
 `
-pinMode(5, OUTPUT);
-pinMode(6, OUTPUT);
+pinMode(5, OUTPUT);digitalWrite(5, LOW); // Sets pin 5, the pin with the 3.3V rail, to output and enables the rail
+pinMode(6, OUTPUT);digitalWrite(6, HIGH); // Sets pin 6, the pin with the 5V rail, to output and enables the rail
 `
-2. Add the following to the components array in your config.json:
+
+2. To make ensure Loom is aware of the components on board, the following needs to be added to the config json within the 'components' array:
+
 `
 {\
 'name':'SD',\
 'params':'default'\
 },\
-`
-and
-`
 {\
 'name':'DS3231',\
 'params':'default'\
 }\
 `
-This tells loom that you have an SD card and a DS3231 connected, then automates the process of setting them up.
-3. Prior to running any power down or sleep functionality, insert: `digitalWrite(5, HIGH);
-  digitalWrite(6, LOW);` and immediately after powering or waking up, insert: `digitalWrite(5, LOW);
-  digitalWrite(6, HIGH);`
+
+This sets up the DS3231 RTC for time stamping and interrupts, as well as the SD for reading and writing. **If the SD card fails to initialize consistently, ensure your enabling the power rails as the SD needs them to function.**
+
+3. Within your main loop, place the following code before and after the Loom.sleep() function:
+
+**Before:**
+`
+digitalWrite(5, HIGH); //< Disabling all pins before going to sleep.
+digitalWrite(6, LOW);
+pinMode(23, INPUT);
+pinMode(24, INPUT);
+pinMode(10, INPUT);
+`
+
+**After:**
+`
+digitalWrite(5, LOW); //< Enabling all pins after wake up has completed.
+digitalWrite(6, HIGH);
+pinMode(10, OUTPUT);
+pinMode(23, OUTPUT);
+pinMode(24, OUTPUT);
+`
 
 </details>
 
