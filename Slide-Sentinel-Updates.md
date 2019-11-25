@@ -2,7 +2,7 @@
 
 ---
 
-<img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/fusionPCB.png" width="24%">
+<img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/Screen%20Shot%202019-11-24%20at%2010.11.45%20PM.png" width="24%">
 
 ### October 23rd, 2019 - Rover PCB SPDT Analog Switch, Bi-directional Communication
 Author: Kamron Ebrahimi
@@ -28,7 +28,7 @@ Using a single pole double throw analog switch, we can multiplex data sent to an
 ---
 
 
-<img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/RS232%20Interface.png" width="24%">
+<img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/fusionPCB.png" width="24%">
 
  ### October 10th, 2019 - Rover PCB Freewave Z9-T or Z9-C Interface
 Author: Kamron Ebrahimi
