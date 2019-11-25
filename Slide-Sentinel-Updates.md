@@ -99,3 +99,18 @@ We can use the MAX4820 to drive two latching relays to switch power to both the 
 </details>
 
 ---
+
+<img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/Base.jpg" width="24%">
+
+ ### November 15th, 2019 - Base Station PCB
+Author: Kamron Ebrahimi
+
+<details>
+<summary>Show More</summary>
+
+
+
+ **Kamron Ebrahimi**`
+</details>
+
+---
