@@ -8,8 +8,10 @@ Author: Kamron Ebrahimi
 
 <details>
 <summary>Show More</summary>
- **Kamron Ebrahimi**`
+ 
+**Kamron Ebrahimi**`
 </details>
+
 ---
 
 <img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/MAX4280.png" width="19%">
