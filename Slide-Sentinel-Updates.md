@@ -77,9 +77,15 @@ With the above power considerations in mind it is critical that the rover turn b
 
 High power switching is most frequently accomplished using relays in an embedded design. Relays come in two flavors latching and non-latching. A non-latching relay requires constant current through the coil to maintain the state of the switch, when power is turned off the switch will flip to the unpowered state. This constant current consumes large amounts of power and is not ideal for low-power systems. Latching relays (specifically dual-coil) have two coils, when current flows through one coil the switch closes, and when current flows through the second coil the switch opens. The primary benefit of latching relays is that current only needs to flow through the coil for set period of time for the switch to change states. Once the switch changes state, current flow can cease and the switch will remain in its final state and no passive power need be consumed to maintain the state of the switch. 
 
-The downside of latching relays are their excessive use of microcontroller pins. Where a non-latching relay needs only one pin to send an ON/OFF signal to either close or open the switch, the non-latching relay requires two pins. One pin to close the switch and the second to open the switch. The Radio and GNSS receiver both require relays to switch their power supply and non-latching relays are ideal for low-power design and no power need be consumed passively through the relay coil to keep the relay switched. To still use two latching relays andconserve microcontroller pins, the rover PCB utilizes the MAX4820. ([MAX4820 Datasheet](https://datasheets.maximintegrated.com/en/ds/MAX4820-MAX4821.pdf))
+The downside of latching relays are their excessive use of microcontroller pins. Where a non-latching relay needs only one pin to send an ON/OFF signal to either close or open the switch, the non-latching relay requires two pins. One pin to close the switch and the second to open the switch. The Radio and GNSS receiver both require relays to switch their power supply and non-latching relays are ideal for low-power design and no power need be consumed passively through the relay coil to keep the relay switched. To still use two latching relays and conserve microcontroller pins, the rover PCB utilizes the MAX4820. ([MAX4820 Datasheet](https://datasheets.maximintegrated.com/en/ds/MAX4820-MAX4821.pdf))
 
 ![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/MaxPCB.png)
+
+The MAX4820 is a low side relay driver and exposes an SPI interface expecting a single 8 bit word on every SPI transfer. On the falling edge of CS the word is clocked into the device. The device has 8 outputs each capable of sinking a minimum of 70 mA. When a bit in the word sent to the devices MOSI pin is asserted, the corresponding output pin begins sinking 70 mA. 
+
+![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/MAXdiagram.png)
+
+![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/MaxWord.png)
 
  **Kamron Ebrahimi**`
 </details>
