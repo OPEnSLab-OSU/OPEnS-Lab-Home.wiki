@@ -50,7 +50,7 @@ When the Jumper blocks located at the bottom of the PCB are down, the communicat
 
 ---
 
-<img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/MAX4280.png" width="20%">
+<img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/MAX4280.png" width="19%">
 
  ### October 20th, 2019 - MAX4820 Relay Driver Block
 Author: Kamron Ebrahimi
@@ -100,7 +100,7 @@ We can use the MAX4820 to drive two latching relays to switch power to both the 
 
 ---
 
-<img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/basePCB.png" width="24%">
+<img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/basePCB.png" width="20%">
 
  ### November 15th, 2019 - Base Station PCB
 Author: Kamron Ebrahimi
