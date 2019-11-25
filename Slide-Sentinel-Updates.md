@@ -79,7 +79,8 @@ High power switching is most frequently accomplished using relays in an embedded
 
 The downside of latching relays are their excessive use of microcontroller pins. Where a non-latching relay needs only one pin to send an ON/OFF signal to either close or open the switch, the non-latching relay requires two pins. One pin to close the switch and the second to open the switch. The Radio and GNSS receiver both require relays to switch their power supply and non-latching relays are ideal for low-power design and no power need be consumed passively through the relay coil to keep the relay switched. To still use two latching relays and conserve microcontroller pins, the rover PCB utilizes the MAX4820. ([MAX4820 Datasheet](https://datasheets.maximintegrated.com/en/ds/MAX4820-MAX4821.pdf))
 
-![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/MaxPCB.png)
+| PCB Layout       | 
+<img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/MaxPCB.png"  width="500px">)
 
 The MAX4820 is a low side relay driver and exposes an SPI interface expecting a single 8 bit word on every SPI transfer. On the falling edge of CS the word is clocked into the device. The device has 8 outputs each capable of sinking a minimum of 70 mA. When a bit in the word sent to the devices MOSI pin is asserted, the corresponding output pin begins sinking 70 mA. 
 
@@ -91,3 +92,8 @@ The MAX4820 is a low side relay driver and exposes an SPI interface expecting a 
 </details>
 
 ---
+
+
+| Rover       | Rover Empty        |
+| ------------- |:-------------:|
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/rover.jpg" width="500px"> | <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/roverEmpty.jpg" width="500px"> | 
