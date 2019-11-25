@@ -90,14 +90,16 @@ Last is to check the microSD card slot. This is a picture of a **passed solder**
 At this point in time, the easiest way to interface the Hypnos with Loom is externally though the Arduino Sketch:
 1. In setup, as close to the beginning as makes sense, insert the following.:
 
-`
-pinMode(5, OUTPUT);digitalWrite(5, LOW); // Sets pin 5, the pin with the 3.3V rail, to output and enables the rail
-pinMode(6, OUTPUT);digitalWrite(6, HIGH); // Sets pin 6, the pin with the 5V rail, to output and enables the rail
-`
+```
+pinMode(5, OUTPUT);
+digitalWrite(5, LOW); // Sets pin 5, the pin with the 3.3V rail, to output and enables the rail
+pinMode(6, OUTPUT);
+digitalWrite(6, HIGH); // Sets pin 6, the pin with the 5V rail, to output and enables the rail
+```
 
 2. To make ensure Loom is aware of the components on board, the following needs to be added to the config json within the 'components' array:
 
-`
+```
 {\
 'name':'SD',\
 'params':'default'\
@@ -106,29 +108,28 @@ pinMode(6, OUTPUT);digitalWrite(6, HIGH); // Sets pin 6, the pin with the 5V rai
 'name':'DS3231',\
 'params':'default'\
 }\
-`
+```
 
 This sets up the DS3231 RTC for time stamping and interrupts, as well as the SD for reading and writing. **If the SD card fails to initialize consistently, ensure your enabling the power rails as the SD needs them to function.**
 
 3. Within your main loop, place the following code before and after the Loom.sleep() function:
 
 **Before:**
-`
+```
 digitalWrite(5, HIGH); //< Disabling all pins before going to sleep.
 digitalWrite(6, LOW);
 pinMode(23, INPUT);
 pinMode(24, INPUT);
 pinMode(10, INPUT);
-`
+```
 
 **After:**
-`
+```
 digitalWrite(5, LOW); //< Enabling all pins after wake up has completed.
 digitalWrite(6, HIGH);
 pinMode(10, OUTPUT);
 pinMode(23, OUTPUT);
 pinMode(24, OUTPUT);
-`
-
+```
 </details>
 
