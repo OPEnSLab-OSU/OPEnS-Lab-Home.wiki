@@ -50,7 +50,7 @@ When the Jumper blocks located at the bottom of the PCB are down, the communicat
 
 ---
 
-<img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/MAX4280.png" width="24%" height="24%">
+<img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/MAX4280.png" width="20%">
 
  ### October 20th, 2019 - MAX4820 Relay Driver Block
 Author: Kamron Ebrahimi
