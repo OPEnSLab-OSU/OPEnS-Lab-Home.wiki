@@ -61,13 +61,13 @@ Author: Kamron Ebrahimi
 Embedded designers must often think about how to best optimize the use of microcontroller pins. The Adafruit feather boasts 20 GPIO pins, all of which are used on the current PCB design. The Rover PCB is optimized for power efficiency. This means that the device aims to turn off all possible components when possible. The two largest power consuming blocks on the Rover unit are the radio and GNSS receiver. 
 
 Freewave Z9-T/Z9-C POwer Specifications
-| Voltage  | Transmit | Receive | Idle | Power (RX)
+| Voltage  | Transmit | Receive | Idle | Power (RX) |
 | ------------- | ------------- |  ------------- |  ------------- | ------------- |
-| +3 VDC  | 843 mA  | 30 mA  | 13 mA  | 13 mA  | 0.09 W
-| +5 VDC  | 680 mA  | 30 mA  | 13 mA  | 13 mA  | 0.15 W
+| +3 VDC  | 843 mA  | 30 mA  | 13 mA  | 13 mA  | 0.09 W |
+| +5 VDC  | 680 mA  | 30 mA  | 13 mA  | 13 mA  | 0.15 W |
 
 Swift Piksi Multi Power Specifications 
-| Voltage  | Power 
+| Voltage  | Power |
 | ------------- | ------------- |  
 | +5 - 15 VDC  | 2.9 W  |
 
