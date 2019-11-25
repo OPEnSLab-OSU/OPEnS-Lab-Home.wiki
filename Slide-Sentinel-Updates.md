@@ -85,9 +85,13 @@ The downside of latching relays are their excessive use of microcontroller pins.
 
 The MAX4820 is a low side relay driver and exposes an SPI interface expecting a single 8 bit word on every SPI transfer. On the falling edge of CS the word is clocked into the device. The device has 8 outputs each capable of sinking a minimum of 70 mA. When a bit in the word sent to the devices MOSI pin is asserted, the corresponding output pin begins sinking 70 mA. 
 
-| MAX4820 Interface | MAX4820 SPI Input Map  |
-| ------------- |:-------------:|
-| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/MAXdiagram.png" width="500px"> | <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/MaxWord.png" width="500px"> | 
+| MAX4820 Interface | 
+| ------------- |
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/MAXdiagram.png" width="500px"> | 
+
+| MAX4820 SPI Input Map  |
+| ------------- |
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/MaxWord.png" width="500px"> | 
 
  **Kamron Ebrahimi**`
 </details>
