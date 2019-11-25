@@ -9,6 +9,18 @@ Author: Kamron Ebrahimi
 <details>
 <summary>Show More</summary>
  
+| Assembled Base Station Diagram | 
+| ------------- |
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/baseBlocks.png" width="500px"> | 
+
+| Base Station PCB Functional Blocks | 
+| ------------- |
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/BaseBlog.png" width="500px"> |
+
+| Base Station PCB Functional Blocks | 
+| ------------- |
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/RoverBlogEmpty.png" width="500px"> | 
+
 **Kamron Ebrahimi**`
 </details>
 
