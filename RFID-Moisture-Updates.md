@@ -47,6 +47,8 @@ BOX3 - Measuring Primula (start time: 2:24pm 11/21/2019)
 
 <img src=https://user-images.githubusercontent.com/39818100/69680202-0b8dc780-105f-11ea-8938-37b6f38d7c84.png>
 
+</details>
+
 ---
 
  ### Nov 12, 2019 - Feather M0 Port of Sparkfun RFID code
