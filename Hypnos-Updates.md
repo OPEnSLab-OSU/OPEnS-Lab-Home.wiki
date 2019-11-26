@@ -1,6 +1,6 @@
 ## Hypnos updates
 
-### Nov 25, 2019 - Software fix for Hypnos V2 under testing
+### November 25, 2019 - Software fix for Hypnos V2 under testing
 Author: Bao Nguyen + Grayston
   * SD card seem to have it SPI pins leak current back to 3Vrail
 
