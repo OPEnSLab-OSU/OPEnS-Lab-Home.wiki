@@ -19,7 +19,11 @@ Description
 
  The original Sparkfun RFID constant read code for the Arduino Uno utilizes the softSerial library for Tx and Rx pins on GPIO 2 and 3. When porting over to the Feather M0, this softSerial library is not available, thus alternatives were needed. Adapted from Adafruit's website on 'Adapting Uno Sketches to the M0', PIO_SERCOM's pinPeripheral was initialized on the code to the Feather M0's pins 10 and 11 for Tx and Rx. This allows the creation of a new serial, arbitrarily called as rfidSerial, to be used whenever UART communication is needed in the sketch.
 
+<img src=https://user-images.githubusercontent.com/39818100/69678617-ea2adc80-105a-11ea-9650-4d671e52497c.png>
+
  Error's occurred whenever the rfidSerial was closed and reinitialized to actively change the baud rate, which was initially handled in the setupNano() function from the Constant Read code. This was avoided by initializing the rfidSerial to a set baud rate of 115200 and leaving the communication handling to 115200.
+
+<img src=https://user-images.githubusercontent.com/39818100/69678697-29f1c400-105b-11ea-82f4-630a0f1e94cb.png>
  Relevant files and links to other material
  References if any were used to figure something out
  
