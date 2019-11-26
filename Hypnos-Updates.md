@@ -102,6 +102,8 @@ PS: Thank you Max for his rigorous testing of the Hypnos V2. He helped identifie
 
 </details>
 
+---
+
 ### November 12, 2019 - Hypnos V2 Bug Found
 Author: Bao Nguyen
   * 3VRail does not turn off completely if there is SD card.
@@ -116,6 +118,8 @@ PS: Dr.Chet wanted the LED for easier troubleshooting, and it really helped.
 
 </details>
 
+---
+
 ### October 21, 2019 - Hypnos V2 Bug Found
 Author: Bao Nguyen
   * 5V line for the final PCB does not work. Bug found and fixed.
@@ -126,6 +130,8 @@ Bug found at N-MOSFET for the 5V rail. The footprint layout swap the Drain and G
 The fix has been applied for the latest push.
 
 </details>
+
+---
 
 ### October 2, 2019 - Hypnos V2 testing
 Author: Bao Nguyen
@@ -145,6 +151,8 @@ Extra: Shorting the EN and GND would shutdown the 3.3V regulator. This is a neat
 <img width="200px" src="https://user-images.githubusercontent.com/48141945/66079316-aca54980-e518-11e9-8e7d-7b0302031019.jpg"></p>
 
 </details>
+
+---
 
 
 ### September 20, 2019 - Hypnos V2 Development
@@ -166,6 +174,8 @@ While Hypnos V1 is still going through testing, functionality is stable. To make
 
 </details>
 
+---
+
 ### September 11, 2019 - Hypnos V1 is stable
 Author: Bao Nguyen
   * Hypnos V1 proves that it is fully functional
@@ -182,6 +192,8 @@ The project that use Hypnos V1 for testing are:
 Once Hypnos V1 is tested for long term deployment, Hypnos V2 will be ordered + test for extra functionality.
 
 </details>
+
+---
 
 ### September 10, 2019 - SD card fail to initialize
 Author: Bao Nguyen
