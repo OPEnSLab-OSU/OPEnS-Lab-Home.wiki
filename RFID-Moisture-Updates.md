@@ -35,3 +35,48 @@ References:
 - [SN74AHCT125N Datasheet](https://www.ti.com/lit/ds/symlink/sn74ahct125.pdf)
  
 </details>
+
+---
+
+### Nov 21, 2019 - Deployment of Soil Moisture Dataloggers at Peoria Gardens 
+Author: Matt Guo & Max Chu
+  * Adafruit Soil Moisture Sensors deployed at Peoria Gardens
+
+<details>
+<summary>Show More</summary>
+Description
+
+The Soil Moisture Dataloggers passed the OPEnS lab QA test, deeming it worthy to be deployed at Peoria Gardens. Three Dataloggers were deployed, with 5 Adafruit Capacitive Soil Moisture Sensors attached to each of the Dataloggers, bringing a total of 15 different sensors testing the moisture level of different soils. Each of the Dataloggers uses one Feather M0 with a multiplexer running on Loom and an OPEnS Hypnos Board to log the moisture value and the timestamp of the measurement. A 6 cell battery is used to power these Dataloggers, capable of a runtime of 10 days per single charge.
+
+Below is the setup of a Datalogger:
+<img src=https://user-images.githubusercontent.com/39818100/69679799-e5b3f300-105d-11ea-984d-1dbe5b74cdbf.png>
+
+The PORT number, start time, plant, and box numbers are listed below.
+
+BOX 1 - Measuring Japanese Holly (start time: 2:14pm 11/21/2019)
+- Furthest Sensor:     PORT7
+- 2nd Furthest Sensor: PORT5
+- 3rd Furthest Sensor: PORT4
+- 4th Furthest Sensor: PORT2
+- Closest Sensor:      PORT0
+
+<img src=https://user-images.githubusercontent.com/39818100/69679973-6e329380-105e-11ea-9894-3ed6015b0f4d.png>
+
+BOX2 - Measuring Pansy Fizzle Sizzle Mix (start time: 2:04pm 11/21/2019)
+- Furthest Sensor:     PORT0
+- 2nd Furthest Sensor: PORT1
+- 3rd Furthest Sensor: PORT4
+- 4th Furthest Sensor: PORT6
+- Closest Sensor:      PORT7
+
+<img src=https://user-images.githubusercontent.com/39818100/69680135-d2edee00-105e-11ea-9d2c-4a1248e179fd.png>
+
+
+BOX3 - Measuring Primula (start time: 2:24pm 11/21/2019)
+- Furthest Sensor:     PORT0
+- 2nd Furthest Sensor: PORT1
+- 3rd Furthest Sensor: PORT4
+- 4th Furthest Sensor: PORT6
+- Closest Sensor:      PORT7
+
+<img src=https://user-images.githubusercontent.com/39818100/69680202-0b8dc780-105f-11ea-8938-37b6f38d7c84.png>
