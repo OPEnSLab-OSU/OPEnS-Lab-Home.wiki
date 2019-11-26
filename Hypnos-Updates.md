@@ -1,4 +1,65 @@
 ## Hypnos updates
+
+### Nov 25, 2019 - Software fix for Hypnos V2 under testing
+Author: Bao Nguyen + Grayston
+  * SD card seem to have it SPI pins leak current back to 3Vrail
+
+<details>
+<summary>Show More</summary>
+To find a fix with Loom, Marshal Horn has suggested a patch by re-config the mode of the SPI pins.
+
+The easiest way to interface the Hypnos with Loom is externally though the Arduino Sketch:
+
+1. In setup, as close to the beginning as makes sense, insert the following.:
+
+```
+pinMode(5, OUTPUT);
+digitalWrite(5, LOW); // Sets pin 5, the pin with the 3.3V rail, to output and enables the rail
+pinMode(6, OUTPUT);
+digitalWrite(6, HIGH); // Sets pin 6, the pin with the 5V rail, to output and enables the rail
+```
+
+2. To make ensure Loom is aware of the components on board, the following needs to be added to the config json within the 'components' array:
+
+```
+{\
+'name':'SD',\
+'params':'default'\
+},\
+{\
+'name':'DS3231',\
+'params':'default'\
+}\
+```
+
+This sets up the DS3231 RTC for time stamping and interrupts, as well as the SD for reading and writing. **If the SD card fails to initialize consistently, ensure your enabling the power rails as the SD needs them to function.**
+
+3. Within your main loop, place the following code before and after the Loom.sleep() function:
+
+**Before:**
+```
+digitalWrite(5, HIGH); //< Disabling all pins before going to sleep.
+digitalWrite(6, LOW);
+pinMode(23, INPUT);
+pinMode(24, INPUT);
+pinMode(10, INPUT);
+```
+
+**After:**
+```
+digitalWrite(5, LOW); //< Enabling all pins after wake up has completed.
+digitalWrite(6, HIGH);
+pinMode(10, OUTPUT);
+pinMode(23, OUTPUT);
+pinMode(24, OUTPUT);
+```
+
+The fix is under testing by Max and will be flashed for longer term testing for SmartRock project.
+
+</details>
+
+---
+
 ### November 14, 2019 - SDcard current draw test
 Author: Bao Nguyen
   * Testing current from SD card to determine bug fix
@@ -52,7 +113,6 @@ After some testing with the code, it seems that the CS (Chip Select) is leaking 
 The current leak is detected from MOSI, MISO, CLK when the SD card is initialized. One suggestion from Marshal Horn that a Schottky Diode with low forward voltage drop should be placed between the 3.3VRAIL and the SD card VCC. This can prevent current from flowing back to the rail and turn on the LED.
 
 PS: Dr.Chet wanted the LED for easier troubleshooting, and it really helped.
-
 
 </details>
 
