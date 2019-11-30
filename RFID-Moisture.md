@@ -1,5 +1,5 @@
 # RFID Moisture | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/RFID-Moisture-updates) | [Github](https://github.com/OPEnSLab-OSU/)
-Project Leads: Brett Stoddard
+Project Leads: Brett Stoddard, Matt Guo
 
 ## Overview
 
