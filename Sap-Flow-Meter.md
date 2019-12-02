@@ -51,13 +51,14 @@ Our second round of testing will be using a wheatstone bridge for the INA125.  W
 <summary>Show More</summary>
 ORA is a long range communication standard.  We have been able to establish bidirectional communication between modules, but have not yet integrated LORA with the overall system.
 </details>
+
 ## Future
 
 We project a minimum viable version of the device will be operational in February.
 
 ## Resource List
 
-*  ex. [Bill of Materials](https://docs.google.com/spreadsheets/d/15PNktu-4qXqEEFRva7ZjI1rklx6ROOsIEkaVweonL1Y/edit?usp=sharing)
+*  [Bill of Materials](https://docs.google.com/spreadsheets/d/15PNktu-4qXqEEFRva7ZjI1rklx6ROOsIEkaVweonL1Y/edit?usp=sharing)
 
 ### Tutorials
 
@@ -67,4 +68,4 @@ We project a minimum viable version of the device will be operational in Februar
 
 ## Refrences
 
-[1]  *T. Davis et al. “Sap Flow Sensors: Construction, Quality Control and Comparison,“ Sensors (Basel). vol. 12, no. 1, p 954-971, Jan. 2012. [Accessed November 24, 2019]*
+[1]   *T. Davis et al. “Sap Flow Sensors: Construction, Quality Control and Comparison,“ Sensors (Basel). vol. 12, no. 1, p 954-971, Jan. 2012. [Accessed November 24, 2019]*
