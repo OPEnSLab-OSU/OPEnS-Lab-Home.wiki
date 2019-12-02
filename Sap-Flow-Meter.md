@@ -5,7 +5,7 @@ Project Leads: **__** and **__**
 
 Measuring the amount of water consumed by a plant is crucial for targeted irrigation and fruit yield calculations.  A very precise method of determining water intake is sap flow measurement.
 
-At the present time, there are few options for measuring tree sap flow that are both cost effective and easy to construct / deploy.  Davis et al [1] showed that custom made probes can approach the accuracy of commercial probes for a fraction of the cost.  However, the standard method for creating DIY probes involved custom wrapping thermocouples.  Previous iterations of the Sap Flow project found that even with an experienced assembler, 30% of thermocouples would be dysfunctional immediately upon creation.  Once a working probe was inserted, it would be nearly impossible to remove without damage.  Sap Flow intends to change this, and provide a durable and affordable device with comparable accuracy to commercial systems.
+At the present time, there are few options for measuring tree sap flow that are both cost effective and easy to construct / deploy.  Davis et al [1] showed that custom made probes can approach the accuracy of commercial probes for a fraction of the cost.  However, the standard method for creating DIY probes involves custom wrapping thermocouples.  Previous iterations of the Sap Flow project found that even with an experienced assembler, 30% of thermocouples would be dysfunctional immediately upon creation.  Once a working probe was inserted, it would be nearly impossible to remove without damage.  Sap Flow intends to change this, and provide a durable and affordable device with comparable accuracy to commercial systems.
 
 
 ### Description
