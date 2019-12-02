@@ -1,5 +1,5 @@
 # Weed Warden | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/WeedWarden-Updates) | [Github](https://github.com/OPEnSLab-OSU/WeedSeeker)
-Project Leads: **Brendan Miller** and **Colton Shaw**
+Project Members: **Brendan Miller**, **Colton Shaw**, and **Alissa Berguist**
 
 ## Overview
 
