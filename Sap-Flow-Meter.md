@@ -3,44 +3,58 @@ Project Leads: **__** and **__**
 
 ## Overview
 
-An overview of the project.
+Measuring the amount of water consumed by a plant is crucial for targeted irrigation and fruit yield calculations.  A very precise method of determining water intake is sap flow measurement.
+
+At the present time, there are few options for measuring tree sap flow that are both cost effective and easy to construct / deploy.  Davis et al [1] showed that custom made probes can approach the accuracy of commercial probes for a fraction of the cost.  However, the standard method for creating DIY probes involved custom wrapping thermocouples.  Previous iterations of the Sap Flow project found that even with an experienced assembler, 30% of thermocouples would be dysfunctional immediately upon creation.  Once a working probe was inserted, it would be nearly impossible to remove without damage.  Sap Flow intends to change this, and provide a durable and affordable device with comparable accuracy to commercial systems.
+
 
 ### Description
 
-A more in-depth explanation of the purpose of the project. Only needed to go in further detail of the overview.
+The Talking Tree is a sap flow meter that utilizes the Heat Ratio Method (HRM) for measuring the rate that sap is flowing in a tree.  It is designed to be easy to build by anyone with basic soldering skills.  We are in the process of developing the underlying hardware and software for logging, transmitting, and displaying data.
 
 ### Objectives
 
-*  Objectives of the project.
+* Low cost (less than $150 per module)
+* Long battery life (continuous four week operation on single battery charge)
+* High accuracy (better than 0.8 R to commercial sap flow meter)
 
-*  Objective #2
-
-*  Objective #3
 
 ## Outcomes
 
 What are the results of the project? Include any graphs and pictures.
 
+## Focus Areas
+*Probes*
+Last year a set of 1.5 mm PCB probes was created to allow users to reuse probes.  While they allowed for multiple installations, they would often stick out from smaller tree trunks, increasing the risk of damage from passerbys.  
+
+This year, we are experimenting with flex PCBs.  Using flexible probes allows a single set of probes to be easily reused in trees of multiple sizes without brittle protrusions.  Small steel rods are attached to allow for easy insertion and removal.
+
+
+*Power*
+To ensure power efficiency, we used a switching topology.  Switching power supplies have efficiencies that can be up to 10% more efficient than linear regulators.  This is of chief importance in maintaining a long operating time without battery change.  We chose the MAX5033 buck converter as our voltage regulator because of its high voltage input range, efficiency, and simple application circuit.  
+
+*Measurement*
+After phasing out the thermocouple last Spring, Sapflow transitioned to using platinum RTDs (Resistance Temperature Detector).  We have been experimenting Adafruit RTD amplifier and Texas Instruments INA125 instrumentation amplifier.  The first set of comparisons between a Fluke Industrial Thermometer and the two amplifiers revealed that a simple four-wire method of resistance compensation would not lead to accurate enough readings from the INA125.  PT100 readings are from the Adafruit amplifier. 
+
+Our second round of testing will be using a wheatstone bridge for the INA125.  With well matched resistors this will create a larger and more accurate differential voltage, hopefully improving the viability of the INA125.
+
+*Data Transmission*
+ORA is a long range communication standard.  We have been able to establish bidirectional communication between modules, but have not yet integrated LORA with the overall system.
+
 ## Future
 
-This section includes the future expectations of this project.
+We project a minimum viable version of the device will be operational in February.
 
 ## Resource List
 
-*  List of resources used
-
-*  ex. [Loom GitHub](https://github.com/OPEnSLab-OSU/Loom)
+*  ex. [Bill of Materials](https://docs.google.com/spreadsheets/d/15PNktu-4qXqEEFRva7ZjI1rklx6ROOsIEkaVweonL1Y/edit?usp=sharing)
 
 ### Tutorials
 
-*  Tutorials helpful for the project
-
-*  ex. [Learning About Adafruit Feathers](https://learn.adafruit.com/adafruit-feather)
+*  [Learning About Adafruit Feathers](https://learn.adafruit.com/adafruit-feather)
 
 ## Keywords
 
 ## Refrences
 
-*  Example
-
-*  *Mariotte, E. (1679). Essais de Physique : ou Mémoires pour servir à la science des choses naturelles, Paris.*
+[1]  *T. Davis et al. “Sap Flow Sensors: Construction, Quality Control and Comparison,“ Sensors (Basel). vol. 12, no. 1, p 954-971, Jan. 2012. [Accessed November 24, 2019]*
