@@ -24,23 +24,33 @@ The Talking Tree is a sap flow meter that utilizes the Heat Ratio Method (HRM) f
 What are the results of the project? Include any graphs and pictures.
 
 ## Focus Areas
-*Probes*
+**Probes**
+<details>
+<summary>Show More</summary>
 Last year a set of 1.5 mm PCB probes was created to allow users to reuse probes.  While they allowed for multiple installations, they would often stick out from smaller tree trunks, increasing the risk of damage from passerbys.  
 
 This year, we are experimenting with flex PCBs.  Using flexible probes allows a single set of probes to be easily reused in trees of multiple sizes without brittle protrusions.  Small steel rods are attached to allow for easy insertion and removal.
+</details>
 
-
-*Power*
+**Power**
+<details>
+<summary>Show More</summary>
 To ensure power efficiency, we used a switching topology.  Switching power supplies have efficiencies that can be up to 10% more efficient than linear regulators.  This is of chief importance in maintaining a long operating time without battery change.  We chose the MAX5033 buck converter as our voltage regulator because of its high voltage input range, efficiency, and simple application circuit.  
+</details>
 
-*Measurement*
+**Measurement**
+<details>
+<summary>Show More</summary>
 After phasing out the thermocouple last Spring, Sapflow transitioned to using platinum RTDs (Resistance Temperature Detector).  We have been experimenting Adafruit RTD amplifier and Texas Instruments INA125 instrumentation amplifier.  The first set of comparisons between a Fluke Industrial Thermometer and the two amplifiers revealed that a simple four-wire method of resistance compensation would not lead to accurate enough readings from the INA125.  PT100 readings are from the Adafruit amplifier. 
 
 Our second round of testing will be using a wheatstone bridge for the INA125.  With well matched resistors this will create a larger and more accurate differential voltage, hopefully improving the viability of the INA125.
+</details>
 
-*Data Transmission*
+**Data Transmission**
+<details>
+<summary>Show More</summary>
 ORA is a long range communication standard.  We have been able to establish bidirectional communication between modules, but have not yet integrated LORA with the overall system.
-
+</details>
 ## Future
 
 We project a minimum viable version of the device will be operational in February.
