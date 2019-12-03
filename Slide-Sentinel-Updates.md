@@ -110,7 +110,7 @@ The very first locally tested prototype for this system was had a unidirectional
 
 Notice how the radio output (data picked up by the radio) on the rover is directly tied to the GNSS receiver and the radio input (data being sent from the base station) is only tied to the receiver. Both lines only carry RTK correctional data. This configuration makes it impossible to remotely configure rover units on the network, and is extremely power inefficient. Figure 2 displays the new system architecture. 
 
-![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/NewDiagram.png)
+![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Diagrams/NewDiagram.png)
 
 Using a single pole double throw analog switch, we can multiplex data sent to and from the radios to touch the processors which govern the systems state. With this new implementation, the base and rover perform a handshaking protocol, the base receives a request to be serviced by the rover (i.e. radio output on the base station is routed to the feather M0), the base sends any configuration data it may have queued for the particular rover, the rover configures itself, then both devices assert the select bit on the analog switch and RTK correctional data is sent along the lines. 
 
