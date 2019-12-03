@@ -18,7 +18,7 @@ The Slide Sentinel aims to create a low-cost, easily deployable, landslide monit
 
 | Base      | Base Empty        |
 | ------------- |:-------------:|
-| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Base.jpg" width="500px"> | <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/baseEmpty.jpg" width="500px"> | 
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Base.jpg" width="500px"> | <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/baseEmpty.jpg" width="500px"> | 
 
 ### Objectives
 
@@ -50,7 +50,7 @@ Recent investments in satellite infrastructure by the EU (Galileo), China (Beido
 All satellites send data over the L band of the radio spectrum (one to two GHz). This band is further sub-divided into three smaller "slices" each about 2 MHz wide over which same satellite signals are simultaneously transmitted. 
 
 
-![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/GNSSfrequency.png)
+![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/GNSSfrequency.png)
 
 #### Receivers Currently Being Tested
 
@@ -59,14 +59,14 @@ The Skytraq S2525F8-GL-RTK was the first GNSS receiver tested with the Slide Sen
 
 | Skytraq S2525F8-GL-RTK      |
 | ------------- |
-| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/skytraq.jpg" width="500px"> |
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/skytraq.jpg" width="500px"> |
 
 ##### Swift Piksi Multi
 The Swift Piksi Multi is currently undergoing performance tests. The device can produce RTK fixes quickly (<60 seconds) and accurately in open sky environments, is a dual-frequency receiver, and supports the GPS L1/L2, GLONASS G1/G2, BeiDou B1/B2, Galileo E1/E5b and SBAS1. The downside of this GNSS receiver is its excessive power consumption (~2.9 Watts). 
 
 | Swift Piksi Multi      |
 | ------------- |
-| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/piksiMulti.jpg" width="500px"> |
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/piksiMulti.jpg" width="500px"> |
 
 
 ##### ZED-F9P
@@ -75,7 +75,7 @@ GAL E1B/C E5b, BDS B1I B2I, and QZSS L1C/A L2C. While this receiver has not yet 
 
 | ZED-F9P      |
 | ------------- |
-| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/zed.jpg" width="500px"> |
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/zed.jpg" width="500px"> |
 
 ## Future
 
