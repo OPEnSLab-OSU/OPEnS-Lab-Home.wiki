@@ -56,11 +56,11 @@ The MAX4820 is a low side relay driver and exposes an SPI interface expecting a 
 
 | MAX4820 Interface | 
 | ------------- |
-| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/MAXdiagram.png" width="500px"> | 
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Diagrams/MAXdiagram.png" width="500px"> | 
 
 | MAX4820 SPI Input Map  |
 | ------------- |
-| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/MaxWord.png" width="500px"> | 
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Diagrams/MaxWord.png" width="500px"> | 
 
 We can use the MAX4820 to drive two latching relays to switch power to both the GNSS receiver and radio using only a single pin (CS on the MAX4820). If we were to attempt this with conventional GPIO pins this task would require 4  pins. 
 
@@ -105,7 +105,7 @@ Author: Kamron Ebrahimi
 
 The very first locally tested prototype for this system was had a unidirectional data pathway. For rover units the data output lines from the radios were tied directly to the GNSS receiver. The radios data input line on the base station was tied directly to GNSS receiver, thus the base station was constantly wasting energy dispatching correctional RTK data even when no rover on the network was awake. Figure 1 depicts a block diagram of the old system. 
 
-![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Hardware/OldDiagram.png)
+![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature_readingQuality/Documentation/Photos/Diagrams/OldDiagram.png)
 **Figure 1**
 
 Notice how the radio output (data picked up by the radio) on the rover is directly tied to the GNSS receiver and the radio input (data being sent from the base station) is only tied to the receiver. Both lines only carry RTK correctional data. This configuration makes it impossible to remotely configure rover units on the network, and is extremely power inefficient. Figure 2 displays the new system architecture. 
