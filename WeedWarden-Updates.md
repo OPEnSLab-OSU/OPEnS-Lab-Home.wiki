@@ -1,3 +1,13 @@
+### December 4, 2019 - A Larger Team
+Author: **Brendan Miller and Colton Shaw**
+<details>
+<summary>Update</summary>
+This week we have added Alissa Bergquist onto our WeedWarden Project. She will be working on the mechanical aspects of the project. Welcome to the team Alissa!
+
+Gathering as much data with the triad and TTL have been the main task this week. At the start of next year we will have another member join us who will be involved in creating an algorithm to enhance our weed detecting ability. In order for this to happen, massive amount of data must be collected.
+
+</details>
+
 ### November 18, 2019 - Infrared Testing
 Author: **Brendan Miller and Colton Shaw**
 <details>
