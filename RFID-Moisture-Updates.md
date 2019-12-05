@@ -37,6 +37,10 @@ Future Revisions
 - Better Thermal relief connections of the GND pins of the SN74AHCT125N should be added for ease of soldering.
 - Indicator LEDs from the 3.3V and 5V power rails of this board could be added to show proper interfacing of the Interface Board.
 
+Resources
+
+* [Design Files](https://github.com/mattguo5/RFID-VWC/tree/master/Hardware/RevB)
+
 </details>
 
 ---
