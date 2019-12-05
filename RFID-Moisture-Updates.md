@@ -4,6 +4,35 @@ post newest updates at the top and have dividing lines between them:
 
 ---
 
+### Dec 5, 2019 - Unified PCB for RFID Module and Feather M0
+Author: Matt Guo
+  * Created a working unified PCB for the RFID Module and Feather M0
+
+<details>
+<summary>Show More</summary>
+Description
+
+A unified PCB that interfaces the RFID Module to the Feather M0 has been designed, soldered, and tested. This PCB contains necessary routing from the TX and RX lines (Pins 11 and 10 on the Feather M0) to the soft-serial port on the SparkFun Simultaneous RFID Reader (Pins 2 and 3 on the RFID Module). Two SN74AHCT125N Logic Level shifters are used on this board, one that level shifts from 3.3V to 5V for the RFID Module, and the other from 5V to 3.3V for the Feather M0. Below is a figure of the board file for the interface PCB.
+
+<img src=https://user-images.githubusercontent.com/39818100/70280435-42ee2980-176d-11ea-9f31-ef482e725307.png>
+
+The top layer of the board lies the 5V plane from the USB pin of the Feather M0. This is what is used to power the 5V level shifter and the RFID Module. The bottom of the board contains the common ground plane. The "Analog In" ports of the RFID Module hookup, which is based off of the same topology as an Arduino UNO, is connected to GPIO A0 - A5 of the Feather M0, should additional GPIO be needed for this design.
+
+The interface board sandwiches the Feather M0 and the RFID Module, with the RFID Module on the bottom and the Feather M0 on the top for ease of access. This is best illustrated in the pictures below.
+
+<img src=https://user-images.githubusercontent.com/39818100/70280720-f22b0080-176d-11ea-9209-cb4d07f83a17.png>
+<img src=https://user-images.githubusercontent.com/39818100/70280768-14248300-176e-11ea-9df7-96b86d155d40.png>
+
+The red bottom board is the RFID Module, and two board on top of the interface board is the Feather M0 and the Adafruit Relay Switch used to control the irrigation system.
+
+This board was also tested using the Arduino IDE and the revised Feather M0 skeleton code detailed in the previous update log. The 3.3V TX line from the Feather M0 is logic level shifted up to 5V for the RX line of the RFID Module, and the 5V TX of the RFID Module is then logic level shifted down to 3.3V for the Feather M0. The figure below illustrates proper initialization communication between the two.
+
+<img src=https://user-images.githubusercontent.com/39818100/70280306-fe628e00-176c-11ea-8b6e-fb929a156c47.png>
+
+</details>
+
+---
+
 ### Nov 21, 2019 - Deployment of Soil Moisture Dataloggers at Peoria Gardens 
 Author: Matt Guo & Max Chu
   * Adafruit Soil Moisture Sensors deployed at Peoria Gardens
