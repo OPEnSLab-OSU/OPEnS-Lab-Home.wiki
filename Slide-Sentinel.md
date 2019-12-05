@@ -2,6 +2,8 @@
 
 Project Leads: **Kamron Ebrahimi** (ebrahimk@oregonstate.edu) and **Blake Hudson** (hudsonbl@oregonstate.edu)
 
+![AGU Poster](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Diagrams/AGU%20Slide%20Sentinel%202019%20FINAL%20.png)
+
 ## Overview
 
 Landslides cost the United States an estimated $3.5 billion in infrastructural damage per year and claim the lives of 25-50 people annually. Regularly monitoring the activity of landslides (i.e. frequency and magnitude of deformations) with high spatio-temporal resolution and accuracy can provide valuable early warning information and aid in the interpretation of landslide kinematics. Traditional landslide monitoring techniques often require drilling, which is expensive, time-consuming, potentially dangerous, and limited in serviceability over time.
