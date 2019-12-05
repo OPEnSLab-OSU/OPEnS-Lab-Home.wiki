@@ -29,6 +29,12 @@ This board was also tested using the Arduino IDE and the revised Feather M0 skel
 
 <img src=https://user-images.githubusercontent.com/39818100/70280306-fe628e00-176c-11ea-8b6e-fb929a156c47.png>
 
+##Future Revisions
+- A long header connection is mandatory between the Interface Board and the RFID Module. While not a future PCB revision, additional units to be soldered should take this into account.
+- A silkscreen message for the Capacitor value size, which should be 0.1uF 0805, could be written on the top layer of the board for ease of soldering.
+- Better Thermal relief connections of the GND pins of the SN74AHCT125N should be added for ease of soldering.
+- Indicator LEDs from the 3.3V and 5V power rails of this board could be added to show proper interfacing of the Interface Board.
+
 </details>
 
 ---
