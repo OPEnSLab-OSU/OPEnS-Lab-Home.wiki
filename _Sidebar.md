@@ -27,7 +27,7 @@
 * [General Resources](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/General-Resources)
   * [IDE Setup](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/IDE-setup)
 * [Sample Code](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Sample-Code)
-* [Staff Resources](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-Resources)
+* [Staff and User Resources](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources)
   * [New Staff Startup](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/New-Staff-Startup)
 
 ### About
