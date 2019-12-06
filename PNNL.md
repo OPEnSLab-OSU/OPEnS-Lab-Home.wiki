@@ -37,11 +37,13 @@ Possible revisions that could be done with the project include implementing LoRa
 
 ## Resource List
 
-<!-- *  List of resources used
+*  [Soil Resistivity](https://en.wikipedia.org/wiki/Soil_resistivity)
 
-*  ex. [Loom GitHub](https://github.com/OPEnSLab-OSU/Loom) -->
+*  [Conductivity (electrolytic)](https://en.wikipedia.org/wiki/Conductivity_(electrolytic))
 
-### Tutorials
+*  [Loom GitHub](https://github.com/OPEnSLab-OSU/Loom)
+
+<!-- ### Tutorials
 
 <!-- *  Tutorials helpful for the project
 
@@ -51,7 +53,7 @@ Possible revisions that could be done with the project include implementing LoRa
 
 PNNL, Pressure, Temperature, EC, Flux, Probe
 
-## Refrences
+<!-- ## Refrences
 
 <!-- *  Example
 
