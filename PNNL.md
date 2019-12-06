@@ -1,5 +1,5 @@
-# PNNL | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/PNNL-updates) | [Github](https://github.com/OPEnSLab-OSU/)
-Project Leads: **__** and **__**
+# PNNL | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/PNNL-updates) | [Github](https://github.com/OPEnSLab-OSU/PNNLFluxV1)
+Project Leads: **Zack Pelster**, **Bradley Best**, and **Cara Walter**
 
 ## Overview
 
@@ -27,20 +27,20 @@ This section includes the future expectations of this project.
 
 ## Resource List
 
-*  List of resources used
+<!-- *  List of resources used
 
-*  ex. [Loom GitHub](https://github.com/OPEnSLab-OSU/Loom)
+*  ex. [Loom GitHub](https://github.com/OPEnSLab-OSU/Loom) -->
 
 ### Tutorials
 
-*  Tutorials helpful for the project
+<!-- *  Tutorials helpful for the project
 
-*  ex. [Learning About Adafruit Feathers](https://learn.adafruit.com/adafruit-feather)
+*  ex. [Learning About Adafruit Feathers](https://learn.adafruit.com/adafruit-feather) -->
 
 ## Keywords
 
 ## Refrences
 
-*  Example
+<!-- *  Example
 
-*  *Mariotte, E. (1679). Essais de Physique : ou Mémoires pour servir à la science des choses naturelles, Paris.*
+*  *Mariotte, E. (1679). Essais de Physique : ou Mémoires pour servir à la science des choses naturelles, Paris.* -->
