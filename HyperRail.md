@@ -49,7 +49,7 @@ In 2020 the HyperRail team will be working to add a third dimension so that the 
 
 ## Resource List
 
-*  List of resources used
+<!-- *  List of resources used -->
 
 *  Hardware Article: (https://www.sciencedirect.com/science/article/pii/S2468067219300483?via%3Dihub)
 
@@ -59,7 +59,7 @@ In 2020 the HyperRail team will be working to add a third dimension so that the 
 
 * In progress
 
-*  ex. [Learning About Adafruit Feathers](https://learn.adafruit.com/adafruit-feather)
+<!-- *  ex. [Learning About Adafruit Feathers](https://learn.adafruit.com/adafruit-feather) -->
 
 ## Keywords
 eGreenhouse, HyperRail, Hyperspectral 
