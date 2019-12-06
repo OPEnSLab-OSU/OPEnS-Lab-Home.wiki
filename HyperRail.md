@@ -40,7 +40,7 @@ The changing of a stand alone frame to a tripod based frame is a simple change i
 
 
 
-This system is very versatile in its implementation and utility. It can be used for a variety of sensors such as C0<sub>2</sub>, temperature, soil moisture, humidity, or any sensor system that you can imagine. It can also be used to just move an object very slowly and at a precise speed. The possibilities of the use for this system are endless. A big plus is that you can choose the user interface you want to use. If you want to get going, you can just use the application, and if you want to add more functionality you can use the Arduino interface and add/delete code you want, compile it, and run it. 
+This system is very versatile in its implementation and utility. It can be used for a variety of sensors such as CO<sub>2</sub>, temperature, soil moisture, humidity, or any sensor system that you can imagine. It can also be used to just move an object very slowly and at a precise speed. The possibilities of the use for this system are endless. A big plus is that you can choose the user interface you want to use. If you want to get going, you can just use the application, and if you want to add more functionality you can use the Arduino interface and add/delete code you want, compile it, and run it. 
 
 ## Future
 
