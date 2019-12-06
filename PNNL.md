@@ -3,23 +3,31 @@ Project Leads: **Zack Pelster**, **Bradley Best**, and **Cara Walter**
 
 ## Overview
 
-An overview of the project.
+The PNNL Flux Probe project is a collaboration between PNNL and OPEnS lab to design a probe capable of measuring pressure, temperature, fluid and bulk electrical conductivity (EC) within a riverbed.
 
 ### Description
 
-A more in-depth explanation of the purpose of the project. Only needed to go in further detail of the overview.
+The probe will be composed Delrin rod with an attached point totaling a length of 135 cm. The 5 sensors measuring pressure, temperature, and fluid EC will be placed from 5 cm (starting at the point) onwards with 25 cm spacing. The 16 ring electrodes measuring bulk EC will be distributed evenly from 5 cm to 95 cm.
 
 ### Objectives
 
-*  Objectives of the project.
+*  5 sensors measuring pressure, temperature, and fluid EC
 
-*  Objective #2
+*  16 ring electrodes measuring bulk EC
 
-*  Objective #3
+*  EC probe range of 0.001 to 0.1 S/m
+
+*  5 m underwater depth rating
+
+*  6 month battery life
+
+*  5-10 minute data collection frequency
+
+*  On-board SD card data storage
 
 ## Outcomes
 
-What are the results of the project? Include any graphs and pictures.
+With the project still in the development phase, a fully working prototype has not yet been developed. 
 
 ## Future
 
