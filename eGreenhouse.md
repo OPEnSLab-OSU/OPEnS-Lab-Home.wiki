@@ -1,4 +1,4 @@
-# Project Name | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eGreenhouse-updates) | [Github](https://github.com/OPEnSLab-OSU/)
+# Project Name | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eGreenhouse-updates) | [Github](https://github.com/OPEnSLab-OSU/eGreenhouse)
 Project Leads: Ariel Stroh, Eli Winkelman, and Zack Pelster
 
 ## Overview
@@ -18,7 +18,7 @@ Advances in gas sensors and open-source hardware (e.g., Arduino) are enabling ne
 ## Outcomes
 
 ![eGreenhouse Installation](https://images.squarespace-cdn.com/content/v1/57dade3e893fc0962ff46311/1515785431426-LTY6X5WVYN1IBW962DIP/ke17ZwdGBToddI8pDm48kDPKwGiWcE92wrPBHeZRua5Zw-zPPgdn4jUwVcJE1ZvWQUxwkmyExglNqGp0IvTJZamWLI2zvYWH8K3-s_4yszcp2ryTI0HqTOaaUohrI8PIfqpm9A7JnhdRTxR7hytfCT_8fqtnSsS9JS1wwoSqLAA/fig4.png?format=750w)
-The figure above shows time series results from a five-day deployment in an OSU greenhouse.  Temperature, RH, and Luminosity trends match expectations following the diurnal cycle.  This graph highlights the temperature dependence of the O2 sensor, a problem which requires further investigation.  Diurnal oscillations in CO2 due to photosynthesis are below the tolerance of this sensor (± 30 ppm ± 3 % of measured values) and therefore cannot be detected in this model.  Deployment in a greenhouse with higher plant density, such as commercial vegetable production, will likely render more relevant CO2 results.
+The figure above shows time series results from a five-day deployment in an OSU greenhouse.  Temperature, RH, and Luminosity trends match expectations following the diurnal cycle.  This graph highlights the temperature dependence of the O<sub>2</sub> sensor, a problem which requires further investigation.  Diurnal oscillations in CO<sub>2</sub> due to photosynthesis are below the tolerance of this sensor (± 30 ppm ± 3 % of measured values) and therefore cannot be detected in this model.  Deployment in a greenhouse with higher plant density, such as commercial vegetable production, will likely render more relevant CO<sub>2</sub> results.
 
 ## Future
 
