@@ -1,4 +1,4 @@
-# HyperRail | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/HyperRail-updates) | [Github](https://github.com/OPEnSLab-OSU/)
+# HyperRail | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/HyperRail-updates) | [Github](https://github.com/OPEnSLab-OSU/HyperRail)
 Project Leads: Ariel Stroh, Eli Winkelman, and Zack Pelster
 
 ## Overview
