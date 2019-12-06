@@ -7,7 +7,7 @@ The PNNL Flux Probe project is a collaboration between PNNL and OPEnS lab to des
 
 ### Description
 
-The probe will be composed Delrin rod with an attached point totaling a length of 135 cm. The 5 sensors measuring pressure, temperature, and fluid EC will be placed from 5 cm (starting at the point) onwards with 25 cm spacing. The 16 ring electrodes measuring bulk EC will be distributed evenly from 5 cm to 95 cm.
+The probe will be composed Delrin rod with an attached point totaling a length of 135 cm. The 5 sensors measuring pressure, temperature, and fluid EC will be placed from 5 cm (starting at the point) onwards with 25 cm spacing. The 16 ring electrodes measuring bulk EC will be distributed evenly from 5-95 cm. The head of the device containing all the electronics will be tethered to the rod to allow it to be safely pounded into the riverbed without damaging the electronics. The initial phase of the project aims to implement the 5 sensors measuring pressure, temperature, and fluid EC. The revision phase will consist of integrating the 16 ring electrodes. The final phase aims to get the probe production-ready.
 
 ### Objectives
 
@@ -19,19 +19,21 @@ The probe will be composed Delrin rod with an attached point totaling a length o
 
 *  5 m underwater depth rating
 
-*  6 month battery life
+*  6-month battery life
 
 *  5-10 minute data collection frequency
 
-*  On-board SD card data storage
+*  Onboard SD card data storage
 
 ## Outcomes
 
-With the project still in the development phase, a fully working prototype has not yet been developed. 
+With the project still in the initial phase, a fully working prototype has not yet been developed. So far the 5 sensors measuring pressure, temperature, and fluid EC have been developed but not tested in conjunction with the probe.
 
 ## Future
 
-This section includes the future expectations of this project.
+The revision phase will consist of implementing the 16 ring electrodes and the following final phase will get the probe production-ready.
+
+Possible revisions that could be done with the project include implementing LoRa for wireless data transmission and the creation of a device to easily extract the probe from the riverbed.
 
 ## Resource List
 
@@ -46,6 +48,8 @@ This section includes the future expectations of this project.
 *  ex. [Learning About Adafruit Feathers](https://learn.adafruit.com/adafruit-feather) -->
 
 ## Keywords
+
+PNNL, Pressure, Temperature, EC, Flux, Probe
 
 ## Refrences
 
