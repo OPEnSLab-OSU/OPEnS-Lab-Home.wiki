@@ -9,6 +9,8 @@ Our senior design team members are Lillian Peters, Jessica Chaplen, Kathleen Lar
 
 This page will be updated biweekly with links to memos detailing our progress.
 ***
+[Biweekly Memo 5](https://docs.google.com/document/d/1ahEu1uNt9AzSFW4QO6fL3--i9l6RXRMQywlSRNDDwq4/edit?usp=sharing): This memo includes results from our second round of dry tests, a brief recap of our client meeting on Tuesday 12/3, and details about some of our concerns so far. It includes the known issues document that we presented at the client meeting.
+***
 [Biweekly Memo 4](https://docs.google.com/document/d/1gGTKmxQ0ygHA9rLIaOJ3PpODmFmLuIhfIi96m2a0S6k/edit?usp=sharing): This memo includes initial results from our cross-contamination testing as well as a preliminary draft of our field testing and DNA preservation protocols. 
 ***
 [Biweekly Memo 3](https://docs.google.com/document/d/1cxwuRLMK7cP4AD1pSwIzJ18x5PfQyQON2jFpTPuV9LA/edit?usp=sharing): This memo includes our cross-contamination testing protocol, our dye concentration calculations, and an explanation of our [preliminary decision matrix](https://drive.google.com/a/oregonstate.edu/file/d/1nlRuz4lUQTpkc1QTCgvl06eBZwOZYEKd/view?usp=sharing) for field testing. We have also updated our timeline for cross-contamination testing. 
