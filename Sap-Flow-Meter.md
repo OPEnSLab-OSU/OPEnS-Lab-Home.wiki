@@ -31,7 +31,7 @@ Last year a set of 1.5 mm PCB probes was created to allow users to reuse probes.
 
 This year, we are experimenting with flex PCBs.  Using flexible probes allows a single set of probes to be easily reused in trees of multiple sizes without brittle protrusions.  Small steel rods are attached to allow for easy insertion and removal.
 
-![](https://user-images.githubusercontent.com/Orphan-Images/20191126_165032.jpg)
+![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/20191126_165032.jpg)
 </details>
 
 **Power**
