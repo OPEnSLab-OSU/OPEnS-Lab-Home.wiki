@@ -56,7 +56,7 @@ Our second round of testing compared a wheatstone bridge measurement circuit for
 
 Even after adjusting the offset, the wheatstone bridge INA125 configuration resulted in better results than the original PT100 data.  Error bars on this graph are 0.5%
 
-![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/Normalized Adafruit and Normalized INA125 Voltage Divider(1).pngg)
+![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/Normalized Adafruit and Normalized INA125 Voltage Divider(1).png)
 
 Our next round of tests will involve a wider temperature range to more accurately reflect the operating conditions of the system.
 </details>
