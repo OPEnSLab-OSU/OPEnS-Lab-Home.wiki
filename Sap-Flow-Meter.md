@@ -48,15 +48,15 @@ To ensure power efficiency, we used a switching topology.  Switching power suppl
 <summary>Show More</summary>
 After phasing out the thermocouple last Spring, Sapflow transitioned to using platinum RTDs (Resistance Temperature Detectors).  We have been experimenting Adafruit RTD amplifier and Texas Instruments INA125 instrumentation amplifier.  The first set of comparisons between a Fluke Industrial Thermometer and the two amplifiers revealed that a simple four-wire method of resistance compensation would not lead to accurate enough readings from the INA125.  PT100 readings are from the Adafruit amplifier.  The INA125 readings were measured using a Feather M0 ADC, and so had to be mathematically converted to temperature readings. Error bars on this graph are 1.0%
 
-![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/Adafruit\ \and\ \Normalized\ \INA125\ \Voltage\ \Divider.png)
+![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/Adafruit-and-Normalized-INA125-Voltage-Divider.png)
 
 Our second round of testing compared a wheatstone bridge measurement circuit for the INA125 with a Fluke industrial thermometer.  We found that the data showed high amounts of linearity, allowing a simple slope and intercept adjustment to produce the following graphs:
 
-![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/Wheatstone Bridge vs Fluke.png)
+![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/Wheatstone-Bridge-vs-Fluke.png)
 
 Even after adjusting the offset, the wheatstone bridge INA125 configuration resulted in better results than the original PT100 data.  Error bars on this graph are 0.5%
 
-![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/Normalized Adafruit and Normalized INA125 Voltage Divider(1).png)
+![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/Normalized-Adafruit-and-Normalized-INA125-Voltage-Divider(1).png)
 
 Our next round of tests will involve a wider temperature range to more accurately reflect the operating conditions of the system.
 </details>
