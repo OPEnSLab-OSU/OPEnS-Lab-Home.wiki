@@ -1,5 +1,5 @@
 # Sap Flow Meter | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/sap-flow-meter-updates) | [Github](https://github.com/OPEnSLab-OSU/)
-Project Leads: **__** and **__**
+Project Leads: Marshal Horn, Joshua Barksdale, Vladimir Vesely
 
 ## Overview
 
@@ -41,7 +41,7 @@ To ensure power efficiency, we used a switching topology.  Switching power suppl
 **Measurement**
 <details>
 <summary>Show More</summary>
-After phasing out the thermocouple last Spring, Sapflow transitioned to using platinum RTDs (Resistance Temperature Detector).  We have been experimenting Adafruit RTD amplifier and Texas Instruments INA125 instrumentation amplifier.  The first set of comparisons between a Fluke Industrial Thermometer and the two amplifiers revealed that a simple four-wire method of resistance compensation would not lead to accurate enough readings from the INA125.  PT100 readings are from the Adafruit amplifier. 
+After phasing out the thermocouple last Spring, Sapflow transitioned to using platinum RTDs (Resistance Temperature Detectors).  We have been experimenting Adafruit RTD amplifier and Texas Instruments INA125 instrumentation amplifier.  The first set of comparisons between a Fluke Industrial Thermometer and the two amplifiers revealed that a simple four-wire method of resistance compensation would not lead to accurate enough readings from the INA125.  PT100 readings are from the Adafruit amplifier. 
 
 Our second round of testing will be using a wheatstone bridge for the INA125.  With well matched resistors this will create a larger and more accurate differential voltage, hopefully improving the viability of the INA125.
 </details>
@@ -49,7 +49,7 @@ Our second round of testing will be using a wheatstone bridge for the INA125.  W
 **Data Transmission**
 <details>
 <summary>Show More</summary>
-ORA is a long range communication standard.  We have been able to establish bidirectional communication between modules, but have not yet integrated LORA with the overall system.
+LORA is a long range communication standard.  We have been able to establish bidirectional communication between modules, but have not yet integrated LORA with the overall system.
 </details>
 
 ## Future
