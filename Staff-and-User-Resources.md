@@ -146,21 +146,23 @@ Circuit Skills: Electronics Enclosures
 <details>
 <summary>Show More</summary>
 
-Also, find our guide [here](https://drive.google.com/file/d/1af60pUFlQdds9oe00LOOtc-Vhovs4OM2/view) or [click here](https://business.oregonstate.edu/DAMlab/guides/3d-printing-guide) for more info.
+You will need to either 1) Create your own 3D model and export to a .stl file (see below) or 2) Find the model you need on [Thingiverse](https://www.thingiverse.com/) or a similar website, and download or download and export to a .stl file.
+
+See [here](https://business.oregonstate.edu/DAMlab/guides/3d-printing-guide) for another guide.
 
 ### Software
-There are two FREE programs we use mostly here: Fusion360 and OpenSCAD.
+There are two FREE programs we use mostly here: Autodesk Fusion360 and OpenSCAD.
 
 #### Fusion 360
 Start by making a free student account [here](https://www.autodesk.com/products/fusion-360/students-teachers-educators).
 Download the Fusion360 application.
-Learn to use, start with these [YouTube tutorials](https://www.youtube.com/watch?v=5ah_SXfcZus&list=PL40d7srwyc_Ob77ioP5314_klrB4E0W7x) and watch Lessons 1-8 [here](https://f360ap.autodesk.com/courses/getting-started-in-fusion-360) to learn how files work in the program:.
+Start with these [YouTube tutorials](https://www.youtube.com/watch?v=5ah_SXfcZus&list=PL40d7srwyc_Ob77ioP5314_klrB4E0W7x) and watch Lessons 1-8 [here](https://f360ap.autodesk.com/courses/getting-started-in-fusion-360) to learn how files work in the program:.
 And watch this [3D printing specific tutorial for Fusion360](https://www.youtube.com/watch?v=tCoGArsjyco) to output your design as .stl files.
 Pros:
 * Industry-standard software platform
 * Free educational account
 * Nice interface
-* realistic 3D renderings with many different material skins and backgrounds (just for looks really)
+* Realistic 3D renderings with many different material skins and backgrounds (just for looks really)
 Cons:
 * Not as easy or intuitive to share and modify parameters of designs with others
 * Can be expensive to maintain license when you graduate
@@ -182,16 +184,22 @@ Cons:
 * **Access**: See Lab Access page for [OPEnS 3D printing etiquette](http://www.open-sensing.org/access-safety)
 
 #### Design Tips
-* The mesh or surface of the 3D model must be watertight and a solid. More technically, all faces of the object must construct one or more closed volume entities. When the faces are not fully closed, they produce gaps or holes in the model and those holes and gaps will keep the model from printing correctly.
+* **Use overhangs conservatively.** If possible, angle them by 45+ degrees.
+* **Keep it as simple as possible.** Limit your use of complicated features such as bridges or patterns.
+* Most printers will be unreliable for features smaller than 1mm. **Where possible, thicken walls and increase the size of small features.** If not, think of ways to perform the same
+function with a larger feature elsewhere in the design.
+* **Make sure at least one outer face is large and flat.** This will be the base of the print that
+will adhere to the bed of the printer. An angled face will not work very well.
+* The mesh or surface of the 3D model must be **watertight and a solid**. More technically, all faces of the object must construct one or more closed volume entities. When the faces are not fully closed, they produce gaps or holes in the model and those holes and gaps will keep the model from printing correctly.
 * Your model does not need to be manually hollowed out.
 * If possible, build your model in millimeters, or convert to mm when you get ready to print your file.
 * Make sure you delete any 2D elements from your model that were used to create sweeps, lofts or other complex shapes. If these elements remain in your file, they can cause naked edge problems. Remove them as you go and it will be easier to have a clean print. Remember that your model has to be a SOLID watertight object. It cannot contain 2D planes, lines or other elements that can exist in the native modeling format. 2D objects cannot be printed, even if assembled into a "box" or another solid-looking volume. The pieces must be welded together and solid forms created to be printed.
 * Before scheduling your first job, come by our lab to do a geometry check. Model designs containing holes and gaps adversely affect the quality of the printed model. Third-party software for this purpose attempts to fix the geometry of problematic files. Many companies that provide 3D printing services have a file upload that you can use to check to see if your file is OK before submitting. Another good tool to use is a product called [NetFabb](https://www.autodesk.com/products/netfabb/overview). They have a free version (netfabb Basic) that you can download, as well as a pay version, that will help you analyze problems with your STL file. They also provide a [cloud service](https://service.netfabb.com/login.php) that can check your files. For help using NetFabb, see a Shapeways [tutorial](https://www.shapeways.com/tutorials/how_to_use_meshlab_and_netfabb). [MeshLab](http://www.meshlab.net/) is another program that you can use to analyze your files.
-* If your model is made up of multiple parts, submit each part as a separate STL file. The parts can be laid out in the machine in different orientations that will optimize the print for both cost and print time.
+* If your model is made up of multiple parts, export each part as a separate STL file. The parts can be laid out in the machine in different orientations that will optimize the print for both cost and print time.
 * Use your software’s help files and the vendor’s websites to search for information on 3D printing. [Rhino provides a link](https://wiki.mcneel.com/rhino/faqclosedsolids.) to help with 3D rendering.
 * There are sites that help with the commands needed to correct many problems with a model: Rhino has a page on [checking/repairing meshes](http://docs.mcneel.com/rhino/5/help/en-us/commands/meshrepair.htm).
 * It may be necessary to convert your solid to a mesh. Please see your software for steps on how to accomplish this.
-* Things to be careful of:
+* **Things to be careful of:**
    * degenerate faces - Mesh faces that have 0 area
    * zero-length edges - Edges with no length, created by degenerate faces
    * nonmanifold edges - Faces that have more than one face connected to a single edge
@@ -200,18 +208,36 @@ Cons:
    * faces that could make it better if their directions were flipped? The faces in a mesh object should point in a consistent direction
    * disjoint pieces - Mesh objects that do not connect but are considered a single mesh
 
+#### Using a Slicer
+A Slicer is a program that translates a 3D Model into instructions for a printer (sliced into 2D
+layers) based on a group of settings. There are several slicers, each with slight variations in their
+settings, but we use Lulzbot's edition of Cura for the TAZ printer, Simplify3D for the Fusion3 F400-S, and Prusa's edition of Slic3r for the Prusa i3 MK3S. For each program, you will want to export the file as gcode to the respective printer's SD card.
+
+#### Starting the print for all printers
+* Scan the QR code for logging your print, and fill out the form completely.
+* Check the filament spool (or resin reservoir) currently loaded in the printer. Consider the weight of your part (as given by the slicer program) and know that each spool starts with 1KG of material. If it appears to not have enough plastic or you are unsure, ask a lab technician for assistance.
+* Prepare the print bed per each machine's guidance.
+* Check the printer for loose materials accidentally set on or next to the print bed or any moving part. The print bed should not have plastic adhered to it.
+
 #### Printing with TAZ LULZBOT
+* Cura Lulzbot Edition has a great starter guide located [here](https://www.lulzbot.com/cura-lulzbot-edition-quick-start-guide).
 * Open **CURA** software
 * Click on the **LOAD MODEL** icon and locate the .stl file you wish to print
 * The design should appear immediately after loading (sometimes it might be very very tiny, but it's there and you'll scale it in following steps).
 * Chose print quality. Go to **File > Open > Profile > Documents > 3DPrinter > PrintProfiles**.
 * In the PrintProfiles folder, you can choose **Fast**, **Standard**, or **High**-quality settings.
 * You will likely need to re-orient or scale your object. Do this by using the **ROTATE**, **SCALE**, and/or **MIRROR** icons at the bottom of the screen. Keep in mind some orientations are better than others, consult with the OPEnS technicians your first time, or if you have questions.
-* Click on **CONTROL**. Set the nozzle to appropriate temperature according to the material being used.
+* Remove the SD card from the Taz Lulzbot and insert it into the computer
+
+![SD card location for Taz Lulzbot](https://drive.google.com/a/oregonstate.edu/file/d/1fbnOSj3WZ-WkxIf8J4qIrrSxXu4yEstA/view?usp=sharing)
+* Export your gcode file to the SD card, safely eject, and re-insert into printer slot.
+* Move the print head out of the way. Use either ABS paste or hairspray to evenly coat the print surface. Do not get adhesive on any other part of the printer. If you do, let an OPEnS technician know so they can clean it before the remaining steps.
+* On the printer, click on **CONTROL**. Set the nozzle to appropriate temperature according to the material being used.
    * ABS settings: Extruder 240⁰C, Bed 110⁰C, Removal 50⁰C
    * PLA settings: Extruder 205⁰C, Bed 60⁰C, Removal 45⁰C
    * NYLON 645 settings: Extruder 242⁰C, Bed 30⁰C, Removal 60⁰C
-* Set bed to appropriate temperature according to the material used
+* Set bed to appropriate temperature according to the material used.
+* Select your file in the interface.
 * Click **Print**.
 * Monitor your print closely for **at least the first 2 layers** before cleaning up and leaving your space.
 
@@ -220,12 +246,21 @@ Cons:
 * Click on the **LOAD MODEL** icon and select the .stl file you wish to print.
 * You will likely need to re-orient or scale your object. Do this by using the **ROTATE**, **SCALE**, and/or **MIRROR** icons at the bottom of the screen. Keep in mind some orientations are better than others, consult with the OPEnS technicians your first time, or if you have questions.
 * Select the Print Settings you would like to use in the drop-down menu on the right side of the screen. **0.15mm QUALITY MK3** is a good general-purpose setting. 
-* Select the type of filament you are using. Make sure the right filament is loaded into the printer.
+* Select the type of filament you are using. Make sure the right filament is loaded into the printer and it is sufficient for your print.
 * Click the **Slice Now** button and save the .gcode file to the SD card for the printer.
+* Insert the SD card into the slot in the printer.
+* Do not use any adhesives on the Prusa bed.
 * Push the knob on the printer when on the main info screen and select the **Print from SD** option. Select the file you wish to print.
 * Monitor your print closely for **at least the first 2 layers** before cleaning up and leaving your space.
 
 #### Printing with Fusion 3
+* Simplify3D has a great starter guide located [here](https://www.simplify3d.com/support/quick-start-guide/).
+* After exporting your gcode to the SD card, safely eject the card from the computer and then place it back into the Fusion3 F400 immediately.
+![Fusion2 F400-S SD card location](https://drive.google.com/a/oregonstate.edu/file/d/1fcQPbTaN9OsbeKSe-Nh60aR-BGDInDlr/view?usp=sharing)
+* Move the print head out of the way. Use either ABS paste or hairspray to evenly coat the print surface. Do not get adhesive on any other part of the printer. If you do, let an OPEnS technician know so they can clean it before the remaining steps.
+* Turn on the printer and wait for it to start up. If the printer was already on before inserting the SD card, press the orange reset button or cycle power and wait for it to reboot.
+* Using the printer's control panel, locate your file. Select it and start the print.
+* The printer will begin a heatup cycle; this should take several minutes. You are required to stay until the first layer is done printing. If the plastic is not adhering to the bed or if something goes wrong, stop the print and talk to a lab technician.
 * [About the Fusion3 F400](https://www.fusion3design.com/f410-3d-printer/)
 * [Certified Materials](https://www.fusion3design.com/material-options/)
 * [Fusion3 F400 manuals](https://www.fusion3design.com/manuals/)
@@ -252,7 +287,7 @@ Cons:
 <summary>Show More</summary>
 
 ### Safety
-*  [OSU Saftey Training](https://ehs.oregonstate.edu/laser/training/introduction)
+*  [OSU Safety Training](https://ehs.oregonstate.edu/laser/training/introduction)
 *  [Fact Sheet](https://ehs.oregonstate.edu/sites/ehs.oregonstate.edu/files/pdf/si/lasercuttersi.pdf)
 
 ### Design in Fusion 360
@@ -260,12 +295,29 @@ Cons:
 *  [sculpteo guide](https://www.sculpteo.com/blog/2017/06/14/use-fusion-360-cad-software-for-laser-cutting/)
 
 ### Steps after Finishing the Design
-* Acquire the materials you want to cut. See a list of approved materials from [ATXHackerspace] (http://atxhackerspace.org/wiki/Laser_Cutter_Materials). Also, purchase a sheet or two of cardboard to cut a test design to prove it will work on your desired material.
+* Acquire the materials you want to cut. See a list of approved materials from [ATXHackerspace](http://atxhackerspace.org/wiki/Laser_Cutter_Materials). Also, purchase a sheet or two of cardboard to cut a test design to prove it will work on your desired material.
 * **Materials must have original labels and be approved by OPEnS technicians before use**
 * Schedule a cut time on our [OPEnS portal](https://calendly.com/bodor-opens/cut-etch)
 * Show up at your scheduled time with labeled materials and your design as a .DXF file
 * Eye protection and other safety gear as appropriate shall be worn during laser operation
 * Trained OPEnS technicians alone are authorized to operate the laser cutter
+
+### [Quick start guide and maintenance (for trained OPEnS staff only)](https://docs.google.com/document/d/1LpGP2CI4Uy9dJ9jxGfhXWE6bQ8V5VnlFlmToSEwqrfM/edit?usp=sharing)
+* Maintenance
+  * Clean five reflectors and focus lens prior to each use (use Kimwipes and 99% isopropyl alcohol)
+  * Clean the cutting chamber to ensure it is free of dust prior to each use
+  * Clean water tank and change circulating water weekly. Use purified water.
+  * Clean guard rail every 2 weeks.
+  * Clean exhaust fan as needed.
+* Check prior to power on
+  * No bubble in water laser tube
+  * All electrical wire terminals intact
+  * Pull laser head to check smooth movement 
+  * Move crossbeam front and back to confirm noise free
+* Check while on
+  * Exhaust fan is not noisy (indicates it is dirty)
+  * No excursion in light path (all reflectors are lined up appropriately)
+  * Press direction key to test normal movement of laser head
 
 ### Troubleshooting
 *  [Laser cutter is not cutting through material](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Laser-cutter-not-cutting)
