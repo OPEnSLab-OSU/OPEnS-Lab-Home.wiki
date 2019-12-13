@@ -1,4 +1,4 @@
-# Project Name | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnSampler-updates) | [Github](https://github.com/OPEnSLab-OSU/OPEnSampler)
+# OPEnSampler | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnSampler-updates) | [Github](https://github.com/OPEnSLab-OSU/OPEnSampler)
 Project Leads: **Hadi** and **Bao Nquyen**
 
 Email: OPEnSampler@lists.oregonstate.edu
