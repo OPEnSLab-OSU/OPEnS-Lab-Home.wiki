@@ -13,7 +13,6 @@ The machine is programmed to run a demo sequence for AGU which includes FLUSH ->
 
 With high internal pressure is that water might get pushed to other main-valve connector and introduce contamination for later run. By slowing the motor down, we allow more time for water to go through the valve that connected to the target bag but will lower the overall flow-rate. To meet the EPA requirement for attaining representative samples of suspended sediments, the required flow-rate for this 11/64" ID tubing is 550+ mL/min [[Link](http://www.open-sensing.org/opensamplerblog/2017/8/30/nhk8xqiawnmvm1xz3hcew7boq2mboy)]. More testing will be done to determine if slowing the motor down is a viable option.
 
-
 </details>
 
 ---
