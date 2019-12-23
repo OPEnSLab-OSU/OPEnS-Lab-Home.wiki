@@ -19,7 +19,7 @@ The current design uses a rigid frame made with aluminum extrusion cut to length
 <details>
 <summary>Show More</summary>
 
-* Max pump rate: 0.5 L/min
+* Max pump rate: 0.6 L/min
 * Microcontroller: [Feather M0 Wifi](https://www.adafruit.com/product/3010)
 * 24 foil-lined bags, store up to 250mL - 5.80L total
 * Mechanical support + Lock for bag
