@@ -12,7 +12,7 @@ Long term power conservation is very important in remote sensor package deployme
 Hypnos has the ability to completely cut off power for peripherals while keeping the feather awake to run deep sleep code. More than just a powerboard, the Hypnos board comes with high precision real-time clock DS3231 and a microSD card for logging data during operation.
 
 ### Specification
-* Ability to fully control 3.3V rail and 5V rail (if powered from USB)
+* Ability to fully control 3.3V rail **(0.4A Max)** and 5V rail **(0.6A Max)** (if powered from USB)
 * Feature RTC DS3231 on I2C protocol
 * MicroSD card slot
 * Header row for stacking FeatherWing with same power control
@@ -39,7 +39,7 @@ Here is the repo on [GitHub](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos)
 
 * **Feather Rail:** connect directly to your Feather. Anything connected to this rail will have their power constantly on and only turn off in **Shipment Mode**. Power Control will not work on this rail.
 
-* **Sensor/Power Rail:** connect directly to your sensor board which you wish to turn power on/off. The 5V and 3V outputs are controlled. Digital and Analog pin on this rail connect directly to the Feather.
+* **Sensor/Power Rail:** connect directly to your sensor board which you wish to turn power on/off. The 5VUSB pin and 3V pin are controlled within the rail. Digital and Analog pin on this rail connect directly to the Feather. Extra 3V|5V with LEDs are for external plug for prototyping.
 
 **To control the power rails:**
 
