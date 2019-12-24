@@ -55,3 +55,5 @@ Feel free to contact the lab/developer if you have other ideas to solve, improve
 
 ## Reference
 
+* [eDNA AGU 2019 Poster](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos/files/3996793/eDNA.poster_jsspptx.2.pdf)
+
