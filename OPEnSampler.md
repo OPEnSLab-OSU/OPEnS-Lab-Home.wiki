@@ -5,7 +5,7 @@ Email: OPEnSampler@lists.oregonstate.edu
 
 ## Overview
 
-The OPEnSampler is an openly published water sampler capable of sampling from various sources into either mylar bags or hard plastic bottles. Printed circuit boards interface with an Feather M0 microcontroller to control an array of 24 solenoid valves, allowing the sampling containers to be sealed from the environment when they are done filling. The frame is assembled with Misumi's 15mm aluminum extrusion, cut to length by the manufacturer. The universal mounting system of aluminum extrusion allows users to add their own modifications to the sampler, such as sensors or additional mechanical components. The entire device fits in Pelican's 80QT Wheeled Cooler which retains ice for up to 7 days. 
+The OPEnSampler is an openly published water sampler capable of sampling from various sources into either mylar bags or hard plastic bottles. Printed circuit boards interface with an Feather M0 microcontroller to control an array of 24 solenoid valves, allowing the sampling containers to be sealed from the environment when they are done filling. The frame is assembled with Misumi's 15mm aluminum extrusion, cut to length by the manufacturer. The universal mounting system of aluminum extrusion allows users to add their own modifications to the sampler, such as sensors or additional mechanical components. The entire device fits in Pelican's 80QT Wheeled Cooler which retains ice for up to 10 days. 
 
 ![OPEnSampler2019](https://user-images.githubusercontent.com/48141945/71384465-533c3c00-2596-11ea-843a-088a77462cbc.jpg)
 
