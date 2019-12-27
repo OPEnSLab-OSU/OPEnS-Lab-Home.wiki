@@ -1,5 +1,6 @@
 Author: Bao Nguyen
-Date:
+
+Date: September 9, 2019
 
 When looking for a new pump for the eDNA project, we found this tiny pump on [Amazon](https://www.amazon.com/Peristaltic-Dosing-Vacuum-Aquarium-Analytical/dp/B07HDQJT8P/ref=sr_1_4?keywords=peristaltic%2Bpump&qid=1552694540&s=gateway&sr=8-4&th=1) that delivers the desired flow-rate as well as pressure. However, the noise created by the motor is enough to corrupt all of our I2C sensors, thus hang the whole system. 
 
