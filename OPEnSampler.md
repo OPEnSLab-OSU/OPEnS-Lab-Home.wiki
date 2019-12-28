@@ -60,7 +60,7 @@ The current update include:
 
 ## Resource List
 
-*  [Bill of Materials]( )
+*  [Bill of Materials](https://docs.google.com/spreadsheets/d/1CiQBcN_FwdCR2p2slGNNoMuiKQWvrlUARlanEUn93Fc/edit?usp=sharing)
 
 *  [Code]( )
 
