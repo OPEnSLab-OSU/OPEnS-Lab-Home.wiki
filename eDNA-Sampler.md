@@ -35,7 +35,7 @@ We are currently working on the filter unit assembly and the electronic side of 
 
 ## Resource List
 
-*  List of resources used
+*  [How to assemble Power Module V2](https://www.youtube.com/watch?v=SoiEVVDi04w)
 
 <!---*  [eDNA GitHub](https://github.com/OPEnSLab-OSU/eDNA)
 
