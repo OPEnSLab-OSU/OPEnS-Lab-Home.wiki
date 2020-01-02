@@ -1,5 +1,39 @@
 ## Hypnos updates
 
+### January 2, 2020 - Hardware fix limitation
+Author: Bao Nguyen
+  * A diode can reduce current draw to 30uA
+
+<details>
+<summary>Show More</summary>
+
+The current issue is that when the Feather goes to sleep, there is 300uA leak when 3.3V rail is shutdown and SPI pins return to pulled up. The first attempt for hardware patch is adding a sckotky diode like below. The probes are between the 3.3V RAIL and the VCC of the uSD card.
+
+<img src="https://user-images.githubusercontent.com/48141945/71691480-5be1fe80-2d5c-11ea-8ce6-95706ec6979c.jpg" width="90%" /> 
+
+Just like any other SD card code, once communication is completed, the 3V3 rail is switched off. With the diode, we goes from 300uA to around 30 uA.
+
+<img src="https://user-images.githubusercontent.com/48141945/71693160-9b124e80-2d60-11ea-9169-66bc8bfa0972.jpg" width="90%" /> 
+
+We were able to to archive 0uA (based on the accuracy of the multi-meter), **with** and **without** the diode through software.
+
+```
+digitalWrite(5, HIGH); //< Disabling all pins before going to sleep.
+digitalWrite(6, LOW);
+pinMode(23, INPUT);
+pinMode(24, INPUT);
+pinMode(10, INPUT);
+```
+
+![0uA](https://user-images.githubusercontent.com/48141945/71693304-fba18b80-2d60-11ea-96c2-71a9297b4302.jpg)
+![0uA](https://user-images.githubusercontent.com/48141945/71693298-f93f3180-2d60-11ea-807d-c4a64430cc78.jpg)
+
+The hardware can help reduce sleep current down to 10 times, but software fix will be more efficient.
+
+</details>
+
+---
+
 ### November 25, 2019 - Software fix for Hypnos V2 under testing
 Author: Bao Nguyen + Grayston
   * SD card seem to have it SPI pins leak current back to 3Vrail
