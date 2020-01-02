@@ -9,7 +9,7 @@ Author: Bao Nguyen
 
 Operating voltage of uSD is 2.7V to 3.3V. The first spec is that forward voltage drop at 150mA need to be lower than 0.5V. If voltage drop exceed this number, the SD card is not guaranty to have enough power to write. Next criteria would be low reverse current at 3.3V reverse voltage.
 
-In the previous post, we use [CUS10S30](https://www.digikey.com/product-detail/en/toshiba-semiconductor-and-storage/CUS10S30H3F/CUS10S30H3FCT-ND/5114377) . This diode has lower forward voltage drop and 30uA leakage current at 3.3V. 30uA and 1.7V (after reverse voltage drop) is enough to light up the power LED.
+In the previous post, we use [CUS10S30](https://www.digikey.com/product-detail/en/toshiba-semiconductor-and-storage/CUS10S30H3F/CUS10S30H3FCT-ND/5114377) . This diode has low enough forward voltage drop and 30uA leakage current at 3.3V. 30uA and 1.7V (after reverse voltage drop) is enough to light up the power LED.
 
 Let's pick an diode with lower leakage current:
 * [SM5817PL-TP](https://www.digikey.com/product-detail/en/micro-commercial-co/SM5817PL-TP/SM5817PL-TPMSCT-ND/1793410) - Vf 0.3V at 200mA, 3uA reverse current at 3.3V
