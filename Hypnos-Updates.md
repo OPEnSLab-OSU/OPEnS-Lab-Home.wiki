@@ -7,7 +7,7 @@ Author: Bao Nguyen
 <details>
 <summary>Show More</summary>
 
-The current issue is that when the Feather goes to sleep, there is a 300uA leak when 3.3V rail is shutdown and SPI pins return to pulled up. The first attempt for the hardware patch is adding a Schottky diode like below. The probes are between the 3.3V RAIL and the VCC of the uSD card.
+The current issue is that when the Feather goes to sleep, there is a 300uA leak when 3.3V rail is shutdown and SPI pins return to pulled up. The first attempt for the hardware patch is adding a Schottky diode like below. The probes are between the 3.3V RAIL and the VCC of the uSD card. uSD card has [operating voltage](https://components101.com/misc/microsd-card-pinout-datasheet) : 2.7V to 3.3V.
 
 <img src="https://user-images.githubusercontent.com/48141945/71691480-5be1fe80-2d5c-11ea-8ce6-95706ec6979c.jpg" width="90%" /> 
 
