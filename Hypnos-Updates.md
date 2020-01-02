@@ -18,6 +18,8 @@ Let's pick an diode with lower leakage current:
 
 </details>
 
+---
+
 ### January 2, 2020 - Hardware fix limitation
 Author: Bao Nguyen
   * A diode can reduce current draw to 30uA
