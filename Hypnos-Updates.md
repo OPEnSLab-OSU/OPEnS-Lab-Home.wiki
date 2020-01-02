@@ -11,7 +11,7 @@ The current issue is that when the Feather goes to sleep, there is a 300uA leak 
 
 <img src="https://user-images.githubusercontent.com/48141945/71691480-5be1fe80-2d5c-11ea-8ce6-95706ec6979c.jpg" width="90%" /> 
 
-Just like any other SD card code, once communication is completed, the 3V3 rail is switched off. With the diode, we go from 300uA to around 30 uA.
+Just like any other SD card code, once communication is completed, the 3V3 rail is switched off. With the diode, we go from 300uA to around 30 uA. With 30 uA, the 3.3V LED will still turn on dimly.
 
 <img src="https://user-images.githubusercontent.com/48141945/71693160-9b124e80-2d60-11ea-9169-66bc8bfa0972.jpg" width="90%" /> 
 
@@ -28,7 +28,7 @@ pinMode(10, INPUT);
 ![0uA](https://user-images.githubusercontent.com/48141945/71693304-fba18b80-2d60-11ea-96c2-71a9297b4302.jpg)
 ![0uA](https://user-images.githubusercontent.com/48141945/71693298-f93f3180-2d60-11ea-807d-c4a64430cc78.jpg)
 
-The hardware can help reduce sleep current down to 10 times, but software fix will be more efficient
+The hardware can help reduce sleep current down to 10 times, but software fix will be best.
 
 </details>
 
