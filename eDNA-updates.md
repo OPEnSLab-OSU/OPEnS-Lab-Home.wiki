@@ -18,7 +18,7 @@ With 12V input (measured current), 5V output:
 * At no load    => I = 0.38mA , regulator switching frequency is 2.48KHz
 * Shutdown      => I = 97uA, regulator off
 
-For the SN74AHC1G04DBVR, current draw when its output is LOW is close to 0uA (too low for our multi-meter). Near 1.2 uA when its output is HIGH:
+For the [SN74AHC1G04DBVR](https://www.digikey.com/product-detail/en/texas-instruments/SN74AHC1G04DBVR/296-1089-1-ND/276357) inverter, current draw when its output is LOW is close to 0uA (too low for our multi-meter). Near 1.2 uA when its output is HIGH:
 
 <img src="https://user-images.githubusercontent.com/48141945/71706151-0297c080-2d98-11ea-834f-a96ebb87daae.jpg" width="70%" />
 
