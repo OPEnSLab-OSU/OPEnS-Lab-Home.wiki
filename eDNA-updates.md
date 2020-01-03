@@ -2,6 +2,36 @@
 
 <img align="right" src="https://user-images.githubusercontent.com/48141945/69107199-73bc2800-0a25-11ea-9a95-4245f6efa430.jpg" width="20%">
 
+### January 2, 2020 - Debug - Power 7.3 
+Author: Bao Nguyen
+  * Flipping the logic for D-flipflop output
+
+<details>
+<summary>Show More</summary>
+
+`Issue: The D-Flipflop was unable to turn on/off the regulator with Shutdown/RTC trigger. The output of the FlipFlop was wrong for the LMR16006Y.`
+
+`Solution: Place an low-power inverter at the output of the Flipflop`
+
+Providing the LMR16006Y with 12V power supply, we got 5.0V as expected at the output. 
+With 12V input (measured current), 5V output:
+* At no load    => I = 0.38mA , regulator switching frequency is 2.48KHz
+* Shutdown      => I = 97uA, regulator off
+
+For the SN74AHC1G04DBVR, current draw when its output is LOW is close to 0uA (too low for our multi-meter). Near 1.2 uA when its output is HIGH:
+
+<img src="https://user-images.githubusercontent.com/48141945/71706151-0297c080-2d98-11ea-834f-a96ebb87daae.jpg" width="70%" />
+
+| No load | Shutdown Mode |
+|---------|---------------|
+| ![Noload](https://user-images.githubusercontent.com/48141945/71706251-98335000-2d98-11ea-980b-167e873f7802.jpg)  | ![Shutdown](https://user-images.githubusercontent.com/48141945/71706240-85208000-2d98-11ea-9b5e-2a850f5ee1ff.jpg)      |
+
+</details>
+
+---
+
+<img align="right" src="https://user-images.githubusercontent.com/48141945/69107199-73bc2800-0a25-11ea-9a95-4245f6efa430.jpg" width="20%">
+
 ### November 18, 2019 - Testing result for Logic Module - Power 7.3 
 Author: Bao Nguyen
   * MicroSD , RTC, and power regulator work!
