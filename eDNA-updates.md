@@ -260,9 +260,9 @@ Our solution is to use a 3D printed mass to displace the unwanted volume inside 
 
 After getting the right fit, we tried 3 different cuts for the septum: one poke, one slit, cross-cut. The pressure built up for the one poke and one slit was too high and the cross was just too loose to hold alcohol in. 
 
-After more test will the 3D printed design and a real check valve that we have on hand, we found out that the check valve was bad. The solution wasn't staying in the system when the check valve supposed to close on its own.
+After more test will the 3D printed design and a real check valve that we have on hand, we found out that the [check valve](https://pentairaes.com/aquarium-check-valve.html) was bad. The solution wasn't staying in the system when the check valve supposed to close on its own.
 
-**Attempt 2:** We found a more expensive but better check valve on McMaster-Carr. This combine with the current 3D printed part seems to retain alcohol regardless of the orientation **after removal**. A small tube was inserted in the casing to control the thickness of the alcohol layer on top of the filter. Here is the final looks and parts:
+**Attempt 2:** We found a more expensive but better check valve on [McMaster-Carr](https://www.mcmaster.com/7757k42). This combine with the current 3D printed part seems to retain alcohol regardless of the orientation **after removal**. A small tube was inserted in the casing to control the thickness of the alcohol layer on top of the filter. Here is the final looks and parts:
 
 |        | Complete Filter Unit           | Parts     |
 | ------------- |:-------------:| -----|
