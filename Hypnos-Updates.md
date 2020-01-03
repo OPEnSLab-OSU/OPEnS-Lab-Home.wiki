@@ -16,6 +16,8 @@ Let's pick an diode with lower leakage current:
 * [SBR2A40P1-7](https://www.digikey.com/product-detail/en/diodes-incorporated/SBR2A40P1-7/SBR2A40P1DICT-ND/1681830) - Vf 0.35V at 200mA, 8uA reserse current at 3.3V
 * [DFLS140-7](https://www.digikey.com/product-detail/en/diodes-incorporated/DFLS140-7/DFLS140DICT-ND/673204) - Vf 0.4V at 200mA, 1uA reserse current at 3.3V
 
+Test code: [testcode.zip](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos/files/4018249/testcode.zip)
+
 </details>
 
 ---
