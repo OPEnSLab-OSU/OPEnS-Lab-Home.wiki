@@ -50,6 +50,6 @@ If you are setting up a new project at the lab as you are joining, you will also
 
 ## Step 4: Work Schedule and Lab Access
 There are just a couple steps left before you can get working!
-* Determine your weekly work schedule and send it to Cara at cara.walter@oregonstate.edu so she can add it to the [lab schedule](http://www.open-sensing.org/opens_scheduling#lab-calendar).
+* Determine your weekly work schedule and send it to Cara at cara.walter@oregonstate.edu so she can add it to the [lab schedule](http://www.open-sensing.org/lab-calendar).
 * Send Cara a photo of yourself and a quick blurb about yourself so we can add it to our websites [staff page](http://www.open-sensing.org/team).
 * If you haven't gotten your ID card programmed for lab access yet, contact Cara again and let her know you still need it done.
