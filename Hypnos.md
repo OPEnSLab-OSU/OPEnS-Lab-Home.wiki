@@ -1,6 +1,6 @@
 # Hypnos V2 | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos-Updates) | [Github](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos)
 
-Project leads: **Bao Nguyen**    nguyenb5@oregonstate.edu
+Project leads: **Bao Nguyen**   -  nguyenb5@oregonstate.edu
 
 <img src="https://user-images.githubusercontent.com/48141945/67116762-fbe4ae80-f195-11e9-9a96-2610e023e2e0.jpg" width="230">    
 <img src="https://user-images.githubusercontent.com/48141945/67116763-fc7d4500-f195-11e9-8e4b-1b0d26c35872.jpg" width="230">
