@@ -1,3 +1,17 @@
+### January 8, 2020 - A Larger Team
+Author: **Brendan Miller, Colton Shaw, and Alyssa Berquist**
+<details>
+<summary>Update</summary>
+Back from the holiday, our team is back in full throttle.
+
+In the coming weeks, a new enclosure will be designed and printed using a 3D printer. 
+
+Future development of Weed Warden is dependent on the shipment of the UV lights that will be mounted onto the Weed Warden. An unexpected issue arose with the last shipment of UV lights, delaying our testing of our near-IR detection algorithm.  
+
+Pseudocode has been developed for the Weed Warden, as shown below.
+![pasted image 0](https://user-images.githubusercontent.com/10968117/72021391-c4305480-3222-11ea-8ff9-d7d69b19335a.png)
+</details>
+
 ### December 4, 2019 - A Larger Team
 Author: **Brendan Miller and Colton Shaw**
 <details>
