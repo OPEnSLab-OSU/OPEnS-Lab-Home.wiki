@@ -151,7 +151,7 @@ You will need to either 1) Create your own 3D model and export to a .stl file (s
 See [here](https://business.oregonstate.edu/DAMlab/guides/3d-printing-guide) for another guide.
 
 ### Software
-There are two FREE programs we use mostly here: Autodesk Fusion360 and OpenSCAD.
+There is a FREE program we use mostly here: Autodesk Fusion360.
 
 #### Fusion 360
 Start by making a free student account [here](https://www.autodesk.com/products/fusion-360/students-teachers-educators).
