@@ -167,16 +167,6 @@ Cons:
 * Not as easy or intuitive to share and modify parameters of designs with others
 * Can be expensive to maintain license when you graduate
 
-#### OpenScad
-This is an open-source text-based coding environment for CAD. Go to [http://www.openscad.org/](http://www.openscad.org/) to download the program and review tutorials to get started. This is copiously documented and you can be making primitive designs and modifying them within 15min.
-Pros:
-* Big community and lots of cheat sheets.
-* Easy to share files with others and modify parameters.
-* Easy to comprehend and learn if you have a programming background (looks to be some adaptation of C )
-Cons:
-* No interface, so lack features of some industry-standard CAD programs
-* No previous programming experience could pose a barrier to learning quickly
-
 ### Printing
 * **Print area and tolerances:** Vary by printer, refer to the specifications on the OPEnS [Equipment Page](http://www.open-sensing.org/resources)
 * **Required print file type:** Stereolithography file, with an STL extension (.stl). Most CAD programs can save or export in this format, as can other free 3D modeling software packages, such as Sketchup Make, AutoCAD's 123D, TinkerCAD and Blender.
