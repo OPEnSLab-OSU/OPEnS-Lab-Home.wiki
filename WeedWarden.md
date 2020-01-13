@@ -1,4 +1,4 @@
-# Weed Warden | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/WeedWarden-Updates) | [Github](https://github.com/OPEnSLab-OSU/WeedSeeker)
+# Weed Warden | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Weed-Warden-Updates) | [Github](https://github.com/OPEnSLab-OSU/WeedSeeker)
 Project Members: **Brendan Miller**, **Colton Shaw**, and **Alissa Berguist**
 
 ## Overview
@@ -38,6 +38,6 @@ In the future, the green sensing algorithm will become a neural network to incre
 
 *  [TTL Weatherproof Camera Guide](https://learn.adafruit.com/ttl-serial-camera/)
 
-## [WeedWarden Updates](WeedWarden-Updates)
+## [WeedWarden Updates](Weed-Warden-Updates)
 
 
