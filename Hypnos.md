@@ -144,7 +144,6 @@ digitalWrite(5, LOW); // Sets pin 5 LOW to turn ON the micro SD card
 
 Then in the beginning of loop() add. This ensure if shutdown and restart at loop(), the SD card will turn on.
 ```
-pinMode(5, OUTPUT);
 digitalWrite(5, LOW); // Sets pin 5 LOW to turn ON the micro SD card
 /* Do whatever code with the SD card, sensor .... */
 ```
