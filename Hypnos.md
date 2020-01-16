@@ -85,7 +85,7 @@ Last is to check the microSD card slot. This is a picture of a **passed solder**
 ### Resource List
 * Soldering Guide
 <details>
-<summary> Using Hypno with Loom for Deep Sleep </summary>
+<summary> Using Hypnos with Loom for Deep Sleep </summary>
 
 At this point in time, the easiest way to interface the Hypnos with Loom is externally though the Arduino Sketch:
 1. In setup, as close to the beginning as makes sense, insert the following.:
@@ -133,3 +133,25 @@ pinMode(24, OUTPUT);
 ```
 </details>
 
+<details>
+<summary> Using microSD card without Loom (least power saving)</summary>
+
+In Setup(), SDcard need to be turn on before SD card initialization.
+```
+pinMode(5, OUTPUT);
+digitalWrite(5, LOW); // Sets pin 5 LOW to turn ON the micro SD card
+```
+
+Then in the beginning of loop() add. This ensure if shutdown and restart at loop(), the SD card will turn on.
+```
+pinMode(5, OUTPUT);
+digitalWrite(5, LOW); // Sets pin 5 LOW to turn ON the micro SD card
+/* Do whatever code with the SD card, sensor .... */
+```
+Then do whatever you need to do. Before going to sleep, insert:
+```
+digitalWrite(5, HIGH); // Sets pin 5 HIGH to turn OFF the micro SD card
+/* go to sleep code*/
+```
+
+</details>
