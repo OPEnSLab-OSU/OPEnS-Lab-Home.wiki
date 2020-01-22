@@ -26,7 +26,7 @@ The PCB for the Pied Piper consists of a Feather m4 express for controlling the 
 ![PiedPiperSchematic](https://user-images.githubusercontent.com/48225440/68719817-065e5200-0562-11ea-9b65-47df3a4cf232.PNG)
 
 **Pied Piper PCB**
-![PPBoard](https://user-images.githubusercontent.com/48225440/68977639-8b897700-07ad-11ea-8698-a2ff384a400c.jpg)
+![IMG_8426](https://user-images.githubusercontent.com/48225440/72942410-34ad9a00-3d28-11ea-9290-c3b766adbffa.jpg)
 
 ## Outcomes
 
