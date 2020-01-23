@@ -32,8 +32,9 @@ This set up limits the incoming signal to a max Vrms of 1 volt, and a minimum of
 **Pied Piper Schematic**
 ![PiedPiperSchematic](https://user-images.githubusercontent.com/48225440/68719817-065e5200-0562-11ea-9b65-47df3a4cf232.PNG)
 
-**Pied Piper PCB**
-![IMG_8426](https://user-images.githubusercontent.com/48225440/72942410-34ad9a00-3d28-11ea-9290-c3b766adbffa.jpg)
+**Pied Piper Board**
+![UnPopulatedBoard](https://user-images.githubusercontent.com/48225440/73018102-c45d5200-3dd5-11ea-9eb2-e82af3773313.jpg)
+![PopulatedBoard](https://user-images.githubusercontent.com/48225440/72942410-34ad9a00-3d28-11ea-9290-c3b766adbffa.jpg)
 
 ## Outcomes
 
