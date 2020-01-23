@@ -22,6 +22,7 @@ The PCB for the Pied Piper consists of a Feather m4 express for controlling the 
 * Compression: 18.79 kOhms
 * Rotation Point: 288 Ohms
 * Noise Floor: 457 kOhms
+
 This set up limits the incoming signal to a max Vrms of 1 volt, and a minimum of <1 mVrms. The signal is compressed at a 5:1 ratio at unity gain.
 
 **Pied Piper PCB**
