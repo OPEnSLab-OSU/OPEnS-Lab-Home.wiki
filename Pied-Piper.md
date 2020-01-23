@@ -12,8 +12,9 @@ The current system consists of a feather m4 express, a contact microphone, and a
 ### Objectives
 
 *  Effectively recognize when an insect is present
+*  Successfully attract insect into trap
 
-*  Simultaneous playback and sampling 
+
 
 ## PCB
 The PCB for the Pied Piper consists of a Feather m4 express for controlling the board, an Adafruit Audio FX board for controlling playback of mating calls, an SSM2166S Preamp and compressor for adjusting the incoming signal, and a MAX9744 20W amplifier for amplifying the output for the vibration motor. The SSM2166S is controlled by 4 potentiometers that adjust the values of gain, compression, noise floor, and rotation point. Tweaking these resistor values allows the user to adjust these levels, conditioning the incoming audio signal into an optimal form for the detection algorithm. The current resistor values are as follows:
@@ -21,8 +22,7 @@ The PCB for the Pied Piper consists of a Feather m4 express for controlling the 
 * Compression: 18.79 kOhms
 * Rotation Point: 288 Ohms
 * Noise Floor: 457 kOhms
-
- The PCB connects all of the hardware into one condensed package.
+This set up limits the incoming signal to a max Vrms of 1 volt, and a minimum of <1 mVrms. The signal is compressed at a 5:1 ratio at unity gain.
 
 **Pied Piper PCB**
 
