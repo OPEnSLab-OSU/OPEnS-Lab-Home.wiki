@@ -38,11 +38,11 @@ This set up limits the incoming signal to a max Vrms of 1 volt, and a minimum of
 
 ## Outcomes
 
-The PiedPiper is still in its developmental stage, but currently it is able to recognize audio playback of the male mating call. Further development and prototyping is needed before the system is ready for more field testing.
+The Pied Piper is currently able to distinctly recognize a specific insect's mating call from other variations of insect mating calls. Upon recognition, the system plays back the resulting insect call through a vibration motor into the substrate. 
 
 ## Future
 
-As development continues on, the sensitivity and accuracy of the PiedPiper will be improved upon. Currently, a new sound chip is being tested to remove noise and improve the quality of the incoming signal to the microcontroller. Additionally, the possibility of solar power is being considered in order to extend field battery life indefinitely.
+As development continues on, the sensitivity and accuracy of the PiedPiper will be improved upon. Additionally, the possibility of solar power is being considered in order to extend field battery life indefinitely.
 
 
 ## References  
