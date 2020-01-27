@@ -1,5 +1,22 @@
 ## Hypnos updates
 
+### January 27, 2020 - Diode Implemented
+Author: Bao Nguyen
+  * uSD current leak is minimized down to ~1.9 uA
+
+<details>
+<summary>Show More</summary>
+
+After testing 3 diodes mentioned from the previous post, the [SM5817PL-TP](https://www.digikey.com/product-detail/en/micro-commercial-co/SM5817PL-TP/SM5817PL-TPMSCT-ND/1793410) give us only 1.9uA leakage when all of the SPI pins are set HIGH and 3VRAIL is off. The 3V led only lit up dimly since the current is so low. Forward voltage drop when powering SD card was 255.3 mV.
+
+This diode has been implemented in the most recent PCB push on GitHub.
+
+Test code for leakage current - diode: [testcode.zip](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos/files/4018249/testcode.zip)
+
+</details>
+
+---
+
 ### January 3, 2020 - Diode choice
 Author: Bao Nguyen
   * Can we pick a diode that has lower leakage current?
