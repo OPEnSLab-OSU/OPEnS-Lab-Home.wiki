@@ -2,7 +2,9 @@
 Author: **Brendan Miller, Colton Shaw, and Alyssa Berquist**
 <details>
 <summary>Update</summary>
-A string of in-lab testing have been conducted in order to have lighting as a control. The tests concluded in erroneous data collected by the triad. We honed in on the problem which was insufficient lighting. An ultra-bright LED array will be needed to conduct in-lab tests. Until then all test will be conducted outside.
+A string of in-lab testing have been conducted in order to have lighting as a control. The tests concluded in erroneous data collected by the triad. We honed in on the problem which was insufficient lighting. Most tests will be conducted outside. 
+
+We have created an algorithm that can now distinguish artificial green from plant green!
 
 The weed warden enclosure has been drawn up and is ready for printing. Thanks Alyssa!
 
