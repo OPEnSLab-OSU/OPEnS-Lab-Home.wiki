@@ -1,6 +1,6 @@
 ## Project Name Updates
 
-post newest updates at the top and have dividing lines between them:
+Post newest updates at the top and have dividing lines between them:
 
 ---
 
