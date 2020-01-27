@@ -1,6 +1,7 @@
 ## Pied Piper Updates | [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Pied-Piper) | [Github](https://github.com/OPEnSLab-OSU/PiedPiper)
 ### 1/24/2020 - Bug Fixing
 Discovered a bug in the code that was causing false positives when running detection. Fixed the bug and adjusted detection parameters to be more effective at only detecting the insect in question
+
 **Elijah Shumway**
 
  ### 1/16/2020 - Successful Detection Through Substrate
