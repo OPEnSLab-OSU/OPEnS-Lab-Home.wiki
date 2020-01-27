@@ -1,4 +1,4 @@
-# CowCanister | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/updates-CowCanister) | [Github](https://github.com/OPEnSLab-OSU/)
+# CowCanister | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/CowCanister-Updates) | [Github](https://github.com/OPEnSLab-OSU/)
 Project Lead(s): **__** and **__**
 
 ## Overview
