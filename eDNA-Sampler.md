@@ -51,7 +51,7 @@ What problem we have encountered in the development of the series and the soluti
 
 *  Sending large website package
 
-*  Troubleshoot?
+*  [Troubleshoot?](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eDNA-Troubleshoot)
 
 Feel free to contact the lab/developer if you have other ideas to solve, improve, or upgrade the eDNA sampler.
 
