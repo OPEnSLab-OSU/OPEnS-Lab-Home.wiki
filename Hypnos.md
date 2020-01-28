@@ -23,7 +23,7 @@ Hypnos has the ability to completely cut off power for peripherals while keeping
 ### Updates from V1
 * 2 LEDs with current limiting resistors
 * RTC is now powered from 3V3 instead of Vbat (using power from Vbat turns on Feather Battery Charger LED)
-* Pull up resistor for SD chip select just like adalogger
+* ~Pull up resistor for SD chip select just like adalogger~
 * Rounded PCB corner
 * Move the reset button to the middle of the board - mechanically more stable
 * Add solder jumper for RTC-INT, normally connected
