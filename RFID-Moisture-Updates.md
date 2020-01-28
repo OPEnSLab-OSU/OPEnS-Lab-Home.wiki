@@ -4,6 +4,41 @@ post newest updates at the top and have dividing lines between them:
 
 ---
 
+### Jan 28, 2020 - RFID Module Read and Write with Loom Libraries
+Author: Matt Guo
+  * Loom Libraries for SD and RTC have been added to the RFID Read
+
+<details>
+<summary>Show More</summary>
+Description
+
+The RFID Module supports the OPEnS Hypnos Boards for SD logging and RTC functionality for the constant tag reading functionality. Using the SparkFun RFID Module Library and support, the RFID Reader can now fully display the RSSI, Moisture Value, Frequency of communication, and the customizable EPC of the tag. Below is a picture on the serial monitor showing these values.
+
+<img src=https://user-images.githubusercontent.com/39818100/73309223-b1cc8980-41d6-11ea-9855-d6e1dd098294.png>
+
+The RFID Moisture Feather functionality has now also expanded to writing customizable EPCs for individual tags, using the Feather_Write_EPC Feather M0 sketch. These customizable EPCs can be written directly on the sketch here:
+
+<img src=https://user-images.githubusercontent.com/39818100/73309429-0ec83f80-41d7-11ea-9e20-01a7d2a5641c.png>
+
+With the Serial Monitor prompts showing as follows:
+
+<img src=https://user-images.githubusercontent.com/39818100/73309408-0243e700-41d7-11ea-9563-42a566d04ff3.png>
+
+These combine for great flexibility on how the EPCs can be identified by the reader, and with the Loom module integration to the Constant Read sketch, can be used to log moisture data onto a local SD card, associating the moisture value to the specific, individual tags.
+
+<img src=https://user-images.githubusercontent.com/39818100/73309843-f278d280-41d7-11ea-8714-a4d65aa019b1.png>
+
+The data is saved onto a .csv file on the SD card, pulling and saving data from the RTC for time and date, EPC header, Moisture value, Frequency that was used for communication, and the RSSI of the signal. Below is a figure of the logged data.
+
+<img src=https://user-images.githubusercontent.com/39818100/73309937-1a683600-41d8-11ea-9e51-ea47a1187ce4.png>
+
+Future Revisions:
+- Putting the entire EPC string and saving that into the .csv file instead of simply the header.
+
+</details>
+
+---
+
 ### Dec 5, 2019 - Unified PCB for RFID Module and Feather M0
 Author: Matt Guo
   * Created a working unified PCB for the RFID Module and Feather M0
