@@ -1,5 +1,18 @@
 ## OPEnSampler Updates
 
+### January 28, 2020 - Changing tubing vendor
+Author: Bao Nguyen
+  * McMasterCarr PE tubing seem to hold up better
+
+<details>
+<summary>Show More</summary>
+
+
+
+</details>
+
+---
+
 ### December 23, 2019 - Sequence review
 Author: Bao Nguyen
   * Internal pressure is high when pushing water to bags
