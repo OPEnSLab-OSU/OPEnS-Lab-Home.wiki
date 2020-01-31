@@ -15,10 +15,10 @@ Here are the battery current draw (Li-po connector) data:
 
 | Test mode                     | Mastech Multimeter | AstroAI Multimeter |
 |-------------------------------|--------------------|--------------------|
-| SPI(disable) + Hypnos + Sleep | 170uA              | 170uA              |
-| SPI(disable) + Sleep          | 220uA              | 227uA              |
-| SPI(enable) + Hypnos + Sleep  |                    | 414uA              |
-| SPI(enable) + Sleep           |                    | 115uA              |
+| SPI(disable) + Hypnos + Loom Sleep | 170uA              | 170uA              |
+| SPI(disable) + Loom Sleep          | 220uA              | 227uA              |
+| SPI(enable) + Hypnos + Loom Sleep  |                    | 414uA              |
+| SPI(enable) + Loom Sleep           |                    | 115uA              |
 
 Thank you Max Chu for providing the test result.
 
