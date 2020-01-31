@@ -11,6 +11,17 @@ After testing 3 diodes mentioned from the previous post, the [SM5817PL-TP](https
 
 This diode has been implemented in the most recent PCB push on GitHub.
 
+Here are the battery current draw (Li-po connector) data:
+
+| Test mode                     | Mastech Multimeter | AstroAI Multimeter |
+|-------------------------------|--------------------|--------------------|
+| SPI(disable) + Hypnos + Sleep | 170uA              | 170uA              |
+| SPI(disable) + Sleep          | 220uA              | 227uA              |
+| SPI(enable) + Hypnos + Sleep  |                    | 414uA              |
+| SPI(enable) + Sleep           |                    | 115uA              |
+
+Thank you Max Chu for providing the test result.
+
 Test code for leakage current - diode: [testcode.zip](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos/files/4018249/testcode.zip)
 
 </details>
