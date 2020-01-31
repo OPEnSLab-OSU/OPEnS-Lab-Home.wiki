@@ -9,6 +9,8 @@ Our senior design team members are Lillian Peters, Jessica Chaplen, Kathleen Lar
 
 This page will be updated biweekly with links to memos detailing our progress.
 ***
+[Biweekly Memo 7] (https://docs.google.com/document/d/1HQikSvUrBBQyQowdW_PMFcrJhA_9eTrQwbjQpnbNRNU/edit?usp=sharing): This memo contains details about DNA cross-contamination testing and preliminary ethanol concentration testing.
+***
 [Biweekly Memo 6](https://docs.google.com/document/d/1qaxRAhSRQXaUc9b-5tc6XE42CosGxdsdHHAcZHWOxEA/edit?usp=sharing): This memo contains details about our plan for DNA cross-contamination testing and our plan for the rest of the term. 
 ***
 [Interim Technical Report](https://docs.google.com/document/d/1BIhFHW10aRStr71oEvtzHHbyB-yU8ZXJr5opqOLvCw0/edit?usp=sharing): This report is a summary of all of our work from fall term.
