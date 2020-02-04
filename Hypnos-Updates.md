@@ -7,11 +7,11 @@ Author: Bao Nguyen
 <details>
 <summary>Show More</summary>
 
-After testing 3 diodes mentioned from the previous post, the [SM5817PL-TP](https://www.digikey.com/product-detail/en/micro-commercial-co/SM5817PL-TP/SM5817PL-TPMSCT-ND/1793410) give us only 1.9uA leakage when all of the SPI pins are set HIGH and 3VRAIL is off. The 3V led only lit up dimly since the current is so low. Forward voltage drop when powering SD card was 255.3 mV.
+After testing 3 diodes mentioned from the previous post, the [SM5817PL-TP](https://www.digikey.com/product-detail/en/micro-commercial-co/SM5817PL-TP/SM5817PL-TPMSCT-ND/1793410) give us only 1.9uA leakage from the uSD VCC pin when all of the SPI pins are set HIGH and 3VRAIL is off. The 3V led only lit up dimly since the current is so low. Forward voltage drop when powering SD card was 255.3 mV.
 
 This diode has been implemented in the most recent PCB push on GitHub.
 
-Here are the battery current draw (Li-po connector) data:
+Here are the battery current draw (Li-po connector) data on Feather M0 Proto:
 
 | Test mode                     | Mastech Multimeter | AstroAI Multimeter |
 |-------------------------------|--------------------|--------------------|
@@ -22,7 +22,8 @@ Here are the battery current draw (Li-po connector) data:
 
 Thank you Max Chu for providing the test result.
 
-Test code for leakage current - diode: [testcode.zip](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos/files/4018249/testcode.zip)
+Test code for leakage current - diode: [Hypnos_SD_power.zip](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos/files/4156557/Hypnos_SD_power.zip)
+
 
 </details>
 
