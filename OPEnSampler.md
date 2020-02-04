@@ -1,7 +1,7 @@
 # OPEnSampler | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnSampler-updates) | [Github](https://github.com/OPEnSLab-OSU/OPEnSampler)
-Hardware: **Hadi** and **Bao Nquyen**
+Hardware: **Hadi Al-agele** and **Bao Nquyen**
 
-Software: **Kawin**
+Software: **Kawin Pechetratanapanit**
 
 Email: OPEnSampler@lists.oregonstate.edu
 
