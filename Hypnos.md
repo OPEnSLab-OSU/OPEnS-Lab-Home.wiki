@@ -76,6 +76,7 @@ After baking, check for solder balls this size, smaller size solder balls can be
 | <img src="https://user-images.githubusercontent.com/48141945/67117368-61856a80-f197-11e9-913a-52e57bb35387.JPG" width="700"> | Check for solder balls this size, smaller size solder balls can be ignored. Use a small tweezers to knock the ball off the board |
 | <img src="https://user-images.githubusercontent.com/48141945/67117371-61856a80-f197-11e9-8b9c-5d6fff91b5cd.JPG" width="700"> | Might be a cracked components or just scratched. Check value with multi-meter. If the value is good -> just a scratch, otherwise replace component |
 
+Video for visual inspection: [Youtube](https://www.youtube.com/watch?v=yAT3aohWaak)
  
 
 Last is to check the microSD card slot. This is a picture of a **passed solder**. If there are multiple small solder balls around the pad, rework with solder gun is required to meet quality control. Just run a solder gun with fine cone tip pass all of the pin a couple time. The lab use lead-free so the melting point is very low so the soldering iron can be set at lower temperature (~250C).
