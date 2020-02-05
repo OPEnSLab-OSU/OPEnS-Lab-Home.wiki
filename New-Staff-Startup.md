@@ -15,7 +15,7 @@ In the meantime, read these documents:
 * [Information on break periods and leave for OSU student workers](https://fa.oregonstate.edu/stu-manual/800-workplace-expectations-and-conduct/802-break-periods-and-leave)
 
 ## Step 2: Safety information/Training
-Note that time spent on safety training may be logged as working hours.
+Note that time spent on safety training should be logged as working hours.
 
 Print off this [Safety Acknowledgement form](https://drive.google.com/open?id=15jRGfHCWZJnjwUQjg1sbeMqSYg7icubf) and complete the training linked on it.
 Contact Chet at udellc@oregonstate.edu when you have completed all the training and need to be walked through the "Emergency Preparations" section of the document.
@@ -32,7 +32,8 @@ After you are hired and have completed all of your safety training, send Cara a 
 * Github 
 * Basecamp (our project management resource)
 * The OPEnS Lab email list (for department related correspondence)
-* OSU ID card programmed to give you physical access to the lab.
+* The OPEnS Lab OSU media channel
+* Adding your OSU ID to the lab door lock.
 
 Cara will also provide you with a project notebook.
 
