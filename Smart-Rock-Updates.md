@@ -14,7 +14,7 @@ In preparation for AGU in December, we are building two stable versions of Smart
  
 </details>
 
-## February 6, 2020 - Field Testing
+### February 6, 2020 - Field Testing
 <details>
 <summary>Show More</summary>
 Overview:
