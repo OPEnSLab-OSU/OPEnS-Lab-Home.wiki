@@ -7,7 +7,7 @@ The PNNL Flux Tool project is a collaboration between PNNL and OPEnS lab to desi
 
 ### Description
 
-The probe will be composed of a Delrin rod with an attached point totaling a length of 139 cm. The 5 sensors measuring pressure, temperature, and fluid EC will be placed from 9 cm (starting at the tip) upwards with 25 cm spacing. The 16 ring electrodes measuring bulk EC will be distributed evenly from 5-95 cm. The head of the device containing all the electronics will be tethered to the rod to allow it to be safely pounded into the riverbed without damaging the electronics. The initial phase of the project aims to implement the 5 sensors measuring pressure, temperature, and fluid EC. The revision phase will consist of integrating the 16 ring electrodes. The final phase aims to get the probe production-ready.
+The probe will be composed of a Delrin rod with an attached tip totaling a length of 139 cm. The 5 sensors measuring pressure, temperature, and fluid EC will be placed from 9 cm (starting at the tip) upwards with 25 cm spacing. The 16 ring electrodes measuring bulk EC will be distributed evenly from 5-95 cm. The head of the device containing all the electronics will be tethered to the rod to allow it to be safely pounded into the riverbed without damaging the electronics. The initial phase of the project aims to implement the 5 sensors measuring pressure, temperature, and fluid EC. The revision phase will consist of integrating the 16 ring electrodes. The final phase aims to get the probe production-ready.
 
 ### Objectives
 
