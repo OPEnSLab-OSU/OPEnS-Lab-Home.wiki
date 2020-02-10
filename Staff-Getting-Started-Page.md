@@ -1,4 +1,4 @@
-# Staff Getting Started Page
+# How to get started as an employee in the OPEnS lab
 
 Before reading this page, if you have not done so, complete the OPEnS lab [safety training](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/New-Staff-Startup). Make sure you finish all of it before you get started on any work. 
 
