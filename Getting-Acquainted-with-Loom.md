@@ -4,10 +4,10 @@ Before reading this page, if you have not done so, complete the OPEnS lab [safet
 This page is for newly hired employees to get adjusted and settled into the Loom project. We know that there are many questions and concerns you might have and this page is meant to answer any basic questions about the lab and how to get started. 
 
 ## Questions you might ask yourself:
-- Where do we find information about the projects?
+- Where do we find information about Loom?
    - For a list of all the projects, go to the [OPEnS project list website](http://www.open-sensing.org/projects). On this page, you will also find links to the Github documentation. This documentation contains information about the projects, who is working on it, updates and progress, as well as pictures and code associated with the project.
 
-- How do we get caught up with our assigned project(s)?
+- How do we get caught up with Loom?
    - The first thing you would want to do is look at your project's documentation in Github. Find your project on the [OPEnS website](http://www.open-sensing.org/projects) and click on the picture to go to the project documentation.
    - Once you have done that, you should have a good picture of what the project is about. If you have any technical questions that aren't clear from the documentation, you can also talk to the project lead and members which is listed at the top of the Github page. 
 
