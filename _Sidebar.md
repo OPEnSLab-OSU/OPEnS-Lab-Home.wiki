@@ -30,7 +30,6 @@
 * [Sample Code](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Sample-Code)
 * [Staff and User Resources](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources)
   * [New Staff Startup](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/New-Staff-Startup)
-  * [How to Get Started](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-Getting-Started-Page)
 
 ### About
 * [Contribute](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Contribute)
