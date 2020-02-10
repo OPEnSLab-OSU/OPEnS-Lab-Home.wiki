@@ -1,6 +1,6 @@
 ## eDNA - PolyWAG Updates
 
-<img align="right" src="https://user-images.githubusercontent.com/58210932/74193220-d7f91d00-4c0b-11ea-919b-54a5f6e90a94.png" width="25%">
+<img align="right" src="https://user-images.githubusercontent.com/58210932/74193220-d7f91d00-4c0b-11ea-919b-54a5f6e90a94.png" width="35%">
 
 ### February 10, 2020 - CAD Assembly
 Author: Alissa Bergquist
