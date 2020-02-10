@@ -1,7 +1,7 @@
-# How to get started as an employee
+# How to get started with Loom
 Before reading this page, if you have not done so, complete the OPEnS lab [safety training](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/New-Staff-Startup). Make sure you finish all of it before you get started on any work. 
 
-This page is for newly hired employees to get adjusted and settled into the OPEnS lab. We know that there are many questions and concerns you might have and this page is meant to answer any basic questions about the lab and how to get started. 
+This page is for newly hired employees to get adjusted and settled into the Loom project. We know that there are many questions and concerns you might have and this page is meant to answer any basic questions about the lab and how to get started. 
 
 ## Questions you might ask yourself:
 - Where do we find information about the projects?
