@@ -1,5 +1,22 @@
 ## eDNA - PolyWAG Updates
 
+<img align="right" src="https://user-images.githubusercontent.com/58210932/74193220-d7f91d00-4c0b-11ea-919b-54a5f6e90a94.png" width="25%">
+
+### February 10, 2020 - CAD Assembly
+Author: Alissa Bergquist
+  * Creating the Majority of a CAD Assembly of eDNA
+
+<details>
+<summary>Show More</summary>
+
+`Issue: There was not a full assembly created for the eDNA project. There were already several parts created, but they were completely disorganized and not put together.`
+
+`Solution: Making a single folder containing all components used in the Assembly, and beginning to create a full project Assembly`
+
+</details>
+
+---
+
 <img align="right" src="https://user-images.githubusercontent.com/48141945/69107199-73bc2800-0a25-11ea-9a95-4245f6efa430.jpg" width="20%">
 
 ### January 2, 2020 - Debug - Power 7.3 
