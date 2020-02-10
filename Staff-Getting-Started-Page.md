@@ -1,10 +1,9 @@
-# How to get started as an employee in the OPEnS lab
-
+# How to get started as an employee
 Before reading this page, if you have not done so, complete the OPEnS lab [safety training](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/New-Staff-Startup). Make sure you finish all of it before you get started on any work. 
 
 This page is for newly hired employees to get adjusted and settled into the OPEnS lab. We know that there are many questions and concerns you might have and this page is meant to answer any basic questions about the lab and how to get started. 
 
-## Questions You Might Ask Yourself:
+## Questions you might ask yourself:
 - Where do we find information about the projects?
    - For a list of all the projects, go to the [OPEnS project list website](http://www.open-sensing.org/projects). On this page, you will also find links to the Github documentation. This documentation contains information about the projects, who is working on it, updates and progress, as well as pictures and code associated with the project.
 
