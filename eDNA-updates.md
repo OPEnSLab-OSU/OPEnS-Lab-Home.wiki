@@ -13,6 +13,9 @@ Author: Alissa Bergquist
 
 `Solution: Making a single folder containing all components used in the Assembly, and beginning to create a full project Assembly`
 
+The eDNA project shares the same folder in fusion360 with the water sampler, and so everything was mixed together and in 10 different folders. To fix this we went through every folder to sort out which parts go to the eDNA project, and moved them into their own folder. Additionally, many of the parts did not have their own CAD file, so several parts were created and added to the entire assembly.
+
+The assembly is not completely finished yet, it's missing a bit of tubing, but all major components excluding electronics are present in the assembly.
 </details>
 
 ---
