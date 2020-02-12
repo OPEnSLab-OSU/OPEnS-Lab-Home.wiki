@@ -14,11 +14,15 @@
 <details>
 <summary>Show More</summary>
 
+[Guide to making a timeline on Google Sheets](https://www.officetimeline.com/make-timeline/google-docs#manually-google-docs)
+
+[Ordering Guide](https://docs.google.com/document/d/1Z1Q1gteIotG0Ul7ixT4jTEZXGhDZROnQgfxBPnUYz-o/edit?usp=sharing)
+
+### Project Tracking Whiteboard:
+
 * [Project Tracking Whiteboard How to Guide](https://docs.google.com/document/d/1my7oF4pQ56UgXuu1NRsH5eWJrzBh2Fytemxv991NpC4/edit)
-
-*  [Guide to making a timeline on Google Sheets](https://www.officetimeline.com/make-timeline/google-docs#manually-google-docs)
-
-*  [Ordering Guide](https://docs.google.com/document/d/1Z1Q1gteIotG0Ul7ixT4jTEZXGhDZROnQgfxBPnUYz-o/edit?usp=sharing)
+* [Achievement Descriptions](https://docs.google.com/document/d/1TSKqpZSSkIp2dsMgPNSU8CucFxExqjkTbpdKHn0gIAI/edit?usp=sharing)
+* [Guide for mood indicators](https://docs.google.com/document/d/1sgIc62XEto6Ge7s4Q-3j60E-GheWiosiPfC-aUIQuyw/edit?usp=sharing)
 
 </details>
 
