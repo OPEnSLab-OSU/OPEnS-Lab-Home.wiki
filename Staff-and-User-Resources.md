@@ -363,6 +363,18 @@ MS5803 Pressure Sensor
 The mold design must allow the potting compound to completely cover any exposed electronics without interfering with the sensing elements/areas of the sensor. Part of the wires leading to the sensor should also be covered by the potting compound. This provides some strain relief to the solder pads and ensures the wire won’t break at the connection point to the sensor. The mold must also be watertight so the potting compound doesn’t leak. Super glue can be used on the outside of the molds to seal the mold. 
 
 ### Directions:
+![20200211_145543](https://user-images.githubusercontent.com/12554159/74359383-072c9d00-4d78-11ea-8a26-219a9ddbb7f0.jpg)
+![20200211_145615](https://user-images.githubusercontent.com/12554159/74359387-098ef700-4d78-11ea-87b1-1cefa4f4eadf.jpg)
+![20200211_145624](https://user-images.githubusercontent.com/12554159/74359393-0bf15100-4d78-11ea-8d4e-d36a64dfcb09.jpg)
+![20200211_145640](https://user-images.githubusercontent.com/12554159/74359403-114e9b80-4d78-11ea-9e3d-fdfcefad5320.jpg)
+![20200211_145653](https://user-images.githubusercontent.com/12554159/74359410-13b0f580-4d78-11ea-8799-a1ff04570b1d.jpg)
+![20200211_145713](https://user-images.githubusercontent.com/12554159/74359421-17447c80-4d78-11ea-942d-7003cba65e2b.jpg)
+![20200211_145756](https://user-images.githubusercontent.com/12554159/74359424-19a6d680-4d78-11ea-878d-f95fbf6230b0.jpg)
+![20200211_145805](https://user-images.githubusercontent.com/12554159/74359429-1c093080-4d78-11ea-9468-d0a3870f00c3.jpg)
+![20200211_145820](https://user-images.githubusercontent.com/12554159/74359432-1dd2f400-4d78-11ea-9bb5-9cd2e821b31f.jpg)
+![20200211_145824](https://user-images.githubusercontent.com/12554159/74359437-20354e00-4d78-11ea-9fb2-529ad3e38709.jpg)
+![20200211_145827](https://user-images.githubusercontent.com/12554159/74359443-21ff1180-4d78-11ea-8dc1-4d0d723195e8.jpg)
+![20200211_145920](https://user-images.githubusercontent.com/12554159/74359444-24fa0200-4d78-11ea-94f7-5053bb2a9824.jpg)
 1. Ensure molds and sensors are clean and dry. 
 2. Fit sensor and mold together and seal with superglue if necessary. 
 3. Dispense potting potting compound until sensor is covered. The potting compound has a working time of 45 minutes.
