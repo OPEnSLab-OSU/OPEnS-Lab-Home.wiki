@@ -1,0 +1,1 @@
+With Project Loom as the acceptation, Projects at the OPEnS lab all go through a set of 8 phases before they are published and considered complete. 
