@@ -391,11 +391,9 @@ Potting Compound, Dispensing Gun, and Mixing Nozzle:
 
 5. Place the STEMMA sensor in foam to keep it upright during the potting process. 
 
-<img src="https://user-images.githubusercontent.com/12554159/74359971-13fdc080-4d79-11ea-94c7-847747587c2b.jpg" width="350">
 <img src="https://user-images.githubusercontent.com/12554159/74359974-15c78400-4d79-11ea-8915-46f0938193a1.jpg" width="350">
 
 6. Squeeze the handle of the dispensing gun and fill up the mold until the PCB is completely covered. Leave the sensor undisturbed to 24 hours to cure.
-<img src="https://user-images.githubusercontent.com/12554159/74359977-16f8b100-4d79-11ea-812d-f683a6817ee0.jpg" width="350">
-<img src="https://user-images.githubusercontent.com/12554159/74359979-195b0b00-4d79-11ea-89d6-b24bcf4b354d.jpg" width="350">
-<img src="https://user-images.githubusercontent.com/12554159/74359987-1b24ce80-4d79-11ea-8d81-3726101f20b4.jpg" width="350">
+<img src="https://user-images.githubusercontent.com/12554159/74359979-195b0b00-4d79-11ea-89d6-b24bcf4b354d.jpg" width="300">
+<img src="https://user-images.githubusercontent.com/12554159/74359987-1b24ce80-4d79-11ea-8d81-3726101f20b4.jpg" width="400">
 
