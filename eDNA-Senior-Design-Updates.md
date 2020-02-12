@@ -2,12 +2,17 @@
 We are a group of students in the Ecological Engineering Senior Design (BEE 469 and 470) class. We are working on evaluating the performance of the OPEnS Lab eDNA Sampler (PolyWAG) for our senior design project. This evaluation will take place over fall and winter terms and will include the following components:
 
 * Cross-contamination testing: quantitatively with DNA and qualitatively with rhodamine WT dye
+
+We also developed protocols for the following components that we no longer plan to test:
+
 * DNA preservation testing
 * Field testing
 
 Our senior design team members are Lillian Peters, Jessica Chaplen, Kathleen Larson, and Jordan Laundry.
 
 This page will be updated biweekly with links to memos detailing our progress.
+***
+[Cross-contamination Results](https://docs.google.com/document/d/17_aiR2myVKaJFQTP033SP2Ipr31JTFQzWvw327RFk88/edit?usp=sharing): This document, developed for our stakeholder meeting, contains a short overview of results from DNA cross-contamination testing.
 ***
 [Biweekly Memo 7](https://docs.google.com/document/d/1HQikSvUrBBQyQowdW_PMFcrJhA_9eTrQwbjQpnbNRNU/edit?usp=sharing): This memo contains details about DNA cross-contamination testing and preliminary ethanol concentration testing.
 ***
