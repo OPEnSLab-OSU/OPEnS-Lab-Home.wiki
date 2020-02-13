@@ -1,8 +1,9 @@
 ## eDNA - PolyWAG Updates
 
+![Logic Module V3 Prototype](https://user-images.githubusercontent.com/46539016/74389433-fcdbc480-4db2-11ea-9aa5-568dc31de230.jpg)
 ### February 12, 2020 - Debug - Logic V3
 Author: Stephen More
-  * Replacing 128k resistor with 100k, 30k resistor with 39k, Shorting RTC_Read to RTC_INT
+  * Fixed Wake up and Sleep mode bugs in Hardware
 
 <details>
 <summary>Show More</summary>
