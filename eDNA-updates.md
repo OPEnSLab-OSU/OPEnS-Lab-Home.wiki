@@ -15,8 +15,8 @@ The 30k resistor between RTC_INT and RTC_Read was creating a voltage divider bet
 
 To fix the issue with the 2.2Vcc node dropping below 2V during RTC_INT being pulled to ground was solved via changing the resistance values controlling the voltage divider. This caused the voltage at the node to go from ~2.29 to ~2.14 during RTC trigger. This keeps the voltage above 2.1V which makes the system less likely to loop through wake up and sleep mode.
 
-Prototype Logic Module V3
-![Logic Module V3 Prototype](https://user-images.githubusercontent.com/46539016/74389433-fcdbc480-4db2-11ea-9aa5-568dc31de230.jpg)
+| Prototype Logic Module V3 |
+|  ![Logic Module V3 Prototype](https://user-images.githubusercontent.com/46539016/74389433-fcdbc480-4db2-11ea-9aa5-568dc31de230.jpg) |
 
 | Wake Mode | Sleep Mode |
 |---------|---------------|
