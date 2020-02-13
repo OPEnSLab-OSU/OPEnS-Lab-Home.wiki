@@ -62,6 +62,8 @@ What problem we have encountered in the development of the series and the soluti
 
 Feel free to contact the lab/developer if you have other ideas to solve, improve, or upgrade the eDNA sampler.
 
+Bao Nguyen: nguyenb5@oregonstate.edu
+
 ## Reference
 
 * [eDNA AGU 2019 Poster](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos/files/3996793/eDNA.poster_jsspptx.2.pdf) | [ESSOAR](https://www.essoar.org/doi/abs/10.1002/essoar.10501740.1) | 10.1002/essoar.10501740.1
