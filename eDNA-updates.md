@@ -1,6 +1,5 @@
 ## eDNA - PolyWAG Updates
 
-![Logic Module V3 Prototype](https://user-images.githubusercontent.com/46539016/74389433-fcdbc480-4db2-11ea-9aa5-568dc31de230.jpg)
 ### February 12, 2020 - Debug - Logic V3
 Author: Stephen More
   * Fixed Wake up and Sleep mode bugs in Hardware
