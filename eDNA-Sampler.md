@@ -1,6 +1,13 @@
 # eDNA Sampler | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eDNA-updates) | [Senior Design Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eDNA-Senior-Design-Updates) | [Github](https://github.com/OPEnSLab-OSU/eDNA)
 
-Project leads: **Kawin Pechetratanapanit** and **Bao Nguyen**
+Project team:
+
+Mechanical: **Alissa Bergquist**
+
+Software: **Kawin Pechetratanapanit** 
+
+Electrical: **Bao Nguyen** + **Stephen More**
+
 
 ### Overview
 
