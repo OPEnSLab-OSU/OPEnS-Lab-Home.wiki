@@ -1,6 +1,28 @@
 ## eDNA - PolyWAG Updates
 
 <img align="right" src="https://user-images.githubusercontent.com/58210932/74193220-d7f91d00-4c0b-11ea-919b-54a5f6e90a94.png" width="35%">
+### February 12, 2020 - Debug - Logic V3
+Author: Stephen More
+  * Replacing 128k resistor with 100k, 30k resistor with 39k, Shorting RTC_Read to RTC_INT
+
+<details>
+<summary>Show More</summary>
+
+`Issue: Pulling RTC_INT to ground did put the system into sleep mode, After shorting RTC_INT to RTC_Read change was made, the voltage at 2.2VCC input of D flip flop would drop below 2V after RTC_INT was pulled to ground.
+
+`Solution: Shorting RTC_INT to RTC_Read, removing the 30k resistor between them, changing the resistor values of 128k to 100k and 30k to 39k.
+
+The 30k resistor between RTC_INT and RTC_Read was creating a voltage divider between the 3.3V from the M0 feather. This caused the threshold voltage not to be met for the falling edge needed to send the system into sleep mode. This was fixed by simply shorting RTC_Read and RTC_INT which removed the voltage divider.
+
+To fix the issue with the 2.2Vcc node dropping below 2V during RTC_INT being pulled to ground was solved via changing the resistance values controlling the voltage divider. This caused the voltage at the node to go from ~2.29 to ~2.14 during RTC trigger. This keeps the voltage above 2.1V which makes the system less likely to loop through wake up and sleep mode.
+
+Prototype Logic Module V3
+![Logic Module V3 Prototype](https://user-images.githubusercontent.com/46539016/74389433-fcdbc480-4db2-11ea-9aa5-568dc31de230.jpg)
+
+| Wake Mode | Sleep Mode |
+|---------|---------------|
+|  ![Logic Module V3 Wake Mode](https://user-images.githubusercontent.com/46539016/74389424-f6e5e380-4db2-11ea-8821-9d14e72334f1.jpg) |  ![Logic Module V3 Sleep Mode](https://user-images.githubusercontent.com/46539016/74389428-fa796a80-4db2-11ea-9580-cc1f7ea4a570.jpg)     |
+
 
 ### February 10, 2020 - CAD Assembly
 Author: Alissa Bergquist
