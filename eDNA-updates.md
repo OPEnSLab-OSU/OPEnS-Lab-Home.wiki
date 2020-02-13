@@ -1,6 +1,5 @@
 ## eDNA - PolyWAG Updates
 
-<img align="right" src="https://user-images.githubusercontent.com/58210932/74193220-d7f91d00-4c0b-11ea-919b-54a5f6e90a94.png" width="35%">
 ### February 12, 2020 - Debug - Logic V3
 Author: Stephen More
   * Replacing 128k resistor with 100k, 30k resistor with 39k, Shorting RTC_Read to RTC_INT
@@ -23,6 +22,9 @@ Prototype Logic Module V3
 |---------|---------------|
 |  ![Logic Module V3 Wake Mode](https://user-images.githubusercontent.com/46539016/74389424-f6e5e380-4db2-11ea-8821-9d14e72334f1.jpg) |  ![Logic Module V3 Sleep Mode](https://user-images.githubusercontent.com/46539016/74389428-fa796a80-4db2-11ea-9580-cc1f7ea4a570.jpg)     |
 
+
+
+<img align="right" src="https://user-images.githubusercontent.com/58210932/74193220-d7f91d00-4c0b-11ea-919b-54a5f6e90a94.png" width="35%">
 
 ### February 10, 2020 - CAD Assembly
 Author: Alissa Bergquist
