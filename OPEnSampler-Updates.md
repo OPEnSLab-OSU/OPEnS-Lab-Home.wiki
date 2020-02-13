@@ -1,5 +1,7 @@
 ## OPEnSampler Updates
 
+<img align="right" src="https://user-images.githubusercontent.com/48141945/74388982-b043b980-4db1-11ea-812b-d5f3bf3352e8.JPG" width="26%">
+
 ### January 28, 2020 - Changing tubing vendor
 Author: Bao Nguyen
   * McMasterCarr PE tubing seem to hold up better
@@ -7,7 +9,20 @@ Author: Bao Nguyen
 <details>
 <summary>Show More</summary>
 
+In the past, the project has been using PE tubing from HomeDepot as local and cheap source for PE tubing. However, the tubing seem to fail after some time. The tube would start to crack and eventually lead to a major system leak/failure.
 
+Here are the picture of a crack with [HomeDepot PE tubing](https://www.homedepot.com/p/Everbilt-1-4-in-O-D-x-1-6-in-I-D-x-25-ft-Polyethylene-Tubing-701873/207144363).
+![2016_0513_014408_001](https://user-images.githubusercontent.com/48141945/74388982-b043b980-4db1-11ea-812b-d5f3bf3352e8.JPG)
+
+To address this, we found better quality PE tubing from [McMasterCarr](https://www.mcmaster.com/5181k39).
+
+| From HomeDepot                    |
+|-------------------------------|
+| ![20200115_161123](https://user-images.githubusercontent.com/48141945/74389191-4aa3fd00-4db2-11ea-8017-8d81e28aa9a8.jpg) |
+
+| From McMasterCarr                     |
+|-------------------------------|
+| ![20200115_161110](https://user-images.githubusercontent.com/48141945/74389188-4a0b6680-4db2-11ea-9559-417561980a9c.jpg) |
 
 </details>
 
