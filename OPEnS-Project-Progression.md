@@ -26,7 +26,7 @@ During the Lab testing phase, projects are tested in lab to prove their ability 
 
 ### Field Testing
 
-During the Field testing phase, multiple assemblies of the projects are deployed in the field. During this deployment, project teams will determine what is needed in deployment and servicing guides for their project. The operation manual is also finalized in this step.
+During the Field testing phase, multiple assemblies of the projects are deployed in the field. During this deployment, project teams will determine what is needed in deployment and servicing guides for their project. The operation manual is also finalized in this step. 
 
 ### Finalization / Production
 
