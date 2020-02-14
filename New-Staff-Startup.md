@@ -13,6 +13,7 @@ Before we can get you in the lab and working on a project, you need to become an
 In the meantime, explore our wiki pages and read these documents:
 * [Instructions for filling out OSU student worker time sheets](https://surplus.oregonstate.edu/sites/fa.oregonstate.edu/files/bc/aabc/documents/student_temp_timesheet_quick_reference_guide.pdf)
 * [Information on break periods and leave for OSU student workers](https://fa.oregonstate.edu/stu-manual/800-workplace-expectations-and-conduct/802-break-periods-and-leave)
+* [OPEnS Promotion Guide](https://docs.google.com/document/d/1tpdgMz_eZvNKPUxLcHLdDpBroH3KhekemQE-MRYhD7U/edit?usp=sharing), This document outlines different titles you can achieve as an employee at the OPEnS Lab and gives an outline for creating a portfolio that will be reviewed to determine if you qualify for different titles.
 
 ## Step 2: Safety information/Training
 Note that time spent on safety training should be logged as working hours.
