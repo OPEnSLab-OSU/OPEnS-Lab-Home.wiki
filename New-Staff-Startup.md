@@ -6,11 +6,11 @@ Read our OPEnS Staff Expectations. [This document is still in development]
 If you have any questions about the steps below, feel free to contact Sam at edwarsam@oregonstate.edu 
 
 ## Step 1: Become an Employee
-Before we can get you in the lab and working on a project, you need to become an OSU employee. Contact Jen at Jennifer.Cohen@oregonstate.edu and she will help you through all the necessary paperwork.
+Before we can get you in the lab and working on a project, you need to become an OSU employee. You should receive an email From Dr. Chet Udell that will connect you with Jen who will send your information to OSU'S HR. You will then receive an email from HR, it could take up to a week for them to send you an email.
 
-**DO NOT move on to step 2 until you have completed this step.**
+**DO NOT move on to step 2 until you have completed this step, you cannot start work until you complete the paperwork and receive an email from HR saying you are cleared to work**
 
-In the meantime, read these documents:
+In the meantime, explore our wiki pages and read these documents:
 * [Instructions for filling out OSU student worker time sheets](https://surplus.oregonstate.edu/sites/fa.oregonstate.edu/files/bc/aabc/documents/student_temp_timesheet_quick_reference_guide.pdf)
 * [Information on break periods and leave for OSU student workers](https://fa.oregonstate.edu/stu-manual/800-workplace-expectations-and-conduct/802-break-periods-and-leave)
 
