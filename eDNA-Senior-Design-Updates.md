@@ -11,6 +11,10 @@ We also developed protocols for the following components that we no longer plan 
 Our senior design team members are Lillian Peters, Jessica Chaplen, Kathleen Larson, and Jordan Laundry.
 
 This page will be updated biweekly with links to memos detailing our progress.
+
+***
+[Biweekly Memo 8](https://docs.google.com/document/d/1a1OkY-X4LwFh5CpbXqtKX7z7C0Izy_Koe5pxJPsb4So/edit?usp=sharing): This document contains our results from our second round of DNA cross-contamination testing and qualitative dye analysis of contamination through the filter housings.
+
 ***
 [Cross-contamination Results](https://docs.google.com/document/d/17_aiR2myVKaJFQTP033SP2Ipr31JTFQzWvw327RFk88/edit?usp=sharing): This document, developed for our stakeholder meeting, contains a short overview of results from DNA cross-contamination testing.
 ***
