@@ -38,6 +38,8 @@ After you are hired and have completed all of your safety training, send Cara a 
 
 Cara will also provide you with a project notebook.
 
+Read this document about [OPEnS Sites and Management Tools](https://docs.google.com/document/d/1SlreY52utJPd_L6BULHL6a4MImPD6i7Qg_wVPJRFQPo/edit?usp=sharing) to understand how we use all the items listed above.
+
 Read our [Ordering Guide](https://docs.google.com/document/d/1Z1Q1gteIotG0Ul7ixT4jTEZXGhDZROnQgfxBPnUYz-o/edit?usp=sharing).
 
 Take a peek at the [project wiki pages](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki) to familiarize yourself with all the projects being worked on at the lab.
