@@ -10,6 +10,9 @@
 
 </details>
 
+## Staff Promotions
+[Promotion Guide](https://docs.google.com/document/d/1tpdgMz_eZvNKPUxLcHLdDpBroH3KhekemQE-MRYhD7U/edit?usp=sharing)
+
 ## Project Management Resources
 <details>
 <summary>Show More</summary>
