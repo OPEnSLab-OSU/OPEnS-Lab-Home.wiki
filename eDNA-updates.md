@@ -16,9 +16,16 @@ The 30k resistor between RTC_INT and RTC_Read was creating a voltage divider bet
 To fix the issue with the 2.2Vcc node dropping below 2V during RTC_INT being pulled to ground was solved via changing the resistance values controlling the voltage divider. This caused the voltage at the node to go from ~2.29 to ~2.14 during RTC trigger. This keeps the voltage above 2.1V which makes the system less likely to loop through wake up and sleep mode.
 
 Logic V3 System Current Sleep Mode = 118uA
+
+
 Logic V3 System Current Wake Mode = 40.uA
+
+
 Sleep Mode Voltage @ D flip flop VCC = 2.290V
+
+
 Wake Mode Voltage @ D flip flop VCC = 2.297V
+
 
 Prototype Logic Module V3
 
