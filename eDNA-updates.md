@@ -15,6 +15,8 @@ The contamination are pin down to the Sample stage and the Decontamination stage
 
 </details>
 
+---
+
 ### February 12, 2020 - Debug - Logic V3
 Author: Stephen More
   * Fixed Wake up and Sleep mode bugs in Hardware
