@@ -1,5 +1,20 @@
 ## eDNA - PolyWAG Updates
 
+### February, 2020 - Next step for eDNA Sampler's developers 
+Author: Bao Nguyen
+  * Further reduction in contamination concentration is needed
+
+<details>
+<summary>Show More</summary>
+
+We had a great meeting with our Senior Capstone team last Monday to discuss the overall performance and result for the eDNA after multiple lab test. They have used the machine not only with dye but also real fish DNA to determine the level of cross-contamination in the system. Here is the link to their latest report [Biweekly Memo 8](https://docs.google.com/document/d/1a1OkY-X4LwFh5CpbXqtKX7z7C0Izy_Koe5pxJPsb4So/edit?usp=sharing).
+
+The contamination are pin down to the Sample stage and the Decontamination stage.
+* Flush stage: the high internal pressure would push the new water up the off-shoot of all the valve. This lead to contamination at later runs.
+* Decontamination stage: the decontamination stage sucks
+
+</details>
+
 ### February 12, 2020 - Debug - Logic V3
 Author: Stephen More
   * Fixed Wake up and Sleep mode bugs in Hardware
