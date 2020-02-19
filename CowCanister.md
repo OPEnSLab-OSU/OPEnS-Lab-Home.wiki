@@ -31,7 +31,11 @@ Sending samples to a laboratory for analysis costs money and time: requiring add
 *  Third, to implement real time sensing
 
 ## Outcomes
-Canister Drawing Pictures
+**Canister Drawing Pictures**
+<details>
+<summary>Show More</summary>
+
+</details>
 
 ## Future
 
