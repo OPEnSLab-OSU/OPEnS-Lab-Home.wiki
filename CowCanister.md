@@ -63,8 +63,4 @@ This section includes the future expectations of this project.
 
 ## Keywords
 
-## Refrences
-
-*  Example
-
-*  *Mariotte, E. (1679). Essais de Physique : ou Mémoires pour servir à la science des choses naturelles, Paris.*
+## References
