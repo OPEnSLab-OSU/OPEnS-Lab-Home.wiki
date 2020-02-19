@@ -35,6 +35,9 @@ Sending samples to a laboratory for analysis costs money and time: requiring add
 <details>
 <summary>Show More</summary>
 
+![Mechanical Cow Canister](https://github.com/milleja5/CowCanister/blob/master/Mechanical%20Cow%20Canister%20v2.png)
+
+![Smart Cow Canister](https://github.com/milleja5/CowCanister/blob/master/Smart%20Cow%20Canister%20-%20components%20outside%20v11.png)
 </details>
 
 ## Future
