@@ -1,5 +1,5 @@
-# CowCanister | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/CowCanister-Updates) | [Github](https://github.com/OPEnSLab-OSU/)
-Project Lead(s): Jackson Miller
+# Djinn | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/CowCanister-Updates) | [Github](https://github.com/OPEnSLab-OSU/)
+Project Lead: Jackson Miller
 
 ## Overview
 
