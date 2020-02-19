@@ -26,13 +26,12 @@ Sending samples to a laboratory for analysis costs money and time: requiring add
 
 *  To first recreate the mechanical canister used in current research
 
-*  Second, to implement a pressure sensor to assist with calibration, and to detect compromised canisters
+*  Second, to implement a pressure sensor to assist with calibration and to detect compromised canisters
 
 *  Third, to implement real time sensing
 
 ## Outcomes
-
-What are the results of the project? Include any graphs and pictures.
+Canister Drawing Pictures
 
 ## Future
 
