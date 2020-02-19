@@ -1,4 +1,4 @@
-# Djinn | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/CowCanister-Updates) | [Github](https://github.com/OPEnSLab-OSU/)
+# Djinn | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Djinn-Updates) | [Github](https://github.com/OPEnSLab-OSU/)
 Project Lead: Jackson Miller
 
 ## Overview
