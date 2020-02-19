@@ -1,4 +1,4 @@
-## Cow Canister Updates
+## Djinn Updates
 
  ### 021920 - Mechanical and Smart Canister Fusion360 Drawings
 
