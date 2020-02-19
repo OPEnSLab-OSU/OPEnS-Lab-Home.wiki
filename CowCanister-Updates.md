@@ -1,22 +1,20 @@
-## Project Name Updates
+## Cow Canister Updates
 
-Post newest updates at the top and have dividing lines between them:
+ ### 021920 - Mechanical and Smart Canister Fusion360 Drawings
 
----
-
- ### Month Day, Year - Name of Update
-
-Author: Name of person updating
+Author: Jackson T. Miller
  
-*  Brief explanation about update
+*  The mechanical and smart canister Fusion360 drawings are complete
 
 <details>
 <summary>Show More</summary>
 
-Description
+### Description
 
- Relevant files and links to other material
+ **Relevant files and links to other material:**
+ None
 
- References if any were used to figure something out
+ **References:**
+ None
  
 </details>
