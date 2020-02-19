@@ -1,6 +1,6 @@
 ## eDNA - PolyWAG Updates
 
-### February, 2020 - Next step for eDNA Sampler's developers 
+### February 19, 2020 - Next step for eDNA Sampler's developers 
 Author: Bao Nguyen
   * Further reduction in contamination concentration is needed
 
