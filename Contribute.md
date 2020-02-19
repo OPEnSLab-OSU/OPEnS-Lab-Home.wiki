@@ -29,6 +29,8 @@ Find your project in the sidebar to the right and create its page. If your proje
     * The hardest part of any project is usually the very beginning. Your projects should be designed for easy collaboration, and the best way to encourage that is with clear instructions on how to use your device or code. A great example is [Adafruit tutorials](https///learn.adafruit.com/adafruit-feather-m0-wifi-atwinc1500/). You have probably viewed this page at least once in your time with OPEnS lab; imagine if the only way to learn how to use a Feather M0 device was to just plug it in and start guessing. 
     * Obviously your project doesn't have the scope or size of a company like Adafruit, but that means writing easy to follow documentation is a whole lot easier! 
 
+*  **Embedding images**
+[How to Embed Images into your Wiki](https://ardalis.com/add-images-easily-to-github)
 
 *  **Milestones and Goals**
     * This can be useful for yourself as well as others. It can be easy to lose sight of the bigger picture when your neck-deep in code. Sometimes a simple reminder of what your "thing" is supposed to "do" can save you hours of work. This is also useful for people who are new to a project or coming into it after a hiatus. 
