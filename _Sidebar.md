@@ -1,9 +1,9 @@
 ### [Home](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki)
 
 ### Projects
-* [CowCanister](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/CowCanister)
 * [CRES](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/CRES)
 * [Dendrometer](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Dendrometer)
+* [Djinn](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Djinn)
 * [eDNA Sampler](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eDNA-Sampler)
 * [eGreenhouse](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eGreenhouse)
 * [Evaporometer](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Evaporometer)
