@@ -60,7 +60,7 @@ This section includes the future expectations of this project.
 
 *  Tutorials helpful for the project
 
-*  ex. [Learning About Adafruit Feathers](https://learn.adafruit.com/adafruit-feather)
+*  [Learning About Adafruit Feathers](https://learn.adafruit.com/adafruit-feather)
 
 
 ## Keywords
