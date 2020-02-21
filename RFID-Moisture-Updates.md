@@ -4,6 +4,41 @@ post newest updates at the top and have dividing lines between them:
 
 ---
 
+### Feb 18, 2020 - Attempted Initial RFID Reader Deployment to Peoria Gardens 
+Author: Matt Guo
+  * Max and I attempted to deploy the RFID Reader to Peoria Gardens to log RFID tag data, but was unsuccessful. Second deployment attempt scheduled for Feb 25 2020.
+
+<details>
+<summary>Show More</summary>
+Description
+
+The first attempt to deploy the RFID Reader to Peoria Gardens was unsuccessful. The irrigation boom was too far away for the RFID antenna to read the RFID tags appropriately. The mounting of the control box and the RFID tags are as follows:
+
+The control box:
+<img src=https://user-images.githubusercontent.com/39818100/75075052-d6541280-54b1-11ea-9147-3a17666a67bb.png>
+
+The control box contains the onboard electronics, such as the Feather M0, Hypnos Board, the RFID SparkFun Reader, and the interface board. It includes a light in the form of a NeoPixel for debugging purposes.
+
+The antenna:
+<img src=https://user-images.githubusercontent.com/39818100/75075161-11564600-54b2-11ea-9ee8-6ed1d123f6db.png>
+
+The problems with this first attempted deployment was the antenna distance from the RFID tags, which were planted in the Pansy crops. Due to the vertical orientation of the RFID tags in such crops, depicted below, the angle of attack of the beam reading for the RFID antenna was not optimized.
+
+The RFID tags:
+<img src=https://user-images.githubusercontent.com/39818100/75075284-511d2d80-54b2-11ea-8bc3-18f51039a9ec.png>
+
+<img src=https://user-images.githubusercontent.com/39818100/75075302-61350d00-54b2-11ea-97bb-dea022bced21.png>
+
+Potential Solutions:
+- Figure out a new mounting situation for the RFID antenna that does not interfere with the irrigation boom water spray to bring it closer to the RFID tags.
+- Through software, make the readings more sensitive for the antenna.
+
+Redeployment is scheduled for Feb 25, 2020.
+
+</details>
+
+---
+
 ### Jan 28, 2020 - RFID Module Read and Write with Loom Libraries
 Author: Matt Guo
   * Loom Libraries for SD and RTC have been added to the RFID Read
