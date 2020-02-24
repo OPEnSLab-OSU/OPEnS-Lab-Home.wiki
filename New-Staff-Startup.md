@@ -44,6 +44,9 @@ Read our [Ordering Guide](https://docs.google.com/document/d/1Z1Q1gteIotG0Ul7ixT
 
 Take a peek at the [project wiki pages](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki) to familiarize yourself with all the projects being worked on at the lab.
 
+Find out when our mandatory lab maintenance and full lab meetings are for the current term, any of our staff members should be able to tell you when these are, or you can reach out to [Sam](edwarsam@oregonstate.edu). Note that these meetings are mandatory, but acceptations are made for class/schedule conflicts. If you can not make the full lab meeting, you need to contact Chet via a basecamp ping with 140 characters, prior to the meeting time, outlining what you are working on at that time. If you can not make the lab maintenance time, make sure to spend time during the week cleaning stations you work at. That being said, you should always clean stations after using them. Make sure to put away anything you have been working on in the lab or expect it to be cleaned up into a undetermined location by someone else.
+
+
 ### Setting Up a New Project
 If you are setting up a new project at the lab as you are joining, you will also use this time to kick off your project documentation and set up a work space in the lab. Follow these steps:
 * Work with Chet to find a space in the lab for you to work and store materials for your project. 
