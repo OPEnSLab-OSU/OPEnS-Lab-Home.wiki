@@ -4,6 +4,32 @@ post newest updates at the top and have dividing lines between them:
 
 ---
 
+### Feb 25, 2020 - Successful Second RFID Deployment Attempt at Peoria Gardens 
+Author: Matt Guo
+  * Max and I successfully deployed the RFID hardware to the irrigation boom at Peoria Gardens after some slight mechanical changes to the antenna mount.
+
+<details>
+<summary>Show More</summary>
+Description
+
+The second attempt at the deployment of the RFID setup went successfully at Peoria Gardens, one week after the initial attempt. We noticed during the first attempt that the antenna was mounted too far away from the RFID tags embedded in the soils of the Pansy crops that we were collecting data from. Due to this, the antenna had a difficult time picking up the signals of the RFID tags. Thus, for the second attempt, a new mechanical design was created to bring the antenna closer to the Pansy soil. The setup looked like this:
+<img src=https://user-images.githubusercontent.com/39818100/75389324-31637c00-589b-11ea-9b31-045e49705590.png>
+
+<img src=https://user-images.githubusercontent.com/39818100/75389415-4fc97780-589b-11ea-9f80-91750c02b1b6.png>
+
+The tags were embedded so that they faced parallel with the face of the antenna for maximum and more reliable readability for the RFID hardware. We noticed through testing that if the tags were parallel to the face of the antenna, we would get a stronger RSSI signal.
+<img src=https://user-images.githubusercontent.com/39818100/75389532-84d5ca00-589b-11ea-93e9-0f57b5a1ac22.png>
+
+The pelican case with the onboard electronics is situated in the same place as the initial deployment, on the side rail of the irrigation boom. The orientation of the pelican case was done in a way so that a debug light is pointed up for quick check on whether the tags are being read.
+<img src=https://user-images.githubusercontent.com/39818100/75389570-961ed680-589b-11ea-86b4-18b164960720.png>
+
+On the slowest speed of the irrigation boom, the tags were being read when swept through the crops. This setup will be in Peoria for the next couple of weeks as we collect RFID moisture data from the plants.
+
+
+</details>
+
+---
+
 ### Feb 18, 2020 - Attempted Initial RFID Reader Deployment to Peoria Gardens 
 Author: Matt Guo
   * Max and I attempted to deploy the RFID Reader to Peoria Gardens to log RFID tag data, but was unsuccessful. Second deployment attempt scheduled for Feb 25 2020.
