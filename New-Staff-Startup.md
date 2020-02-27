@@ -18,7 +18,7 @@ In the meantime, explore our wiki pages and read these documents:
 ## Step 2: Safety information/Training
 Note that time spent on safety training should be logged as working hours.
 
-Print off this [Safety Acknowledgement form](https://drive.google.com/open?id=15jRGfHCWZJnjwUQjg1sbeMqSYg7icubf) and complete the training linked on it.
+Print off this [Safety Acknowledgement form](https://drive.google.com/open?id=15jRGfHCWZJnjwUQjg1sbeMqSYg7icubf) and complete the training linked on it. Be sure to fill out any and all surveys, acknowledgements, or quizzes at the end of trainings. Send Cara (cara.walter@oregonstate.edu) completion certificates.
 Contact Chet at udellc@oregonstate.edu when you have completed all the training and need to be walked through the "Emergency Preparations" section of the document.
 
 You will also need to read through the [OPEnS Lab Safety Page](http://www.open-sensing.org/access-safety) and take this [Written Knowledge Survey](https://docs.google.com/forms/d/e/1FAIpQLScoTpm1507ci6YLGxz3pnyrdpBdVuaXsf0t_e6RNtvm7aBTdw/viewform?c=0&w=1) about it. If you do not get 100% on your first try, re-take the survey until you do.
