@@ -1,5 +1,28 @@
 ## Dendrometer Updates
 
+ ### February, 2020 - New Magnetic Sensor Testing and WiFi Integration
+#### New Sensor (AS5311)
+After determining that the previous potentiometer design was too temperature dependent, a magnetic linear encoder was introduced as a possible solution. 
+
+This sensor is the [AS5311](https://ams.com/documents/20143/36005/AS5311_DS000200_2-00.pdf) and its data sheet indicates a resolution of up to ~488nm, which was much more accurate than the previous linear potentiometer. In order to confirm that this sensor is not temperature variant like the previous design, tests were run with this sensor in a controlled oven.
+
+***(Todo: Insert graph here)***
+
+This test was conducted with the sensor outputting serial data with a stationary magnet on top of it. Ideally, the serial output of the AS5311 should remain constant (within a range of 0-4096) which signifies that the sensor is correctly determining the magnet on top of it is not moving. 
+
+As can be seen by the graph, with large fluctuations in temperature the sensor is able to accurately depict that the magnet on top of it is stationary.
+
+
+#### Google Sheets Integration
+
+For convenience with testing and deployment, the data that is outputted by the sensor can be logged onto a Google Sheet. This was done through interacting with [Google's Google Sheet API](https://developers.google.com/sheets/api). 
+
+#### Plans moving Forward
+
+While a mechanical specialist focuses on incorporating the new sensor onto the single point attachment style for future testing, the software will slowly migrate to become integrated with [Loom](https://github.com/OPEnSLab-OSU/Loom). Capabilities such as SD writing, temperature sensing, and possibly Google Sheet logging will become offloaded onto the Loom platform to allow robustness and will help will power efficiency in the future of this project.
+
+ ** Mark Huynh **`
+
 ***
 
  ### November, 2019 - Sensor Testing and Redesign
