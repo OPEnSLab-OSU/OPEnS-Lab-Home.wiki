@@ -11,6 +11,8 @@ We also developed protocols for the following components that we no longer plan 
 Our senior design team members are Lillian Peters, Jessica Chaplen, Kathleen Larson, and Jordan Laundry.
 
 This page will be updated biweekly with links to memos detailing our progress.
+*** 
+[Biweekly Memo 9](https://docs.google.com/document/d/1NtOeeID1YBQkZJ4AM2b5lvCHT6s6Ue9sAc_TZ19KB1A/edit?usp=sharing): This document contains a summary of our latest client meeting, our bleach testing protocol, and the results of our economic analysis.  
 
 ***
 [Biweekly Memo 8](https://docs.google.com/document/d/1a1OkY-X4LwFh5CpbXqtKX7z7C0Izy_Koe5pxJPsb4So/edit?usp=sharing): This document contains our results from our second round of DNA cross-contamination testing and qualitative dye analysis of contamination through the filter housings.
