@@ -319,6 +319,7 @@ settings, but we use Lulzbot's edition of Cura for the TAZ printer, Simplify3D f
 ### Troubleshooting
 *  [Laser cutter is not cutting through material](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Laser-cutter-not-cutting)
 *  [Laser cutter head touches the floor and refuses to move](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Laser-cutter-head-stuck)
+*  [Mirror alignment](https://www.youtube.com/watch?time_continue=106&v=rYX0zfWFnIM&feature=emb_title)
 </details>
 
 ## PCB Design
