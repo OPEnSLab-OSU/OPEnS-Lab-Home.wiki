@@ -12,9 +12,9 @@ Weed Warden consists of a camera, spectroscopy sensor, power relay, 5V battery, 
 
 ### Objectives
 
-*  Design a custom-built case
+*  Enhance green algorithm
 
-*  Enhance green algorithm with infrared light
+*  Distinguish between live and dead plants
 
 *  Trials, Trials, Trials
 
