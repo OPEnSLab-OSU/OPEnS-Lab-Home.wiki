@@ -2,11 +2,9 @@
 Author: **Brendan Miller, Colton Shaw, and Alyssa Berquist**
 <details>
 <summary>Update</summary>
-An initial design for the case has been printed. We are now adding the TSL 2591 light sensor to measure the amount of sunlight while the spectroscopy sensor continues to read the light reflected from the ground. The data from the TSL will help us calibrate Weed Warden to work under any light conditions. 
-
+An initial design for the case has been printed. We are now adding the TSL 2591 light sensor to measure the amount of sunlight while the spectroscopy sensor continues to read the light reflected from the ground. The data from the TSL will help us calibrate Weed Warden to work under any light conditions.
 
 We are also calculating the normalized difference vegetation index (NDVI) and the NDVI with the blue wavelengths. Testing will be done to see if the NVDI will help Weed Warden differentiate between what is a live plant and what is not.
-
 A new member has joined our team! Zachery McLaughlin is an Electrical Engineering student here at Oregon State University, and he will be assisting the electrical tasks of this project.
 
 </details>
@@ -15,7 +13,7 @@ A new member has joined our team! Zachery McLaughlin is an Electrical Engineerin
 Author: **Brendan Miller, Colton Shaw, and Alyssa Berquist**
 <details>
 <summary>Update</summary>
-A string of in-lab testing have been conducted in order to have lighting as a control. The tests concluded in erroneous data collected by the triad. We honed in on the problem which was insufficient lighting. Most tests will be conducted outside. 
+A string of in-lab testings have been conducted in order to have lighting as a control. The tests concluded in erroneous data collected by the triad. We honed in on the problem which was insufficient lighting. Most tests will be conducted outside. 
 
 We have created an algorithm that can now distinguish artificial green from plant green!
 
