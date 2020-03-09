@@ -18,7 +18,7 @@ The current system consists of a feather m4 express, a contact microphone, and a
 
 ## PCB
 The PCB for the Pied Piper consists of a Feather m4 express for controlling the board, an Adafruit Audio FX board for controlling playback of mating calls, an SSM2166S Preamp and compressor for adjusting the incoming signal, and a MAX9744 20W amplifier for amplifying the output for the vibration motor. The SSM2166S is controlled by 4 potentiometers that adjust the values of gain, compression, noise floor, and rotation point. Tweaking these resistor values allows the user to adjust these levels, conditioning the incoming audio signal into an optimal form for the detection algorithm. The current resistor values are as follows:
-* Gain: 186.5 Ohms
+* Gain: 236 Ohms
 * Compression: 18.79 kOhms
 * Rotation Point: 288 Ohms
 * Noise Floor: 457 kOhms
@@ -38,11 +38,11 @@ This set up limits the incoming signal to a max Vrms of 1 volt, and a minimum of
 
 ## Outcomes
 
-The Pied Piper is currently able to distinctly recognize a specific insect's mating call from other variations of insect mating calls. Upon recognition, the system plays back the resulting insect call through a vibration motor into the substrate. 
+The Pied Piper is currently able to distinctly recognize a specific insect's mating call from other variations of insect mating calls. The system is 86.67% accurate at recognizing an insect's mating call at distances of 25 cm away from the source. Upon recognition, the system plays back the resulting insect call through a vibration motor into the substrate. 
 
 ## Future
 
-As development continues on, the sensitivity and accuracy of the PiedPiper will be improved upon. Additionally, the possibility of solar power is being considered in order to extend field battery life indefinitely.
+As development continues on, the sensitivity and accuracy of the PiedPiper will be improved upon. The overall power consumption of the board will also be improved to lengthen the battery life in the field. Additionally, the possibility of solar power is being considered in order to extend field battery life indefinitely.
 
 
 ## References  
