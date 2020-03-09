@@ -4,6 +4,50 @@ post newest updates at the top and have dividing lines between them:
 
 ---
 
+### Mar 09, 2020 - Initial State Machine RFID Irrigation Code
+Author: Matt Guo
+  * Created RevA on State Machine implementation on RFID irrigation code, awaiting proper threshold macros from calibrated data.
+
+<details>
+<summary>Show More</summary>
+Description
+
+The RFID irrigation State Machine code is implemented in black box format on the calibration procedure of the RFID tags for added mobility in the timeline of the project, ensuring that the irrigation State Machine code is not halted by any progress on the RFID calibration. Essentially, the implementation of the irrigation State Machine should be such that it only accepted two calibration points from the RFID calibration procedure: a low threshold number and a high threshold number. Everything else can be abstracted out.
+<img src=https://user-images.githubusercontent.com/39818100/76253182-6a8add00-6207-11ea-94e1-b7983a01a72b.png>
+
+These macros for the low threshold and high threshold contains the proper controls for the implemented state machine, and are the only input unknown interfaces for this code, at of this current date.
+
+The template of the code still contains foundations of constant read implementation for the Feather M0, which was also taken from the Sparkfun RFID Constant Read example from the library. The biggest changes, of course, is the added implementation of the State Machine and the tag objects embedded to the program.
+
+The data on each tag is abstracted and grouped into tag structs, defined globally in the program:
+<img src=https://user-images.githubusercontent.com/39818100/76253422-ebe26f80-6207-11ea-88bf-2568d1db4a4e.png>
+
+These contain the last moisture value retrieved, RSSI, threshold, current state, etc. The motivation behind doing this way is that each tag done can have a separate State Machine for added robustness on the overall implementation; rather than constantly having to infer that each tag will share the same state, they can all be separated into different states for a more precise irrigation system, with the cost of added computation and complexity.
+
+The tag objects are stored in a global tag object array of a known size, which is set in the macro at the beginning of the program. The true size of this will be determined at implementation launch, once we are sure of the quantity of needed tags.
+<img src=https://user-images.githubusercontent.com/39818100/76253664-53002400-6208-11ea-9e9b-00c1760ff205.png>
+
+An initial sweep of the program is needed to read all of the tags and store them in the array. The EPC information, previous moisture value, RSSI, etc are all stored in this array of tag objects. Once the system identifies a new tag based off of a new EPC, then it will store that new tag object into the array.
+<img src=https://user-images.githubusercontent.com/39818100/76253932-d15cc600-6208-11ea-9bf6-6b4e8fa69910.png>
+<img src=https://user-images.githubusercontent.com/39818100/76253976-e6395980-6208-11ea-89d1-20b30e16c68f.png>
+
+If the system finds a tag that so happens to already reside in the global array of tag objects, it will update the parameters of that object and then proceed to implement the State Machine of that identified tag.
+<img src=https://user-images.githubusercontent.com/39818100/76254089-154fcb00-6209-11ea-9a75-5e537f1905ef.png>
+
+The State Machine contains three important states: a threshold comparison state, a wet cycle state, and a dry cycle state. At the comparison state, the identified tags stored threshold rating (max or min) is checked. If the tag contains a low threshold rating, then that means that specific plant is on the wet cycle, and the state is changed to the wet cycle state. If the tag contains a high threshold rating, then that means that specific plant is on the dry cycle, and the state is changed to the dry cycle state. At the wet cycle, the plant is continuously watered until the moisture value is at or below that threshold rating. Once this happens, then the tag will revert to a high threshold rating so that the next pass can be a dry state. For the dry cycle, the RFID will monitor the current moisture of the tag to see if it has hit the dry threshold. If the current moisture value has not quite reached that dry threshold, then it means that the plant is still considered to be a bit wet, thus will keep drying that plant. Once the plant is sufficiently dry, i.e. the current moisture value is as high or higher than the high threshold value, then the state will be triggered to a wet cycle. This creates the needed oscillation for the plants that Peoria Gardens wants.
+<img src=https://user-images.githubusercontent.com/39818100/76254658-17665980-620a-11ea-8a1b-5ec6ccbd297a.png>
+<img src=https://user-images.githubusercontent.com/39818100/76254723-31a03780-620a-11ea-933b-0787ee291dbc.png>
+<img src=https://user-images.githubusercontent.com/39818100/76254767-4250ad80-620a-11ea-81eb-c93e5d1b3840.png>
+
+What's Next:
+- An overall Fertigate state is needed for this implementation, which can be done by pulling the second EPC hex data for each individual tag to see if they are a part of the fertigate pass or not. This state cannot be individualized for each tag object, but must be for the overarching system.
+- The current implementation for the relay watering is to turn on for a specified amount of time before needing to turn off for the next reading loop. Ideally, this would be continuous until it reaches a tag or a moisture value that designates a turn off. This should be implemented next.
+
+
+</details>
+
+---
+
 ### Feb 25, 2020 - Successful Second RFID Deployment Attempt at Peoria Gardens 
 Author: Matt Guo
   * Max and I successfully deployed the RFID hardware to the irrigation boom at Peoria Gardens after some slight mechanical changes to the antenna mount.
