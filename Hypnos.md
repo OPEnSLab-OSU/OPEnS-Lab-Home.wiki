@@ -13,6 +13,8 @@ Long term power conservation is very important in remote sensor package deployme
 ### Description
 Hypnos has the ability to completely cut off power for peripherals while keeping the feather awake to run deep sleep code. More than just a powerboard, the Hypnos board comes with high precision real-time clock DS3231 and a microSD card for logging data during operation.
 
+Note: Make sure you are using the Adafruit SAMD Boards version 1.5.7. Using a more recent version will prevent the SD from initializing in startup. 
+
 ### Specification
 * Ability to fully control 3.3V rail **(0.4A Max)** and 5V rail **(0.6A Max)** (if powered from USB)
 * Feature RTC DS3231 on I2C protocol
