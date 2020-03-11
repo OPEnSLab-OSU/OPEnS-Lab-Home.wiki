@@ -1,5 +1,14 @@
 ## Dendrometer Updates
 
+ ### March, 2020 - Loom Integration and Spring Plans
+#### Loom Integration
+The [Hypnos Board](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos) was added to this project, which incorporates SD card and RTC functionality. In addition to this, [Loom](https://github.com/OPEnSLab-OSU/Loom) software was integrated, allowing old code to be remove and have the functionality offloaded to this library. In the future, this will potentially allow for the use of Sleep mode which allows for less power consumption once deployed.
+
+#### Spring Plans
+For this upcoming Spring, a mechanical specialist will be on-boarded for this project and will focus on the mechanics of the system. In the meantime, we are trying to get a hold of a viable magnet supplier in order to be able to perform future tests with various magnet shapes and sizes.
+
+ ** Mark Huynh **`
+
  ### February, 2020 - New Magnetic Sensor Testing and WiFi Integration
 #### New Sensor (AS5311)
 After determining that the previous potentiometer design was too temperature dependent, a magnetic linear encoder was introduced as a possible solution. 
