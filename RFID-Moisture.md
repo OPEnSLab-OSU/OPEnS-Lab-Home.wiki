@@ -11,9 +11,9 @@ Mechanical Lead: **Max Chu**
 
 ### Objectives
 
-OPEnS RFID aims to address common overwatering and financially demanding issues to agricultural grown by providing a cheap, wireless, battery-less solution to large area moisture sensing. OPEnS RFID integrates the newest advances in ultra-high frequency (UHF) radio frequency identification (RFID) technology into our sensors, which make them a fraction of the cost of other sensors. When set up on an irrigation boom at a common greenhouse, all moisture processing can be done locally onboard a powerful microcontroller, allowing for precise and autonomous control over the watering of these crops.
-
 <img align="right" src="https://user-images.githubusercontent.com/39818100/76658621-bef8ca00-6531-11ea-8e9d-775d5c931406.png" width="40%">
+
+OPEnS RFID aims to address common overwatering and financially demanding issues to agricultural grown by providing a cheap, wireless, battery-less solution to large area moisture sensing. OPEnS RFID integrates the newest advances in ultra-high frequency (UHF) radio frequency identification (RFID) technology into our sensors, which make them a fraction of the cost of other sensors. When set up on an irrigation boom at a common greenhouse, all moisture processing can be done locally onboard a powerful microcontroller, allowing for precise and autonomous control over the watering of these crops.
 
 ### Current Problem
 
