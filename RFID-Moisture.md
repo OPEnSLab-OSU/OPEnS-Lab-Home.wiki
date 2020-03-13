@@ -60,10 +60,6 @@ Serviceable Obtainable Market (SOM): Our first market will be focused on potato 
 
 It will be a priority for our company to get endorsed by the Potato Commission of Oregon and Washington which will greatly expedite adoption. After the system is tested using potatoes, an ideal crop, we intend to branch out to other water intensive crops with and without canopies.
 
-### RFID Irrigation Project
-
-This project paved the way for the RFID Irrigation Project that partners with Peoria Gardens. This project uses the RFID Soil Moisture Tags to control the irrigation boom at Peoria Gardens.
-
 ## Resource List
 
 *  [RFID GitHub](https://github.com/stoddabr/SparkFun_Simultaneous_RFID_Tag_Reader_Library)
