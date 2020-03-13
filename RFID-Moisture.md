@@ -9,7 +9,11 @@ Mechanical Lead: **Max Chu**
 
 ## Overview
 
-<img align="right" src="https://user-images.githubusercontent.com/39818100/76658621-bef8ca00-6531-11ea-8e9d-775d5c931406.png" width="30%">
+### Objectives
+
+OPEnS RFID aims to address common overwatering and financially demanding issues to agricultural grown by providing a cheap, wireless, battery-less solution to large area moisture sensing. OPEnS RFID integrates the newest advances in ultra-high frequency (UHF) radio frequency identification (RFID) technology into our sensors, which make them a fraction of the cost of other sensors. When set up on an irrigation boom at a common greenhouse, all moisture processing can be done locally onboard a powerful microcontroller, allowing for precise and autonomous control over the watering of these crops.
+
+<img align="right" src="https://user-images.githubusercontent.com/39818100/76658621-bef8ca00-6531-11ea-8e9d-775d5c931406.png" width="40%">
 
 ### Current Problem
 
@@ -26,10 +30,6 @@ Precision irrigation systems exist and can substantially reduce agricultural wat
 The two primary solutions for soil moisture data have been capacitance probes and satellite imaging. Capacitance probes are the industry standard for taking cheap, accurate soil moisture measurements; however, capacitance probes require a continuous supply of power and often need to be checked manually. These sensors are relatively cheap but installing the number of probes necessary for a precision irrigation grid is costly. For these reasons capacitance probes are impractical for large area moisture sensing.
 
 Satellite imaging is a cost-effective solution, but the results from these images come sporadically (less than once per day) and have low granularity (measure on a hectare scale). For these reasons they are ineffective for managing water usage on a day-to-day basis.
-
-### Objectives
-
-OPEnS RFID aims to address these issues by providing a cheap, wireless, battery-less solution to large area moisture sensing. OPEnS RFID integrates the newest advances in ultra-high frequency (UHF) radio frequency identification (RFID) technology into our sensors, which make them a fraction of the cost of other sensors.
 
 ## Outcomes
 
