@@ -11,6 +11,10 @@ We also developed protocols for the following components that we no longer plan 
 Our senior design team members are Lillian Peters, Jessica Chaplen, Kathleen Larson, and Jordan Laundry.
 
 This page will be updated biweekly with links to memos detailing our progress.
+
+***
+[Biweekly Memo 10](https://docs.google.com/document/d/1UjOPCxcHA_LHp0RQgbhA2uinxX27yF_-QitHubx28kE/edit?usp=sharing): This document contains results from our tests of a bleach cleaning method. It also contains a discussion of our uncertainties, the possible unintended consequences of using the device, and the next steps for continuing testing.
+
 *** 
 [Biweekly Memo 9](https://docs.google.com/document/d/1NtOeeID1YBQkZJ4AM2b5lvCHT6s6Ue9sAc_TZ19KB1A/edit?usp=sharing): This document contains a summary of our latest client meeting, our bleach testing protocol, and the results of our economic analysis.  
 
