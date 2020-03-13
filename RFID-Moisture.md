@@ -35,7 +35,7 @@ Satellite imaging is a cost-effective solution, but the results from these image
 
 ### Initial Adafruit STEMMA Soil Moisture Sensor Trial
 
-<img align="right" src="https://user-images.githubusercontent.com/39818100/76660138-75aa7980-6535-11ea-9021-8e6f23285102.png" width="50%">
+<img align="right" src="https://user-images.githubusercontent.com/39818100/76660138-75aa7980-6535-11ea-9021-8e6f23285102.png" width="30%">
 
 Initial field testings were done with the Adafruit Capacitive I2C Soil Moisture sensors at Peoria Gardens, mapped to their subjective 1-5 rating scale, where 1 is considered very dry and 5 is considered very wet. The Adafruit Capacitive Soil Moisture sensors contain 10-bits of resolution, designed to serve as the control for the RFID Soil Moisture sensor moisture correlation. The idea behind these data points is to provide accurate mapping of the RFID sensor soil moisture to the proven Adafruit Capacitive I2C Soil Moisture sensor. Updates on these correlations can be found in the Updates page.
 
