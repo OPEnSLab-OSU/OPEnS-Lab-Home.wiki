@@ -2,7 +2,9 @@
 Project Leads:
 
 Calibration Lead: Brett Stoddard
+
 Electrical Lead: Matt Guo
+
 Mechanical Lead: Max Chu
 
 ## Overview
