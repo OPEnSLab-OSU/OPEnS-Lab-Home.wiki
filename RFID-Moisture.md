@@ -1,13 +1,15 @@
 # RFID Moisture | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/RFID-Moisture-updates) | [Github](https://github.com/OPEnSLab-OSU/)
 Project Leads:
 
-Calibration Lead: Brett Stoddard
+Calibration Lead: **Brett Stoddard**
 
-Electrical Lead: Matt Guo
+Electrical Lead: **Matt Guo**
 
-Mechanical Lead: Max Chu
+Mechanical Lead: **Max Chu**
 
 ## Overview
+
+<img align="right" src="https://user-images.githubusercontent.com/39818100/76658621-bef8ca00-6531-11ea-8e9d-775d5c931406.png" width="30%">
 
 ### Current Problem
 
