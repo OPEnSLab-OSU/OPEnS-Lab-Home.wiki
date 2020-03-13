@@ -33,6 +33,12 @@ Satellite imaging is a cost-effective solution, but the results from these image
 
 ## Outcomes
 
+### Initial Adafruit STEMMA Soil Moisture Sensor Trial
+
+<img align="right" src="https://user-images.githubusercontent.com/39818100/76660138-75aa7980-6535-11ea-9021-8e6f23285102.png" width="50%">
+
+Initial field testings were done with the Adafruit Capacitive I2C Soil Moisture sensors at Peoria Gardens, mapped to their subjective 1-5 rating scale, where 1 is considered very dry and 5 is considered very wet. The Adafruit Capacitive Soil Moisture sensors contain 10-bits of resolution, designed to serve as the control for the RFID Soil Moisture sensor moisture correlation. The idea behind these data points is to provide accurate mapping of the RFID sensor soil moisture to the proven Adafruit Capacitive I2C Soil Moisture sensor. Updates on these correlations can be found in the Updates page.
+
 ### Proven Correlation with the 5TM Moisture Sensor
 
 After conducting 48 trials at 9 moisture levels, the data showed a correlation between the RFID tag's sensor values and the 5TM's measure of relative permittivity. This implies that SmarTrac's Dogbone RFID tags are sensitive enough to be used as a moisture sensor. Using the linear, empirically derived equation to map the RFID values to the 5TM,g(x), and then the Topp  equation (Topp et al 1980) to map from relative permittivity to volumetric water content (VWC),f(x), the equation relating the RFID to VWC is below:
