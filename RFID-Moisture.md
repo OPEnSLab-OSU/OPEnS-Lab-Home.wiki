@@ -1,4 +1,4 @@
-# RFID Moisture | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/RFID-Moisture-updates) | [Github](https://github.com/OPEnSLab-OSU/)
+# RFID Moisture | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/RFID-Moisture-updates) | [Github](https://github.com/mattguo5/RFID-VWC)
 Project Leads:
 
 Calibration Lead: **Brett Stoddard**
