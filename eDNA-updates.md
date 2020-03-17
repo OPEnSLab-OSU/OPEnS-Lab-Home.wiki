@@ -11,7 +11,7 @@ We had a great meeting with our Senior Capstone team last Monday to discuss the 
 
 The contamination are pin down to the Sample stage and the Decontamination stage.
 * Flush stage: the high internal pressure would push the new water up the off-shoot of all the valve. This lead to contamination at later runs.
-* Decontamination stage: the decontamination stage sucks
+* Decontamination stage: the decontamination stage is introducing water droplet into offshoot. Remove the pressurization/depressurization in this state is expected to improve the result.
 
 </details>
 
