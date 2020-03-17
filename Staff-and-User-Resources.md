@@ -119,6 +119,7 @@ Circuit Skills: Electronics Enclosures
 * [NIR Sensor (AS7263)](https://www.sparkfun.com/products/14351)
 * [Pressure Sensor (0.15 PSI ~ 18.85 PSI) (MS5803-01BA)](https://www.digikey.com/product-detail/en/te-connectivity-measurement-specialties/MS580301BA01-00/223-1623-5-ND/5277628)
 * [Pressure Sensor (4.35 PSI ~ 15.95 PSI) (MS5803-02BA)](https://www.digikey.com/product-detail/en/te-connectivity-measurement-specialties/MS580302BA01-00/223-1624-5-ND/5277629)
+* [Pressure Sensor (0 PSI ~ 30 PSI gauged) (Honeywell ABPDANT030PG0D3)](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Inline-Pressure-Sensor)
 * [Soil Moisture Sensor (SEN-13322)](https://www.sparkfun.com/products/13322)
 * [Thermocouple](https://learn.adafruit.com/thermocouple/arduino-code)
 * [Triad Spectroscopy Sensor (AS7265x)](https://www.sparkfun.com/products/15050)
