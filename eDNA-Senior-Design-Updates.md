@@ -1,5 +1,5 @@
 ##  About the eDNA Senior Design Project
-We are a group of students in the Ecological Engineering Senior Design (BEE 469 and 470) class. We are working on evaluating the performance of the OPEnS Lab eDNA Sampler (PolyWAG) for our senior design project. This evaluation will take place over fall and winter terms and will include the following components:
+We are a group of students in the Ecological Engineering Senior Design (BEE 469 and 470) class. We are working on evaluating the performance of the OPEnS Lab eDNA Sampler (PolyWAG) for our senior design project. This evaluation will take place over the fall 2019 and winter 2020 terms and will include the following components:
 
 * Cross-contamination testing: quantitatively with DNA and qualitatively with rhodamine WT dye
 
@@ -11,6 +11,11 @@ We also developed protocols for the following components that we no longer plan 
 Our senior design team members are Lillian Peters, Jessica Chaplen, Kathleen Larson, and Jordan Laundry.
 
 This page will be updated biweekly with links to memos detailing our progress.
+
+***
+[Final report](https://docs.google.com/document/d/1t5EaLDurUxu5jko8lmfs-qtIA9ThaJmm6-zgfVhFV_g/edit?usp=sharing): This report includes the results of our testing and evaluations. It also includes our proposed protocols for future tests.
+
+[Project Log](https://drive.google.com/drive/folders/1_TUHj-lmdTMqnMEzMCKOoHBxBQ9rX1jE?usp=sharing): Our project log is an organized version of the google drive we have been using for the past two terms. It includes a read me file with a table of contents for navigation.
 
 ***
 [Biweekly Memo 10](https://docs.google.com/document/d/1UjOPCxcHA_LHp0RQgbhA2uinxX27yF_-QitHubx28kE/edit?usp=sharing): This document contains results from our tests of a bleach cleaning method. It also contains a discussion of our uncertainties, the possible unintended consequences of using the device, and the next steps for continuing testing.
