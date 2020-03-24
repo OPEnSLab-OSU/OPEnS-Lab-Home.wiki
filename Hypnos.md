@@ -6,6 +6,7 @@ Project leads: **Bao Nguyen**   -  nguyenb5@oregonstate.edu
 <img src="https://user-images.githubusercontent.com/48141945/67116763-fc7d4500-f195-11e9-8e4b-1b0d26c35872.jpg" width="230">
 
 ### *(1/27/2020) Hypnos V2 uSD current leak issue fixed
+### *(3/10/2020) Hypnos V2 I2C line power leak fixed
 
 ### Overview
 Long term power conservation is very important in remote sensor package deployment. Originally, the Feather M0 had a non-efficient deep sleep code and would require other sleep methods. The first solution was to completely cut the power to the Feather and its peripherals and only power back when back into operation. However, when Adafruit releases new firmware update for Feather M0 with very low sleep current, the power circuit can now be simplified and more add on is possible on the same footprint. The next version of OpenSPower is called Hypnos.
@@ -37,7 +38,13 @@ Here is the repo on [GitHub](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos)
 <details>
 <summary>How to use this board</summary>
 
-**Which rail to which?**
+### Important !
+
+Only communicate to the Real Time Clock (RTC) when all of the I2C device are powered. Any I2C device behide [Adafruit I2C Multiplexer](https://www.adafruit.com/product/2717) does not need to be powered. We have tested the system with the Multiplexer turn off without the I2C line hanging.
+
+Remember to power the 3.3Rail before initializing/communicating with uSD card.
+
+### Which rail to which?
 
 <img align="center" src="https://user-images.githubusercontent.com/48141945/67794045-3cb3b180-fa39-11e9-8b1f-e9f646836dad.PNG" width="50%">
 
@@ -45,7 +52,7 @@ Here is the repo on [GitHub](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos)
 
 * **Sensor/Power Rail:** connect directly to your sensor board which you wish to turn power on/off. The 5VUSB pin and 3V pin are controlled within the rail. Digital and Analog pin on this rail connect directly to the Feather. Extra 3V|5V with LEDs are for external plug for prototyping.
 
-**To control the power rails:**
+### To control the power rails:
 
 <img align="right" src="https://user-images.githubusercontent.com/48141945/67118735-5ed84480-f19a-11e9-829d-0144a0476ff2.PNG" width="40%">
 
@@ -57,7 +64,7 @@ Here is the repo on [GitHub](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos)
 
 **RTC DS3231:** INT-errupt `PIN 12`, **does not required** 3.3Rail power, normal I2C communication.
 
-**Shipment Mode**
+### Shipment Mode
 Short the GND and EN will turn off the 3.3V regulator temporary. Male header + Jumper cap is a great combination. Once jumper cap is removed, the Feather will boot up normally and resume operation.
 
 </details>
