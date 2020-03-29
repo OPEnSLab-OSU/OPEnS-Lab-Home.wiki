@@ -95,7 +95,7 @@ Last is to check the microSD card slot. This is a picture of a **passed solder**
 </details>
 
 ### Resource List
-* Soldering Guide
+* [Build Guide](https://www.youtube.com/watch?v=r-Y5q8jyzV4)
 <details>
 <summary> Using Hypnos with Loom for Deep Sleep </summary>
 
