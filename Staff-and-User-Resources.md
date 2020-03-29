@@ -301,6 +301,10 @@ settings, but we use Lulzbot's edition of Cura for the TAZ printer, Simplify3D f
 * Trained OPEnS technicians alone are authorized to operate the laser cutter
 
 ### [Quick start guide and maintenance (for trained OPEnS staff only)](https://docs.google.com/document/d/1LpGP2CI4Uy9dJ9jxGfhXWE6bQ8V5VnlFlmToSEwqrfM/edit?usp=sharing)
+
+### [Laser Cutter Training - Internal Use](https://youtu.be/C9s5979no94)
+
+
 * Maintenance
   * Clean five reflectors and focus lens prior to each use (use Kimwipes and 99% isopropyl alcohol)
   * Clean the cutting chamber to ensure it is free of dust prior to each use
