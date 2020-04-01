@@ -28,7 +28,10 @@ A feather M0 and Adalogger Featherwing + RTC are used to store data collected by
 
 ### Mechanical Structure
 
-Since this magnetic sensor does not require direct contact, it introduces the possibility of many different design choices. 
+Since this magnetic sensor does not require direct contact, it introduces the possibility of many different design choices. Our team is currently in the process of integrating both a linear magnet design as well as a radial magnetic design.
+
+![download](https://user-images.githubusercontent.com/46464630/78180597-dd0e6780-7417-11ea-8ff3-22815db0bc02.jpg)
+
 
 ## Overview of Alternative Collar Design
 
