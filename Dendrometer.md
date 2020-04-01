@@ -22,7 +22,6 @@ Contrast that to tests performed with the previous potentiometer, where a slight
 ![chart (1)](https://user-images.githubusercontent.com/46464630/78179697-7d638c80-7416-11ea-88e8-e06c0dc70443.png)
 
 
-
 ### Board
 
 A feather M0 and Adalogger Featherwing + RTC are used to store data collected by linear magnetic sensor. Every 5 minutes a sample is collected by the sensor. When three samples have been stored, the average is taken and then written to the micro SD card as well as written to a specified Google Sheet, so that there will be one data point every 15 minutes. 
