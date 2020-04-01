@@ -13,7 +13,7 @@ Working with Dr. Alexander Levin, the base modular system is being developed to 
 
 A BOM can be found [here](https://docs.google.com/spreadsheets/d/1jLklSs2wjnokgG-9Z9Yn7B-REX7bBFcVIsDoNeyyzog/edit?usp=sharing). The new sensor that this design is integrating is an extremely high-resolution magnetic linear sensor, the [AS5311](https://ams.com/documents/20143/36005/AS5311_DS000200_2-00.pdf). According to its data sheet along with rough in lab testing, this linear sensor is able to precisely measure linear movement with a resolution of up to ~488nm. Contrast this to the previous design, which utilized a 3048L linear potentiomenter and had a precision of ~12.5 microns.
 
-Additionally, tests have shown that the previous design had serious temperature dependencies that resulted in inaccurate reading. In response to that, static lab testing on ranging temperatures up to 42 degrees Celsius has demonstrated
+Additionally, tests have shown that the previous design had serious temperature dependencies that resulted in inaccurate readings that prevent it from being deploy-able. In response to that, static lab testing on ranging temperatures up to 42 degrees Celsius has demonstrated that this magnetic sensor outputs an error of ~.002%. 
 
 
 ### Board
