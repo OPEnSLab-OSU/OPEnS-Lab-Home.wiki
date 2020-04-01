@@ -28,7 +28,7 @@ A feather M0 and Adalogger Featherwing + RTC are used to store data collected by
 
 ### Mechanical Structure
 
-The frame was designed using Autodesk Fusion 360 and printed on Fusion3 F410 printer. Brass M2 Heat inserts provide hold for the screws and 30 mm long steel socket head screws are used to 
+Since this magnetic sensor does not require direct contact, it introduces the possibility of many different design choices. 
 
 ## Overview of Alternative Collar Design
 
