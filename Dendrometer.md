@@ -2,7 +2,7 @@
 
 ***Changes are actively being made, check updates for current progress***
 
-## Overview
+## Overview of Novel Linear Magnetic Sensor Design
 The dendrometer is a low-cost system to measure the diurnal change in grape trunk diameter for varying sizes of grapevines. Measurements of daily fluctuations in trunk size can be used to determine the amount of water stress a plant is under, as well as predict veraison of the fruit.
 
 ![](https://user-images.githubusercontent.com/43661519/63887170-08683a00-c991-11e9-92d6-e267b45d84a0.png)<!--- {{ :assembly_1_pic2.png?400|}} -->
@@ -11,7 +11,7 @@ Working with Dr. Alexander Levin, the base modular system is being developed to 
 
 ## Description
 
-A BOM can be found [here](https://docs.google.com/spreadsheets/d/1jLklSs2wjnokgG-9Z9Yn7B-REX7bBFcVIsDoNeyyzog/edit?usp=sharing).
+A BOM can be found [here](https://docs.google.com/spreadsheets/d/1jLklSs2wjnokgG-9Z9Yn7B-REX7bBFcVIsDoNeyyzog/edit?usp=sharing). The new sensor that this design is integrating is an extremely high-resolution magnetic linear sensor, the [AS5311](https://ams.com/documents/20143/36005/AS5311_DS000200_2-00.pdf). According to its data sheet along with rough in lab testing, this linear sensor is able to precisely measure linear movement with a resolution of up to ~488nm. Contrast this to the previous design, which utilized a 3048L linear potentiomenter and had a precision of ~12.5 microns.
 
 ### Sensor
 
