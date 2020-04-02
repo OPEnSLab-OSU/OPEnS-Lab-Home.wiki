@@ -17,7 +17,7 @@ Additionally, tests have indicated that the previous design had a serious temper
 
 ![chart](https://user-images.githubusercontent.com/46464630/78179510-29f13e80-7416-11ea-9265-a8bdfa15eb1f.png)
 
-Contrast that to tests performed with the previous potentiometer design, where a slight fluctuation in temperature was able to significantly impact the data outputted. Furthermore, the AS5311 magnetic sensor is more than half the price of the previous potentiometer when this wiki was written.
+Contrast that to tests performed with the previous potentiometer design, where a slight fluctuation in temperature was able to significantly impact the data outputted. Furthermore, the AS5311 magnetic sensor is less than half the price of the previous potentiometer when this wiki was written.
 
 ![chart (1)](https://user-images.githubusercontent.com/46464630/78179697-7d638c80-7416-11ea-88e8-e06c0dc70443.png)
 
