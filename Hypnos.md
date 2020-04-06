@@ -1,12 +1,12 @@
 # Hypnos V2 | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos-Updates) | [Github](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos)
 
-Project leads: **Bao Nguyen**   -  nguyenb5@oregonstate.edu
+Project leads: **Bao Nguyen**   -  nguyenb5@oregonstate.edu  |  **Bryson Goto**
 
 <img src="https://user-images.githubusercontent.com/48141945/67116762-fbe4ae80-f195-11e9-9a96-2610e023e2e0.jpg" width="230">    
 <img src="https://user-images.githubusercontent.com/48141945/67116763-fc7d4500-f195-11e9-8e4b-1b0d26c35872.jpg" width="230">
 
 ### *(1/27/2020) Hypnos V2 uSD current leak issue fixed
-### *(3/10/2020) Hypnos V2 I2C line power leak fixed
+### *(3/10/2020) Hypnos V2 I2C line power leak fixed - I2C pull is now on 3.3Rail
 
 ### Overview
 Long term power conservation is very important in remote sensor package deployment. Originally, the Feather M0 had a non-efficient deep sleep code and would require other sleep methods. The first solution was to completely cut the power to the Feather and its peripherals and only power back when back into operation. However, when Adafruit releases new firmware update for Feather M0 with very low sleep current, the power circuit can now be simplified and more add on is possible on the same footprint. The next version of OpenSPower is called Hypnos.
@@ -40,7 +40,7 @@ Here is the repo on [GitHub](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos)
 
 ### Important !
 
-Only communicate to the Real Time Clock (RTC) when all of the I2C device are powered. Any I2C device behide [Adafruit I2C Multiplexer](https://www.adafruit.com/product/2717) does not need to be powered. We have tested the system with the Multiplexer turn off without the I2C line hanging.
+Only communicate to the Real Time Clock (RTC) when all of the I2C device on 3.3Rail are powered. Any I2C device behide [Adafruit I2C Multiplexer](https://www.adafruit.com/product/2717) does not need to be powered. We have tested the system with the Multiplexer turn off without the I2C line hanging.
 
 Remember to power the 3.3Rail before initializing/communicating with uSD card.
 
@@ -96,6 +96,7 @@ Last is to check the microSD card slot. This is a picture of a **passed solder**
 
 ### Resource List
 * [Build Guide](https://www.youtube.com/watch?v=r-Y5q8jyzV4)
+* * Further info: We only place component and reflow one side of the board. The back components are hand-soldered after the board comes out.
 <details>
 <summary> Using Hypnos with Loom for Deep Sleep </summary>
 
