@@ -96,7 +96,7 @@ Last is to check the microSD card slot. This is a picture of a **passed solder**
 
 ### Resource List
 * [Build Guide](https://www.youtube.com/watch?v=r-Y5q8jyzV4)
-* * Further info: We only place component and reflow one side of the board. The back components are hand-soldered after the board comes out.
+  * Further info: We only place component and reflow one side of the board. The back components are hand-soldered after the board comes out.
 <details>
 <summary> Using Hypnos with Loom for Deep Sleep </summary>
 
