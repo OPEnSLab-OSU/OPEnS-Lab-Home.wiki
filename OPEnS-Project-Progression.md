@@ -160,6 +160,8 @@ During the Publication phase, project teams write a paper to be published in an 
 
 [Hardware X Template](https://docs.google.com/document/d/1jnd4Fus8Sj4Oo9yoCUt-xt8-DqBMZYo3zjAZLLM2GUA/edit)
 
+[HardwareX Guide for Authors](https://www.elsevier.com/wps/find/journaldescription.cws_home/739118?generatepdf=true)
+
 * Abstract (200 words)
 * Title (20 words)
 * Key words
@@ -172,6 +174,8 @@ During the Publication phase, project teams write a paper to be published in an 
 * Build Instructions
 * Operation Instructions
 * Validation and Characterization
-* OSF page
+* Zenodo Repo, DOI of your GitHub
+
+[Zenodo.org](https://zenodo.org/)
 
 </details>
