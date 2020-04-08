@@ -17,7 +17,7 @@ Hypnos has the ability to completely cut off power for peripherals while keeping
 Note: Make sure you are using the Adafruit SAMD Boards version 1.5.7. Using a more recent version will prevent the SD from initializing in startup. 
 
 ### Specification
-* Ability to fully control 3.3V rail **(0.4A Max)** and 5V rail **(1.2A Max)** (if powered from USB)
+* Ability to fully control 3.3V rail **(0.4A Continuous)** and 5V rail **(1.2A Continuous)** (if powered from USB)
 * Feature RTC DS3231 on I2C protocol
 * MicroSD card slot
 * Header row for stacking FeatherWing with same power control
