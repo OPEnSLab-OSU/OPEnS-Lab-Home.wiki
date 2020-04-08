@@ -18,19 +18,10 @@ Note: Make sure you are using the Adafruit SAMD Boards version 1.5.7. Using a mo
 
 ### Specification
 * Ability to fully control 3.3V rail **(0.4A Continuous)** and 5V rail **(1.2A Continuous)** (if powered from USB)
-* RTC DS3231 on I2C protocol
+* RTC DS3231 on I2C protocol - CR1220 coin cell backup power 
 * MicroSD card slot (Chip Select GPIO 10)
 * Header row for stacking FeatherWing using controlled power
-* Optional pull-up resistor for I2C line
-
-### Updates from V1
-* 2 LEDs with current limiting resistors
-* RTC is now powered from 3V3 instead of Vbat (using power from Vbat turns on Feather Battery Charger LED)
-* ~Pull up resistor for SD chip select just like adalogger~
-* Rounded PCB corner
-* Move the reset button to the middle of the board - mechanically more stable
-* Add solder jumper for RTC-INT, normally connected
-* Use all logic MOSFET instead of one BJT for higher voltage signal control
+* Optional pull-up resistor for I2C linel
 
 ### Hardware
 Here is the repo on [GitHub](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos)
