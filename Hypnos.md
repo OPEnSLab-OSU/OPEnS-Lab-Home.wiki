@@ -18,9 +18,9 @@ Note: Make sure you are using the Adafruit SAMD Boards version 1.5.7. Using a mo
 
 ### Specification
 * Ability to fully control 3.3V rail **(0.4A Continuous)** and 5V rail **(1.2A Continuous)** (if powered from USB)
-* Feature RTC DS3231 on I2C protocol
-* MicroSD card slot
-* Header row for stacking FeatherWing with same power control
+* RTC DS3231 on I2C protocol
+* MicroSD card slot (Chip Select GPIO 10)
+* Header row for stacking FeatherWing using controlled power
 * Optional pull-up resistor for I2C line
 
 ### Updates from V1
