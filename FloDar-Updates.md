@@ -13,11 +13,11 @@ Author: Andrew Walker
 
 ### Description
 
-I have been testing the completed board and hardware configuration for a few weeks now. We are running into some issues with both the ultrasonic flowmeter and the turbidity sensor. We are hoping that creating a lab experiment that is more reflective of the current field use will increase the accuracy of the flowmeter, but for now the sensor is reporting values far too low. When the pump is on, bubbles and turbulence form in the fluid and may be the primary cause for inaccuracies. We will not know until we test, so we are hoping to make changes quickly.
 
-The turbidity sensor has many problems associated with it at the moment. We are hoping to address these through collaboration between other OPEnS Lab members as it is in multiple projects. For now, the sensor can only indicate qualitative differences accurately, all quantitative measurements varying from one day to another. This will be an ongoing effort and we will do out best to update you as we make progress.
 
-![](https://user-images.githubusercontent.com/54047049/74879270-a116bb80-531d-11ea-9419-4c57690abf10.png)
+![](https://user-images.githubusercontent.com/54047049/79081420-14abc800-7cd2-11ea-8a88-1f896f707376.jpg)
+![](https://user-images.githubusercontent.com/54047049/79081421-170e2200-7cd2-11ea-8275-a7e94facae3e.jpg)
+![](https://user-images.githubusercontent.com/54047049/79081427-19707c00-7cd2-11ea-86f6-2198d71a345f.jpg)
 
  
 </details>
