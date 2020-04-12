@@ -13,11 +13,11 @@ Author: Andrew Walker
 
 ### Description
 
-<img align="center" src="https://user-images.githubusercontent.com/54047049/79081420-14abc800-7cd2-11ea-8a88-1f896f707376.jpg" width="50%">
+<img align="middle" src="https://user-images.githubusercontent.com/54047049/79081420-14abc800-7cd2-11ea-8a88-1f896f707376.jpg" width="80%">
 
-<img align="center" src="https://user-images.githubusercontent.com/54047049/79081421-170e2200-7cd2-11ea-8275-a7e94facae3e.jpg" width="50%">
+<img align="middle" src="https://user-images.githubusercontent.com/54047049/79081421-170e2200-7cd2-11ea-8275-a7e94facae3e.jpg" width="80%">
 
-<img align="center" src="https://user-images.githubusercontent.com/54047049/79081427-19707c00-7cd2-11ea-86f6-2198d71a345f.jpg" width="30%">
+<img align="middle" src="https://user-images.githubusercontent.com/54047049/79081427-19707c00-7cd2-11ea-86f6-2198d71a345f.jpg" width="80%">
 
 
 
