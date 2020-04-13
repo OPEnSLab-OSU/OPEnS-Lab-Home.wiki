@@ -15,7 +15,11 @@ Author: Andrew Walker
 
 <img align="center" src="https://user-images.githubusercontent.com/54047049/79081420-14abc800-7cd2-11ea-8a88-1f896f707376.jpg" width="80%">
 
+This section contains the removable & replaceable PVC housing for both the thermocouple and turbidity section. The unions at both ends allows for easy access to both components. The turbidity sensor is highly dependent on a clear pathway from one end to another for accurate reading. Because buildup can happen overtime, the user will be able to clear any debris if needed or a new section can be crated to take the place of a disfuctional piece. 
+
 <img align="center" src="https://user-images.githubusercontent.com/54047049/79081421-170e2200-7cd2-11ea-8275-a7e94facae3e.jpg" width="80%">
+
+This section connects the other end of the ultrasonic flowmeter section. This allows for easy calibration and creation for each new kit. With all preliminary testing complete, both sections can be removed and given to researchers to implement in the field. It will also allow for ease 
 
 <img align="center" src="https://user-images.githubusercontent.com/54047049/79081427-19707c00-7cd2-11ea-86f6-2198d71a345f.jpg" width="80%">
 
