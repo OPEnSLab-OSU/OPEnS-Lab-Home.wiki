@@ -19,10 +19,11 @@ This section contains the removable & replaceable PVC housing for both the therm
 
 <img align="center" src="https://user-images.githubusercontent.com/54047049/79081421-170e2200-7cd2-11ea-8275-a7e94facae3e.jpg" width="80%">
 
-This section connects the other end of the ultrasonic flowmeter section. This allows for easy calibration and creation for each new kit. With all preliminary testing complete, both sections can be removed and given to researchers to implement in the field. It will also allow for ease 
+This section connects the other end of the ultrasonic flowmeter section. This allows for easy calibration and creation for each new kit. With all preliminary testing complete, both sections can be removed and given to researchers to implement in the field. Both sides make it easy to insert in the field or reinsert in the lab system for any troubleshooting.
 
 <img align="center" src="https://user-images.githubusercontent.com/54047049/79081427-19707c00-7cd2-11ea-86f6-2198d71a345f.jpg" width="80%">
 
+This is the whole lab system piping configuration. Both the left and right ends contain nozzles, the left acting as inlet and the right acting as outlet. These will stay in the lab and allow for efficient testing and calibration of the system.
 
 
 
