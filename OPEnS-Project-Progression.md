@@ -201,15 +201,14 @@ During the Publication phase, project teams write a paper to be published in an 
 <details>
 <summary>Resources</summary>
 
+[Hardware X Template](https://docs.google.com/document/d/1jnd4Fus8Sj4Oo9yoCUt-xt8-DqBMZYo3zjAZLLM2GUA/edit)
+
+[HardwareX Guide for Authors](https://www.elsevier.com/wps/find/journaldescription.cws_home/739118?generatepdf=true)
 
 </details>
 
 <details>
 <summary>Deliverables</summary><br>
-
-[Hardware X Template](https://docs.google.com/document/d/1jnd4Fus8Sj4Oo9yoCUt-xt8-DqBMZYo3zjAZLLM2GUA/edit)
-
-[HardwareX Guide for Authors](https://www.elsevier.com/wps/find/journaldescription.cws_home/739118?generatepdf=true)
 
 * Abstract (200 words)
 * Title (20 words)
