@@ -1,5 +1,5 @@
 # Smart Rock | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/smart-rock-updates) | [Github](https://github.com/OPEnSLab-OSU/SmartRock)
-Project Leads: **Samantha Edwards** and **Alicia Veach**
+Project Lead: **Alicia Veach**
 
 Interest in the project? Email us at: edwarsam@oregonstate.edu
 
