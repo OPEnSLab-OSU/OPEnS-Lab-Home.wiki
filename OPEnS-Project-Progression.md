@@ -175,13 +175,12 @@ During the poster / Presentation phase, a poster is created for the project and 
 <details>
 <summary>Resources</summary>
 
+[Poster Template](https://docs.google.com/presentation/d/1KTX3OXdpFAGeT-PuWxgqbKf-dbGGU3kwEN6wp4ZkfPE/edit#slide=id.p1)
 
 </details>
 
 <details>
 <summary>Deliverables</summary><br>
-
-[Poster Template](https://docs.google.com/presentation/d/1KTX3OXdpFAGeT-PuWxgqbKf-dbGGU3kwEN6wp4ZkfPE/edit#slide=id.p1)
 
 * [Abstract (200 words)](https://eos.org/agu-news/a-guide-to-writing-an-agu-abstract)
 * Purpose
