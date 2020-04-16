@@ -200,7 +200,7 @@ During the Publication phase, project teams write a paper to be published in an 
 <details>
 <summary>Resources</summary><br>
 
-[Hardware X Template](https://docs.google.com/document/d/1jnd4Fus8Sj4Oo9yoCUt-xt8-DqBMZYo3zjAZLLM2GUA/edit)
+[Hardware X Template](https://www.elsevier.com/__data/promis_misc/HARDWAREX-Article-Template-1.doc)
 
 [HardwareX Guide for Authors](https://www.elsevier.com/wps/find/journaldescription.cws_home/739118?generatepdf=true)
 
