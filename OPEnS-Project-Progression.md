@@ -204,6 +204,10 @@ During the Publication phase, project teams write a paper to be published in an 
 
 [HardwareX Guide for Authors](https://www.elsevier.com/wps/find/journaldescription.cws_home/739118?generatepdf=true)
 
+[Journal Finder](https://journalfinder.elsevier.com/)
+
+[Understanding the Publishing Process](https://www.elsevier.com/understand-publishing)
+
 </details>
 
 <details>
