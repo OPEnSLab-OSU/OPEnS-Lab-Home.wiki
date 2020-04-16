@@ -13,7 +13,7 @@ This figure depicts the flow of an OPEnS project through its 8 phases
 During the project planning phase, projects get defined and described then approved by OPEnS lab administration and any stakeholders of the project. This definition/description of the project includes creation of a problem statement for the project that covers specifications, power budget, estimated cost, expected operating conditions, and timeline creation.
 
 <details>
-<summary>Resources</summary>
+<summary>Resources</summary><br>
 
 
 </details>
@@ -40,7 +40,7 @@ During the project planning phase, projects get defined and described then appro
 During the Prototyping phase, project teams purchase materials to build the project, design any PCB's or mechanical  structures, and write code. 
 
 <details>
-<summary>Resources</summary>
+<summary>Resources</summary><br>
 
 
 </details>
@@ -69,7 +69,7 @@ During the Prototyping phase, project teams purchase materials to build the proj
 During the synthesis phase, project prototypes are finalized and assembled to a point where they can be tested in the lab for functionality. At least two prototypes are built for testing.
 
 <details>
-<summary>Resources</summary>
+<summary>Resources</summary><br>
 
 
 </details>
@@ -94,7 +94,7 @@ During the synthesis phase, project prototypes are finalized and assembled to a 
 During the Lab testing phase, projects are tested in lab to prove their ability to function as specified in the project planning phase. Conditions the device will be deployed in are simulated for testing so that data can be collected and analyzed for accuracy. This phase is also when documentation such as build guides and operation manuals are created. 
 
 <details>
-<summary>Resources</summary>
+<summary>Resources</summary><br>
 
 
 </details>
@@ -121,7 +121,7 @@ During the Lab testing phase, projects are tested in lab to prove their ability 
 During the Field testing phase, multiple assemblies of the projects are deployed in the field. During this deployment, project teams will determine what is needed in deployment and servicing guides for their project. Documentation such as the operation manual and field guides are also finalized in this step. 
 
 <details>
-<summary>Resources</summary>
+<summary>Resources</summary><br>
 
 
 </details>
@@ -149,7 +149,7 @@ During the Field testing phase, multiple assemblies of the projects are deployed
 During the Finalization / Production phase, Project documentation is polished and posted to GitHub, as well as shared with project stakeholders. Any requested assemblies of this project are put together and sent out with set up, operation and maintenance information. 
 
 <details>
-<summary>Resources</summary>
+<summary>Resources</summary><br>
 
 
 </details>
@@ -173,14 +173,14 @@ During the poster / Presentation phase, a poster is created for the project and 
 
 
 <details>
-<summary>Resources</summary>
+<summary>Resources</summary><br>
 
 [Poster Template](https://docs.google.com/presentation/d/1KTX3OXdpFAGeT-PuWxgqbKf-dbGGU3kwEN6wp4ZkfPE/edit#slide=id.p1)
 
 </details>
 
 <details>
-<summary>Deliverables</summary><br>
+<summary>Deliverables</summary>
 
 * [Abstract (200 words)](https://eos.org/agu-news/a-guide-to-writing-an-agu-abstract)
 * Purpose
@@ -198,7 +198,7 @@ During the poster / Presentation phase, a poster is created for the project and 
 During the Publication phase, project teams write a paper to be published in an academic journal such as Hardware X.
 
 <details>
-<summary>Resources</summary>
+<summary>Resources</summary><br>
 
 [Hardware X Template](https://docs.google.com/document/d/1jnd4Fus8Sj4Oo9yoCUt-xt8-DqBMZYo3zjAZLLM2GUA/edit)
 
@@ -207,7 +207,7 @@ During the Publication phase, project teams write a paper to be published in an 
 </details>
 
 <details>
-<summary>Deliverables</summary><br>
+<summary>Deliverables</summary>
 
 * Abstract (200 words)
 * Title (20 words)
