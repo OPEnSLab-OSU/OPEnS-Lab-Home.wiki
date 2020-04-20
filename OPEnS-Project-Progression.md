@@ -200,15 +200,17 @@ During the Publication phase, project teams write a paper to be published in an 
 <details>
 <summary>Resources</summary><br>
 
-[Video: How to submit your scientific hardware article to HardwareX](https://www.journals.elsevier.com/hardwarex/submit-your-hardware/how-to-submit-your-scientific-hardware-article-to-hardwarex?utm_campaign=STMJ_109076_CALLP_OA&utm_medium=email&utm_dgroup=109076_SCO_NOAB_SGL_ALL&utm_acid=21546477&SIS_ID=0&dgcid=STMJ_109076_CALLP_OA&CMX_ID=&utm_in=DM659654&utm_source=AC_30&utm_term=109076_CALLP-OA_SCO_NOAB_SINGLE_ALL)
-
 [HardwareX Template](https://www.elsevier.com/__data/promis_misc/HARDWAREX-Article-Template-1.doc)
 
 [HardwareX Guide for Authors](https://www.elsevier.com/wps/find/journaldescription.cws_home/739118?generatepdf=true)
 
+[Video: How to submit your scientific hardware article to HardwareX](https://www.journals.elsevier.com/hardwarex/submit-your-hardware/how-to-submit-your-scientific-hardware-article-to-hardwarex?utm_campaign=STMJ_109076_CALLP_OA&utm_medium=email&utm_dgroup=109076_SCO_NOAB_SGL_ALL&utm_acid=21546477&SIS_ID=0&dgcid=STMJ_109076_CALLP_OA&CMX_ID=&utm_in=DM659654&utm_source=AC_30&utm_term=109076_CALLP-OA_SCO_NOAB_SINGLE_ALL)
+
 [Journal Finder](https://journalfinder.elsevier.com/)
 
 [Understanding the Publishing Process](https://www.elsevier.com/understand-publishing)
+
+[Zenodo.org](https://zenodo.org/)
 
 </details>
 
@@ -229,6 +231,6 @@ During the Publication phase, project teams write a paper to be published in an 
 * Validation and Characterization
 * Zenodo Repo, DOI of your GitHub
 
-[Zenodo.org](https://zenodo.org/)
+
 
 </details>
