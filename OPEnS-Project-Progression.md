@@ -15,16 +15,19 @@ During the project planning phase, projects get defined and described then appro
 <details>
 <summary>Resources</summary><br>
 
+[Power Budget Instructions](https://docs.google.com/document/d/1jxpFynkOkrwNhAQKbfd7gO7529ifFAQ9Ym_0g3THln4/edit?usp=sharing)
+
+[BOM Template](https://docs.google.com/spreadsheets/d/113hReUt-BXg7UnlqQyErIOaTPiGflrWndrnn0BFc2RI/edit#gid=0))
 
 </details>
 
 <details>
-<summary>Deliverables</summary>
+<summary>Deliverables</summary><br>
 
 *  Target Specs Table
 * Expected Operating Conditions
 * Napkin Drawing
-* [BOM](https://docs.google.com/spreadsheets/d/113hReUt-BXg7UnlqQyErIOaTPiGflrWndrnn0BFc2RI/edit#gid=0)
+* BOM
 * Power Budget proposal
 * Timeline
 * Negotiate w / Budget Authority
@@ -42,11 +45,20 @@ During the Prototyping phase, project teams purchase materials to build the proj
 <details>
 <summary>Resources</summary><br>
 
+[GitHub Repos](https://github.com/OPEnSLab-OSU)
+
+[CAD Resources](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#3d-printing-an-overview)
+
+Loom Resources:
+* [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom)
+* [Deployment guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom-Deployment-Guide)
+* [GitHub Repo](https://github.com/OPEnSLab-OSU/Loom)
+* [Issues](https://github.com/OPEnSLab-OSU/Loom/issues)
 
 </details>
 
 <details>
-<summary>Deliverables</summary>
+<summary>Deliverables</summary><br>
 
 * Purchase BOM
 * New Personnel Training
@@ -71,11 +83,16 @@ During the synthesis phase, project prototypes are finalized and assembled to a 
 <details>
 <summary>Resources</summary><br>
 
+Loom Resources:
+* [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom)
+* [Deployment guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom-Deployment-Guide)
+* [GitHub Repo](https://github.com/OPEnSLab-OSU/Loom)
+* [Issues](https://github.com/OPEnSLab-OSU/Loom/issues)
 
 </details>
 
 <details>
-<summary>Deliverables</summary>
+<summary>Deliverables</summary><br>
 
 * Prove Loom Integrations
 * Prove Full System Functionality
@@ -96,11 +113,14 @@ During the Lab testing phase, projects are tested in lab to prove their ability 
 <details>
 <summary>Resources</summary><br>
 
+Refer to [Paper/Publication](#Publication) References below for a paper template and guides.
+
+[FMEA Template](https://docs.google.com/spreadsheets/d/1CbRnimPtVAmP962wSOxPDJYPHFG4w60JbxAXMiMKmLk/edit#gid=2028624375)
 
 </details>
 
 <details>
-<summary>Deliverables</summary>
+<summary>Deliverables</summary><br>
 
 * Build 2 prototypes
 * Procure industry-standard sensors to prove
@@ -109,7 +129,7 @@ During the Lab testing phase, projects are tested in lab to prove their ability 
 * Prove sensors against industry sensors
 * Collect a ton of data and Analyze
 * Calibrate sensors to industry sensor
-* [Create a FEMA](https://docs.google.com/spreadsheets/d/1CbRnimPtVAmP962wSOxPDJYPHFG4w60JbxAXMiMKmLk/edit#gid=2028624375)
+* Create a FMEA
 * Redesign / modify / repeat
 * Paper Outline, Build Guide
 * Operating Manual Draft
@@ -123,11 +143,10 @@ During the Field testing phase, multiple assemblies of the projects are deployed
 <details>
 <summary>Resources</summary><br>
 
-
 </details>
 
 <details>
-<summary>Deliverables</summary>
+<summary>Deliverables</summary><br>
 
 * Build 2 or 3 field units
 * Post production testing protocol
@@ -151,11 +170,12 @@ During the Finalization / Production phase, Project documentation is polished an
 <details>
 <summary>Resources</summary><br>
 
+[Build Party Request Form](https://forms.gle/jKZZL4ctd9JwfkjPA)
 
 </details>
 
 <details>
-<summary>Deliverables</summary>
+<summary>Deliverables</summary><br>
 
 * Ensure Stakeholders can operate/service 
 * Provide BOM / Github / build guide to Bradley
@@ -186,7 +206,7 @@ Example Posters:
 </details>
 
 <details>
-<summary>Deliverables</summary>
+<summary>Deliverables</summary><br>
 
 * Abstract
 * Purpose
@@ -195,7 +215,7 @@ Example Posters:
 * Results
 * Conclusion/Future
 * Acknowledgements
-* zenodo doi
+* Zenodo Doi
 
 </details>
 
@@ -223,7 +243,7 @@ During the Publication phase, project teams write a paper to be published in an 
 </details>
 
 <details>
-<summary>Deliverables</summary>
+<summary>Deliverables</summary><br>
 
 * Abstract (200 words)
 * Title (20 words)
@@ -238,7 +258,5 @@ During the Publication phase, project teams write a paper to be published in an 
 * Operation Instructions
 * Validation and Characterization
 * Zenodo Repo, DOI of your GitHub
-
-
 
 </details>
