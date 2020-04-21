@@ -200,6 +200,8 @@ During the Publication phase, project teams write a paper to be published in an 
 <details>
 <summary>Resources</summary><br>
 
+[Publication Examples](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Publications)
+
 [HardwareX Template](https://www.elsevier.com/__data/promis_misc/HARDWAREX-Article-Template-1.doc)
 
 [HardwareX Guide for Authors](https://www.elsevier.com/wps/find/journaldescription.cws_home/739118?generatepdf=true)
