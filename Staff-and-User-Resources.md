@@ -33,6 +33,8 @@
 <details>
 <summary>Show More</summary>
 
+[Power Budget Instructions](https://docs.google.com/document/d/1jxpFynkOkrwNhAQKbfd7gO7529ifFAQ9Ym_0g3THln4/edit?usp=sharing)
+
 Where to buy electronic components:
 * [Sparkfun](https://www.sparkfun.com/account/make) (They offer an academic discount if you 
 make a student account)
