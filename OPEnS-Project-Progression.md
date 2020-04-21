@@ -177,12 +177,18 @@ During the poster / Presentation phase, a poster is created for the project and 
 
 [Poster Template](https://docs.google.com/presentation/d/1KTX3OXdpFAGeT-PuWxgqbKf-dbGGU3kwEN6wp4ZkfPE/edit#slide=id.p1)
 
+[Guide to Writing an AGU Abstract](https://eos.org/agu-news/a-guide-to-writing-an-agu-abstract)
+
+Example Posters:
+* [Smart Rock 2019](https://docs.google.com/presentation/d/1zl202jTDNdIoCDNVasPxSygHUUwOkmTSmD_ZskDV6ZI/edit?usp=sharing)
+* [Slide Sentinel 2019](https://docs.google.com/presentation/d/1GMoCYH0avcK2Wv4SQiBlcPbICi2opc9LGDn32i6ziT8/edit?usp=sharing)
+
 </details>
 
 <details>
 <summary>Deliverables</summary>
 
-* [Abstract (200 words)](https://eos.org/agu-news/a-guide-to-writing-an-agu-abstract)
+* Abstract
 * Purpose
 * Component breakdown
 * Methods/calculations/extra info that's important
