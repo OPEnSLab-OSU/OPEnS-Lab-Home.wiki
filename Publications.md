@@ -1,4 +1,4 @@
-# OPEnS Lab Enviornmental Sensing Published Works
+# OPEnS Lab - Enviornmental Sensing Published Works
 
 ## 2020
 Mehr, N., Roques, C., Méheust, Y., Rochetfort, S., & Selker, J. S. (2020) [Mixing and finger morphologies in miscible non-Newtonian solution displacement](https://link.springer.com/article/10.1007/s00348-020-2932-x). Exp Fluids 61, 96. [https://doi.org/10.1007/s00348-020-2932-x](https://doi.org/10.1007/s00348-020-2932-x)
