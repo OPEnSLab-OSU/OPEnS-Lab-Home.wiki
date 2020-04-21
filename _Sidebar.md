@@ -1,5 +1,7 @@
 ### [Home](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki)
 
+### [Publications](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Publications)
+
 ### Projects
 * [CRES](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/CRES)
 * [Dendrometer](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Dendrometer)
