@@ -2,7 +2,7 @@
 
 ## Quick Safety References
 <details>
-<summary>Show More</summary>
+<summary>Show More</summary><br>
 
 *  [Shop Safety Rules](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Shop-Safety-Rules)
 
@@ -15,7 +15,7 @@
 
 ## Project Management Resources
 <details>
-<summary>Show More</summary>
+<summary>Show More</summary><br>
 
 [Guide to making a timeline on Google Sheets](https://www.officetimeline.com/make-timeline/google-docs#manually-google-docs)
 
@@ -31,7 +31,7 @@
 
 ## Electronics, An Overview
 <details>
-<summary>Show More</summary>
+<summary>Show More</summary><br>
 
 [Power Budget Instructions](https://docs.google.com/document/d/1jxpFynkOkrwNhAQKbfd7gO7529ifFAQ9Ym_0g3THln4/edit?usp=sharing)
 
@@ -99,7 +99,7 @@ Circuit Skills: Electronics Enclosures
 
 ## Sensors/Actuators Commonly Used @ OPEnS Lab
 <details>
-<summary>Sensors</summary>
+<summary>Sensors</summary><br>
 
 * [14-bit Accelerometer (MMA8451)](https://learn.adafruit.com/adafruit-mma8451-accelerometer-breakout)
 * [24-bit ADC with Amplifier for Weigh Scales (HX711)](https://learn.adafruit.com/thermocouple/arduino-code)
@@ -142,7 +142,7 @@ Circuit Skills: Electronics Enclosures
 </details>
 
 <details>
-<summary>Communication</summary>
+<summary>Communication</summary><br>
 
 * [2G FONA](https://www.adafruit.com/product/2468)
 * [Feather 32u4](https://www.adafruit.com/product/2771): LoRa, 2G FONA, Bluetooth
@@ -154,7 +154,7 @@ Circuit Skills: Electronics Enclosures
 
 ## 3D Printing, An Overview
 <details>
-<summary>Show More</summary>
+<summary>Show More</summary><br>
 
 You will need to either 1) Create your own 3D model and export to a .stl file (see below) or 2) Find the model you need on [Thingiverse](https://www.thingiverse.com/) or a similar website, and download or download and export to a .stl file.
 
@@ -284,7 +284,7 @@ settings, but we use Lulzbot's edition of Cura for the TAZ printer, Simplify3D f
 
 ## Laser Cutter
 <details>
-<summary>Show More</summary>
+<summary>Show More</summary><br>
 
 ### Safety
 *  [OSU Safety Training](https://ehs.oregonstate.edu/laser/training/introduction)
@@ -332,7 +332,7 @@ settings, but we use Lulzbot's edition of Cura for the TAZ printer, Simplify3D f
 
 ## PCB Design
 <details>
-<summary>Show More</summary>
+<summary>Show More</summary><br>
 
 ### Get Started with Eagle CAD
 * [Get Eagle CAD](https://www.autodesk.com/education/free-software/eagle)
@@ -350,7 +350,7 @@ settings, but we use Lulzbot's edition of Cura for the TAZ printer, Simplify3D f
 
 ## Sensor Potting Guide
 <details>
-<summary>Show More</summary>
+<summary>Show More</summary><br>
 
 Encasing sensors in potting compound helps increase their durability by protecting them from physical damage and water intrusion/corrosion. 
 
