@@ -101,7 +101,8 @@ Circuit Skills: Electronics Enclosures
 <details>
 <summary>Sensors</summary><br>
 
-* [14-bit Accelerometer (MMA8451)](https://learn.adafruit.com/adafruit-mma8451-accelerometer-breakout)
+* [K30 CO2 Sensor](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/K30-CO2-Sensor)
+*  [14-bit Accelerometer (MMA8451)](https://learn.adafruit.com/adafruit-mma8451-accelerometer-breakout)
 * [24-bit ADC with Amplifier for Weigh Scales (HX711)](https://learn.adafruit.com/thermocouple/arduino-code)
 * [3-Axis "nano" Accelerometer (LIS3DH)](https://www.sparkfun.com/products/13963)
 * [3-Axis Accelerometer/Magentometer (FXOS8700CQ)](https://www.adafruit.com/product/3463)
