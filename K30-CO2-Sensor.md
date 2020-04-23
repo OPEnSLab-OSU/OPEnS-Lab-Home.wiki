@@ -4,7 +4,7 @@
 - [Assembly](#Assembly)
   - [Wiring and Testing](#Wiring-and-Testing)
   - [Loom Coding with Arduino](#Loom-Coding-with-Arduino)
-- [Which Project Use This?](#Which-Project-Use-This?)
+- [Which Project Use This Sensor](#Which-Project-Use-This-Sensor)
 - [Reference](#Reference)
 
 ## Overview
@@ -16,8 +16,17 @@ The K30 1% CO2 sensor is intended to be built into different host devices that r
 ## Pinouts
 ***
 
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/whJD7m6/K30.png" alt="K30" border="0"></a>
 
+The K30 sensor can be used as several different types of sensors, but in Loom, we use this sensor as UART with Serial Sensor. Because of that, we use four pinouts: G0, G+, TxD, and RxD. The four dotted in black are the pin location in the K30 sensor. 
 
+- Power Pins:
+  - G+ and G0: these are the power pins. Their absolute maximum ratings are 5.5 to 14V, stabilized to within 10%. However, the preferred operating range is between 5V to 9V. Note that these pins are unprotected against reverse connections. 
+
+- UART Logic Pins:
+  - TxD: This pin transmits the data of the CO2 measurements. This pin must be connected to RxD on the other side that the board can receive the data values. You can find this pin commonly in the UART sensor with the Serial Sensor setup.
+
+  - RxD: This pin receives the data from the board. This pin must be connected to TxD on the other side that the board can send data input or request to start to measure. You can find this pin commonly in the UART sensor with the Serial Sensor setup.
 
 ## Assembly
 ***
@@ -32,7 +41,7 @@ The K30 1% CO2 sensor is intended to be built into different host devices that r
 
 
 
-## Which Project Use This?
+## Which Project Use This Sensor
 ***
 - eGreenHouse for the sensor package 
   - Check out their [GitHub wiki page](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eGreenhouse)
