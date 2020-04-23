@@ -3,7 +3,7 @@
 - [Pinouts](#Pinouts)
 - [Assembly](#Assembly)
   - [Wiring and Testing](#Wiring-and-Testing)
-  - [Loom Coding](#Loom-Coding)
+  - [Loom Coding with Arduino](#Loom-Coding-with-Arduino)
 - [Downloads](#Downloads)
 - [Reference](#Reference)
 
@@ -19,7 +19,7 @@
 
 ***
 
-### Loom Coding
+### Loom Coding with Arduino
 
 ***
 
