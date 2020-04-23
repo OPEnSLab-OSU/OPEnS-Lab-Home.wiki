@@ -15,9 +15,16 @@ During the project planning phase, projects get defined and described then appro
 <details>
 <summary>Resources</summary><br>
 
+[BOM Template](https://docs.google.com/spreadsheets/d/113hReUt-BXg7UnlqQyErIOaTPiGflrWndrnn0BFc2RI/edit#gid=0))
+
 [Power Budget Instructions](https://docs.google.com/document/d/1jxpFynkOkrwNhAQKbfd7gO7529ifFAQ9Ym_0g3THln4/edit?usp=sharing)
 
-[BOM Template](https://docs.google.com/spreadsheets/d/113hReUt-BXg7UnlqQyErIOaTPiGflrWndrnn0BFc2RI/edit#gid=0))
+[Shared Timeline](https://docs.google.com/spreadsheets/d/1EKgtxiW42MJTS9fxKUqQxDqJpVTz6Ej_yHETmcNo5OM/edit?usp=sharing)
+
+[Wiki Contribution Guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Contribute)
+* [Template for Project Wiki Pages](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Project-Template)
+
+
 
 </details>
 
@@ -33,7 +40,8 @@ During the project planning phase, projects get defined and described then appro
 * Negotiate w / Budget Authority
 * Stakeholder Sign-off
 * Hiring Personnel
-* Start Project wiki
+* Create a Wiki Page for your project
+* Start posting Updates on your wiki Page
 
 
 </details>
@@ -45,9 +53,19 @@ During the Prototyping phase, project teams purchase materials to build the proj
 <details>
 <summary>Resources</summary><br>
 
+[OPEnS Shopping List](https://docs.google.com/spreadsheets/d/1JKoZQMVj0zM7bE1lgtLmlvrHz_k6JAPh9Pu0cDh3WpM/edit?usp=sharing)
+
+* [OPEnS Ordering guide](https://docs.google.com/document/d/1Z1Q1gteIotG0Ul7ixT4jTEZXGhDZROnQgfxBPnUYz-o/edit?usp=sharing)
+
+[New Staff Startup](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/New-Staff-Startup)
+
+[Staff Resources Page](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources)
+
 [GitHub Repos](https://github.com/OPEnSLab-OSU)
 
 [CAD Resources](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#3d-printing-an-overview)
+
+[Sensor Calibration Guide](https://github.com/OPEnSLab-OSU/SlideSentinel/files/4523962/calibrating-sensors6523083572567142989.pdf)
 
 Loom Resources:
 * [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom)
@@ -73,6 +91,7 @@ Loom Resources:
 * Reassess Timeline and BOM
 * Target Specs and Actual Specs
 * Loom Github Repo Integrations
+* Post updates on your Wiki page
 
 </details>
 
@@ -103,6 +122,7 @@ Loom Resources:
 * Assemble
 * Stakeholder Demo signoff
 * Update BOM / Timeline / Documentation
+* Post updates on your Wiki page
 
 </details>
 
@@ -133,6 +153,7 @@ Refer to [Paper/Publication](#Publication) References below for a paper template
 * Redesign / modify / repeat
 * Paper Outline, Build Guide
 * Operating Manual Draft
+* Post updates on your Wiki page
 
 </details>
 
@@ -160,6 +181,7 @@ During the Field testing phase, multiple assemblies of the projects are deployed
 * Finalized Build Guide
 * Finalized Operation Manual
 * Paper Final Draft
+* Post updates on your Wiki page
 
 </details>
 
@@ -184,6 +206,7 @@ During the Finalization / Production phase, Project documentation is polished an
 * Have someone fill in gaps in documentation
 * Optimize for scaled-up runs
 * Updated BOM / build guide for assembly line
+* Post updates on your Wiki page
 
 </details>
 
