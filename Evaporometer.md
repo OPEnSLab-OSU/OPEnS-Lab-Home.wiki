@@ -57,3 +57,17 @@ A fourth test of the Evap LITE is currently being conducted to gather more data.
 # Future
 Continued testing to determine the cause of the ocillations in the measured data is required. Our current prediction is that the oscillations are due to a component being dependent on temperature, as the fluctuations are daily and seem to change with the rising and setting of the sun. Recent test 4 points that the temperature dependency may be happening either at the INA125P or before it. It is important that the Evaporometer is able to function outside for long periods of time, and [we aim to fix temperature dependencies as soon as possible.](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Evaporometer-updates) 
 
+## Resource List
+
+*  
+
+### Tutorials
+
+*  [Strain Gauge Measurement - A Tutorial](http://elektron.pol.lublin.pl/elekp/ap_notes/NI_AN078_Strain_Gauge_Meas.pdf)
+
+
+## Keywords
+
+## Refrences
+
+* 
