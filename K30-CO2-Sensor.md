@@ -2,7 +2,7 @@
 - [Overview](#Overview)
 - [Pinouts](#Pinouts)
 - [Assembly](#Assembly)
-  - [Wiring & Testing](#Wiring-&-Testing)
+  - [Wiring and Testing](#Wiring-and-Testing)
   - [Loom Coding](#Loom-Coding)
 - [Downloads](#Downloads)
 - [Reference](#Reference)
@@ -15,7 +15,7 @@
 
 ## Assembly
 
-### Wiring & Testing
+### Wiring and Testing
 
 ***
 
