@@ -16,7 +16,8 @@ The Evaporometer LITE is a variation of the Evaporometer which measures only rai
 Recent test results to determine the robustness and resilience of the Evaporometer LITE have been collected outside of the OPEnS Lab. 
 
 
-## Test 1
+<details>
+<summary>Test 1</summary><br>
 
 #### 5/8-5/10
 
@@ -31,8 +32,10 @@ Evaporometer LITEs #3, #7, #10, and #11 were set up outside the south-facing wal
 {{::evaporometer_11_mass_readings.png?400|}} -->
 As seen in the graphs, there is significant oscillation appearing in the data even for #10, an empty evaporometer. The oscillation is more visible in #10 because of the smaller scale for the graph.
 
+</details>
 
-## Test 2
+<details>
+<summary>Test 2</summary><br>
 
 #### 5/15-6/7
 
@@ -40,7 +43,10 @@ A longer test was conducted in order to determine how the Evaporometer LITEs wou
 
 ![](https://user-images.githubusercontent.com/43661519/63889083-22a41700-c995-11e9-84a3-ad49fa1459b9.png)<!--- {{:wiki:evaporometer_5_and_7_mass_readings.png?800|}} -->
 
-### Test 3
+</details>
+
+<details>
+<summary>Test 3</summary><br>
 
 #### 7/10-7/15
 
@@ -53,6 +59,8 @@ Looking closer at the INA's value:
 ![](https://user-images.githubusercontent.com/43661519/63889214-626afe80-c995-11e9-9fc3-2e86f5ae9099.jpg)<!--- {{ :5-10_5-15_evap_test_data._ina_series_4.jpg |}} -->
 
 A fourth test of the Evap LITE is currently being conducted to gather more data. 
+
+</details>
 
 # Future
 Continued testing to determine the cause of the ocillations in the measured data is required. Our current prediction is that the oscillations are due to a component being dependent on temperature, as the fluctuations are daily and seem to change with the rising and setting of the sun. Recent test 4 points that the temperature dependency may be happening either at the INA125P or before it. It is important that the Evaporometer is able to function outside for long periods of time, and [we aim to fix temperature dependencies as soon as possible.](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Evaporometer-updates) 
