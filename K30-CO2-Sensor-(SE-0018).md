@@ -139,17 +139,18 @@ Once you have the code in the Arduino IDE, then connect the Micro USB cable to t
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/GcgNxrk/K30.png" alt="K30" border="0"></a>
 
+
 After the board is connected to the right port, then click upload and wait until it deploys the code into the program. 
 Once you get a message from the IDE like **CPU Reset** in red, it is complete without any error.  
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/VJ1x6pv/K30.png" alt="K30" border="0"></a>
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/WcLJvRg/K30.png" alt="K30" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/WcLJvRg/K30.png" alt="K30" border="0" witdh = 100 height = 100></a>
 
 Then go to the Serial Monitor. There are two ways to go into the Serial Monitor by going to Tools, Serial Monitor, or click the top right corner where there is a magnifying glass shape. 
 
 
 
-If you get this box with measurements, then you have done it successfully!  
+If you get this box with measurements without any error message, then you have done it successfully!  
 
 If there is an error, please send an issue request in the [Loom Team GitHub Issue Page](https://github.com/OPEnSLab-OSU/Loom/issues/new/choose).
 
