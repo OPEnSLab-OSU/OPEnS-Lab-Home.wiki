@@ -62,7 +62,7 @@ The above image is the layout of the MO feather board. The following list must b
 
 ## Reference
 ***
-- [Purchase/Information site](https://www.co2meter.com/collections/0-1-co2/products/k-30-co2-sensor-module)
+- [Purchase and Information for the K30 Sensor](https://www.co2meter.com/collections/0-1-co2/products/k-30-co2-sensor-module)
 - [Datasheet](http://co2meters.com/Documentation/Datasheets/DS_SE_0118_CM_0024_Revised9%20(1).pdf)
 - [Arduino UART Interface to K30 Sensor](http://co2meters.com/Documentation/Other/AN_SE_0018_AN_126_Revised8.pdf)
 - [Adafruit MO board information](https://learn.adafruit.com/adafruit-feather-m0-basic-proto/)
