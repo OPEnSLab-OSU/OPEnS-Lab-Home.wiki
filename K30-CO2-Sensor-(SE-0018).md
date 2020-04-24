@@ -34,17 +34,23 @@ I will be updated once I have the equipment.
 
 ### Wiring
 ***
-For wiring, we will be connecting to the MO Feather board from Adafruit. If you use a different board, please take look at the Arduino UART Interface to K30 Sensor in the [Reference section](#Reference).
+For wiring, we will be connecting to the MO Feather board from Adafruit. If you use a different board, please take look at the Arduino UART Interface to K30 Sensor in the [reference section](#Reference).
 
-<img src = "https://cdn-shop.adafruit.com/970x728/3178-07.jpg" alt = "M0 Feather Board with LoRa Radio" height = "200" width = "200"></a>
+<img src = "https://cdn-shop.adafruit.com/970x728/3178-07.jpg" alt = "M0 Feather Board with LoRa Radio"></a>
 
-The image above is the MO Feather board from Adafruit. 
+The image above is the MO Feather board from Adafruit. You can find more information about the MO board in the [reference sections](#Reference).
+
+<img src = "https://cdn-learn.adafruit.com/assets/assets/000/028/781/large1024/adafruit_products_pinouts.jpg?1448649424" alt = "Layout of MO board"></a>
+
+The above image is the layout of the MO feather board. The following list must be connected to the K30 sensor in order to power and use the K30 CO2 sensor. The wiring can be using jumper wires or other ways, but it must be connected to each other. 
 
 - **MO** --> **Sensor**
 - **USB** --> **G+**
 - **GND** --> **G0**
 - **D12** --> **TxD**
 - **D11** --> **RxD**
+
+Note: D12 and D11 are labeled as 12 and 11 in the image above. 
 
 ### Loom Coding with Arduino
 ***
@@ -53,7 +59,7 @@ The image above is the MO Feather board from Adafruit.
 
 ## Which Project Use This Sensor
 ***
-- eGreenHouse for the sensor package 
+- **eGreenHouse** for the sensor package 
   - Check out their [GitHub wiki page](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eGreenhouse)
 
 ## Reference
@@ -61,3 +67,4 @@ The image above is the MO Feather board from Adafruit.
 - [Purchase/Information site](https://www.co2meter.com/collections/0-1-co2/products/k-30-co2-sensor-module)
 - [Datasheet](http://co2meters.com/Documentation/Datasheets/DS_SE_0118_CM_0024_Revised9%20(1).pdf)
 - [Arduino UART Interface to K30 Sensor](http://co2meters.com/Documentation/Other/AN_SE_0018_AN_126_Revised8.pdf)
+- [Adafruit MO board information](https://learn.adafruit.com/adafruit-feather-m0-basic-proto/)
