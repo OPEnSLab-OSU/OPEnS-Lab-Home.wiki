@@ -59,9 +59,9 @@ We use Arduino IDE and OPEnS individually developed language, Loom, for programm
   
 Once those steps are done, then we are able to move on to the next step. 
 
-<a href="https://ibb.co/3RzKWfG"><img src="https://i.ibb.co/z6Jdb8j/K30.png" alt="K30" border="0"></a>
+<a href="https://ibb.co/gWdcs97"><img src="https://i.ibb.co/xgYrVLs/K30.png" alt="K30" border="0"></a>
 
-As you see the image above, you find the example code from there or copy the code below. The first code will be the K30.ino and the second code is the config.h file for the K30.ino file. These two files must be in the same folder that the name must be K30.
+As you see the image above, you find the example code from there, by going to files, Examples, Loom, Sensors, and K30 or copy the codes below. The first code will be the K30.ino and the second code is the config.h file for the K30.ino file. These two files must be in the same folder that the name must be K30.
 
 ```
 // K30.ino file
@@ -129,6 +129,10 @@ void SERCOM1_Handler()
   ]\
 }"
 ```
+<a href="https://ibb.co/5c0gzMt"><img src="https://i.ibb.co/NYvdkVQ/K30.png" alt="K30" border="0"></a>
+
+Once you have the code in the Arduino IDE, then connect the Micro USB cable to the board and the computer. Then go to tool and Ports to make sure that you connected to the right MO board. 
+
 
 
 
