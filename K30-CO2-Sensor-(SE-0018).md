@@ -50,6 +50,10 @@ The above image is the layout of the MO feather board. The following list must b
 
 **Note**: D12 and D11 are labeled as 12 and 11 in the image above. 
 
+Once you wire them correctly, you will get the following lights on the K30 sensor. 
+
+![K30 Lighting up ](https://media.giphy.com/media/QWdXIj3UFaL3wPQrzP/giphy.gif)
+
 ### Loom Coding with Arduino
 ***
 We use Arduino IDE and OPEnS individually developed language, Loom, for programming other sensors. Before we go in-depth the code for the K30 CO2 sensor, we need to install Arduino and Loom. 
