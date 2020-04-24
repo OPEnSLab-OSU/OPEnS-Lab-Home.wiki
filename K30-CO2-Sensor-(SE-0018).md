@@ -138,7 +138,7 @@ void SERCOM1_Handler()
 Once you have the code in the Arduino IDE, then connect the Micro USB cable to the board and the computer. Then go to tool and Port to make sure that you connected to the right MO board. 
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/GcgNxrk/K30.png" alt="K30" border="0"></a>
-
+<a href="https://ibb.co/31GM8v3"><img src="https://i.ibb.co/v1gQrhF/K30.png" alt="K30" border="0"></a>
 
 After the board is connected to the right port, then click upload and wait until it deploys the code into the program. 
 Once you get a message from the IDE like **CPU Reset** in red, it is complete without any error.  
@@ -148,7 +148,8 @@ Once you get a message from the IDE like **CPU Reset** in red, it is complete wi
 
 Then go to the Serial Monitor. There are two ways to go into the Serial Monitor by going to Tools, Serial Monitor, or click the top right corner where there is a magnifying glass shape. 
 
-
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/Pwy9SKP/K30.png" alt="K30" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/zhqNp7k/K30.png" alt="K30" border="0"></a>
 
 If you get this box with measurements without any error message, then you have done it successfully!  
 
