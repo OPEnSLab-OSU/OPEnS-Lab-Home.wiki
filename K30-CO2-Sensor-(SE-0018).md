@@ -40,8 +40,6 @@ For wiring, we will be connecting to the MO Feather board from Adafruit. If you 
 
 The image above is the MO Feather board from Adafruit. You can find more information about the MO board in the [reference sections](#Reference).
 
-<img src = "https://cdn-learn.adafruit.com/assets/assets/000/028/781/large1024/adafruit_products_pinouts.jpg?1448649424" alt = "Layout of MO board"></a>
-
 The above image is the layout of the MO feather board. The following list must be connected to the K30 sensor in order to power and use the K30 CO2 sensor. The wiring can be using jumper wires or other ways, but it must be connected to each other. 
 
 - **MO** --> **Sensor**
@@ -50,7 +48,7 @@ The above image is the layout of the MO feather board. The following list must b
 - **D12** --> **TxD**
 - **D11** --> **RxD**
 
-Note: D12 and D11 are labeled as 12 and 11 in the image above. 
+**Note**: D12 and D11 are labeled as 12 and 11 in the image above. 
 
 ### Loom Coding with Arduino
 ***
