@@ -101,7 +101,7 @@ Circuit Skills: Electronics Enclosures
 <details>
 <summary>Sensors</summary><br>
 
-* [K30 CO2 Sensor](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/K30-CO2-Sensor)
+* [K30 CO2 Sensor (SE-0018)](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/K30-CO2-Sensor-(SE-0018))
 *  [14-bit Accelerometer (MMA8451)](https://learn.adafruit.com/adafruit-mma8451-accelerometer-breakout)
 * [24-bit ADC with Amplifier for Weigh Scales (HX711)](https://learn.adafruit.com/thermocouple/arduino-code)
 * [3-Axis "nano" Accelerometer (LIS3DH)](https://www.sparkfun.com/products/13963)
