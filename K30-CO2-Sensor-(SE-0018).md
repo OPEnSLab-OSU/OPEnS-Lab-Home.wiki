@@ -52,6 +52,83 @@ The above image is the layout of the MO feather board. The following list must b
 
 ### Loom Coding with Arduino
 ***
+We use Arduino IDE and OPEnS individually developed language, Loom, for programming other sensors. Before we go in-depth the code for the K30 CO2 sensor, we need to install Arduino and Loom. 
+
+1. Install Arduino IDE in our Loom team [GitHub Wiki Page](https://github.com/OPEnSLab-OSU/Loom/wiki/Arduino-Setup#install-the-arduino-ide)
+2. Install Loom in our Loom team [GitHub Wiki Page](https://github.com/OPEnSLab-OSU/Loom/wiki/Loom-Installation)
+  
+Once those steps are done, then we are able to move on to the next step. 
+
+<a href="https://ibb.co/3RzKWfG"><img src="https://i.ibb.co/z6Jdb8j/K30.png" alt="K30" border="0"></a>
+
+As you see the image above, you find the example code from there or copy the code below. The first code will be the K30.ino and the second code is the config.h file for the K30.ino file. These two files must be in the same folder that the name must be K30.
+
+```
+// K30.ino file
+#include <Loom.h>
+
+#include "wiring_private.h"
+
+//Include Configuration
+const char* json_config =
+#include "config.h"
+;
+
+// Set enabled modules
+LoomFactory<
+  Enable::Internet::Disabled,                                   
+  Enable::Sensors::Enabled,                                     
+  Enable::Radios::Enabled,                                      
+  Enable::Actuators::Disabled,                                  
+  Enable::Max::Disabled                                         
+> ModuleFactory{};
+
+LoomManager Loom{ &ModuleFactory };
+
+// Create Serial SERCOM for K30 Sensor: RX pin 12, TX pin 11
+Uart Serial2 = Uart(&sercom1, 12, 11, SERCOM_RX_PAD_3, UART_TX_PAD_0);
+
+
+void setup() {
+  
+  Serial2.begin(9600);
+  
+  Loom.begin_serial(true);
+  Loom.parse_config(json_config);
+  Loom.print_config();
+
+  //Assign pins 10 & 11 SERCOM functionality
+  pinPeripheral(11, PIO_SERCOM);
+  pinPeripheral(12, PIO_SERCOM);
+  
+  Loom.K30().set_serial(&Serial2);
+
+  LPrintln("\n ** Setup Complete ** ");
+}
+
+void loop() {  
+  
+  Loom.measure(); // Sample attached sensors
+  Loom.package(); // Format data for display and SD
+  Loom.display_data(); // display printed JSON formatted data on serial monitor
+  Loom.pause();
+}
+
+void SERCOM1_Handler()
+{
+  Serial2.IrqHandler();
+}
+
+```
+```
+//config.h
+"{\
+  'general':{'name':'Device', 'instance':1,'interval':5000},\
+  'components':[\
+    {'name':'K30','params':'default'}\
+  ]\
+}"
+```
 
 
 
