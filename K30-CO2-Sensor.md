@@ -36,9 +36,11 @@ I will be updated once I have the equipment.
 ***
 For wiring, we will be connecting to the MO Feather board from Adafruit. If you use a different board, please take look at the Arduino UART Interface to K30 Sensor in the [Reference section](#Reference).
 
+<img src = "https://cdn-shop.adafruit.com/970x728/3178-07.jpg" alt = "M0 Feather Board with LoRa Radio" height = "200" width = "200"></a>
 
+The image above is the MO Feather board from Adafruit. 
 
-- **M0** --> **Sensor**
+- **MO** --> **Sensor**
 - **USB** --> **G+**
 - **GND** --> **G0**
 - **D12** --> **TxD**
