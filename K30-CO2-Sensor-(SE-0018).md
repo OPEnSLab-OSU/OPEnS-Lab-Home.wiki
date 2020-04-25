@@ -4,6 +4,7 @@
 - [Assembly](#Assembly)
   - [Wiring](#Wiring)
   - [Loom Coding with Arduino](#Loom-Coding-with-Arduino)
+  - [Without Loom Coding with Arduino](#Without-Loom-Coding-with-Arduino)
 - [Which Project Use This Sensor](#Which-Project-Use-This-Sensor)
 - [Reference](#Reference)
 
@@ -156,6 +157,13 @@ If you get this box with measurements without any error message, then you have d
 If there is an error, please send an issue request in the [Loom Team GitHub Issue Page](https://github.com/OPEnSLab-OSU/Loom/issues/new/choose).
 
 **Note**: There is a 6 minute warm-up time in order to get accurate measurements. 
+
+### Without Loom Coding with Arduino
+***
+Most of the information will be based on the Arduino UART Interface to K30 Sensor in the [reference](#Reference) section.
+
+
+
 
 ## Which Project Use This Sensor
 ***
