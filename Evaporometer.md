@@ -8,7 +8,7 @@ This environmental sensor system aims to collect, store, and offer near-real-tim
 
 The whole system is housed in a custom-made 3D printed case, runs on a 3.7V 2500mAh battery, and transmits over a Long Range (LoRa), low power wireless platform. The evaporometer has been updated with improved weatherproofing using conformal coating for all electronics and a weatherproof coating for the 3D printed case. The evaporometer is only the transmitting part of the system; the other half is the receiving end where all the data is acquired and processed for the google spreadsheet on which the data is displayed. 
 
-The Evaporometer LITE is a variation of the Evaporometer which measures only rain and evaporation rates. It is designed to connect with another hub. For lab and field testing purposes, a feather M0 and a FeatherWing RTC + SD were used to record results. 
+The Evaporometer LITE is a variation of the evaporometer, which measures only rain and evaporation rates. It is designed to connect with another hub. For lab and field testing purposes, a feather M0 and a FeatherWing RTC + SD were used to record results. 
 
 ![](https://user-images.githubusercontent.com/43661519/63888721-65b1ba80-c994-11e9-9c5d-37468bfaa1b6.png)<!--- {{:evaporometer_lite_cad.png?200|}} -->
 # Outcomes
@@ -21,7 +21,7 @@ Recent test results to determine the robustness and resilience of the Evaporomet
 
 #### 5/8-5/10
 
-Evaporometer LITEs #3, #7, #10, and #11 were set up outside the south-facing wall of the OPEnS Lab. The Evap LITES were sitting outside of a south-facing wall, with two trees southwest of the location of set up. Around 300 grams of water was added to evaporometer LITE #3 over the course of 20 minutes. Around 450 grams of water was added to #11 also over the course of 20 minutes, one day into the test. No water was added to evaporometer #10 and #7. The evaporometer LITEs were allowed to sit for two days, from May 8th at 11 am to May 10th, at 2:30 pm.
+Evaporometer LITEs #3, #7, #10, and #11 were set up outside the south-facing wall of the OPEnS Lab. The Evap LITES were sitting outside of a south-facing wall, with two trees southwest of the location of set up. Around 300 grams of water were added to evaporometer LITE #3 for 20 minutes. Around 450 grams of water was added to #11 also for 20 minutes, one day into the test. No water was added to evaporometer #10 and #7. The evaporometer LITEs were allowed to sit for two days, from May 8th at 11 am to May 10th, at 2:30 pm.
 ![](https://user-images.githubusercontent.com/43661519/63888875-aa3d5600-c994-11e9-92e2-d531641f615a.png)
 ![](https://user-images.githubusercontent.com/43661519/63888947-d35de680-c994-11e9-9e6e-d78fc0bcae28.png)
 ![](https://user-images.githubusercontent.com/43661519/63888989-eb356a80-c994-11e9-8a4f-0b3be5032965.png)
@@ -39,7 +39,7 @@ As seen in the graphs, there is significant oscillation appearing in the data ev
 
 #### 5/15-6/7
 
-A longer test was conducted in order to determine how the Evaporometer LITEs would hold up under weather. The Evaporometer LITEs in test 2 were sitting west of a wall and had trees providing shade on all sides. No water was artificially added to the evaporometer LITEs. The trends in the data are all from naturally occurring rain and evaporation. Evaporometer LITE #5 and Evaporometer LITE #7 were set up outside the OPEnS Lab on the west-facing side. 
+A more extended test was conducted in order to determine how the Evaporometer LITEs would hold up under the weather conditions. The Evaporometer LITEs in trial two were sitting west of a wall and had trees providing shade on all sides. No water was artificially added to the evaporometer LITEs. The trends in the data are all from naturally occurring rain and evaporation. Evaporometer LITE #5 and Evaporometer LITE #7 were set up outside the OPEnS Lab on the west-facing side. 
 
 ![](https://user-images.githubusercontent.com/43661519/63889083-22a41700-c995-11e9-84a3-ad49fa1459b9.png)<!--- {{:wiki:evaporometer_5_and_7_mass_readings.png?800|}} -->
 
@@ -63,7 +63,7 @@ A fourth test of the Evap LITE is currently being conducted to gather more data.
 </details>
 
 # Future
-Continued testing to determine the cause of the ocillations in the measured data is required. Our current prediction is that the oscillations are due to a component being dependent on temperature, as the fluctuations are daily and seem to change with the rising and setting of the sun. Recent test 4 points that the temperature dependency may be happening either at the INA125P or before it. It is important that the Evaporometer is able to function outside for long periods of time, and [we aim to fix temperature dependencies as soon as possible.](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Evaporometer-updates) 
+Continued testing to determine the cause of the oscillations in the measured data is required. Our current prediction is that the oscillations are due to a component being dependent on temperature, as the fluctuations are daily and seem to change with the rising and setting of the sun. Recent test 4 points out that the temperature dependency may be happening either at the INA125P or before it. It is essential that the evaporometer can function outside for long periods, and [we aim to fix temperature dependencies as soon as possible.](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Evaporometer-updates) 
 
 ## Resource List
 
