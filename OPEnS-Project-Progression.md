@@ -265,7 +265,7 @@ During the Publication phase, project teams write a paper to be published in an 
 
 [How to Make Citable GitHub Archive using Zenodo](https://guides.github.com/activities/citable-code/)
 
-[Example OPEnS Zenodo Repo(]https://zenodo.org/record/2459494)
+[Example OPEnS Zenodo Repo](https://zenodo.org/record/2459494)
 
 </details>
 
