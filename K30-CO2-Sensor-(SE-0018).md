@@ -1102,7 +1102,7 @@ If there any questions about this method, please send an email to CO2Meter staff
 
 ## Which Project Use This Sensor
 ***
-- **eGreenHouse** for the sensor package 
+- **eGreenhouse** for the sensor package 
   - Check out their [GitHub wiki page](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eGreenhouse)
 
 ## Reference
