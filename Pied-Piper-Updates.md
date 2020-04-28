@@ -1,5 +1,16 @@
 ## Pied Piper Updates | [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Pied-Piper) | [Github](https://github.com/OPEnSLab-OSU/PiedPiper)
 
+### 4/27/2020 - Trap Modeled and Printed
+The trap for the Pied Piper has been modeled and printed and is now ready for use. Construction of the full Pied Piper system is underway and is on its way to be ready for full system testing by the following week.
+
+**Elijah Shumway**
+
+
+### 4/20/2020 - New Audio Exciter
+The previous LRA used for vibration excitement has been traded out for a 30 mm Dayton audio exciter. This audio exciter is much stronger and can propagate the mimic signal much farther through the substrate. Additionally, the trap for the system is in the process of being 3D modeled.
+
+**Elijah Shumway**
+
 ### 3/9/2020 - New Contact Mic Housing
 A new contact mic housing has been designed to provide a stronger connection between the contact microphone and the substrate. Once printed, this new enclosure will be tested to determine the accuracy of the system.
 ![micHouse2](https://user-images.githubusercontent.com/48225440/76261486-5d75ea00-6217-11ea-83ef-b83dd1d2c417.png)
