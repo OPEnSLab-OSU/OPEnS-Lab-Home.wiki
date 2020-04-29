@@ -39,6 +39,8 @@ We are currently working on the filter unit assembly and the electronic side of 
 |:-------------:|
 | <img src="https://user-images.githubusercontent.com/48141945/64079473-c135be00-cc9c-11e9-970d-f40bbd2a448e.png" width="90%" /> |
 
+### Future
+We are working on reducing cross contamination between filters and also make the parts easier to find since some electronic/mechanical components are out of source.
 
 ## Resource List
 
