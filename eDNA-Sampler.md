@@ -9,17 +9,17 @@ Software: **Kawin Pechetratanapanit**
 Electrical: **Bao Nguyen** + **Stephen More**
 
 
-### Overview
+## Overview
 
 <img align="right" src="https://user-images.githubusercontent.com/48141945/64069186-6eef9100-cbf9-11e9-83eb-04731cd2a60e.jpg" width="30%">
 
 Organisms leave traces of DNA as they move through their environments. The extraction of these DNA traces is known as environmental DNA (eDNA). eDNA provides scientists and researchers a non-invasive and sensitive way to detect and quantify species. However, traditional eDNA sampling consists of manually filtering water, which is labor and cost-intensive for remote locations. Furthermore, commercialized solutions are expensive and require a field operator. This eDNA sampler project aims to provide an affordable, open-sourced, remotely deployable, fully automated, and customizable alternative. 
 
-### Description
+## Description
 
 The eDNA Sampler can run up to 24 inline filter units with support for different conditions including pressure, time and volume limit. The pumps can deliver maximum 350mL/min of flow with solenoid valves separating each inline filter to minimize cross-contamination. At the end of each sample, the desired stabilizing solution can be injected to fully submerge the filter for long term storage. An optional river depth sensor can provide a proxy for flow to correct eDNA concentrations to allow for improved quantification of organisms. Data acquired during operation including water depth, pressure, temperature, and flow rate will be stored on microSD card as a CSV file, which allows easier data export and analysis. A web application is specially designed for the eDNA Sampler for in-field programming, real-time sensor updates, scheduling tasks, and manual operations. The full sampler is estimated to be $2500 each, with add-on river depth sensor and 10ah 12V battery.
 
-### Objectives
+## Objectives
 
 *  Depth Sensor
 
@@ -27,7 +27,7 @@ The eDNA Sampler can run up to 24 inline filter units with support for different
 
 *  [Inline Flow Sensor](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/IDT-Inline-Flow-Sensor)
 
-### Outcomes
+## Outcomes
 
 We are currently working on the filter unit assembly and the electronic side of the project. More test will be performed on the system as a whole to determine the level of cross-contamination between different filter.
 
@@ -39,7 +39,7 @@ We are currently working on the filter unit assembly and the electronic side of 
 |:-------------:|
 | <img src="https://user-images.githubusercontent.com/48141945/64079473-c135be00-cc9c-11e9-970d-f40bbd2a448e.png" width="90%" /> |
 
-### Future
+## Future
 We are working on reducing cross contamination between filters and also make the parts easier to find since some electronic/mechanical components are out of source.
 
 ## Resource List
@@ -65,6 +65,9 @@ What problem we have encountered in the development of the series and the soluti
 Feel free to contact the lab/developer if you have other ideas to solve, improve, or upgrade the eDNA sampler.
 
 Bao Nguyen: nguyenb5@oregonstate.edu
+
+## Keywords
+eDNA, genomic, sampling, sampler, sample, evironmental DNA
 
 ## Reference
 
