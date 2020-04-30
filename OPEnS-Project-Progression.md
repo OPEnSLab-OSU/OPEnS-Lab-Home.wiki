@@ -67,6 +67,8 @@ During the Prototyping phase, project teams purchase materials to build the proj
 
 [Sensor Calibration Guide](https://github.com/OPEnSLab-OSU/SlideSentinel/files/4523962/calibrating-sensors6523083572567142989.pdf)
 
+[Actual Device Specifications Template](https://docs.google.com/a/oregonstate.edu/spreadsheets/d/1OUfoBkhIwFmoZ-jalG5riQUs1JOJ6cXG47YFvm1_Yfk/edit?usp=sharing)
+
 Loom Resources:
 * [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom)
 * [Deployment guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom-Deployment-Guide)
