@@ -7,7 +7,8 @@ The Pied Piper is a microcontroller based system that analyzes incoming vibratio
 ### Description
 The system consists of a feather m4 express, a contact microphone, and a 30mm Dayton audio exciter. The PiedPiper "listens" to vibrations along the vine upon which the microphone is attached to, and then passes the resulting signal through a detection algorithm. If the algorithm determines that an insect is present, the audio exciter is activated and the matching female mating call is played back at the entrance to a trap.
 
-
+**State Machine Diagram of Pied Piper**
+![PiedPiperFull](https://user-images.githubusercontent.com/48225440/80749449-4945bf00-8adb-11ea-9911-eac400f8da14.jpg)
 
 ### Objectives
 
