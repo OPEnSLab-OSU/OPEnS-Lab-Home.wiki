@@ -24,7 +24,9 @@ Note: Make sure you are using the Adafruit SAMD Boards version 1.5.7. Using a mo
 * Optional pull-up resistor for I2C linel
 ### Pinouts
 ![Hypnos Pinout](https://user-images.githubusercontent.com/48141945/80663203-32a25800-8a48-11ea-89e2-b24adc9753de.png)
+[Download Image 2338x1204 ](https://user-images.githubusercontent.com/48141945/80663203-32a25800-8a48-11ea-89e2-b24adc9753de.png)
 
+[Download Image 1024x527](https://user-images.githubusercontent.com/48141945/80663334-86ad3c80-8a48-11ea-83a7-b8332c724ee7.png)
 ### Hardware
 Here is the repo on [GitHub](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos)
 
