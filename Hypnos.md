@@ -22,6 +22,8 @@ Note: Make sure you are using the Adafruit SAMD Boards version 1.5.7. Using a mo
 * MicroSD card slot (Chip Select GPIO 10)
 * Header row for stacking FeatherWing using controlled power
 * Optional pull-up resistor for I2C linel
+### Pinouts
+![Hypnos Pinout](https://user-images.githubusercontent.com/48141945/80663203-32a25800-8a48-11ea-89e2-b24adc9753de.png)
 
 ### Hardware
 Here is the repo on [GitHub](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos)
