@@ -64,7 +64,7 @@ The correlation between the SmartTrac Dogbone RFID tags to soil moisture sensor 
 
 ## Resource List
 
-*  [RFID GitHub](https://github.com/stoddabr/SparkFun_Simultaneous_RFID_Tag_Reader_Library)
+*  [RFID GitHub](https://github.com/mattguo5/RFID-VWC)
 
 *  [RFID Dogbone Sandwich](http://www.open-sensing.org/rfidmoistureblog/2017/8/9/shield-sandwich-for-dogbone-tags)
 
