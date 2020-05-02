@@ -97,12 +97,16 @@ In it's current state the base station maintains an array of objects called "sha
 | ------------- |
 | <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/shadow.png" width="400px"> | 
 
-While deployed the base station can be pinged remotely by the user using the Rockblock+ ring alert system for immediate status updates of the system. These status updates condense all of the above information for each rover on the network into a single JSON object, serialize the object and send the string over the 
+While deployed the base station can be pinged remotely by the user using the Rockblock+ ring alert system for immediate status updates of the system. These status updates condense all of the above information for each rover on the network into a single JSON object, serialize the object and send the string over the satcom link.
 
 | Base Station Shadow Message | 
 | ------------- |
 | <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/roverShadowMessage.png" width="800px"> | 
 
+The base station is also capable of producing diagnostic information. The string contains the following data: 
+
+* double precision latitude
+ 
 
 | Base Station Diagnostics | 
 | ------------- |
