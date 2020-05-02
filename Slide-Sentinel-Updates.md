@@ -10,7 +10,7 @@ Author: Kamron Ebrahimi
  
 | Two Rovers and One Base Station | 
 | ------------- |
-| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/baseBlocks.png" width="800px"> | 
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/multiRover2.jpg" width="800px"> | 
  
 
 **Kamron Ebrahimi**`
