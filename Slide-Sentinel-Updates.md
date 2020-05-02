@@ -10,19 +10,44 @@ Author: Kamron Ebrahimi
 <summary>Show More</summary>
  
 
-| Base Station Shadow | 
+| Setup | 
 | ------------- |
 | <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/setup.jpg" width="400px"> | 
 
 
-| Base Station Shadow | 
+| Sky Cover During Test | 
+| ------------- |
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/sky.jpg" width="400px"> |
+
+| Tersus | 
 | ------------- |
 | <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/tersus.jpg" width="400px"> | 
 
 
-| Base Station Shadow | 
+| Tallysman | 
 | ------------- |
 | <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/tallysman.jpg" width="400px"> | 
+
+
+| Tersus Signal  | 
+| ------------- |
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/tersusDB.png" width="400px"> | 
+
+
+| Tersus Satellites Seen  | 
+| ------------- |
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/TersusSats.png" width="400px"> | 
+
+
+| Tersus Signal  | 
+| ------------- |
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/TallysmanDB.png.png" width="400px"> | 
+
+| Tersus Satellites Seen  | 
+| ------------- |
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/satsSeenTallysman.png.png" width="400px"> | 
+
+
 
 
 **Kamron Ebrahimi**`
