@@ -1,6 +1,6 @@
 ## Slide Sentinel Updates
 ---
-<img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/shadow.png" width="20%">
+<img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/screen.png" width="20%">
 
  ### May 1st, 2019 - Rover Shadows and Diagnostics
 Author: Kamron Ebrahimi
