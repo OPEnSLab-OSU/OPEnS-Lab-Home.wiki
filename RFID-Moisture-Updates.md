@@ -4,7 +4,31 @@ post newest updates at the top and have dividing lines between them:
 
 ---
 
-### April 18, 2020 - Peoria Gardens RFID Mount Checkup
+### April 24, 2020 - First Attempt to Implement New RFID Antenna Redesign
+Author: Matt Guo
+  * A Redesign in the RFID mount has been completed and attempted to implement on the Irrigation boom. Another Redesign is needed for the mechanical system.
+
+<details>
+<summary>Show More</summary>
+Description
+
+A redesign in the irrigation boom to RFID antenna hardware was done to provide greater support to the structure. By adding more width to the overall 3D printed piece, the mechanical structure should be able to support the weight of the antenna with the added pressure from the plastic sheet.
+
+The tolerance of the 3D printed piece had been adjusted prior to the redesign to relieve the tension off of the screws. This adjustment in the tolerance was too much, and left no clamping force into the irrigation boom. A new piece is needed for implementation.
+
+<img src= https://user-images.githubusercontent.com/39818100/80892726-2d7c1d80-8c81-11ea-8ce4-7612f0ee4687.png>
+
+<img src= https://user-images.githubusercontent.com/39818100/80892732-3967df80-8c81-11ea-81e8-3afc9fe898aa.png>
+
+What's Next:
+- The tolerance on the piece to mount onto the 1 inch rail needs to be investigated.
+- The addition of a rubber or pliable material to limit the contact of metal to plastic connection may be needed for additional friction.
+
+</details>
+
+---
+
+### April 17, 2020 - Peoria Gardens RFID Mount Checkup
 Author: Matt Guo
   * Went to Peoria Gardens to check on the RFID Antenna mount, found a flaw in the design, and will work on a mechanical fix.
 
