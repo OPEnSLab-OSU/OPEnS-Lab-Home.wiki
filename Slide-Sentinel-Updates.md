@@ -98,13 +98,13 @@ This week, after nearly an entire year of development, field testing and design,
 
 By utilizing the SN74LVC2G53 analog multiplexer, correctional data sent from the base to a rover is immediately consumed by the rover's GNSS receiver and never consumes rover microcontroller CPU cycles for serial passthrough operation on either the base or rover. The Freewave Z9-T and Z9-C allow for the simultaneous sending and receiving of information over the radio link. Thus as a designer we must ensure that the system can recover from two rovers attempting to make a handshake with the base station at the same time. Rover's wake and attempt a handshake with the base station. One of two things can happen:
 
-A: The base station is already servicing a rover
+**A: The base station is already servicing a rover**
 
 In this case the base station will not reply to the handshake request and the rover will go back to sleep after  incrementing its backoff counter. 
 
-B: The base station is not already servicing a rover
+**B: The base station is not already servicing a rover**
 
-In this case the base station will respond and complete the handshake by sending the rover the configuration data it has contained in the shadow. This data includes the maximum amount of time the rover is to remain awake polling for an RTK fix. The base starts a timer for this duration of time and flips its mux and the rover can begin receiving correction data. Any other rover attempting to handshake with the base will be left without a reply. The timer set by the base after completing the handshake ensures plays an important role in ensuring system integrity. In the event the rover currently being serviced is unable to re-contact the base station with its positional information collected during the wake cycle, the base can terminate the connection and reset it's state when the time expires because theoretically the rover should have attempted an upload within that time frame.  
+In this case the base station will respond and complete the handshake by sending the rover the configuration data it has contained in the rover's shadow. This data includes the maximum amount of time the rover is to remain awake polling for an RTK fix. The base starts a timer for this duration of time and flips its mux so the rover can begin receiving RTK correctional data. Any other rover attempting to handshake with the base at this point will be left without a reply and go back to sleep as in case A. The timer set by the base after completing the handshake plays an important role in ensuring system integrity. In the event the rover currently being serviced is unable to re-contact the base station with its positional upload at the end of it's wake cycle, the base can terminate the connection and reset it's state when the timer expires. 
 
 **Kamron Ebrahimi**`
 </details>
