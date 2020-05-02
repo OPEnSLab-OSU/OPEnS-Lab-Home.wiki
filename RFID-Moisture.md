@@ -58,6 +58,10 @@ Serviceable Obtainable Market (SOM): Our first market will be focused on potato 
 
 It will be a priority for our company to get endorsed by the Potato Commission of Oregon and Washington which will greatly expedite adoption. After the system is tested using potatoes, an ideal crop, we intend to branch out to other water intensive crops with and without canopies.
 
+### Additional Projects
+
+The correlation between the SmartTrac Dogbone RFID tags to soil moisture sensor can lead to many different projects for the OPEnS Lab. Currently for RFID Irrigation System, soil moisture data is done locally onto the system via an onboard microSD card, running autonomously. On an Irrigation System with cellular connectivity, a TCP connection can be made on the system, streaming moisture value data onto a Google spreadsheet rather than a local .csv file. This can lead to a more manual control on the irrigation boom as well. With internet connectivity, a GUI can be implemented to adjust different calibration curves of the RFID tags, thus changing the rate of plant watering.
+
 ## Resource List
 
 *  [RFID GitHub](https://github.com/stoddabr/SparkFun_Simultaneous_RFID_Tag_Reader_Library)
