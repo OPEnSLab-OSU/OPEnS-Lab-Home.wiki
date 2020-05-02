@@ -9,6 +9,12 @@ Author: Kamron Ebrahimi
 <details>
 <summary>Show More</summary>
  
+Last month the team purchased components for 2 new rover's and new base station. As part of this purchase we needed some new GNSS antennas. GNSS antennas can be extremely expensive and easily reach several thousand dollars for triple frequency reception survey grade quality. 
+
+This past Winter at the AGU 2019 Fall Meeting I had the pleasure of speaking with the folks at Tallysman, a high end precision GNSS antenna manufacturer based in Canada. The representatives took great interest in Slide Sentinel and were experts on GNSS. We purchased three of their 33-HC882-28 triple-frequency GNSS antenna for the new units and this past week I finally had time to take them out for a test and compare them against the antenna we've been using, the Tersus AX3702. 
+
+Several factors contributed to our purchase of these new antenna. The first is their competitive price for a triple frequency antenna at ~$250 on DigiKey. One of the overarching design goals for the Slide Sentinel rover is to make the unit as small and portable as possible. These antenna have the perfect form factor and weight for our desired design. They weigh a mere 42g compared to the Tersus' 374g. Additionally should a Slide Sentinel be needed for forested environments having triple frequency GNSS support is ideal. 
+
 | Setup | 
 | ------------- |
 | <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/setup.jpg" width="400px"> | 
