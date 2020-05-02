@@ -177,7 +177,7 @@ The Slide Sentinel Base station comes equipped with interfaces for both the Rock
 
 ---
 
-<img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/MAX4280.png" width="19%">
+<img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/max4820.jpg" width="19%">
 
  ### October 20th, 2019 - MAX4820 Relay Driver Block
 Author: Kamron Ebrahimi
