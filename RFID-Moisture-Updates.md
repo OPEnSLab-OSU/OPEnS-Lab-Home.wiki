@@ -4,6 +4,30 @@ post newest updates at the top and have dividing lines between them:
 
 ---
 
+### April 18, 2020 - Peoria Gardens RFID Mount Checkup
+Author: Matt Guo
+  * Went to Peoria Gardens to check on the RFID Antenna mount, found a flaw in the design, and will work on a mechanical fix.
+
+<details>
+<summary>Show More</summary>
+Description
+
+In early April, we received an email from Nico Aidans at Peoria Gardens that stated the antenna mount on the irrigation boom needed tweaking. It seemed that the RFID Antenna mount is prone to getting caught on the plastic sheet mechanically controlled on the irrigation boom. This plastic sheet is often used to shunt the growth of certain plants, which can get caught by the RFID Antenna mount.
+
+The stress of dragging the plastic sheet caused the RFID Antenna to snap from the irrigation boom, showing us the weakest point of the irrigation mount. The images below show the weakest point of the irrigation setup:
+<img src=https://user-images.githubusercontent.com/39818100/80892537-cc077f00-8c7f-11ea-9018-073c80b63909.png>
+
+<img src=https://user-images.githubusercontent.com/39818100/80892540-d590e700-8c7f-11ea-9fd7-9f20477a9d0a.png>
+
+<img src=https://user-images.githubusercontent.com/39818100/80892547-dde92200-8c7f-11ea-9bed-ef0bea6187c5.png>
+
+What's Next:
+- A redesign in the antenna to irrigation rail piece is currently being redesigned by adding the support structure larger.
+
+</details>
+
+---
+
 ### Mar 09, 2020 - Initial State Machine RFID Irrigation Code
 Author: Matt Guo
   * Created RevA on State Machine implementation on RFID irrigation code, awaiting proper threshold macros from calibrated data.
