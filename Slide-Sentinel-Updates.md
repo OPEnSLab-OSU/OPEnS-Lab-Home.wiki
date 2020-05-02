@@ -16,6 +16,10 @@ Author: Kamron Ebrahimi
 | ------------- |
 | <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/roverShadowMessage.png" width="800px"> | 
 
+
+| Base Station Diagnostics | 
+| ------------- |
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/baseDiag.png" width="800px"> | 
  
 
 **Kamron Ebrahimi**`
