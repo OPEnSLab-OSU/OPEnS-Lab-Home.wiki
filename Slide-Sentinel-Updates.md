@@ -10,6 +10,21 @@ Author: Kamron Ebrahimi
 <summary>Show More</summary>
  
 
+| Base Station Shadow | 
+| ------------- |
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/setup.jpg" width="400px"> | 
+
+
+| Base Station Shadow | 
+| ------------- |
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/tersus.jpg" width="400px"> | 
+
+
+| Base Station Shadow | 
+| ------------- |
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/tallysman.jpg" width="400px"> | 
+
+
 **Kamron Ebrahimi**`
 </details>
 
