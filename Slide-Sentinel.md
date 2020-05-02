@@ -85,20 +85,8 @@ Development on the project is currently focused on reducing rover power consumpt
 
 ## Resource List
 
-*  List of resources used
-
-*  ex. [Loom GitHub](https://github.com/OPEnSLab-OSU/Loom)
 
 ### Tutorials
 
-*  LINK TO FREEWAVE CONFIG
-
-*  LINK TO SWIFT PIKSI MULTI CONFIG
-
-*  LINK TO SKYTRAQ CONFIG
 
 ## Refrences
-
-*  Example
-
-*  *Mariotte, E. (1679). Essais de Physique : ou Mémoires pour servir à la science des choses naturelles, Paris.*
