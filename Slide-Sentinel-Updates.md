@@ -3,7 +3,7 @@
 
 <img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/GNSS_antenna.jpg" width="20%">
 
- ### May 1st, 2019 - Testing the Tallysman 33-HC882-28
+ ### May 1st, 2019 - First Impression, Tallysman 33-HC882-28
 Author: Kamron Ebrahimi
 
 <details>
@@ -111,6 +111,8 @@ Author: Kamron Ebrahimi
 | Assembled Base Station Diagram | 
 | ------------- |
 | <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/baseBlocks.png" width="800px"> | 
+
+The Slide Sentinel Base station comes equipped with interfaces for both the Rockblock+ or a cellular modem. If the network is placed in a remote area with no cell service the Rockblock+ can be used to access information about the network. Like the rover the base station uses the MAX3243 for RS232 communication with either the Rockblock+ or Freewave Z9-C. 
 
 | Base Station PCB Functional Blocks | 
 | ------------- |
