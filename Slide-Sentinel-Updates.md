@@ -1,7 +1,7 @@
 * ## Slide Sentinel Updates
 ---
 
-<img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/GNSS_antenna.jpg" width="20%">
+<img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/tally.jpg" width="20%">
 
  ### May 1st, 2020 - First Impression, Tallysman 33-HC882-28
 Author: Kamron Ebrahimi
