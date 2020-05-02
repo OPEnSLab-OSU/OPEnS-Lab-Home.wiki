@@ -94,9 +94,9 @@ Author: Kamron Ebrahimi
 | ------------- |
 | <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/multiRover2.jpg" width="800px"> | 
  
-This week, after nearly an entire year of development, field testing and design, a Slide Sentinel system was tested with two rovers on the network. in a controlled environment the system was tested for resilience of radio packet collisions and simultaneous bi-directional communications. This post serves as a summary of what was learned and how the Slide Sentinel system manages multi-rover networks. 
+This week, after nearly an entire year of development, field testing and design, a Slide Sentinel system was tested with two rovers on the network. In a controlled environment, the system was tested for resilience of radio packet collisions and simultaneous bi-directional communication. This post serves as a summary of what was learned and how the Slide Sentinel system manages multi-rover networks. 
 
-By utilizing the SN74LVC2G53 analog multiplexer, correctional data sent from the base to a rover is immediately consumed by the rover's GNSS receiver and never consumes rover microcontroller CPU cycles for serial passthrough operation on either the base or rover. The Freewave Z9-T and Z9-C allow for the simultaneous sending and receiving of information over the radio link. Thus as a designer we must ensure that the system can recover from two rovers attempting to make a handshake with the base station at the same time. Rover's wake and attempt a handshake with the base station. One of two things can happen:
+By utilizing the SN74LVC2G53 analog multiplexer, correctional data sent from the base to a rover is immediately consumed by the rover's GNSS receiver and never consumes rover microcontroller CPU cycles for serial passthrough operation. The Freewave Z9-T and Z9-C allow for the simultaneous sending and receiving of information over the radio link. Thus as a designer we must ensure that the system can recover from two rovers attempting to make a handshake with the base station at the same time. When a rover wakes and attempts a handshake with the base station one of two things can happen:
 
 **A: The base station is already servicing a rover**
 
