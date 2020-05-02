@@ -19,7 +19,7 @@ Author: Kamron Ebrahimi
 
 | Base Station Diagnostics | 
 | ------------- |
-| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/baseDiag.png" width="800px"> | 
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/baseDiag.png" width="400px"> | 
  
 
 **Kamron Ebrahimi**`
