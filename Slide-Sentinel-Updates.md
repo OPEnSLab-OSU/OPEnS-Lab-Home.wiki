@@ -97,6 +97,8 @@ In it's current state the base station maintains an array of objects called "sha
 | ------------- |
 | <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/shadow.png" width="400px"> | 
 
+While deployed the base station can be pinged remotely by the user using the Rockblock+ ring alert system for immediate status updates of the system. These status updates condense all of the above information for each rover on the network into a single JSON object, serialize the object and send the string over the 
+
 | Base Station Shadow Message | 
 | ------------- |
 | <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/roverShadowMessage.png" width="800px"> | 
