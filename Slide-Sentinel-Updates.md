@@ -3,13 +3,12 @@
 
 <img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/GNSS_antenna.jpg" width="20%">
 
- ### May 1st, 2019 - First Impression, Tallysman 33-HC882-28
+ ### May 1st, 2020 - First Impression, Tallysman 33-HC882-28
 Author: Kamron Ebrahimi
 
 <details>
 <summary>Show More</summary>
  
-
 | Setup | 
 | ------------- |
 | <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/setup.jpg" width="400px"> | 
@@ -56,7 +55,7 @@ Author: Kamron Ebrahimi
 
 <img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/screen.png" width="20%">
 
- ### May 1st, 2019 - System Diagnostics, Rover Shadows, and the Satcom Link
+ ### April 27th, 2020 - System Diagnostics, Rover Shadows, and the Satcom Link
 Author: Kamron Ebrahimi
 
 <details>
@@ -123,7 +122,7 @@ The base station is also capable of producing diagnostic information. The string
 
 <img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/mulitRover1.jpg" width="20%">
 
- ### April 20th, 2019 - Multi-Rover Networks
+ ### April 20th, 2020 - Multi-Rover Networks
 Author: Kamron Ebrahimi
 
 <details>
