@@ -105,8 +105,10 @@ While deployed the base station can be pinged remotely by the user using the Roc
 
 The base station is also capable of producing diagnostic information. The string contains the following data: 
 
-* double precision latitude
- 
+* The number of rover uploads
+* The number of rover request attempts
+* The time in minutes since any rover attempted to communicate with the base
+* The percentage of available space on the base station's SD card
 
 | Base Station Diagnostics | 
 | ------------- |
