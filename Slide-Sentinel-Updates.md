@@ -48,8 +48,6 @@ Author: Kamron Ebrahimi
 | <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/satsSeenTallysman.png" width="800px"> | 
 
 
-
-
 **Kamron Ebrahimi**`
 </details>
 
