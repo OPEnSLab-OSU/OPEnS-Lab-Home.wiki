@@ -1,4 +1,4 @@
-## Slide Sentinel Updates
+* ## Slide Sentinel Updates
 ---
 
 <img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/GNSS_antenna.jpg" width="20%">
@@ -66,32 +66,32 @@ Field testing has proven that good diagnostic information on system behavior is 
 
 In it's current state the base station maintains an array of objects called "shadows" for each rover on the network. This array is indexed using the network id of the rover and contains all pertinent information about the rover. The information falls into one of three categories:
 
-* **Properties**:  Props are dynamically mutable pieces of data which control how the rover behaves. This data can be changed from user commands. 
-** radio channel acknowledgement timeout
-** radio channel packet retries
-** maximum wake time
-** maximum sleep time
-** accelerometer sensitivity
-** positional data logging frequency
-** RTK positional mode threshold
+**Properties**:  Props are dynamically mutable pieces of data which control how the rover behaves. This data can be changed from user commands. 
+*  radio channel acknowledgement timeout
+*  radio channel packet retries
+*  maximum wake time
+*  maximum sleep time
+*  accelerometer sensitivity
+*  positional data logging frequency
+*  RTK positional mode threshold
  
-* **Diagnostics**:  Diagnostics contain information useful for debugging rover behavior 
-** a boolean representing if the rover woke from an accelerometer interrupt
-** battery voltage
-** percentage of available SD card space
-** the number of wake cycles the rover has completed
-** the number of dropped packets over the radio channel
-** the number of system errors thrown by the rover (SD card write failure, ACK failures etc. etc.)
+**Diagnostics**:  Diagnostics contain information useful for debugging rover behavior 
+* a boolean representing if the rover woke from an accelerometer interrupt
+* battery voltage
+* percentage of available SD card space
+* the number of wake cycles the rover has completed
+* the number of dropped packets over the radio channel
+* the number of system errors thrown by the rover (SD card write failure, ACK failures etc. etc.)
 
-* **Data**: Most recent positional data collected by the rover
-** double precision latitude
-** double precision longitude 
-** height
-** GPS time (week, day)
-** hdop, pdop, vdop, gdop, tdop values
-** velocity values
-** the number of visible satellites 
-** the RTK mode of the position
+**Data**: Most recent positional data collected by the rover
+* double precision latitude
+* double precision longitude 
+* height
+* GPS time (week, day)
+* hdop, pdop, vdop, gdop, tdop values
+* velocity values
+* the number of visible satellites 
+* the RTK mode of the position
  
 | Base Station Shadow | 
 | ------------- |
