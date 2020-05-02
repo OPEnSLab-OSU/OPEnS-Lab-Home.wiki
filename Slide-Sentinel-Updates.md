@@ -156,7 +156,7 @@ When the Jumper blocks located at the bottom of the PCB are down, the communicat
 
 ---
 
-<img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/FreewaveCADModel.png" width="24%">
+<img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/piksi.jpg" width="24%">
 
 ### October 23rd, 2019 - Rover PCB SPDT Analog Switch, Bi-directional Communication
 Author: Kamron Ebrahimi
