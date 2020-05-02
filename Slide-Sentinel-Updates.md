@@ -2,19 +2,15 @@
 ---
 <img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/basePCB.png" width="20%">
 
- ### April 15th, 2019 - Base Station PCB
+ ### May 1st, 2019 - Multi-Rover Networks
 Author: Kamron Ebrahimi
 
 <details>
 <summary>Show More</summary>
  
-| Assembled Base Station Diagram | 
+| Two Rovers and One Base Station | 
 | ------------- |
 | <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/baseBlocks.png" width="800px"> | 
-
-| Base Station PCB Functional Blocks | 
-| ------------- |
-| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/BaseBlog.png" width="800px"> |
  
 
 **Kamron Ebrahimi**`
