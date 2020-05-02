@@ -1,5 +1,26 @@
 ## Slide Sentinel Updates
 ---
+<img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/basePCB.png" width="20%">
+
+ ### November 15th, 2019 - Base Station PCB
+Author: Kamron Ebrahimi
+
+<details>
+<summary>Show More</summary>
+ 
+| Assembled Base Station Diagram | 
+| ------------- |
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/baseBlocks.png" width="800px"> | 
+
+| Base Station PCB Functional Blocks | 
+| ------------- |
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/BaseBlog.png" width="800px"> |
+ 
+
+**Kamron Ebrahimi**`
+</details>
+
+---
 
 <img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/basePCB.png" width="20%">
 
