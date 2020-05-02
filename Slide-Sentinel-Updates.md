@@ -2,7 +2,7 @@
 ---
 <img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/basePCB.png" width="20%">
 
- ### November 15th, 2019 - Base Station PCB
+ ### April 15th, 2019 - Base Station PCB
 Author: Kamron Ebrahimi
 
 <details>
