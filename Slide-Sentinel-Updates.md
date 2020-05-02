@@ -10,7 +10,7 @@ Author: Kamron Ebrahimi
  
 | Base Station Shadow | 
 | ------------- |
-| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/shadow.png" width="800px"> | 
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/shadow.png" width="400px"> | 
 
 | Base Station Shadow Message | 
 | ------------- |
