@@ -1,5 +1,29 @@
 ## Slide Sentinel Updates
 ---
+<img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/shadow.png" width="20%">
+
+ ### May 1st, 2019 - Rover Shadows and Diagnostics
+Author: Kamron Ebrahimi
+
+<details>
+<summary>Show More</summary>
+ 
+| Base Station Shadow | 
+| ------------- |
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/shadow.png" width="800px"> | 
+
+| Base Station Shadow Message | 
+| ------------- |
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/roverShadowMessage.png" width="800px"> | 
+
+ 
+
+**Kamron Ebrahimi**`
+</details>
+
+---
+
+
 <img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/mulitRover1.jpg" width="20%">
 
  ### May 1st, 2019 - Multi-Rover Networks
