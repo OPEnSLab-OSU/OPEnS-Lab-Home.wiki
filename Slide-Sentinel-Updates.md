@@ -61,6 +61,10 @@ Author: Kamron Ebrahimi
 
 <details>
 <summary>Show More</summary>
+
+Field testing has proven that good diagnostic information on system behavior is critical to debugging unforeseen issues. As an engineer collecting data about the system's state is as critical as collecting high quality positional measurements. Great care was placed on designing a robust monitoring solution for the Slide Sentinel system.
+
+In it's current state the base station maintains an array of objects called "shadows" for each rover on the network. This array is indexed using the network id of the rover and contains all pertinent information about the rover. 
  
 | Base Station Shadow | 
 | ------------- |
@@ -94,9 +98,12 @@ Author: Kamron Ebrahimi
 | ------------- |
 | <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/multiRover2.jpg" width="800px"> | 
  
-This week, after nearly an entire year of development, field testing and design, a Slide Sentinel system was tested with two rovers on the network. In a controlled environment, the system was tested for resilience of radio packet collisions and simultaneous bi-directional communication. This post serves as a summary of what was learned and how the Slide Sentinel system manages multi-rover networks. 
+This week, after nearly an entire year of development, field testing and design, a Slide Sentinel system was tested with two rovers on the network. In a controlled environment, the system was tested for resilience of radio packet collisions and simultaneous bi-directional communication. This post serves as a summary of what was learned and how the Slide Sentinel system manages multi-rover networks. Some important notes:
 
-By utilizing the SN74LVC2G53 analog multiplexer, correctional data sent from the base to a rover is immediately consumed by the rover's GNSS receiver and never consumes rover microcontroller CPU cycles for serial passthrough operation. The Freewave Z9-T and Z9-C allow for the simultaneous sending and receiving of information over the radio link. Thus as a designer we must ensure that the system can recover from two rovers attempting to make a handshake with the base station at the same time. When a rover wakes and attempts a handshake with the base station one of two things can happen:
+* By utilizing the SN74LVC2G53 analog multiplexer, correctional data sent from the base to a rover is immediately consumed by the rover's GNSS receiver and never consumes rover microcontroller CPU cycles for serial passthrough operation. 
+* The Freewave Z9-T and Z9-C allow for the simultaneous sending and receiving of information over the radio link. 
+
+As a designer we must ensure that the system can recover from two rovers attempting to make a handshake with the base station at the same time. When a rover wakes and attempts a handshake with the base station one of two things can happen:
 
 **A: The base station is already servicing a rover**
 
