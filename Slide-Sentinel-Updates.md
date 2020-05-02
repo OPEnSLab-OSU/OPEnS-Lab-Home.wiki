@@ -39,13 +39,13 @@ Author: Kamron Ebrahimi
 | <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/TersusSats.png" width="400px"> | 
 
 
-| Tersus Signal  | 
+| Tallysman 33-HC882-28 Signal  | 
 | ------------- |
-| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/TallysmanDB.png.png" width="400px"> | 
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/TallysmanDB.png" width="400px"> | 
 
-| Tersus Satellites Seen  | 
+| Tallysman 33-HC882-28 Satellites Seen  | 
 | ------------- |
-| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/satsSeenTallysman.png.png" width="400px"> | 
+| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/satsSeenTallysman.png" width="400px"> | 
 
 
 
