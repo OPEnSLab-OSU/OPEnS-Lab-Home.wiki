@@ -56,7 +56,7 @@ Author: Kamron Ebrahimi
 
 <img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/screen.png" width="20%">
 
- ### May 1st, 2019 - Rover Shadows and Diagnostics
+ ### May 1st, 2019 - System Diagnostics, Rover Shadows, and the Satcom Link
 Author: Kamron Ebrahimi
 
 <details>
