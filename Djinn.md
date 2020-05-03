@@ -46,6 +46,20 @@ Above: [Mechanical Cow Canister Drawing](https://github.com/milleja5/CowCanister
 Above: [Smart Cow Canister Drawing](https://github.com/milleja5/CowCanister/blob/master/Smart%20Cow%20Canister%20-%20components%20outside%20v11.step)
 </details>
 
+**Smart Canister without hose or electronics**
+<details>
+<summary>Show More</summary>
+050220
+First smart canister has been assembled
+![Mechanical Cow Canister](https://github.com/milleja5/CowCanister/blob/master/Mechanical%20Cow%20Canister%20v2.png)
+
+Above: [Mechanical Cow Canister Drawing](https://github.com/milleja5/CowCanister/blob/master/Mechanical%20Cow%20Canister%20v2.step)
+
+![Smart Cow Canister](https://github.com/milleja5/CowCanister/blob/master/Smart%20Cow%20Canister%20-%20components%20outside%20v11.png)
+
+Above: [Smart Cow Canister Drawing](https://github.com/milleja5/CowCanister/blob/master/Smart%20Cow%20Canister%20-%20components%20outside%20v11.step)
+</details>
+
 ## Future
 
 This section includes the future expectations of this project.
