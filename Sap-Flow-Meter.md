@@ -78,13 +78,26 @@ In mid-April we will be simultaneously deploying 6-10 probes at a farm near Oreg
 ## Resource List
 
 *  [Bill of Materials](https://docs.google.com/spreadsheets/d/15PNktu-4qXqEEFRva7ZjI1rklx6ROOsIEkaVweonL1Y/edit?usp=sharing)
+- [SdFat](https://github.com/greiman/SdFat "SdFat")
+- [OPEnS RTC](https://github.com/OPEnSLab-OSU/OPEnS_RTC "OPEnS_RTC")
+- [Low-Power](https://github.com/rocketscream/Low-Power "Low-Power")
+- [Protothreads](https://github.com/P4SSER8Y/ProtoThreadsForArduino)
+- [DSPlite](https://github.com/kamocat/DSPlite)
+- [RadioHead](https://github.com/adafruit/RadioHead)
+- [ArduinoJSON](https://github.com/bblanchon/ArduinoJson)
+- [FeatherFault](https://github.com/OPEnSLab-OSU/FeatherFault)
+- [ASF core](https://github.com/adafruit/Adafruit_ASFcore.git) commit f6ffa8b
+- [Plog](https://github.com/OPEnSLab-OSU/plog)
 
 ### Tutorials
 
 *  [Learning About Adafruit Feathers](https://learn.adafruit.com/adafruit-feather)
+*  [Installing a webserver on Raspberry pi](https://pchelp.ricmedia.com/setup-lamp-server-raspberry-pi-3-complete-diy-guide/)
+*  [Surface-mount soldering](https://www.sparkfun.com/tutorials/59)
 
 ## Keywords
 
 ## Refrences
 
 [1]   *T. Davis et al. “Sap Flow Sensors: Construction, Quality Control and Comparison,“ Sensors (Basel). vol. 12, no. 1, p 954-971, Jan. 2012. [Accessed November 24, 2019]*
+[2]     Burgess, Stephen S. O., Mark A. Adams, Neil C. Turner, Craig R. Beverly, Chin K. Ong, Ahmed A. H. Khan, and Tim M. Bleby. "An Improved Heat Pulse Method to Measure Low and Reverse Rates of Sap Flow in Woody Plants †." Tree Physiology 21.9 (2001): 589-98. Web.
