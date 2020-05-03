@@ -1,9 +1,10 @@
 # PNNL Flux Tool | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/PNNL-updates) | [Github](https://github.com/OPEnSLab-OSU/PNNLFluxV1)
 Project Leads: **Zack Pelster**, **Sean Sullivan**, **Bradley Best**, and **Cara Walter**
+Past Project Leads: **Joshua Hannah**, **Sean Sullivan**
 
 ## Overview
 
-The PNNL Flux Tool project is a collaboration between PNNL and OPEnS lab to design a probe capable of measuring pressure, temperature, fluid and bulk electrical conductivity (EC) within a riverbed.
+The PNNL Flux Tool project is a collaboration between PNNL and OPEnS lab to design a probe capable of measuring pressure, temperature, fluid, and bulk electrical conductivity (EC) within a riverbed.
 
 ### Description
 
