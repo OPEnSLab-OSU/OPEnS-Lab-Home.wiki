@@ -179,6 +179,10 @@ Current capabilities of Smart Rock sensors are depth measurement with accuracy w
 
 ### Field Test January 2020
 ![FieldTestphoto](https://user-images.githubusercontent.com/46762333/80996568-dbf49f80-8df4-11ea-82b5-aa4b78062e0e.JPG)
+![Turbidityresults](https://user-images.githubusercontent.com/46762333/80996902-72c15c00-8df5-11ea-9c2e-b5dc42e5fc3a.JPG)
+![TDSResults](https://user-images.githubusercontent.com/46762333/80996988-91275780-8df5-11ea-907d-722e793f9230.JPG)
+![BatteryResults](https://user-images.githubusercontent.com/46762333/80997060-ad2af900-8df5-11ea-9e59-19daa2c9bf59.JPG)
+
 
 ## Future
 
