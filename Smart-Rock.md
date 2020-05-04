@@ -16,7 +16,7 @@ The Smart Rock is a submersible sensor suite that monitors water depth, temperat
 
 ## Outcomes
 ### Field Test January 2020
-
+![FieldTestphoto](https://user-images.githubusercontent.com/46762333/80996568-dbf49f80-8df4-11ea-82b5-aa4b78062e0e.JPG)
 ### Resources
 
 **Adafruit Feather M0 Adalogger**
