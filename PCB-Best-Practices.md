@@ -3,9 +3,9 @@
 This page is continuously updated for best practices for PCB designing. Note that some of these practices are industry standard, while others are defined in the OPEnS lab. If there are some questions / topics that are not covered in this documentation, reach out for help so it can be answered and documented. 
 
 ## Table of Contents
-- [I2C Connections]()
-- Ordering PCBs
-- Tolerances
+- [I2C Connections](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/PCB-Best-Practices#i2c-connections)
+- [Ordering PCBs](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/PCB-Best-Practices#ordering-pcbs)
+- [Tolerances](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/PCB-Best-Practices#tolerances)
 
 ## I2C Connections
 In the OPEnS lab, I2C wire connections are color coded yellow and white, SCL and SDA respectively, to easily recognize wire connections. When creating PCBs, the I2C connection ports are as followed: VCC, GND, SCL, SDA. 
