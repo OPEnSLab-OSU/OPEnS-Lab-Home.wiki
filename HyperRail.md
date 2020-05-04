@@ -1,16 +1,14 @@
 # HyperRail | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/HyperRail-updates) | [Github](https://github.com/OPEnSLab-OSU/HyperRail)
-Project Leads: Ariel Stroh, Eli Winkelman, Liam Duncan, and Zack Pelster
+Project Leads: Ariel Stroh, Eli Winkelman, Isaac Salchenberg, Liam Duncan, and Zack Pelster
 
 ## Overview
-![](https://user-images.githubusercontent.com/48937995/68827283-43a40c00-0656-11ea-855b-1db43658c3ab.png)
 
-The 2D HyperRail moves in two directions moving over a 25-meter rail on the x-axis continuously,and two-meter on the y-axis with the sensor package attached on the z-axis in a 3D printed container. Nema 23 motors drive the sensor package along the rail with the use of a single belt system. The carriage can be programmed to visit a suite of locations to gather information from the on-board sensor package. While the sensor package is in motion it saves the data onto a web document called Spool. This website will help make the data user friendly and visualize the data into graphs and charts. Sensors implemented include: CO<sub>2</sub> (K30 10,000ppm), temperature (Adafruit SHT31), relative humidity (Adafruit SHT31), luminosity (Adafruit TSL2591), and air quality (Nova SD011), with plans to integrate multi and hyperspectral sensors, 3D imaging, RFID, and other technologies in the future. We present data collected in a 3D space of (2.43m x 0.50m x 0.20m)  
+![image](https://user-images.githubusercontent.com/48937995/80946732-893ec780-8da3-11ea-9987-87ce45224400.png)
 
-### Description
 
-![](https://user-images.githubusercontent.com/48937995/68828608-1c9c0900-065b-11ea-9b94-d4b1f1f2594d.jpg)
+The 3D HyperRail moves in three directions moving over a one meter rail in the x-axis continuously,and two-meter on the y-axis with the sensor package attached on the z-axis in a water resistant container. Nema 23 motors drive the sensor package along the rail with the use of a single belt system. The carriage can be programmed to visit a suite of locations to gather information from the on-board sensor package. While the sensor package is in motion it saves the data onto SD card while also uploading to goodle drive. Sensors implemented include: CO<sub>2</sub> (K30 10,000ppm), temperature (Adafruit SHT31), relative humidity (Adafruit SHT31), luminosity (Adafruit TSL2591), and air quality (Nova SD011), with plans to integrate multi and hyperspectral sensors, 3D imaging, RFID, and other technologies in the future. We present data collected in a 3D space of (2.43m x 0.50m x 0.20m)  
 
-The 3D HyperRail moves in two directions moving over a 25-meter rail on the x-axis continuously,and two-meter on the y-axis with the sensor package attached on the z-axis in a 3D printed container. Nema 23 motors drive the sensor package along the rail with the use of a single belt system. The carriage can be programmed to visit a suite of locations to gather information from the on-board sensor package. The system will be able to be used using just the Arduino IDE or with the HyperGUI.
+
 
 ### Objectives
 
@@ -36,7 +34,7 @@ This structure was built with the user in mind, with its own frame but also, wit
 The changing of a stand alone frame to a tripod based frame is a simple change in parts. In the stand alone frame it uses a L joint to connect the legs, while the tripods will use a simple 3D printed insert for the aluminum extrusion so that the rail clips on to the tripods making this a very quick setup. Another plus about the setup is that the tripods offer a variety of heights.
 
 
-****PICTURE OF CURRENT FRAME COMING SOON 
+![image](https://user-images.githubusercontent.com/48937995/80947533-3239f200-8da5-11ea-9e58-4e8b488b8004.png)
 
 
 
