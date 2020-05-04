@@ -2,6 +2,7 @@
 Project Leads: Ariel Stroh, Kenneth Kang, Isaac Salchenberg, and Liam Duncan
 
 ## Overview
+![image](https://user-images.githubusercontent.com/48937995/80948188-77125880-8da6-11ea-8ac6-c55f5a15278a.png)
 
 eGreenhouse is a lightweight and low-cost greenhouse sensor package integrated with the OPEnS HyperRail. The sensor package travels through the greenhouse and transmits a live stream of spatial environmental data to the internet.
 
