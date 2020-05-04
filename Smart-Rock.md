@@ -14,10 +14,6 @@ Smart Rock aims to create a low-cost device to monitor remote streams through ci
 
 The Smart Rock is a submersible sensor suite that monitors water depth, temperature, turbidity, pH, and salinity (EC) of a small stream over time and designed to be built by anyone with or without extensive experience in electronics.
 
-## Outcomes
-### Field Test January 2020
-![FieldTestphoto](https://user-images.githubusercontent.com/46762333/80996568-dbf49f80-8df4-11ea-82b5-aa4b78062e0e.JPG)
-### Resources
 
 **Adafruit Feather M0 Adalogger**
 
@@ -180,6 +176,9 @@ Note that the image above does not include full electronics or official electron
 ## Outcomes
 
 Current capabilities of Smart Rock sensors are depth measurement with accuracy within 0.13 mbar resolution as compared to an out of water pressure sensor, temperature accuracy of fewer than 0.01°C, turbidity measured in JTU, and a custom salinity measurement that increases accuracy to less than 5 parts per million. Future developments will have pH sensing and flow sensing from the use of multiple high-accuracy pressure sensors. Battery life for Smart Rock is up to two weeks with low power sleep, a function that limits power usage from the device when dormant. This can be extended by taking data less often than once every 20 minutes. The device currently costs ~ $200 with these specifications and custom parts and takes about 10 hours to assemble and program.
+
+### Field Test January 2020
+![FieldTestphoto](https://user-images.githubusercontent.com/46762333/80996568-dbf49f80-8df4-11ea-82b5-aa4b78062e0e.JPG)
 
 ## Future
 
