@@ -1,5 +1,5 @@
 # Smart Rock | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/smart-rock-updates) | [Github](https://github.com/OPEnSLab-OSU/SmartRock)
-Project Lead: **Alicia Veach**
+Project Leads: **Alicia Veach** **Martin Escoto**
 
 Interest in the project? Email us at: veacha@oregonstate.edu
 
@@ -14,7 +14,10 @@ Smart Rock aims to create a low-cost device to monitor remote streams through ci
 
 The Smart Rock is a submersible sensor suite that monitors water depth, temperature, turbidity, pH, and salinity (EC) of a small stream over time and designed to be built by anyone with or without extensive experience in electronics.
 
-### Electronics
+## Outcomes
+### Field Test January 2020
+
+### Resources
 
 **Adafruit Feather M0 Adalogger**
 
