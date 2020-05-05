@@ -15,11 +15,15 @@ During the project planning phase, projects get defined and described then appro
 <details>
 <summary>Resources</summary><br>
 
+[Target Specifications Table](https://docs.google.com/spreadsheets/d/1xD97Wy4YCjwGxrNJc8lsoWKI8OQfUNqpCo4R1dzCMOc/edit?usp=sharing)
+
 [BOM Template](https://docs.google.com/spreadsheets/d/113hReUt-BXg7UnlqQyErIOaTPiGflrWndrnn0BFc2RI/edit#gid=0)
 
 [Power Budget Instructions](https://docs.google.com/document/d/1jxpFynkOkrwNhAQKbfd7gO7529ifFAQ9Ym_0g3THln4/edit?usp=sharing)
 
 [Shared Timeline](https://docs.google.com/spreadsheets/d/1EKgtxiW42MJTS9fxKUqQxDqJpVTz6Ej_yHETmcNo5OM/edit?usp=sharing)
+
+[Stakeholder Sign Off Template](https://docs.google.com/document/d/1oQs5440OOkHJCokPfC_XrXQ9TDwOA5QkBi98L1dOmBc/edit?usp=sharing)
 
 [Wiki Contribution Guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Contribute)
 * [Template for Project Wiki Pages](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Project-Template)
@@ -135,6 +139,10 @@ During the Lab testing phase, projects are tested in lab to prove their ability 
 <details>
 <summary>Resources</summary><br>
 
+Testing Plan Example:
+
+* [Smart Rock Rev 2.5 2019](https://docs.google.com/document/d/1kRlUsFgM6z9fVkyLKge75plO3ukz3CgPsuRcxSvs27k/edit?usp=sharing)
+
 Refer to [Paper/Publication](#Publication) References below for a paper template and guides.
 
 [FMEA Template](https://docs.google.com/spreadsheets/d/1CbRnimPtVAmP962wSOxPDJYPHFG4w60JbxAXMiMKmLk/edit#gid=2028624375)
@@ -165,6 +173,9 @@ During the Field testing phase, multiple assemblies of the projects are deployed
 
 <details>
 <summary>Resources</summary><br>
+
+Testing Protocol Example:
+* [Smart Rock "Field Test 1"](https://docs.google.com/document/d/1ryHNrvLNrBXHI_bkGR8v5VZPD9ZGjfSrbWuSeLu-UOY/edit?usp=sharing)
 
 </details>
 
