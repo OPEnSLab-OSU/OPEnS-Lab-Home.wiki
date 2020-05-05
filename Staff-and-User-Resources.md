@@ -347,6 +347,7 @@ settings, but we use Lulzbot's edition of Cura for the TAZ printer, Simplify3D f
 * [Custom logos](https://learn.sparkfun.com/tutorials/importing-custom-images-into-eagle)
 * [Making custom footprints](https://learn.sparkfun.com/tutorials/designing-pcbs-smd-footprints), [Youtube](https://www.youtube.com/watch?v=yvRGmltr_P8&t=399s)
 * [Footprint and 3D package generator](https://www.element14.com/community/events/5368/l/uncovering-the-mysteries-of-the-autodesk-eagle-library-editor)
+* [Best Design Practices](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/PCB-Best-Practices)
 
 ### Troubleshooting
 * [Hiding Air Wires](https://www.element14.com/community/thread/34994/l/how-do-i-hide-the-gnd-air-wires?displayFullThread=true)
