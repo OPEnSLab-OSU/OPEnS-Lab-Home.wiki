@@ -1,5 +1,5 @@
 # Smart Rock | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/smart-rock-updates) | [Github](https://github.com/OPEnSLab-OSU/SmartRock)
-Project Leads: **Alicia Veach** **Martin Escoto**
+Project Leads: **Alicia Veach** and **Martin Escoto**
 
 Interest in the project? Email us at: veacha@oregonstate.edu
 
