@@ -64,11 +64,11 @@ Our next round of tests will involve a wider temperature range to more accuratel
 **Data Transmission**
 <details>
 <summary>Show More</summary>
-LoRa is a long range, low power communication standard.  In January we established reliable Feather-to-Feather contact using LoRa breakouts.  
+Once sap flow has been measured, it is transmitted back to the Feather M0 via an I2C line.  Using I2C drivers allows for the connection of multiple long lines to the microcontroller, decreasing the number of microcontrollers that must be purchased.
 
-We uploaded data to a MySQL server onto OSU servers via Ethernet.  This allowed us to monitor the system's progress remotely via direct database queries and an openly accessible website.
+Once data is at the Feather, it is stored in a CSV file on its SD card.  At the same time, the Feather converts the data into the JSON data format, and transmits it over LoRa.
 
-In March, we decided to shift our base-station from a feather to a Raspberry Pi.  The Pi would receive and store data in a database, making the OSU servers obsolete.  This gives complete control of data to the user.
+LoRa is a wireless transmission protocol similar to wifi.  However, it is optimized for lower power, longer range communications.  With direct line of sight between the transmitter and receiver, LoRa systems have been documented to be able to transmit over a 3 Km distance.  Our experiments have shown reliable transmission through orchards up to 650 meters.  With directional antennas this range can be extended.
 </details>
 
 ## Future
