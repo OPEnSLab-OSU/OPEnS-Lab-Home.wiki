@@ -139,13 +139,15 @@ During the Lab testing phase, projects are tested in lab to prove their ability 
 <details>
 <summary>Resources</summary><br>
 
-Testing Plan Example:
-
-* [Smart Rock Rev 2.5 2019](https://docs.google.com/document/d/1kRlUsFgM6z9fVkyLKge75plO3ukz3CgPsuRcxSvs27k/edit?usp=sharing)
+Testing Plan Example: [Smart Rock Rev 2.5 2019](https://docs.google.com/document/d/1kRlUsFgM6z9fVkyLKge75plO3ukz3CgPsuRcxSvs27k/edit?usp=sharing)
 
 Refer to [Paper/Publication](#Publication) References below for a paper template and guides.
 
 [FMEA Template](https://docs.google.com/spreadsheets/d/1CbRnimPtVAmP962wSOxPDJYPHFG4w60JbxAXMiMKmLk/edit#gid=2028624375)
+
+Build Guide Example: See **section 5** of this [publication for the HyperRail](https://www.sciencedirect.com/science/article/pii/S2468067219300483#s0025)
+
+Operating Manual Example: See **section 6** of this [publication for the HyperRail](https://www.sciencedirect.com/science/article/pii/S2468067219300483#s0025)
 
 </details>
 
