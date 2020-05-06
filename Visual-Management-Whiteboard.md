@@ -1,9 +1,12 @@
 # OPEnS Visual Management Whiteboard | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/update-template)
 Project Lead: **Samantha Edwards** 
+
+Contact: edwarsam@oregonstate.edu
  
 ## Overview
 
-An overview of the project.
+The purpose of the OPEnS Visual Management Whiteboard  is to act as a visual management system giving an easy to see an overview of the progress being made for each OPEnS project Term to term (Spans of 10 weeks at a time).
+
 
 ### Description
 
@@ -11,11 +14,11 @@ A more in-depth explanation of the purpose of the project. Only needed to go in 
 
 ### Objectives
 
-*  Objectives of the project.
+*  Track progress of all OPEnS projects
 
-*  Objective #2
+*  Record milestones as projects reach them
 
-*  Objective #3
+*  Indicate when a project is falling behind and needs help, or if a project is ahead and can give help
 
 ## Outcomes
 
@@ -39,6 +42,8 @@ This section includes the future expectations of this project.
 
 
 ## Keywords
+
+Visual Management, VMS, Visual Management System, Project Management, multi project tracking, project tracking, Lab Management
 
 ## Refrences
 
