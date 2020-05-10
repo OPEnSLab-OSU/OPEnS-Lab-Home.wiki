@@ -23,10 +23,12 @@ Note: Make sure you are using the Adafruit SAMD Boards version 1.5.7. Using a mo
 * Header row for stacking FeatherWing using controlled power
 * Optional pull-up resistor for I2C linel
 ### Pinouts
-![Hypnos Pinout](https://user-images.githubusercontent.com/48141945/80667189-4dc69500-8a53-11ea-8e3e-ec233a8205fb.png)
-[Download Image 2338x1204 ](https://user-images.githubusercontent.com/48141945/80667144-27085e80-8a53-11ea-92d8-2ccec0ca84fd.png)
+![Hypnos Pinout](https://user-images.githubusercontent.com/48141945/81491631-6c900d00-9245-11ea-9b7a-2f46403abcec.png)
+[Download Image 3841x2638](https://user-images.githubusercontent.com/48141945/81491672-d8727580-9245-11ea-8523-edc29def0211.png)
 
-[Download Image 1024x527](https://user-images.githubusercontent.com/48141945/80667189-4dc69500-8a53-11ea-8e3e-ec233a8205fb.png)
+[Download Image 2338x1606](https://user-images.githubusercontent.com/48141945/81491630-68fc8600-9245-11ea-9a8e-c467a62999f1.png)
+
+[Download Image 1024x703](https://user-images.githubusercontent.com/48141945/81491631-6c900d00-9245-11ea-9b7a-2f46403abcec.png)
 ### Hardware
 Here is the repo on [GitHub](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos)
 
@@ -92,7 +94,7 @@ Last is to check the microSD card slot. This is a picture of a **passed solder**
 ### Resource List
 * [How to calculate max current on PCB](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos/files/4555886/Temperature.Calculation.pdf)
 
-* [Build Guide](https://www.youtube.com/watch?v=r-Y5q8jyzV4)
+* [Build Guide](https://www.youtube.com/watch?v=zoqtSttL0x4)
   * Further info: We only place component and reflow one side of the board. The back components are hand-soldered after the board comes out.
 <details>
 <summary> Using Hypnos with Loom for Deep Sleep </summary>
