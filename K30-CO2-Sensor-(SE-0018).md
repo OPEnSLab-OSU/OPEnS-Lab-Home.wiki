@@ -33,13 +33,13 @@ The K30 sensor can be used as several different types of sensors, but in Loom, w
 ***
 <a href="https://ibb.co/kJFVCx0"><img src="https://i.ibb.co/vh8CnHm/IMG-0232.jpg" alt="IMG-0232" border="0"></a>
 
-As you see above, there is a male pin header and the K30 sensor. You only need 4 header pins to connect with the K30 sensor.  
+As you see above, there is a male pin header and the K30 sensor. You only need 4 header pins to connect with the K30 sensor. Just break it that it only has 4 pins that connected to each other. 
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/whJD7m6/K30.png" alt="K30" border="0"></a>
 
 In the layout, make sure you solder those 4 male pins into those four black dots. For soldering, we use iron solder and the soldering equipment. Once that is done, it should look like this below. 
 
-![K30 Solder End Result](https://media.giphy.com/media/cmHe9PabKToS4Ju4oq/giphy.gif)
+![K30 Sensor Solder Result](https://media.giphy.com/media/cmHe9PabKToS4Ju4oq/giphy.gif)
 
 ### Wiring
 ***
