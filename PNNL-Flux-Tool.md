@@ -1,5 +1,5 @@
 # PNNL Flux Tool | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/PNNL-updates) | [Github](https://github.com/OPEnSLab-OSU/PNNLFluxV1)
-Project Leads: **Zack Pelster**, **Sean Sullivan**, **Bradley Best**, and **Cara Walter**
+Project Leads: **Zack Pelster**, **Bradley Best**, and **Cara Walter**
 
 Past Project Leads: **Joshua Hannah**, **Sean Sullivan**
 
