@@ -23,12 +23,12 @@ Note: Make sure you are using the Adafruit SAMD Boards version 1.5.7. Using a mo
 * Header row for stacking FeatherWing using controlled power
 * Optional pull-up resistor for I2C linel
 ### Pinouts
-![Hypnos Pinout](https://user-images.githubusercontent.com/48141945/81491631-6c900d00-9245-11ea-9b7a-2f46403abcec.png)
+![Hypnos Pinout](https://user-images.githubusercontent.com/48141945/81597849-39e83080-937b-11ea-8c21-32288e75d8c6.png)
 [Download Image 3841x2638](https://user-images.githubusercontent.com/48141945/81491672-d8727580-9245-11ea-8523-edc29def0211.png)
 
-[Download Image 2338x1606](https://user-images.githubusercontent.com/48141945/81491630-68fc8600-9245-11ea-9a8e-c467a62999f1.png)
+[Download Image 2338x1606](https://user-images.githubusercontent.com/48141945/81597845-38b70380-937b-11ea-91e0-177aee1e763c.png)
 
-[Download Image 1024x703](https://user-images.githubusercontent.com/48141945/81491631-6c900d00-9245-11ea-9b7a-2f46403abcec.png)
+[Download Image 1024x703](https://user-images.githubusercontent.com/48141945/81597849-39e83080-937b-11ea-8c21-32288e75d8c6.png)
 ### Hardware
 Here is the repo on [GitHub](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos)
 
