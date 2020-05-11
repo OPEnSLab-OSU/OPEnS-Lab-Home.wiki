@@ -44,9 +44,9 @@ Only communicate to the Real Time Clock (RTC) when all of the I2C device on 3.3R
 Remember to power the 3.3Rail before initializing/communicating with uSD card.
 
 ### Which rail to which?
-
+<p align="center">
 <img align="center" src="https://user-images.githubusercontent.com/48141945/67794045-3cb3b180-fa39-11e9-8b1f-e9f646836dad.PNG" width="50%">
-
+</p>
 * **Feather Rail:** connect directly to your Feather. Anything connected to this rail will have their power constantly on and only turn off in **Shipment Mode**. Power Control will not work on this rail.
 
 * **Sensor/Power Rail:** connect directly to your sensor board which you wish to turn power on/off. The 5VUSB pin and 3V pin are controlled within the rail. Digital and Analog pin on this rail connect directly to the Feather. Extra 3V|5V with LEDs are for external plug for prototyping.
@@ -58,6 +58,8 @@ Remember to power the 3.3Rail before initializing/communicating with uSD card.
 * **3v3 rail**: Solder bridge the pad. Set pin 5 of the Feather to **LOW** for close circuit (conduct), otherwise, the pin is pulled HIGH for open circuit (not conduct).
 
 * **5V rail**: Solder bridge the pad. Set pin 6 to **HIGH** for close circuit (conduct), the PIN is pulled LOW for open circuit
+
+* **+V rail**: This pin share control with the 5V rail. Set pin 6 to **HIGH** for close circuit (conduct), the PIN is pulled LOW for open circuit
 
 **SD card:** Chip Select `PIN 10`, **required** 3.3Rail power, normal SPI communication.
 
