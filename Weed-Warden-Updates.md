@@ -2,6 +2,7 @@
 Author: **Brendan Miller, Zachary McLaughlin, Alyssa Berquist, and Colton Shaw**
 <details>
 <summary>Update</summary>
+<br /> 
 #### Mechanical
 Creating a watertight sensor housing has been the focal point of mechanical development. The 3D model, pictured to the right, is in the process of being manufactured and has had a series of iterations with minor tweaks 3D printed before testing for water tightness.<br /> 
 
