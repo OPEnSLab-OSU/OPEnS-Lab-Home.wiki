@@ -1,3 +1,25 @@
+### May 11, 2020 - Mechanical, PCB, and Experiment Update
+Author: **Brendan Miller, Zachary McLaughlin, Alyssa Berquist, and Colton Shaw**
+<details>
+<summary>Update</summary>
+#### Mechanical
+Creating a watertight sensor housing has been the focal point of mechanical development. The 3D model, pictured to the right, is in the process of being manufactured and has had a series of iterations with minor tweaks 3D printed before testing for water tightness.<br /> 
+
+The current iteration of the case, once assembled, will be tested for water tightness. The lid of the case is to be made out of acrylic, and requires a routed groove to fit an o-ring to prevent water from leaking in through the lid. Routing this groove into the plastic requires a milling machine, which we do not have access to during the current COVID-19 pandemic. Nonetheless, we are still testing the housing with a temporary 3D printed version of the lid, pictured next to the acrylic lid.<br />
+
+Overall, progress on the sensor housing is promising despite some setbacks due to COVID-19. Temporary workarounds are allowing us to move forward on making the best design possible for the Weed Warden project. Pictured to the right is the housing unit assembled without the lid and electronic furnishings.<br />
+<br />
+#### PCB
+A custom PCB was designed to be able to house connectors for the Triad sensor and the TTL sensor. This PCB would be attached to an Adafruit Feather M0 board and an in-house PCB called Hypnos for power and data logging functionality. The board is fairly simple, as noted by its simple task, but it provides a substantial benefit in easing the complexity of the system. With this board, the Weed Warden would be simply a plug-and-play system that can easily be disassembled, connected, and handled. Before, the Weed Warden had made use of up to six boards with differing functionality and loose connections purely soldered on. There was no relative ease of plugging in sensors and the system itself provided difficulty in understanding what each board did and how to operate them. The form factor of this previous system was also very cumbersome and occupied a large amount of space within the housing. This new system, with the new PCB and the Hypnos/Feather combination should allow for a smaller form factor, ease in understanding and handling, and a more efficient system. <br /> 
+<br />
+#### Experimental
+We are currently determining whether a normalized difference vegetation index (NDVI) would help detect live green vegetation. To test this theory, the Weed Warden will be held over areas of grass about three feet off of the ground. The device will be sensing during a long interval, and it will collect data on 30-minute intervals.<br /> 
+
+The individual wavelengths measured by the triad sensor will be summed up, then each wavelength will be divided by the total wavelength. The NDVI is calculated by summing the infrared bands (730nm and 760 nm) and the blue bands (435nm and 460nm), then subtracting the red bands (645nm and 680nm). This value is then divided by the sum of the infrared, blue, and red bands. The acceptable NDVI range will vary depending on the total amount of light received by the sensor.
+
+
+</details>
+
 ### March 2, 2020 - TSL 2591 and NVDI
 Author: **Brendan Miller, Colton Shaw, and Alyssa Berquist**
 <details>
