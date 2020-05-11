@@ -4,7 +4,7 @@
 
 Author: Mark Huynh
  
-*  Obtained magnets for testing and prototyping possible structures
+*  Obtained magnets for testing and currently prototyping possible structures
 
 <details>
 <summary>Show More</summary>
