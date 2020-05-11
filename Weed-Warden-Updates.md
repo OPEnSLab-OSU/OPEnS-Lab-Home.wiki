@@ -2,8 +2,8 @@
 Author: **Brendan Miller, Zachary McLaughlin, Alyssa Berquist, and Colton Shaw**
 <details>
 <summary>Update</summary>
-<br /> 
-#### Mechanical
+
+#### Mechanical <br /> 
 Creating a watertight sensor housing has been the focal point of mechanical development. The 3D model, pictured to the right, is in the process of being manufactured and has had a series of iterations with minor tweaks 3D printed before testing for water tightness.<br /> 
 
 The current iteration of the case, once assembled, will be tested for water tightness. The lid of the case is to be made out of acrylic, and requires a routed groove to fit an o-ring to prevent water from leaking in through the lid. Routing this groove into the plastic requires a milling machine, which we do not have access to during the current COVID-19 pandemic. Nonetheless, we are still testing the housing with a temporary 3D printed version of the lid, pictured next to the acrylic lid.<br />
