@@ -2,8 +2,10 @@
 
 Project leads: **Bao Nguyen**   -  nguyenb5@oregonstate.edu  |  **Bryson Goto**   -  gotob@oregonstate.edu  
 
-<img src="https://user-images.githubusercontent.com/48141945/67116762-fbe4ae80-f195-11e9-9a96-2610e023e2e0.jpg" width="230">    
-<img src="https://user-images.githubusercontent.com/48141945/67116763-fc7d4500-f195-11e9-8e4b-1b0d26c35872.jpg" width="230">
+<p align="center">
+ <img  src="https://user-images.githubusercontent.com/48141945/67116762-fbe4ae80-f195-11e9-9a96-2610e023e2e0.jpg" width="240">   
+ <img src="https://user-images.githubusercontent.com/48141945/67116763-fc7d4500-f195-11e9-8e4b-1b0d26c35872.jpg" width="240">
+</p>
 
 ### *(1/27/2020) Hypnos V2 uSD current leak issue fixed
 ### *(3/10/2020) Hypnos V2 I2C line power leak fixed - I2C pull is now on 3.3Rail
