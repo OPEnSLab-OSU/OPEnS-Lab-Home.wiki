@@ -18,6 +18,7 @@ We are currently determining whether a normalized difference vegetation index (N
 
 The individual wavelengths measured by the triad sensor will be summed up, then each wavelength will be divided by the total wavelength. The NDVI is calculated by summing the infrared bands (730nm and 760 nm) and the blue bands (435nm and 460nm), then subtracting the red bands (645nm and 680nm). This value is then divided by the sum of the infrared, blue, and red bands. The acceptable NDVI range will vary depending on the total amount of light received by the sensor.
 
+![image](https://user-images.githubusercontent.com/43661519/81617285-010b8400-939a-11ea-869b-4a99cbded491.png)
 
 </details>
 
