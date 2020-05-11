@@ -15,7 +15,7 @@ The electronics are enclosed in a waterproof PVC "control box" which is attached
 We were able to successfully gather data from the nodes, but the battery life of the nodes were much shorter than expected. Additionally, some of the sensors have failed due to water exposure. 
 
 ## Future
-Version 2 has been designed and built. The system is currently undergoing field testing in preparation for deployment in Sitka, Alaska in Summer 2020. 
+Version 2 has been designed and built. The system is currently undergoing field testing in preparation for deployment in Sitka, Alaska in Summer 2020. We are also working on writing an article for the HardwareX journal.
 
 ## Resource List
 
