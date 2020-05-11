@@ -39,7 +39,7 @@ As you see above, there is a male pin header and the K30 sensor. You only need 4
 
 In the layout, make sure you solder those 4 male pins into those four black dots. For soldering, we use iron solder and the soldering equipment. Once that is done, it should look like this below. 
 
-![K30 Sensor Solder Result](https://media.giphy.com/media/cmHe9PabKToS4Ju4oq/giphy.gif)
+<div style="width:100px;max-width:100%;"><div style="height:0;padding-bottom:177%;position:relative;"><iframe width="100" height="177" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameBorder="0" src="https://imgflip.com/embed/411z1u"></iframe></div><p><a href="https://imgflip.com/gif/411z1u">via Imgflip</a></p></div>
 
 ### Wiring
 ***
