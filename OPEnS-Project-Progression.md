@@ -18,6 +18,7 @@ During the project planning phase, projects get defined and described then appro
 [Target Specifications Table](https://docs.google.com/spreadsheets/d/1xD97Wy4YCjwGxrNJc8lsoWKI8OQfUNqpCo4R1dzCMOc/edit?usp=sharing)
 
 [BOM Template](https://docs.google.com/spreadsheets/d/113hReUt-BXg7UnlqQyErIOaTPiGflrWndrnn0BFc2RI/edit#gid=0)
+* [Example of a part ID system](https://docs.google.com/document/d/1KuISUZQZcCdojTq4rFhyZdCvuQWqK5hWayHlgKHigWw/edit?usp=sharing)
 
 [Power Budget Instructions](https://docs.google.com/document/d/1jxpFynkOkrwNhAQKbfd7gO7529ifFAQ9Ym_0g3THln4/edit?usp=sharing)
 
