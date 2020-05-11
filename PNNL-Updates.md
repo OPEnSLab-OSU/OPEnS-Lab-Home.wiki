@@ -1,20 +1,17 @@
 ## PNNL Updates
 
-post newest updates at the top and have dividing lines between them:
-
 ---
 
- ### Month Day, Year - Name of Update
+ ### May 11, 2020 - Calibration
 
-Author: Name of person updating
+Author: Zack Pelster
  
-*  Brief explanation about update
+*  After correcting some issues with the EC circuitry calibration has begun
 
 <details>
 <summary>Show More</summary>
 
 Description
- Relevant files and links to other material
- References if any were used to figure something out
+ The calibration procedure that was used can be found [here](https://docs.google.com/spreadsheets/d/1FtB88vw4PKxm-OaEMX_-PItBKBJUn0PShWcjke4QyVQ/edit?usp=sharing).
  
 </details>
