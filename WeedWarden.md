@@ -1,5 +1,5 @@
 # Weed Warden | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Weed-Warden-Updates) | [Github](https://github.com/OPEnSLab-OSU/WeedSeeker)
-Project Members: **Brendan Miller**, **Colton Shaw**, and **Alissa Berguist**
+Project Members: **Brendan Miller**, **Zachary McLaughlin**, **Alissa Bergquist**, and **Colton Shaw**
 
 ## Overview
 
@@ -16,15 +16,12 @@ Weed Warden consists of a camera, spectroscopy sensor, power relay, 5V battery, 
 
 *  Distinguish between live and dead plants
 
-*  Trials, Trials, Trials
+*  Test NDVI for use in distinguishing plants
 
 ## Outcomes
 
 The current outcome of Weed Warden is that every time the spectral triad sensor detects green, the camera takes a snapshot and the relay sets off for 3 seconds. However, during testing, the camera takes a snapshot every time the spectral sensor takes a measurement for we can make alterations to the algorithm as needed. A snapshot and the spectroscopy sensor readings are saved on a ten-second interval for data collection purposes.
 
-## Future
-
-In the future, the green sensing algorithm will become a neural network to increase the speed and functionality of the product. A custom-built case will also be designed to make mounting and use easier.
 
 ## Resource List
 
