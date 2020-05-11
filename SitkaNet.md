@@ -10,7 +10,7 @@ The SitkaNet project is a collaboration with Dr. Josh Roering and Dr. Annette Pa
 ### Description
 The electronics are enclosed in a waterproof PVC "control box" which is attached to the top of the well pipe. The nodes are battery-powered, and transmit data wireless over the LORA communication protocol. Each node has 4 low cost soil moisture sensors as well as 2 pre-calibrated, expensive soil moisture sensors. This allows us to calibrate the lower cost sensors against the more expensive ones and lowers the cost of each node. The soil moisture sensors are buried at different depths in the soil up to 1m. Additionally, there is a well pipe installed into the soil with a pressure sensor at the bottom. This acts as a piezometer and measures groundwater levels. Within the control box, there is a temperature, humidity, and atmospheric pressure sensor. 
 
-## Outcomes
+## Version 1 Outcomes
 
 We were able to successfully gather data from the nodes, but the battery life of the nodes were much shorter than expected. Additionally, some of the sensors have failed due to water exposure. 
 
