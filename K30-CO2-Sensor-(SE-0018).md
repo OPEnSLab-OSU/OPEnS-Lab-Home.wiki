@@ -31,7 +31,15 @@ The K30 sensor can be used as several different types of sensors, but in Loom, w
 
 ## Assembly
 ***
-I will be updated once I have the equipment. 
+<a href="https://ibb.co/kJFVCx0"><img src="https://i.ibb.co/vh8CnHm/IMG-0232.jpg" alt="IMG-0232" border="0"></a>
+
+As you see above, there is a male pin header and the K30 sensor. You only need 4 header pins to connect with the K30 sensor.  
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/whJD7m6/K30.png" alt="K30" border="0"></a>
+
+In the layout, make sure you solder those 4 male pins into those four black dots. For soldering, we use iron solder and the soldering equipment. Once that is done, it should look like this below. 
+
+![K30 Sensor Solder results](https://giphy.com/gifs/h6sQLRM4AdIe6MNla6/html5)
 
 ### Wiring
 ***
@@ -53,7 +61,7 @@ The above image is the layout of the MO feather board. The following list must b
 
 Once you wire them correctly, you will get the following lights on the K30 sensor. 
 
-![K30 Lighting up ](https://media.giphy.com/media/QWdXIj3UFaL3wPQrzP/giphy.gif)
+![K30 Lighting up](https://media.giphy.com/media/QWdXIj3UFaL3wPQrzP/giphy.gif)
 
 ### Loom Coding with Arduino
 ***
