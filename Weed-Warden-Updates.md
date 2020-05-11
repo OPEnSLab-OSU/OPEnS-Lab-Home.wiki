@@ -9,6 +9,7 @@ Creating a watertight sensor housing has been the focal point of mechanical deve
 The current iteration of the case, once assembled, will be tested for water tightness. The lid of the case is to be made out of acrylic, and requires a routed groove to fit an o-ring to prevent water from leaking in through the lid. Routing this groove into the plastic requires a milling machine, which we do not have access to during the current COVID-19 pandemic. Nonetheless, we are still testing the housing with a temporary 3D printed version of the lid, pictured next to the acrylic lid.<br />
 
 Overall, progress on the sensor housing is promising despite some setbacks due to COVID-19. Temporary workarounds are allowing us to move forward on making the best design possible for the Weed Warden project. Pictured to the right is the housing unit assembled without the lid and electronic furnishings.<br />
+<br />
 ![image](https://user-images.githubusercontent.com/43661519/81617465-59db1c80-939a-11ea-9560-aaf20bc0399b.png)
 <br />
 #### PCB
