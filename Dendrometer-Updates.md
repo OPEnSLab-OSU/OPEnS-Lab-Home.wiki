@@ -1,5 +1,22 @@
 ## Dendrometer Updates
 
+ ### May, 2020 - Mechanical System Progression
+
+Author: Mark Huynh
+ 
+*  Obtained magnets for testing and prototyping possible structures
+
+<details>
+<summary>Show More</summary>
+
+A mechanical engineer has been hired onto the team and is working on possible mechanical systems to attach the sensor to a grapevine on the field. Various designs are currently in discussion, including a possible clamp-style Dendrometer, while also taking into consideration past designs as well. 
+
+Having recently obtained new 2mm pole length magnets, our team can start planning for tests to verify the resolution of the sensor. We are currently in the process of obtaining a micrometer tool in order to ensure that the outputted readings of the sensor are accurate under various conditions such as temperature.
+ 
+</details>
+
+---
+
  ### March, 2020 - Loom Integration and Spring Plans
 #### Loom Integration
 The [Hypnos Board](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos) was added to this project, which incorporates SD card and RTC functionality. In addition to this, [Loom](https://github.com/OPEnSLab-OSU/Loom) software was integrated, allowing old code to be remove and have the functionality offloaded to this library. In the future, this will potentially allow for the use of Sleep mode which allows for less power consumption once deployed.
