@@ -23,7 +23,7 @@ Note: Make sure you are using the Adafruit SAMD Boards version 1.5.7. Using a mo
 * RTC DS3231 on I2C protocol - CR1220 coin cell backup power 
 * MicroSD card slot (Chip Select GPIO 10)
 * Header row for stacking FeatherWing using controlled power
-* Optional pull-up resistor for I2C linel
+* Optional pull-up resistor for I2C line
 ### Pinouts
 ![Hypnos Pinout](https://user-images.githubusercontent.com/48141945/81597849-39e83080-937b-11ea-8c21-32288e75d8c6.png)
 [Download Image 3841x2638](https://user-images.githubusercontent.com/48141945/81491672-d8727580-9245-11ea-8523-edc29def0211.png)
@@ -47,6 +47,7 @@ Remember to power the 3.3Rail before initializing/communicating with uSD card.
 <p align="center">
 <img align="center" src="https://user-images.githubusercontent.com/48141945/67794045-3cb3b180-fa39-11e9-8b1f-e9f646836dad.PNG" width="50%">
 </p>
+
 * **Feather Rail:** connect directly to your Feather. Anything connected to this rail will have their power constantly on and only turn off in **Shipment Mode**. Power Control will not work on this rail.
 
 * **Sensor/Power Rail:** connect directly to your sensor board which you wish to turn power on/off. The 5VUSB pin and 3V pin are controlled within the rail. Digital and Analog pin on this rail connect directly to the Feather. Extra 3V|5V with LEDs are for external plug for prototyping.
