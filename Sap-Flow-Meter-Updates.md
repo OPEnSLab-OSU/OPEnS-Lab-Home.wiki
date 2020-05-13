@@ -1,6 +1,6 @@
 ## Sap Flow Meter Updates
 
-post newest updates at the top and have dividing lines between them:
+
 
 ---
 
