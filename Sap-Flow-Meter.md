@@ -95,6 +95,8 @@ In mid-April we will be simultaneously deploying 6-10 probes at a farm near Oreg
 *  [Installing a webserver on Raspberry pi](https://pchelp.ricmedia.com/setup-lamp-server-raspberry-pi-3-complete-diy-guide/)
 *  [Surface-mount soldering](https://www.sparkfun.com/tutorials/59)
 
+## Project Summary Video
+https://www.youtube.com/watch?v=Hv_XhXh8ykQ
 ## Keywords
 
 ## Refrences
