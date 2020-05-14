@@ -36,24 +36,24 @@ During the project planning phase, projects get defined and described then appro
 <details>
 <summary>Deliverables</summary><br>
 
-*  Target Specs Table
+* Target Specs Table
 * Expected Operating Conditions
 * Napkin Drawing
 * BOM
-* Power Budget proposal
+* Power Budget Proposal
 * Timeline
-* Negotiate w / Budget Authority
+* Negotiate w/ Budget Authority
 * Stakeholder Sign-off
 * Hiring Personnel
-* Create a Wiki Page for your project
-* Start posting Updates on your wiki Page
+* Create a Wiki page for your project
+* Start posting updates on your Wiki page
 
 
 </details>
 
 ### Prototyping
 
-During the Prototyping phase, project teams purchase materials to build the project, design any PCB's or mechanical  structures, and write code. 
+During the Prototyping phase, project teams purchase materials to build the project, design any PCBs or mechanical  structures, and write code. 
 
 <details>
 <summary>Resources</summary><br>
@@ -89,11 +89,11 @@ Loom Resources:
 * New Personnel Training
 * State Diagrams of all Modules
 * Make Loom Github Branch
-* Procure industry-standard sensors to prove
-* Prototype Module 1 signoff
-* Prototype Module 2 signoff
+* Procure industry-standard sensors for validation
+* Prototype Module 1 sign-off
+* Prototype Module 2 sign-off
 * Design and order custom PCBs
-* Calibrate Sensors against industry sensor
+* Calibrate sensors against industry sensor
 * CAD and Mechanical Designs
 * Reassess Timeline and BOM
 * Target Specs and Actual Specs
@@ -127,7 +127,7 @@ Loom Resources:
 * Print / Purchase PCBs
 * Print / Purchase Enclosures
 * Assemble
-* Stakeholder Demo signoff
+* Stakeholder Demo sign-off
 * Update BOM / Timeline / Documentation
 * Post updates on your Wiki page
 
@@ -144,7 +144,7 @@ Testing Plan Example: [Smart Rock Rev 2.5 2019](https://docs.google.com/document
 
 Refer to [Paper/Publication](#Publication) References below for a paper template and guides.
 
-[FMEA Template](https://docs.google.com/spreadsheets/d/1CbRnimPtVAmP962wSOxPDJYPHFG4w60JbxAXMiMKmLk/edit#gid=2028624375)
+[Failure Modes and Effects Analysis (FMEA) Template](https://docs.google.com/spreadsheets/d/1CbRnimPtVAmP962wSOxPDJYPHFG4w60JbxAXMiMKmLk/edit#gid=2028624375)
 
 Build Guide Example: See **section 5** of this [publication for the HyperRail](https://www.sciencedirect.com/science/article/pii/S2468067219300483#s0025)
 
@@ -156,23 +156,23 @@ Operating Manual Example: See **section 6** of this [publication for the HyperRa
 <summary>Deliverables</summary><br>
 
 * Build 2 prototypes
-* Procure industry-standard sensors to prove
-* Prove Enclosure in simulated conditions
-* Prove Sensors in simulated conditions
+* Procure industry-standard sensors for validation
+* Prove enclosure in simulated conditions
+* Prove sensors in simulated conditions
 * Prove sensors against industry sensors
-* Collect a ton of data and Analyze
+* Collect a ton of data and analyze
 * Calibrate sensors to industry sensor
 * Create a FMEA
 * Redesign / modify / repeat
-* Paper Outline, Build Guide
-* Operating Manual Draft
+* Paper outline, build guide
+* Operating manual draft
 * Post updates on your Wiki page
 
 </details>
 
 ### Field Testing
 
-During the Field testing phase, multiple assemblies of the projects are deployed in the field. During this deployment, project teams will determine what is needed in deployment and servicing guides for their project. Documentation such as the operation manual and field guides are also finalized in this step. 
+During the Field Testing phase, multiple assemblies of the projects are deployed in the field. During this deployment, project teams will determine what is needed in deployment and servicing guides for their project. Documentation such as the operation manual and field guides are also finalized in this step. 
 
 <details>
 <summary>Resources</summary><br>
@@ -190,20 +190,20 @@ Testing Protocol Example:
 * Deploy on campus for at least 1 week
 * Deploy in field
 * Service if broken
-* Stakeholder Sign Off / suggestions
+* Stakeholder sign-off / suggestions
 * Build target # of units for PI
 * Full Deployment
 * Finalized Wiki / Documentation
-* Finalized Build Guide
-* Finalized Operation Manual
-* Paper Final Draft
+* Finalized build guide
+* Finalized operation manual
+* Paper final draft
 * Post updates on your Wiki page
 
 </details>
 
 ### Finalization / Production
 
-During the Finalization / Production phase, Project documentation is polished and posted to GitHub, as well as shared with project stakeholders. Any requested assemblies of this project are put together and sent out with set up, operation and maintenance information. 
+During the Finalization / Production phase, project documentation is polished and posted to GitHub, as well as shared with project stakeholders. Any requested assemblies of this project are put together and sent out with set up, operation and maintenance information. 
 
 <details>
 <summary>Resources</summary><br>
@@ -215,11 +215,11 @@ During the Finalization / Production phase, Project documentation is polished an
 <details>
 <summary>Deliverables</summary><br>
 
-* Ensure Stakeholders can operate/service 
+* Ensure stakeholders can operate/service 
 * Provide BOM / Github / build guide to Bradley
 * Post production testing protocol
-* produce 3 to 5 sets
-* Have someone fill in gaps in documentation
+* Produce 3 to 5 sets
+* Fill in gaps in documentation
 * Optimize for scaled-up runs
 * Updated BOM / build guide for assembly line
 * Post updates on your Wiki page
@@ -228,7 +228,7 @@ During the Finalization / Production phase, Project documentation is polished an
 
 ### Poster / Presentation
 
-During the poster / Presentation phase, a poster is created for the project and the project team presents at a formal research event such as one of the American Geophysical Union fall scientific research conferences or an event on the Oregon State University Campus.
+During the Poster / Presentation phase, a poster is created for the project and the project team presents at a formal research event such as the American Geophysical Union Fall Meeting, other scientific research conferences or an event on the Oregon State University Campus.
 
 
 <details>
@@ -267,21 +267,21 @@ During the Publication phase, project teams write a paper to be published in an 
 
 [Publication Examples](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Publications)
 
+[Journal Finder](https://journalfinder.elsevier.com/)
+
+[Understanding the Publishing Process](https://www.elsevier.com/understand-publishing)
+
+[Video: How to submit your scientific hardware article to HardwareX](https://www.journals.elsevier.com/hardwarex/submit-your-hardware/how-to-submit-your-scientific-hardware-article-to-hardwarex?utm_campaign=STMJ_109076_CALLP_OA&utm_medium=email&utm_dgroup=109076_SCO_NOAB_SGL_ALL&utm_acid=21546477&SIS_ID=0&dgcid=STMJ_109076_CALLP_OA&CMX_ID=&utm_in=DM659654&utm_source=AC_30&utm_term=109076_CALLP-OA_SCO_NOAB_SINGLE_ALL)
+
 [HardwareX author guidelines website](https://www.elsevier.com/journals/hardwarex/2468-0672/guide-for-authors)
 
 [HardwareX Guide for Authors (.pdf)](https://www.elsevier.com/wps/find/journaldescription.cws_home/739118?generatepdf=true)
 
 [HardwareX Templates](https://zenodo.org/record/3374752#.XrW4gWhKg_4)
 
-[Video: How to submit your scientific hardware article to HardwareX](https://www.journals.elsevier.com/hardwarex/submit-your-hardware/how-to-submit-your-scientific-hardware-article-to-hardwarex?utm_campaign=STMJ_109076_CALLP_OA&utm_medium=email&utm_dgroup=109076_SCO_NOAB_SGL_ALL&utm_acid=21546477&SIS_ID=0&dgcid=STMJ_109076_CALLP_OA&CMX_ID=&utm_in=DM659654&utm_source=AC_30&utm_term=109076_CALLP-OA_SCO_NOAB_SINGLE_ALL)
-
-[Journal Finder](https://journalfinder.elsevier.com/)
-
-[Understanding the Publishing Process](https://www.elsevier.com/understand-publishing)
-
 [Zenodo.org](https://zenodo.org/)
 
-[How to Make Citable GitHub Archive using Zenodo](https://guides.github.com/activities/citable-code/)
+[How to Make a Citable GitHub Archive using Zenodo](https://guides.github.com/activities/citable-code/)
 
 [Example OPEnS Zenodo Repo](https://zenodo.org/record/2459494)
 
@@ -296,12 +296,12 @@ During the Publication phase, project teams write a paper to be published in an 
 * Specifications table
 * Hardware in context
 * Hardware description
-* Design Files
+* Design files
 * Design file summary
 * BOM
-* Build Instructions
-* Operation Instructions
-* Validation and Characterization
+* Build instructions
+* Operation instructions
+* Validation and characterization
 * Zenodo Repo, DOI of your GitHub
 
 </details>
