@@ -1,6 +1,6 @@
 # OPEnS Flow
 
-Projects at the OPEnS lab that result in the creation of an environmental sensing device all go through a set of 8 phases before they are published and considered complete. 
+Projects at the OPEnS Lab that result in the creation of an environmental sensing device all go through a set of 8 phases before they are published and considered complete. 
 
 ![OPEnS_Flow](https://user-images.githubusercontent.com/55994278/74865506-1080b100-5306-11ea-9094-c807d2d686eb.PNG)
 **Figure 1. Network Diagram**
