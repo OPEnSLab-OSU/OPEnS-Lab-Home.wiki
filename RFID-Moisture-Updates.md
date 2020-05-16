@@ -4,6 +4,31 @@ post newest updates at the top and have dividing lines between them:
 
 ---
 
+### May 1, 2020 - Successful Implementation of New RFID Antenna Redesign
+Author: Matt Guo
+  * After a second week of tuning the mechanical aspects of the RFID Antenna design, the RFID mount has been successfully implemented, with the redesigned mounting design for stronger support.
+
+<details>
+<summary>Show More</summary>
+Description
+
+Due to the unsuccessful initial attempt to implement the RFID Antenna redesign, a slight tweak has been done to the hardware for a better support on the metal irrigation rail. Rather than having the initial contact point of the metal on the irrigation rail to the 3D printed ABS, rubber stickers have been put in between the contact point to provide for better friction.
+
+<img src=https://user-images.githubusercontent.com/39818100/82108957-8323e180-96e7-11ea-9729-f718297dbf54.png>
+
+With this, the frictional force provided by the contact point between the rubber and the metal rail would outweigh the weight of the RFID Antenna, giving a more robust implementation.
+
+<img src=https://user-images.githubusercontent.com/39818100/82108989-c1b99c00-96e7-11ea-9fa4-2a7196f00520.png>
+
+The hardware for data collection of the RFID moisture values have been completed, and will undergo two weeks of moisture value collection that can then be mapped to the subjective Peoria gardens moisture value scale. To do this, eight different RFID tags were embedded in the pansy crops, evenly spaced out. When the irrigation control sweeps through the crops, the RFID antenna will collect the EPC of the tags, along with the moisture readings and RSSI.
+
+<img src=https://user-images.githubusercontent.com/39818100/82109066-38569980-96e8-11ea-9f73-484636987dc1.png>
+
+
+</details>
+
+---
+
 ### April 24, 2020 - First Attempt to Implement New RFID Antenna Redesign
 Author: Matt Guo
   * A Redesign in the RFID mount has been completed and attempted to implement on the Irrigation boom. Another Redesign is needed for the mechanical system.
