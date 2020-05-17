@@ -10,7 +10,7 @@ A remote sensing bundle measuring temperature, turbidity, and flow rate of water
 The FloDar project will be using Adafruit and industrial parts in order to accomplish the task of remotely monitoring a water reclamation site. There are three independent variables that will be measured by the project: temperature, turbidity, and flow rate of water. Temperature will be measured using a thermocouple acquired via Adafruit (MAX31856); turbidity measured using a "Gravity" analog turbidity sensor (SKU: SEN0189); and the flow of water will be measured using an ultrasonic flowmeter device (TUF-2000M). The data collected by the sensors will be stored on SD card - located on the OPEnS Hypnos project board - and transmitted via the Adafruit Feather M0 LoRa board, allowing for more remote transmission than that of WiFi.
 
 ## Objectives
-
+This project will first be introduced in the field for data collection in areas of high erosion potential near roads and interstate highways in Oregon. This application and the analysis of the data acquired is headed by the OSU Forestry Dept. Associated Professor, Dr. Ben Leschinsky, in association with the Oregon Department of Transportation. The information acquired from locations around Oregon will be used to create alert systems for storm events, giving ODOT advanced notice of any activity associated with landslides or flooding. This early warning system will allow for safe travel due to early closures in areas of risk as well as expedite response time if such an event occurs.
 
 ## Outcomes
 What are the results of the project? Include any graphs and pictures.
