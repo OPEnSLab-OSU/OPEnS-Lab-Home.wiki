@@ -1,8 +1,8 @@
 ## Pied Piper Updates | [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Pied-Piper) | [Github](https://github.com/OPEnSLab-OSU/PiedPiper)
 
-##5/18/2020 - New PCB Designed and Ordered
+### 5/18/2020 - New PCB Designed and Ordered
 A new PCB for the Pied Piper has been designed and is in the process of being manufactured. The new board includes breakouts for the individual potentiometers that control the audio conditioner allowing for ease of access with the user. Additionally, a DIP switch has been added to control different modes of the system. Finally, the board has been designed to run off of a single 12 volt power supply to reduce the number of external connections needed. 
-
+![PPPCB2](https://user-images.githubusercontent.com/48225440/82253837-94970480-9906-11ea-853b-42db8f25600d.png)
 **Elijah Shumway**
 
 ### 5/6/2020 - Initial Testing with Trap and Vibration Exciter
