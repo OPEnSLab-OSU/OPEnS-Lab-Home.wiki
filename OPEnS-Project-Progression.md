@@ -66,6 +66,8 @@ During the Prototyping phase, project teams purchase materials to build the proj
 
 [Staff Resources Page](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources)
 
+[PCB Guidance / Resources](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#pcb-design)
+
 [GitHub Repos](https://github.com/OPEnSLab-OSU)
 
 [CAD Resources](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#3d-printing-an-overview)
@@ -114,6 +116,10 @@ Loom Resources:
 * [Deployment guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom-Deployment-Guide)
 * [GitHub Repo](https://github.com/OPEnSLab-OSU/Loom)
 * [Issues](https://github.com/OPEnSLab-OSU/Loom/issues)
+
+[OPEnS Shopping List](https://docs.google.com/spreadsheets/d/1JKoZQMVj0zM7bE1lgtLmlvrHz_k6JAPh9Pu0cDh3WpM/edit?usp=sharing)
+
+* [OPEnS Ordering guide](https://docs.google.com/document/d/1Z1Q1gteIotG0Ul7ixT4jTEZXGhDZROnQgfxBPnUYz-o/edit?usp=sharing)
 
 </details>
 
