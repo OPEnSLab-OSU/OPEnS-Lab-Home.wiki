@@ -1,6 +1,6 @@
 ## HyperRail Updates
 
----
+
 
  ### November 5, 2019 - HyperRail Detection
 
@@ -9,12 +9,13 @@ Author: Zack Pelster
 *  We would like to acknowledge a remarkable achievement by Manuel Lopez, a previous member of the HyperRail team.
 
 <details>
-<summary>Please checkout a HyperRail project story and spotlight written up and published to Oregon's Agricultural Progress.</summary>
+<summary>Please checkout a HyperRail project story and spotlight written up and published to Oregon's Agricultural Progress.</summary><br>
 
  [HyperRail Detection: Unlocking the secrets of the invisible world to identify crop infections quickly](https://oap.oregonstate.edu/2019/11/15/hyperrail-detection-unlocking-the-secrets-of-the-invisible-world-to-identify-crop-infections-quickly/)
  
 </details>
 
+---
 
 ### March, 2020 - Change in Design of the x-axis Carriage
 Author: Ariel Stroh
