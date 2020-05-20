@@ -25,7 +25,7 @@ The HyperRail idea came from the need to analyze a crop using hyperspectral imag
 
 
 
-This structure was built with the user in mind, with its own frame but also, with the option to be portable on tripods or be attached to a structure. The 2D HyperRail was designed to be a modular system in many aspects. The first being length; this system has the ability to be adjusted to the users desired length up to about 100 feet and width of about 10 feet. The next modular element is the carriage system. This system is built onto a piece of polycarbonate that is cut to size with holes drilled to specific requirements for the motor. Another very important aspect if the mounting system. It has the ability to be a stand alone frame, or can be mounted to either tripods or a structure. The current demo setup has the system on a stand alone frame as pictured below. 
+This structure was built with the user in mind, with its own frame but also, with the option to be portable on tripods or be attached to a structure. The 2D HyperRail was designed to be a modular system in many aspects. The first being length; this system has the ability to be adjusted to the users desired length up to about 100 feet and width of about 10 feet, and a depth of 6 feet. The next modular element is the carriage system. This system is built onto a piece of polycarbonate that is cut to size with holes drilled to specific requirements for the motor. Another very important aspect if the mounting system. It has the ability to be a stand-alone frame, or can be mounted to either tripods or a structure. The current demo setup has the system on a stand alone frame as pictured below. 
 
 
 ****PICTURE OF CURRENT FRAME COMING SOON
