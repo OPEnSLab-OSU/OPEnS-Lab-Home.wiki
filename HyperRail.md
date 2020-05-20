@@ -21,7 +21,7 @@ The 3D HyperRail moves in three directions moving over a one meter rail in the x
 
 ## Outcomes
 
-The HyperRail idea came from the need to analyze a crop using hyperspectral imaging. The system needs to be able to go very slow and at a consistent speed. But also cover all areas of the greenhouse. The most logical way to do this was using a stepper motor and some kind of rail. I searched for linear railing and concluded that aluminum extrusion would be a good solution for this system.
+The HyperRail idea came from the need to analyze a crop using hyperspectral imaging. The system needs to be able to go very slow and at a consistent speed. But also cover all areas of the greenhouse. The most logical way to do this was using a stepper motor and a rail system. I searched for linear railing and concluded that aluminum extrusion would be a good solution for this system.
 
 
 
