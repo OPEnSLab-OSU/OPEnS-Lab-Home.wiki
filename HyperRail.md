@@ -28,17 +28,12 @@ The HyperRail idea came from the need to analyze a crop using hyperspectral imag
 This structure was built with the user in mind, with its own frame but also, with the option to be portable on tripods or be attached to a structure. The 2D HyperRail was designed to be a modular system in many aspects. The first being length; this system has the ability to be adjusted to the users desired length up to about 100 feet and width of about 10 feet, and a depth of 6 feet. The next modular element is the carriage system. This system is built onto a piece of polycarbonate that is cut to size with holes drilled to specific requirements for the motor. Another very important aspect if the mounting system. It has the ability to be a stand-alone frame, or can be mounted to either tripods or a structure. The current demo setup has the system on a stand alone frame as pictured below. 
 
 
-![20200519_200209](https://user-images.githubusercontent.com/61105707/82495284-bbd50980-9a9f-11ea-952b-6ccd9daddcc8.jpg)
 
 ![20200519_200223](https://user-images.githubusercontent.com/61105707/82495290-bd9ecd00-9a9f-11ea-931d-abdb7a4aefa4.jpg)
 
-![20200519_200832](https://user-images.githubusercontent.com/61105707/82495293-becffa00-9a9f-11ea-8e20-ab8a1d133c68.jpg)
 
 ![20200519_201044](https://user-images.githubusercontent.com/61105707/82495297-c0012700-9a9f-11ea-802f-5576d1df666f.jpg)
 
-![20200519_201354](https://user-images.githubusercontent.com/61105707/82495304-c1325400-9a9f-11ea-8c6d-8fa2486491bf.jpg)
-
-![20200519_201413](https://user-images.githubusercontent.com/61105707/82495307-c2638100-9a9f-11ea-9b7c-d34367a920f1.jpg)
 
 
 
