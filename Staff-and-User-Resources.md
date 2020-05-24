@@ -418,3 +418,6 @@ Potting Compound, Dispensing Gun, and Mixing Nozzle:
 <img src="https://user-images.githubusercontent.com/12554159/74359979-195b0b00-4d79-11ea-89d6-b24bcf4b354d.jpg" width="300">
 <img src="https://user-images.githubusercontent.com/12554159/74359987-1b24ce80-4d79-11ea-8d81-3726101f20b4.jpg" width="400">
 
+## Power Budget Calculation
+<details>
+<summary>Show More</summary><br>
