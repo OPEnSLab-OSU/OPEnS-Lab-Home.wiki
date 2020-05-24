@@ -35,7 +35,7 @@ Note: Make sure you are using the Adafruit SAMD Boards version 1.5.7. Using a mo
 Here is the repo on [GitHub](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos)
 
 ```diff
-- Power the 3.3Rail when communicating to the Real-Time Clock (RTC) and all of the I2C devices. 
+- Must power the 3.3Rail when communicating to the Real-Time Clock (RTC) or I2C devices. 
 ```
 
 <details>
