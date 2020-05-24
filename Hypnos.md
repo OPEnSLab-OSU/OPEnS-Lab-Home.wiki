@@ -34,12 +34,19 @@ Note: Make sure you are using the Adafruit SAMD Boards version 1.5.7. Using a mo
 ### Hardware
 Here is the repo on [GitHub](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos)
 
+```diff
+- Power the 3.3Rail when communicating to the Real-Time Clock (RTC) and all of the I2C devices. 
+```
+
 <details>
 <summary>How to use this board</summary>
 
 ### Important ! 3v3 RAIL ! 
 
-**Only communicate to the Real Time Clock (RTC) when all of the I2C device on 3.3Rail are powered**. Any I2C device behide [Adafruit I2C Multiplexer](https://www.adafruit.com/product/2717) does not need to be powered. We have tested the system with the Multiplexer turn off without the I2C line hanging.
+```diff
+- Only communicate to the Real-Time Clock (RTC) when all of the I2C devices on 3.3Rail are powered. 
+```
+Any I2C device behind [Adafruit I2C Multiplexer](https://www.adafruit.com/product/2717) does not need to be powered. We have tested the system with the Multiplexer turn off without the I2C line hanging.
 
 Remember to power the 3.3Rail before initializing/communicating with uSD card.
 
@@ -50,24 +57,24 @@ Remember to power the 3.3Rail before initializing/communicating with uSD card.
 
 * **Feather Rail:** connect directly to your Feather. Anything connected to this rail will have their power constantly on and only turn off in **Shipment Mode**. Power Control will not work on this rail.
 
-* **Sensor/Power Rail:** connect directly to your sensor board which you wish to turn power on/off. The 5VUSB pin and 3V pin are controlled within the rail. Digital and Analog pin on this rail connect directly to the Feather. Extra 3V|5V with LEDs are for external plug for prototyping.
+* **Sensor/Power Rail:** connect directly to your sensor board which you wish to turn the power on/off. The 5VUSB pin and 3V pin are controlled within the rail. Digital and Analog pin on this rail connect directly to the Feather. Extra 3V|5V with LEDs are for an external plug for prototyping.
 
 ### To control the power rails:
 
 <img align="right" src="https://user-images.githubusercontent.com/48141945/67118735-5ed84480-f19a-11e9-829d-0144a0476ff2.PNG" width="40%">
 
-* **3v3 rail**: Solder bridge the pad. Set pin 5 of the Feather to **LOW** for close circuit (conduct), otherwise, the pin is pulled HIGH for open circuit (not conduct).
+* **3v3 rail**: Solder bridge the pad. Set pin 5 of the Feather to **LOW** for closed circuit (conduct), otherwise, the pin is pulled HIGH for open circuit (not conduct).
 
-* **5V rail**: Solder bridge the pad. Set pin 6 to **HIGH** for close circuit (conduct), the PIN is pulled LOW for open circuit
+* **5V rail**: Solder bridge the pad. Set pin 6 to **HIGH** for closed circuit (conduct), the PIN is pulled LOW for open circuit
 
-* **+V rail**: This pin share control with the 5V rail. Set pin 6 to **HIGH** for close circuit (conduct), the PIN is pulled LOW for open circuit
+* **+V rail**: This pin share control with the 5V rail. Set pin 6 to **HIGH** for closed circuit (conduct), the PIN is pulled LOW for open circuit
 
 **SD card:** Chip Select `PIN 10`, **required** 3.3Rail power, normal SPI communication.
 
 **RTC DS3231:** INT-errupt `PIN 12`, **does not required** 3.3Rail power, normal I2C communication.
 
 ### Shipment Mode
-Short the GND and EN will turn off the 3.3V regulator temporary. Male header + Jumper cap is a great combination. Once jumper cap is removed, the Feather will boot up normally and resume operation.
+Short the GND and EN will turn off the 3.3V regulator temporarily. The male header + Jumper cap is a great combination. Once the jumper cap is removed, the Feather will boot up normally and resume operation.
 
 </details>
 
@@ -77,14 +84,14 @@ Short the GND and EN will turn off the 3.3V regulator temporary. Male header + J
 
 <img align="right" src="https://user-images.githubusercontent.com/48141945/67117026-81685e80-f196-11e9-8e66-ba24c7a7dc99.jpg" width="170px">
 
-After stenciling, placed component need to be at the right location, check with picture to see if you have placed your components correctly.
+After stenciling, placed components need to be at the right location, check with the picture to see if you have placed your components correctly.
 
-After baking, check for solder balls this size, smaller size solder balls can be ignored. Larger solder can fall off and short your circuit. Use a small tweezers to knock the ball off the board.
+After baking, check for solder balls this size, smaller size solder balls can be ignored. Larger solder can fall off and short your circuit. Use a small tweezer to knock the ball off the board.
 
 
 |                 |          |
 |--------------------|---------------|
-| <img src="https://user-images.githubusercontent.com/48141945/67117368-61856a80-f197-11e9-913a-52e57bb35387.JPG" width="700"> | Check for solder balls this size, smaller size solder balls can be ignored. Use a small tweezers to knock the ball off the board |
+| <img src="https://user-images.githubusercontent.com/48141945/67117368-61856a80-f197-11e9-913a-52e57bb35387.JPG" width="700"> | Check for solder balls this size, smaller size solder balls can be ignored. Use a small tweezer to knock the ball off the board |
 | <img src="https://user-images.githubusercontent.com/48141945/67117371-61856a80-f197-11e9-8b9c-5d6fff91b5cd.JPG" width="700"> | Might be a cracked components or just scratched. Check value with multi-meter. If the value is good -> just a scratch, otherwise replace component |
 
 Video for visual inspection: [Youtube](https://www.youtube.com/watch?v=yAT3aohWaak)
