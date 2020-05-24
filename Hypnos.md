@@ -37,9 +37,9 @@ Here is the repo on [GitHub](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos)
 <details>
 <summary>How to use this board</summary>
 
-### Important !
+### Important ! 3v3 RAIL ! 
 
-Only communicate to the Real Time Clock (RTC) when all of the I2C device on 3.3Rail are powered. Any I2C device behide [Adafruit I2C Multiplexer](https://www.adafruit.com/product/2717) does not need to be powered. We have tested the system with the Multiplexer turn off without the I2C line hanging.
+**Only communicate to the Real Time Clock (RTC) when all of the I2C device on 3.3Rail are powered**. Any I2C device behide [Adafruit I2C Multiplexer](https://www.adafruit.com/product/2717) does not need to be powered. We have tested the system with the Multiplexer turn off without the I2C line hanging.
 
 Remember to power the 3.3Rail before initializing/communicating with uSD card.
 
