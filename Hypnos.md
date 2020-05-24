@@ -71,7 +71,7 @@ Remember to power the 3.3Rail before initializing/communicating with uSD card, R
 **RTC DS3231:** INT-errupt `PIN 12`, **required** 3.3Rail power, I2C pull up attached to 3.3Rail
 
 ### Shipment Mode
-Short the GND and EN will turn off the 3.3V regulator temporarily. The male header + Jumper cap is a great combination. Once the jumper cap is removed, the Feather will boot up normally and resume operation.
+Short the `GND` and `EN` will turn off the 3.3V regulator temporarily. The male header + Jumper cap is a great combination. Once the jumper cap is removed, the Feather will boot up normally and resume operation.
 
 </details>
 
