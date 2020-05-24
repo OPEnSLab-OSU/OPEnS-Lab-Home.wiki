@@ -60,11 +60,11 @@ Remember to power the 3.3Rail before initializing/communicating with uSD card, R
 
 <img align="right" src="https://user-images.githubusercontent.com/48141945/67118735-5ed84480-f19a-11e9-829d-0144a0476ff2.PNG" width="40%">
 
-* **3v3 rail**: Solder bridge the pad. Set pin 5 of the Feather to **LOW** for closed circuit (conduct), otherwise, the pin is pulled HIGH for open circuit (not conduct).
+* **3v3 rail**: Solder bridge the pad. Set `pin 5` of the Feather to **LOW** for closed circuit (conduct), otherwise, the pin is pulled HIGH for open circuit (not conduct).
 
-* **5V rail**: Solder bridge the pad. Set pin 6 to **HIGH** for closed circuit (conduct), the PIN is pulled LOW for open circuit
+* **5V rail**: Solder bridge the pad. Set `pin 6` to **HIGH** for closed circuit (conduct), the PIN is pulled LOW for open circuit
 
-* **+V rail**: This pin share control with the 5V rail. Set pin 6 to **HIGH** for closed circuit (conduct), the PIN is pulled LOW for open circuit
+* **+V rail**: This pin share control with the 5V rail. Set `pin 6` to **HIGH** for closed circuit (conduct), the PIN is pulled LOW for open circuit
 
 **SD card:** Chip Select `PIN 10`, **required** 3.3Rail power, normal SPI communication
 
