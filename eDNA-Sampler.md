@@ -67,9 +67,10 @@ Feel free to contact the lab/developer if you have other ideas to solve, improve
 Bao Nguyen: nguyenb5@oregonstate.edu
 
 ## Keywords
-eDNA, genomic, sampling, sampler, sample, evironmental DNA
+eDNA, genomic, sampling, sampler, sample, environmental DNA
 
 ## Reference
+* [Types of Hydraulic Pumps](https://www.youtube.com/watch?v=Qy1iV6EzNHg)
 
 * [eDNA AGU 2019 Poster](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos/files/3996793/eDNA.poster_jsspptx.2.pdf) | [ESSOAR](https://www.essoar.org/doi/abs/10.1002/essoar.10501740.1) | 10.1002/essoar.10501740.1
 
