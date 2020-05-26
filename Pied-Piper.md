@@ -16,7 +16,10 @@ The system consists of a feather m4 express, a contact microphone, and a 30mm Da
 *  Successfully attract insect into trap
 *  Determine the time frame of the highest activity for the insects
 
-
+### Project Specifications
+*  >90% accuracy for insect detection within distances of 1 meter
+*  1mm/s peak for audio playback in substrate at a distance of 1 meter 
+*  Successfully attract 90% of insects located on or near substrate
 
 ## PCB
 The PCB for the Pied Piper consists of a Feather m4 express for controlling the board, an Adafruit Audio FX board for controlling playback of mating calls, an SSM2166S Preamp and compressor for adjusting the incoming signal, and a MAX9744 20W amplifier for amplifying the output for the vibration motor. The SSM2166S is controlled by 4 potentiometers that adjust the values of gain, compression, noise floor, and rotation point. Tweaking these resistor values allows the user to adjust these levels, conditioning the incoming audio signal into an optimal form for the detection algorithm. The current resistor values are as follows:
