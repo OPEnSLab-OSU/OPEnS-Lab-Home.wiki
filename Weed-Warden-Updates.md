@@ -1,18 +1,3 @@
-[//]: #### May 25, 2020 - Mechanical, PCB, and Experiment Update
-[//]: #Author: **Brendan Miller, Colton Shaw, Alyssa Berquist, and Zachary McLaughlin**
-[//]: #<details>
-[//]: #<summary>Update</summary>
-
-[//]: ##### Mechanical <br /> 
-[//]: #Talk about what Alyssa has done<br /> 
-
-[//]: #The current iteration of the case, once assembled, will be tested for water tightness. The lid of the case is to be [//]: #made out of acrylic, and requires a routed groove to fit an o-ring to prevent water from leaking in through the [//]: #lid. Routing this groove into the plastic requires a milling machine, which we do not have access to during the [//]: #current COVID-19 pandemic. Nonetheless, we are still testing the housing with a temporary 3D printed version of the [//]: #lid, pictured next to the acrylic lid.<br />
-
-[//]: #<br />
-[//]: ##### Electrical <br /> 
-[//]: #In preparation for PCBs, the wiring within the housing are being reorganized. Secured connections and strict cable [//]: #management through the housing unit will allow us to maximize the limited space available without risking wear and [//]: #tear. Half of the units have gone through this remodeling, while the other half are on standby while new parts [//]: #arrive. Once all units are rewired, 
-[//]: #<br />
-
 </details>
 ### May 11, 2020 - Mechanical, PCB, and Experiment Update
 Author: **Brendan Miller, Zachary McLaughlin, Alyssa Berquist, and Colton Shaw**
