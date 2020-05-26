@@ -1,4 +1,3 @@
-</details>
 ### May 11, 2020 - Mechanical, PCB, and Experiment Update
 Author: **Brendan Miller, Zachary McLaughlin, Alyssa Berquist, and Colton Shaw**
 <details>
