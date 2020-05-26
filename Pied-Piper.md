@@ -17,7 +17,7 @@ The system consists of a feather m4 express, a contact microphone, and a 30mm Da
 *  Determine the time frame of the highest activity for the insects
 
 ### Project Specifications
-*  >90% accuracy for insect detection within distances of 1 meter
+*  90% accuracy for insect detection within distances of 1 meter
 *  1mm/s peak for audio playback in substrate at a distance of 1 meter 
 *  Successfully attract 90% of insects located on or near substrate
 
