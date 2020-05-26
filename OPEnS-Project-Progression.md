@@ -15,6 +15,8 @@ During the project planning phase, projects get defined and described then appro
 <details>
 <summary>Resources</summary><br>
 
+[Lucidchart](https://www.lucidchart.com/) for making block-and-arrow diagrams to show the evolving concept of the systems / parts, their functions, and how they work together 
+
 [Target Specifications Table](https://docs.google.com/spreadsheets/d/1xD97Wy4YCjwGxrNJc8lsoWKI8OQfUNqpCo4R1dzCMOc/edit?usp=sharing)
 
 [BOM Template](https://docs.google.com/spreadsheets/d/113hReUt-BXg7UnlqQyErIOaTPiGflrWndrnn0BFc2RI/edit#gid=0)
