@@ -1,7 +1,7 @@
 # OPEnS Lab - Environmental Sensing Published Works
 
 ## 2020
-Goertzen, L. et al. [Low-Cost and Precise Inline Pressure Sensor Housing and DAQ for Use in Laboratory Experiments.](https://doi.org/10.1016/j.ohx.2020.e00112) HardwareX. In press.
+Goertzen, L. Mehr, N., Lopez, M. Udell, C., and Selker, J.S. [Low-Cost and Precise Inline Pressure Sensor Housing and DAQ for Use in Laboratory Experiments.](https://doi.org/10.1016/j.ohx.2020.e00112) HardwareX. In press.
 
 Mehr, N., Roques, C., Méheust, Y., Rochetfort, S., & Selker, J. S. (2020) [Mixing and finger morphologies in miscible non-Newtonian solution displacement](https://link.springer.com/article/10.1007/s00348-020-2932-x). Exp Fluids 61, 96. [https://doi.org/10.1007/s00348-020-2932-x](https://doi.org/10.1007/s00348-020-2932-x)
 
