@@ -2,6 +2,30 @@
 
 post newest updates at the top and have dividing lines between them:
 
+### May 15, 2020 - Integration of Irrigation Spray Control with RFID Hardware
+Author: Matt Guo
+  * An Irrigation Spray Controller was borrowed from Peoria Gardens to electrically manipulate the irrigation spray on the boom, integrated with the RFID hardware.
+
+<details>
+<summary>Show More</summary>
+Description
+
+Peoria Gardens uses a slightly outdated, custom-made Irrigation Spray Controller that allows for full control of the irrigation boom, including boom speed and spray control. For the next part of this RFID project, the Adafruit Relay, controlled by the Feather M0, needs to be electrically hooked up to the Irrigation Spray Controller for full autonomous control of the spray system when sensing RFID tags. Specifically, the three way switch on the Irrigation Spray Controller needs to be electrically controlled by a GPIO on the Feather M0.
+
+<img src=https://user-images.githubusercontent.com/39818100/83686957-f65e9c00-a59f-11ea-8605-322841f1574c.png>
+
+These two tri-state switches control the Irrigation Boom Spray of the entire system. The left switch, when flipped up, controls the forward-path switch for the right side irrigation boom, while the right switch controls the forward-path switch for the left side irrigation boom. Both switches, when flipped down, controls both the forward-path and backward-path spray from the irrigation boom. After some talks with Nico Ardans, electrically manipulating the forward-path switch is the more general standard to use.
+
+<img src=https://user-images.githubusercontent.com/39818100/83687304-6ec55d00-a5a0-11ea-9776-134b4fb02b7e.png>
+<img src=https://user-images.githubusercontent.com/39818100/83687377-8270c380-a5a0-11ea-802b-ba80bb098575.png>
+
+The two tri-state switches that control the irrigation spray are the MTE106E Tri-State Switches from ALCO, which are now a discontinued product. When in the neutral position, the three metal joins on the switch are all disconnected, thus producing an open circuit. When flipped up, the middle and bottom leads are shorted together. When flipped down, the middle and top leads are shorted together. Due to this, it should be massively cautioned that the top and bottom leads never be shorted together in any state.
+
+The simple solution that was used to electrically control the irrigation spray is to directly solder two leads of a wire, connected on the other end by the Adafruit Relay, to the bottom and middle leads of the left switch (this is because our test RFID hardware is mounted on the right side of the irrigation boom). This puts the electrical control and the mechanical switch control in parallel. It is worth noting, however, that with this method, partial user controlability is maintained for flipping the switch up - if the Adafruit Relay is on the open position, they could be manually shorted by the switch to turn on the irrigation system. However, the user MUST caution themselves, and cannot flip the switch in the down position to avoid shorting the top and bottom leads together. A more refined electrical solution must be done in the future.
+
+
+</details>
+
 ---
 
 ### May 1, 2020 - Successful Implementation of New RFID Antenna Redesign
