@@ -2,6 +2,27 @@
 
 post newest updates at the top and have dividing lines between them:
 
+### May 29, 2020 - Initial Irrigation Spray Test
+Author: Matt Guo
+  * A successful initial test was done for the irrigation spray of the irrigation boom, controlled via the Adafruit M0.
+
+<details>
+<summary>Show More</summary>
+Description
+
+With a successful install for the Adafruit Relay on the irrigation controller done (see previous update), a testing script was used turn on and off the irrigation spray while simultaneously identifying the RFID tags. The RFID antenna would read the EPC of the tag at a specific RSSI signal strength, then proceed to read the RFID moisture value sensed by the soil, and then turn on the irrigation spray by toggling the GPIO A0 of the microcontroller. Using the Adafruit Relay, which is connected to the spray toggle switch of the irrigation controller, this effectively controls the spray autonomously.
+
+A video is shown of this performance, found on the link below:
+* [Test Video](https://drive.google.com/open?id=1p1xAWXGRw_uTWH78QJ-nqFYM6XYP3PMk)
+
+Future Improvements
+
+Despite the success of reading the RFID tag and autonomously controlling the irrigation spray, a few tweaks are needed in the design. As can be seen in the video of the test, the irrigation system prematurely turns on prior to the boom reaching the identified plant. This is due to the large range that the antenna has to reading these specific tasks. To minimize water loss, potential hardware solutions such as adding a metal lining to one side of the tag, facing towards the antenna, can be done to provide a cleaner read. Adjusting the power level of the antenna could also be explored.
+
+</details>
+
+---
+
 ### May 15, 2020 - Integration of Irrigation Spray Control with RFID Hardware
 Author: Matt Guo
   * An Irrigation Spray Controller was borrowed from Peoria Gardens to electrically manipulate the irrigation spray on the boom, integrated with the RFID hardware.
