@@ -2,6 +2,42 @@
 
 post newest updates at the top and have dividing lines between them:
 
+### June 5, 2020 - Irrigation Spray Test with Aluminum Foil
+Author: Matt Guo
+  * The addition of a metal mesh on the RFID tag, facing the antenna, was explored using the irrigation spray system, with results showing that no metal yielded best results
+
+<details>
+<summary>Show More</summary>
+Description
+
+As mentioned in the previous updates, one of the future improvement ideas was the incorporate some metal on one side of the RFID tag to try to clean up the reading. The idea was that the metal would interfere with the signal reading provided by the RFID tag until the antenna was at a certain proximity away from the tag. If this were the case, then the antenna would then read the information from the tag at a much more acceptable distance away, thus combating the premature turn on of the irrigation spray.
+
+Aluminum foil was used to test this theory for its cheap and quick ease of use. Three different designs were done on the RFID tags:
+<img src=https://user-images.githubusercontent.com/39818100/83978777-90835480-a8be-11ea-880e-855da21148be.png>
+
+Design A places a small piece of tin foil across the center of the tag, where the capacitor and the majority of the RFID tag traces are located. Three different tags were used for this specific design, one with one layer of foil, another with two layers, and the third with three layers.
+
+Design B covers the entire face of the RFID tag with tin foil. Much like Design A, three different RFID tags with different amount of layers for this particular design was used.
+
+Design C spreads the tin foil in small pieces throughout the face of the tag. The hope for this was that due to some exposed areas, the signal should still be able to penetrate to the tag and preventing a complete loss of connection. At an essence, Design C should preserve the best signal of the three designs considered, then comes Design A, and Design B should impede signal strength the most.
+
+Unfortunately, after trials at Peoria Gardens, even Design C, which should have preserved the signal the best, brought too much metal interference to reliably turn on the irrigation system. Even the slightest amounts of foil on the face of the tags blocked the signal too much for the tags to be read, even with the irrigation boom being directly over the potted plants.
+
+Different Implementation:
+
+After the unsuccessful tin foil experiment, I tweaked the read power of the antenna, setting it to smaller dBm. This can be done via software during the setup process of the sketch.
+<img src=https://user-images.githubusercontent.com/39818100/83978788-9bd68000-a8be-11ea-90c9-7108b9e78a97.png>
+
+The adjustment of the read power from the antenna does not provide a linear relationship to the distance read on the RFID tag. Originally it was set to 25.00dBm. I found that at 18.00dBm, the antenna would not read the RFID tag in the plants, even if the irrigation boom was directly over said plant. 20.00dBm provided the most consistent lower power read, though did not entirely solve the premature turn on by the irrigation system. Further experimentation is needed.
+
+<img src=https://user-images.githubusercontent.com/39818100/83979166-2f10b500-a8c1-11ea-8995-473e4c0a42ae.png>
+
+It should be noted that the moisture level of the soil impedes with the RFID signal. Lowering the power of the antenna could cut off communication with the RFID tag at very wet soil values.
+
+</details>
+
+---
+
 ### May 29, 2020 - Initial Irrigation Spray Test
 Author: Matt Guo
   * A successful initial test was done for the irrigation spray of the irrigation boom, controlled via the Adafruit M0.
