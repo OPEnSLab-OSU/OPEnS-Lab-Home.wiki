@@ -10,8 +10,7 @@ Due supply chain issues caused by COVID-19, many of the necessary components nee
 #### Film Trials <br />
 In this experiment, we examined the effect of polarized film on the spectral triad sensor. Interest in the use of polarized film for the Weed Warden started due to the use of edgebands in NDVI calculations, with a secondary interest in preventing saturation. Polarized film blocks out certain electromagnetic spectrums (light) by absorbing different wavelengths depending on the angle of the films in relation to each other. The figure above animates this process. Theoretically, by adjusting the angle between two pieces of film, the amount of light blocked can vary.
 <br />
-![image](https://user-images.githubusercontent.com/43661519/81617465-59db1c80-939a-11ea-9560-aaf20bc0399b.png)
-<br />
+
 The most surprising finding was that the edgebands (blue and NIR) spectrums on the 45° film were increased, whereas on the other films they decreased the edgebands but were still the closest values to 0. The rest of the visible color spectrum was substantially blocked from the spectral sensor, with one of the more absorbed wavelengths (730nm) being reduced by ~80%, ~50%, and ~65% in the 0°, 45°, and 90° films, respectively. 
 These films should be used in conjunction with the spectral sensor when in need of higher weighted spectral value for the green wavelength of 585nm, less weighted spectral value for some red, NIR, and non-585nm green wavelengths, and/or inflating the outermost edgebands: 430nm, 850nm, 900nm, and 940nm. When choosing which of the three films to use, the average absorptions should be considered, with ~20% increments from lowest to highest film absorption: 45°, 90°, 0°.
 <br />
