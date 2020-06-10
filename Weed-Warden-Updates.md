@@ -1,4 +1,4 @@
-### June 9, 2020 - Film Trials, 
+### June 9, 2020 - Special Considerations and Film Trials 
 Author: **Alyssa Berquist, Brendan Miller, Colton Shaw, and Zachary McLaughlin**
 <details>
 <summary>Update</summary>
