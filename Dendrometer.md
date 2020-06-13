@@ -45,6 +45,10 @@ A BOM can be found [here](https://docs.google.com/spreadsheets/d/1jLklSs2wjnokgG
 
 A 3048L linear potentiometer with a 12 mm stroke is used to measure the diurnal change in grapevine trunks over the course of 24 hours. The current precision is in increments of 12.5 microns. Based on previous research, Conesa et al. (2016) recorded a maximum daily trunk shrinkage (MDS) of up to 200 μm. While this research was conducted on significantly older grapes (11-year old drip-irrigated table grapes), the dendrometer project is starting with younger vines in greenhouses. 
 
+The sensor was tested for accuracy using digital calipers with 10 micron precision to move and track the motion of the magnet. The values produced by the calipers and the linear sensor were compared to ensure that the sensor was accurately recording the changing movements of the magnet. Small movements were produced by placing pieces of paper in series with the magnet (which was mounted to a wooden block) and removing individual pieces, theoretically producing a movement of 0.07mm each time. 
+
+ 
+
 ### Board
 
 A feather M0 and Adalogger Featherwing + RTC are used to store data collected by a linear potentiometer. Every 5 minutes a sample is collected by the sensor. When three samples have been stored, the average is taken and then written to the micro SD card, so that there will be one data point every 15 minutes. 
