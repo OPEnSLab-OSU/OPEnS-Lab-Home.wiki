@@ -47,7 +47,7 @@ A 3048L linear potentiometer with a 12 mm stroke is used to measure the diurnal 
 
 The sensor was tested for accuracy using digital calipers with 10 micron precision to move and track the motion of the magnet. The values produced by the calipers and the linear sensor were compared to ensure that the sensor was accurately recording the changing movements of the magnet. Small movements were produced by placing pieces of paper in series with the magnet (which was mounted to a wooden block) and removing individual pieces, theoretically producing a movement of 0.07mm each time. 
 
- 
+![image](https://user-images.githubusercontent.com/63613841/84579758-9f1db000-ad85-11ea-9e18-924bd6ce7d2f.png) 
 
 ### Board
 
