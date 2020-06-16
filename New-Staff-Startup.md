@@ -6,9 +6,9 @@ Read our OPEnS Staff Expectations. [This document is still in development]
 If you have any questions about the steps below, feel free to contact Sam at edwarsam@oregonstate.edu 
 
 ## Step 1: Become an Employee
-Before we can get you in the lab and working on a project, you need to become an OSU employee. You should receive an email From Dr. Chet Udell that will connect you with Jen who will send your information to OSU'S HR. You will then receive an email from HR, it could take up to a week for them to send you an email.
+Before we can get you in the lab and working on a project, you need to become an OSU employee. You should receive an email from Dr. Chet Udell that will connect you with Jennifer Cohen who will send your information to OSU's HR. You will then receive correspondence from HR to get hired. It could take up to a week for them to send you an email.
 
-**DO NOT move on to step 2 until you have completed this step, you cannot start work until you complete the paperwork and receive an email from HR saying you are cleared to work**
+**DO NOT move on to step 2 until you have completed this step. You cannot start work until the date HR specifies you are cleared to work.**
 
 In the meantime, explore our wiki pages and read these documents:
 * [Instructions for filling out OSU student worker time sheets](https://surplus.oregonstate.edu/sites/fa.oregonstate.edu/files/bc/aabc/documents/student_temp_timesheet_quick_reference_guide.pdf)
@@ -19,7 +19,7 @@ In the meantime, explore our wiki pages and read these documents:
 ## Step 2: Safety information/Training
 Note that time spent on safety training should be logged as working hours.
 
-Print off this [Safety Acknowledgement form](https://drive.google.com/open?id=1dyxM1iMZZ2xx90HS-TdvrltJaDRFsT9m) and complete the training linked on it. Be sure to fill out any and all surveys, acknowledgements, or quizzes at the end of trainings. Send Cara (cara.walter@oregonstate.edu) completion certificates.
+Print off this [Safety Acknowledgement Form](https://drive.google.com/open?id=1dyxM1iMZZ2xx90HS-TdvrltJaDRFsT9m) and complete the trainings linked on it. Be sure to fill out any and all surveys, acknowledgements, or quizzes at the end of trainings. Send Cara (cara.walter@oregonstate.edu) completion certificates.
 Contact Chet at udellc@oregonstate.edu when you have completed all the training and need to be walked through the "Emergency Preparations" section of the document.
 
 You will also need to read through the [OPEnS Lab Safety Page](http://www.open-sensing.org/access-safety) and take this [Written Knowledge Survey](https://docs.google.com/forms/d/e/1FAIpQLScoTpm1507ci6YLGxz3pnyrdpBdVuaXsf0t_e6RNtvm7aBTdw/viewform?c=0&w=1) about it. If you do not get 100% on your first try, re-take the survey until you do.
@@ -30,11 +30,10 @@ If you have any questions about the safety acknowledgement form or the safety tr
 
 ## Step 3: Get Oriented with OPEnS
 After you are hired and have completed all of your safety training, send Cara a message at cara.walter@oregonstate.edu to get access to lab and project resources including:
-* OPEnS shared Google Drive
+* OPEnS Shared Google Drive
 * Github 
 * Basecamp (our project management resource)
 * The OPEnS Lab email list (for department related correspondence)
-* The OPEnS Lab OSU media channel
 * Adding your OSU ID to the lab door lock.
 
 Cara will also provide you with a project notebook.
@@ -45,7 +44,7 @@ Read our [Ordering Guide](https://docs.google.com/document/d/1Z1Q1gteIotG0Ul7ixT
 
 Take a peek at the [project wiki pages](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki) to familiarize yourself with all the projects being worked on at the lab.
 
-Find out when our mandatory lab maintenance and full lab meetings are for the current term, any of our staff members should be able to tell you when these are, or you can reach out to [Sam](edwarsam@oregonstate.edu). Note that these meetings are mandatory, but acceptations are made for class/schedule conflicts. If you can not make the full lab meeting, you need to contact Chet via a basecamp ping with 140 characters, prior to the meeting time, outlining what you are working on at that time. If you can not make the lab maintenance time, make sure to spend time during the week cleaning stations you work at. That being said, you should always clean stations after using them. Make sure to put away anything you have been working on in the lab or expect it to be cleaned up into a undetermined location by someone else.
+Find out when our mandatory lab maintenance and full lab meetings are for the current term. Any of our staff members should be able to tell you when these are, or you can reach out to [Sam](edwarsam@oregonstate.edu). Note that these meetings are mandatory, but exceptions are made for class/schedule conflicts. If you can not make the full lab meeting, you need to contact Chet via a Basecamp ping with 140 characters, prior to the meeting time, outlining what you are working on at that time. If you cannot make the lab maintenance time, make sure to spend time during the week cleaning stations you work at. That being said, you should always clean stations after using them. Make sure to put away anything you have been working on in the lab or expect it to be cleaned up into a undetermined location by someone else.
 
 
 ### Setting Up a New Project
@@ -53,11 +52,11 @@ If you are setting up a new project at the lab as you are joining, you will also
 * Work with Chet to find a space in the lab for you to work and store materials for your project. 
 * Set up a Basecamp project and add all your team members and necessary lab admins to it.
 * Add your project to our [Project Timelines](https://docs.google.com/spreadsheets/d/1EKgtxiW42MJTS9fxKUqQxDqJpVTz6Ej_yHETmcNo5OM/edit#gid=1615895505) document and fill it out.
-* Add a folder for your project in the OPEnS shared Google Drive [here](https://drive.google.com/drive/u/1/folders/1uw3J3-EnVC9j4Cb0ZzqXxjUASn1yx62O).
+* Add a folder for your project in the OPEnS Shared Google Drive [here](https://drive.google.com/drive/u/1/folders/1uw3J3-EnVC9j4Cb0ZzqXxjUASn1yx62O).
 * Refer to our [Project Progression page](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Project-Progression) for a list of deliverables and resources for completing your project.
 
 ## Step 4: Work Schedule and Lab Access
 There are just a couple steps left before you can get working!
 * Determine your weekly work schedule and send it to Cara at cara.walter@oregonstate.edu so she can add it to the [lab schedule](http://www.open-sensing.org/lab-calendar).
-* Send Cara a photo of yourself and a quick blurb about yourself so we can add it to our websites [staff page](http://www.open-sensing.org/team).
+* Send Cara a photo of yourself, a quick blurb about yourself, and a [media release form](https://drive.google.com/file/d/1X7ucc7KeTrhVPt_Ihsjt_rkRxow6b4Bh/view?usp=sharing) so we can add you to our [staff page](http://www.open-sensing.org/team).
 * If you haven't gotten your ID card programmed for lab access yet, contact Cara again and let her know you still need it done.
