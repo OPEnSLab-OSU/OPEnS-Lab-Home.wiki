@@ -44,9 +44,8 @@ make a student account)
 * [Adafruit](https://www.adafruit.com/)
 * [Fritzing](http://fritzing.org/home/)
 
-Upgrade your gray matter: Watch these videos on electronics
 <details>
-<summary>Show More </summary>
+<summary>Upgrade your gray matter: Watch these videos on electronics </summary>
 
 MAKE presents: Ohm's Law
 
@@ -157,17 +156,16 @@ Circuit Skills: Electronics Enclosures
 </details>
 
 ## 3D Printing, An Overview
-<details>
-<summary>Show More</summary><br>
 
-You will need to either 1) Create your own 3D model and export to a .stl file (see below) or 2) Find the model you need on [Thingiverse](https://www.thingiverse.com/) or a similar website, and download or download and export to a .stl file.
+You will need to either 1) Create your own 3D model and export to a .stl file (see below) or 2) Find the model you need on [Thingiverse](https://www.thingiverse.com/) or a similar website, download and export to a .stl file.
 
 See [here](https://business.oregonstate.edu/DAMlab/guides/3d-printing-guide) for another guide.
 
-### Software
-There is a FREE program we use mostly here: Autodesk Fusion360.
+<details>
+<summary>Software</summary><br>
 
-#### Fusion 360
+**Autodesk Fusion 360**
+
 Start by making a free student account [here](https://www.autodesk.com/products/fusion-360/students-teachers-educators).
 Download the Fusion360 application.
 Start with these [YouTube tutorials](https://www.youtube.com/watch?v=5ah_SXfcZus&list=PL40d7srwyc_Ob77ioP5314_klrB4E0W7x) and watch Lessons 1-8 [here](https://f360ap.autodesk.com/courses/getting-started-in-fusion-360) to learn how files work in the program:.
@@ -181,13 +179,16 @@ Cons:
 * Not as easy or intuitive to share and modify parameters of designs with others
 * Can be expensive to maintain license when you graduate
 
-### Printing
-* **Print area and tolerances:** Vary by printer, refer to the specifications on the OPEnS [Equipment Page](http://www.open-sensing.org/resources)
-* **Required print file type:** Stereolithography file, with an STL extension (.stl). Most CAD programs can save or export in this format, as can other free 3D modeling software packages, such as Sketchup Make, AutoCAD's 123D, TinkerCAD and Blender.
-* **Cost:** The cost for 3D printing in the OPEnS Lab is determined by the amount of filament (including support material), type of filament, and printer used for your model. Billing will be conducted through ONID and will show up as a 3D printing charge on your account. Prices are available on the [Equipment](http://www.open-sensing.org/resources) webpage.
-* **Access**: See Lab Access page for [OPEnS 3D printing etiquette](http://www.open-sensing.org/access-safety)
+**Using a Slicer**
 
-#### Design Tips
+A Slicer is a program that translates a 3D Model into instructions for a printer (sliced into 2D
+layers) based on a group of settings. There are several slicers, each with slight variations in their
+settings, but we use Lulzbot's edition of Cura for the TAZ printer, Simplify3D for the Fusion3 F400-S, and Prusa's edition of Slic3r for the Prusa i3 MK3S. For each program, you will want to export the file as gcode to the respective printer's SD card.
+</details>
+
+<details>
+<summary>Design Tips</summary><br>
+
 * **Use overhangs conservatively.** If possible, angle them by 45+ degrees.
 * **Keep it as simple as possible.** Limit your use of complicated features such as bridges or patterns.
 * Most printers will be unreliable for features smaller than 1mm. **Where possible, thicken walls and increase the size of small features.** If not, think of ways to perform the same
@@ -211,19 +212,25 @@ will adhere to the bed of the printer. An angled face will not work very well.
    * duplicate faces - Identical faces in a single mesh
    * faces that could make it better if their directions were flipped? The faces in a mesh object should point in a consistent direction
    * disjoint pieces - Mesh objects that do not connect but are considered a single mesh
+</details>
 
-#### Using a Slicer
-A Slicer is a program that translates a 3D Model into instructions for a printer (sliced into 2D
-layers) based on a group of settings. There are several slicers, each with slight variations in their
-settings, but we use Lulzbot's edition of Cura for the TAZ printer, Simplify3D for the Fusion3 F400-S, and Prusa's edition of Slic3r for the Prusa i3 MK3S. For each program, you will want to export the file as gcode to the respective printer's SD card.
+<details>
+<summary>Printing in the OPEnS Lab</summary>
 
-#### Starting the print for all printers
-* Scan the QR code for logging your print, and fill out the form completely.
-* Check the filament spool (or resin reservoir) currently loaded in the printer. Consider the weight of your part (as given by the slicer program) and know that each spool starts with 1KG of material. If it appears to not have enough plastic or you are unsure, ask a lab technician for assistance.
-* Prepare the print bed per each machine's guidance.
-* Check the printer for loose materials accidentally set on or next to the print bed or any moving part. The print bed should not have plastic adhered to it.
+* **Print area and tolerances:** Vary by printer, refer to the specifications on the OPEnS [Equipment Page](http://www.open-sensing.org/resources)
+* **Required print file type:** Stereolithography file, with an STL extension (.stl). Most CAD programs can save or export in this format, as can other free 3D modeling software packages, such as Sketchup Make, AutoCAD's 123D, TinkerCAD and Blender.
+* **Cost:** The cost for 3D printing in the OPEnS Lab is determined by the amount of filament (including support material), type of filament, and printer used for your model. Billing will be conducted through ONID and will show up as a 3D printing charge on your account. Prices are available on the [Equipment](http://www.open-sensing.org/resources) webpage.
+* **Access**: See Lab Access page for [OPEnS 3D printing etiquette](http://www.open-sensing.org/access-safety)
+* **Starting the print for all printers**:
+  * Scan the QR code for logging your print, and fill out the form completely.
+  * Check the filament spool (or resin reservoir) currently loaded in the printer. Consider the weight of your part (as given by the slicer program) and know that each spool starts with 1KG of material. If it appears to not have enough plastic or you are unsure, ask a lab technician for assistance.
+  * Prepare the print bed per each machine's guidance.
+  * Check the printer for loose materials accidentally set on or next to the print bed or any moving part. The print bed should not have plastic adhered to it.
+</details>
 
-#### Printing with TAZ LULZBOT
+<details>
+<summary>Printing with TAZ LULZBOT</summary><br>
+
 * Cura Lulzbot Edition has a great starter guide located [here](https://www.lulzbot.com/cura-lulzbot-edition-quick-start-guide).
 * Open **CURA** software
 * Click on the **LOAD MODEL** icon and locate the .stl file you wish to print
@@ -234,6 +241,7 @@ settings, but we use Lulzbot's edition of Cura for the TAZ printer, Simplify3D f
 * Remove the SD card from the Taz Lulzbot and insert it into the computer
 
 ![SD card location for Taz Lulzbot](https://drive.google.com/a/oregonstate.edu/file/d/1fbnOSj3WZ-WkxIf8J4qIrrSxXu4yEstA/view?usp=sharing)
+
 * Export your gcode file to the SD card, safely eject, and re-insert into printer slot.
 * Move the print head out of the way. Use either ABS paste or hairspray to evenly coat the print surface. Do not get adhesive on any other part of the printer. If you do, let an OPEnS technician know so they can clean it before the remaining steps.
 * On the printer, click on **CONTROL**. Set the nozzle to appropriate temperature according to the material being used.
@@ -244,8 +252,11 @@ settings, but we use Lulzbot's edition of Cura for the TAZ printer, Simplify3D f
 * Select your file in the interface.
 * Click **Print**.
 * Monitor your print closely for **at least the first 2 layers** before cleaning up and leaving your space.
+</details>
 
-#### Printing with Prusa i3 MK3S
+<details>
+<summary>Printing with Prusa i3 MK3S</summary><br>
+
 * Open **Slic3r** software.
 * Click on the **LOAD MODEL** icon and select the .stl file you wish to print.
 * You will likely need to re-orient or scale your object. Do this by using the **ROTATE**, **SCALE**, and/or **MIRROR** icons at the bottom of the screen. Keep in mind some orientations are better than others, consult with the OPEnS technicians your first time, or if you have questions.
@@ -256,22 +267,37 @@ settings, but we use Lulzbot's edition of Cura for the TAZ printer, Simplify3D f
 * Do not use any adhesives on the Prusa bed.
 * Push the knob on the printer when on the main info screen and select the **Print from SD** option. Select the file you wish to print.
 * Monitor your print closely for **at least the first 2 layers** before cleaning up and leaving your space.
+</details>
 
-#### Printing with Fusion 3
+<details>
+<summary>Printing with Fusion 3 F400-S</summary><br>
+
 * Simplify3D has a great starter guide located [here](https://www.simplify3d.com/support/quick-start-guide/).
 * After exporting your gcode to the SD card, safely eject the card from the computer and then place it back into the Fusion3 F400 immediately.
+
 ![Fusion2 F400-S SD card location](https://drive.google.com/a/oregonstate.edu/file/d/1fcQPbTaN9OsbeKSe-Nh60aR-BGDInDlr/view?usp=sharing)
+
 * Move the print head out of the way. Use either ABS paste or hairspray to evenly coat the print surface. Do not get adhesive on any other part of the printer. If you do, let an OPEnS technician know so they can clean it before the remaining steps.
 * Turn on the printer and wait for it to start up. If the printer was already on before inserting the SD card, press the orange reset button or cycle power and wait for it to reboot.
 * Using the printer's control panel, locate your file. Select it and start the print.
 * The printer will begin a heatup cycle; this should take several minutes. You are required to stay until the first layer is done printing. If the plastic is not adhering to the bed or if something goes wrong, stop the print and talk to a lab technician.
+
+**Additional Resources**
 * [About the Fusion3 F400](https://www.fusion3design.com/f410-3d-printer/)
 * [Certified Materials](https://www.fusion3design.com/material-options/)
 * [Fusion3 F400 manuals](https://www.fusion3design.com/manuals/)
 * [Fusion3 3D printing tips](https://www.fusion3design.com/3d-printing-tips/)
 * [Free Training Classes](https://www.fusion3design.com/live-customer-training-classes/?utm_source=F410+Customers&utm_campaign=a3be1b0302-EMAIL_CAMPAIGN_2018_10_14_11_13_COPY_01&utm_medium=email&utm_term=0_e15ce5ef5a-a3be1b0302-337897269;)
 
-#### Printing with Form 2
+**Maintenance for Fusion 3 F400**
+* [Materials List](https://www.fusion3design.com/3d-printer-filament/?utm_source=F410+Customers&utm_campaign=a3be1b0302-EMAIL_CAMPAIGN_2018_10_14_11_13_COPY_01&utm_medium=email&utm_term=0_e15ce5ef5a-a3be1b0302-337897269;)
+* [Maintenance Guide](https://www.fusion3design.com/wp-content/uploads/2019/05/F410-Maintenance-Guide-2019.05.18.pdf?utm_source=F410+Customers&utm_campaign=a3be1b0302-EMAIL_CAMPAIGN_2018_10_14_11_13_COPY_01&utm_medium=email&utm_term=0_e15ce5ef5a-a3be1b0302-337897269;)
+* [Maintenance Checklist](https://fusion3design.us3.list-manage.com/track/click?u=545bfd195787bb7731e874a9b&id=f0b0fbcd5a&e=87f965d39a)
+</details>
+
+<details>
+<summary>Printing with Form 2</summary><br>
+
 * [About the formlabs Form 2](https://formlabs.com/3d-printers/form-2/)
 * [Form 2 technical specifications](https://formlabs.com/3d-printers/form-3/tech-specs/)
 * [Form 2 design specifications](https://formlabs.com/3d-printers/form-2/design-specs/)
@@ -279,11 +305,6 @@ settings, but we use Lulzbot's edition of Cura for the TAZ printer, Simplify3D f
 * [formlabs stereolithography](https://formlabs.com/resources/stereolithography-3d-printing/)
 * [formlabs tips and tricks](https://formlabs.com/resources/3d-printing-design-post-processing-tips/)
 * [formlabs tutorials](https://formlabs.com/resources/)
-
-### Maintenance for Fusion 3 F400
-* [Materials List](https://www.fusion3design.com/3d-printer-filament/?utm_source=F410+Customers&utm_campaign=a3be1b0302-EMAIL_CAMPAIGN_2018_10_14_11_13_COPY_01&utm_medium=email&utm_term=0_e15ce5ef5a-a3be1b0302-337897269;)
-* [Maintenance Guide](https://www.fusion3design.com/wp-content/uploads/2019/05/F410-Maintenance-Guide-2019.05.18.pdf?utm_source=F410+Customers&utm_campaign=a3be1b0302-EMAIL_CAMPAIGN_2018_10_14_11_13_COPY_01&utm_medium=email&utm_term=0_e15ce5ef5a-a3be1b0302-337897269;)
-* [Maintenance Checklist](https://fusion3design.us3.list-manage.com/track/click?u=545bfd195787bb7731e874a9b&id=f0b0fbcd5a&e=87f965d39a)
 </details>
 
 ## Laser Cutter
@@ -311,18 +332,18 @@ settings, but we use Lulzbot's edition of Cura for the TAZ printer, Simplify3D f
 ### [Laser Cutter Training - Internal Use](https://youtu.be/C9s5979no94)
 
 
-* Maintenance
+### Maintenance
   * Clean five reflectors and focus lens prior to each use (use Kimwipes and 99% isopropyl alcohol)
   * Clean the cutting chamber to ensure it is free of dust prior to each use
   * Clean water tank and change circulating water weekly. Use purified water.
   * Clean guard rail every 2 weeks.
   * Clean exhaust fan as needed.
-* Check prior to power on
+#### Check prior to power on
   * No bubble in water laser tube
   * All electrical wire terminals intact
   * Pull laser head to check smooth movement 
   * Move crossbeam front and back to confirm noise free
-* Check while on
+#### Check while on
   * Exhaust fan is not noisy (indicates it is dirty)
   * No excursion in light path (all reflectors are lined up appropriately)
   * Press direction key to test normal movement of laser head
@@ -358,7 +379,7 @@ settings, but we use Lulzbot's edition of Cura for the TAZ printer, Simplify3D f
 <summary>Show More</summary><br>
 
 ### Overview
-The T-962A re-flow oven is the cheapest way to obtain a re-flow oven for delicate surface mount soldering jobs. By adding solder paste to the pads, manually or stenciling, it can be very easy to place and solder components like surface mount logic chips. The oven is not perfect, so [modifications](https://hackaday.com/2014/11/27/improving-the-t-962-reflow-oven/) were made to bring it up to functionally. It also includes a tool for stenciling, which spreads the solder paste over it. The oven's use should be considered for projects where soldering by hand is too tedious or nearly impossible.
+The T-962A re-flow oven is the cheapest way to obtain a re-flow oven for delicate surface mount soldering jobs. By adding solder paste to the pads, manually or stenciling, it can be very easy to place and solder components like surface mount logic chips. The oven is not perfect, so [modifications](https://github.com/UnifiedEngineering/T-962-improvements/wiki) were made to bring it up to functionally. It also includes a tool for stenciling, which spreads the solder paste over it. The oven's use should be considered for projects where soldering by hand is too tedious or nearly impossible.
 
 ### Getting started
 The re-flow oven can be used for speedy soldering jobs or it can be used to placing delicate components which may require stenciling.
@@ -373,7 +394,7 @@ A re-flow oven is designed to run for about 7 minutes with its heat up time and 
 * When it is finished, be very careful when removing the PCB as it may be hot. Try using a tool to remove the PCB.
 * Be aware of what is going to be on the board. If plastic components are going to be placed on the board, do them after using the oven. 
 * [Solder Paste and Stenciling](https://www.sparkfun.com/tutorials/58) is a good guide to get started with stenciling.
-* Remember that stenciling may take a few attempts, so if you need to retry clean stencil with rubbing alcohol and do not let the rubbing alcohol stay on for too long.
+* Remember that stenciling may take a few attempts, so if you need to retry simply clean the stencil with rubbing alcohol. Do not let the rubbing alcohol stay on for too long.
 
 ### Safety Considerations
 * Be aware of the temperature sensitivity of what is already on the board and what is being soldered onto the board: 1) if there are plastic components soldered on the PCB, then it may not be advisable to use the oven as they may melt and produce fumes; 2) electronic components may have lower heat tolerances than the maximum temperature of the oven.
