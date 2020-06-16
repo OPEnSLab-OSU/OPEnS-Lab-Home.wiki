@@ -1,14 +1,11 @@
 # Staff and User Resources
 
 ## Quick Safety References
-<details>
-<summary>Show More</summary><br>
 
 *  [Shop Safety Rules](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Shop-Safety-Rules)
 
 *  [OPEnS Lab Safety Page](http://www.open-sensing.org/access-safety)
 
-</details>
 
 ## Staff Promotions
 [Promotion Guide](https://docs.google.com/document/d/1tpdgMz_eZvNKPUxLcHLdDpBroH3KhekemQE-MRYhD7U/edit?usp=sharing)
