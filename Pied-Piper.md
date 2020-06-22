@@ -32,10 +32,10 @@ This set up limits the incoming signal to a max Vrms of 1 volt, and a minimum of
 
 **Pied Piper PCB**
 
-![PiedPiperBoard](https://user-images.githubusercontent.com/48225440/68719813-02323480-0562-11ea-9556-7572dbf2d991.PNG)
+![piedPiper3.0.brd](https://user-images.githubusercontent.com/48225440/85332125-340e6080-b48c-11ea-921e-70479f06c348.png)
 
 **Pied Piper Schematic**
-![PiedPiperSchematic](https://user-images.githubusercontent.com/48225440/68719817-065e5200-0562-11ea-9b65-47df3a4cf232.PNG)
+![piedPiper3.0.sch](https://user-images.githubusercontent.com/48225440/85332302-90718000-b48c-11ea-8b88-0ef97e35767c.png)
 
 **Pied Piper Board**
 ![UnPopulatedBoard](https://user-images.githubusercontent.com/48225440/73018102-c45d5200-3dd5-11ea-9eb2-e82af3773313.jpg)
@@ -47,7 +47,7 @@ The Pied Piper is currently able to distinctly recognize a specific insect's mat
 
 ## Future
 
-As development continues on, the sensitivity and accuracy of the PiedPiper will be improved upon to reach a 90% detection rate at distances of up to one meter. The overall power consumption of the board will also be improved to lengthen the battery life in the field. Further iterations will include a redesigned PCB optimized for size and power consumption as well.
+As development continues on, the sensitivity and accuracy of the PiedPiper will be improved upon to reach a 90% detection rate at distances of up to one meter. The overall power consumption of the board will also be improved to lengthen the battery life in the field. The Pied Piper has currently entered its testing phase and two prototypes will be developed and tested extensively to determine accuracy and effectiveness. 
 
 
 ## References  
