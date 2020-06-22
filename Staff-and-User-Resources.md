@@ -364,6 +364,7 @@ will adhere to the bed of the printer. An angled face will not work very well.
 * [Board and Gerber](https://learn.sparkfun.com/tutorials/using-eagle-board-layout)
 * [Custom logos](https://learn.sparkfun.com/tutorials/importing-custom-images-into-eagle)
 * [Making custom footprints](https://learn.sparkfun.com/tutorials/designing-pcbs-smd-footprints), [Youtube](https://www.youtube.com/watch?v=yvRGmltr_P8&t=399s)
+* [Creating PDFs of your Board profile](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Creating-PDFs-of-your-board-file)
 * [Footprint and 3D package generator](https://www.element14.com/community/events/5368/l/uncovering-the-mysteries-of-the-autodesk-eagle-library-editor)
 * [Best Design Practices](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/PCB-Best-Practices)
 
