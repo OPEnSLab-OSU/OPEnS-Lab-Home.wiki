@@ -16,6 +16,8 @@ Learning from the Senior Capstone team's result, some physical parts of the mach
 Since rhodamine dye test is more cost-effective and faster, we are planning to run some rhodamine dye test with version 2.0 in the next 3 weeks. After that, if the system shows major improvement, a real DNA test might be performed. The pandemic has restricted our lab use for DNA analysis, but we are doing our best with the timeline while ensuring safety for all of the team members.
 </details>
 
+---
+
 ### February 19, 2020 - Next step for eDNA Sampler's developers 
 Author: Bao Nguyen
   * Further reduction in contamination concentration is needed
