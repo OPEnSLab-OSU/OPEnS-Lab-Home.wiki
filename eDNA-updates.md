@@ -1,5 +1,21 @@
 ## eDNA - PolyWAG Updates
 
+### June 26, 2020 - Steps to reduce cross-contamination 
+Author: Bao Nguyen
+  * Developing eDNA V2
+<details>
+<summary>Show More</summary>
+A reduction ratio is defined as the concentration ratio of the solute (or DNA) between 2 adjacent filters. In our case, high concentrated DNA solution was pushed through the first filter, and the 2nd filter downstream just has clear water pushed through it. The concentration of DNA (or rhodamine dye) in the 1st filter over the concentration of DNA (or rhodamine dye) in the 2nd is the reduction ratio. For the version 1.0 of the sampler, we could get the reduction ratio in the neighbor of 10^6. However, we believe a higher ratio (lower cross-contamination) is needed for more cross-contamination usage.
+ 
+Learning from the Senior Capstone team's result, some physical parts of the machine allow dead space, thus hold on to the previous solution. The 2.0 version is designed to address this issue by:
+  * Using smaller inner diameter tubing, taking advantage of water's capillary action
+  * Using a ball valve instead of a solenoid valve for water intake 
+  * Allow air to enter and purge tangential line between filter and mainline
+  * Reduce the tangential tube length
+
+Since rhodamine dye test is more cost-effective and faster, we are planning to run some rhodamine dye test with version 2.0 in the next 3 weeks. After that, if the system shows major improvement, a real DNA test might be performed. The pandemic has restricted our lab use for DNA analysis, but we are doing our best with the timeline while ensuring safety for all of the team members.
+</details>
+
 ### February 19, 2020 - Next step for eDNA Sampler's developers 
 Author: Bao Nguyen
   * Further reduction in contamination concentration is needed
