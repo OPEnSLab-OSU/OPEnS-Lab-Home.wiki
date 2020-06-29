@@ -26,10 +26,14 @@ A few key points are:
    * Note: The toaster oven has three slots that the tray can be placed in. The middle slot is the best place to put the tray for reflow purposes.
 4. Set the multimeter to the temperature option
 5. There are three knobs for the toaster oven. Set the temperature knob to the end of the black line labelled "Warm". (shown in the figure below).
+
 ![Temperature Knob](https://i.postimg.cc/d0g4Qkdc/temp.png)
+
 6. For the function (second) knob, set it to the bake option. 
 7. When adjusting the timer knob (last one), the oven will start heating up. Start the timer and turn the knob past the 20 minute mark. See the picture below.
+
 ![Both knobs](https://i.postimg.cc/hty2w3tj/both.png)
+
 8. The temperature reading should be rising on the multimeter. As stated above, if the temperature at 90 seconds is lower than 75 degrees Celsius, turn up the temperature knob by one increment (i.e. If the knob is at the end of the black line, turn the knob to the 250 mark).
    * Note: Increasing the temperature will most likely cause the reflow curve to shoot above the expected temperature. Be sure to adjust the knob accordingly to get as close to the graph as possible.
 9. The temperature should steadily keep increasing until the 180-210 second mark. Once 210 seconds has passed, turn the temperature knob to the 275 mark (dot between 250 and 300) and wait until the multimeter reads 165 degrees Celsius. 
