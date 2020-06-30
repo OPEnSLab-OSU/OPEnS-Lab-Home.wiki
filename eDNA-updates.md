@@ -76,7 +76,7 @@ Prototype Logic Module V3
 
 ---
 
-<img align="right" src="https://user-images.githubusercontent.com/58210932/74193220-d7f91d00-4c0b-11ea-919b-54a5f6e90a94.png" width="35%">
+<img align="right" src="https://user-images.githubusercontent.com/58210932/74193220-d7f91d00-4c0b-11ea-919b-54a5f6e90a94.png" width="20%">
 
 ### February 10, 2020 - CAD Assembly
 Author: Alissa Bergquist
@@ -96,7 +96,7 @@ The assembly is not completely finished yet, it's missing a bit of tubing, but a
 
 ---
 
-<img align="right" src="https://user-images.githubusercontent.com/48141945/69107199-73bc2800-0a25-11ea-9a95-4245f6efa430.jpg" width="20%">
+<img align="right" src="https://user-images.githubusercontent.com/48141945/69107199-73bc2800-0a25-11ea-9a95-4245f6efa430.jpg" width="10%">
 
 ### January 2, 2020 - Debug - Power 7.3 
 Author: Bao Nguyen
@@ -126,7 +126,7 @@ For the [SN74AHC1G04DBVR](https://www.digikey.com/product-detail/en/texas-instru
 
 ---
 
-<img align="right" src="https://user-images.githubusercontent.com/48141945/69107199-73bc2800-0a25-11ea-9a95-4245f6efa430.jpg" width="20%">
+<img align="right" src="https://user-images.githubusercontent.com/48141945/69107199-73bc2800-0a25-11ea-9a95-4245f6efa430.jpg" width="10%">
 
 ### November 18, 2019 - Testing result for Logic Module - Power 7.3 
 Author: Bao Nguyen
