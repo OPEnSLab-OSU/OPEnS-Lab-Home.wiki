@@ -10,15 +10,21 @@ The older filter design has posed some challenges for manufacturing, removal, an
  
  To address these issue, Alissa has designed a newer version that utilizes less 3D printed parts, more secured connection, and allow the filter to operate with the eDNA 2.0. The old design in on the left and newer is on the right.
 
-![20200703_180158](https://user-images.githubusercontent.com/48141945/86517934-d3631a00-bde1-11ea-9b87-6e383d298c3c.jpg)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48141945/86522583-1ee2eb80-be15-11ea-8c3d-1b5a66075e33.jpg"  width="70%" />
+</p>
 
 Before we dive into the quick review, here is how we would refer to the filter casing: upper chamber and lower chamber. In normal sample, water would enter from the lower chamber, flow against gravity out of the one-way valve of the upper chamber. The filter paper will sit between these two chambers and will be obtained easily in extraction.
 
-![image](https://user-images.githubusercontent.com/48141945/86518037-ceeb3100-bde2-11ea-8208-1c87eb9c6e6f.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48141945/86518037-ceeb3100-bde2-11ea-8208-1c87eb9c6e6f.png"  width="70%" />
+</p>
 
 This is the major component of one filter casing (housing) before adding filter paper:
 
-![20200703_171142](https://user-images.githubusercontent.com/48141945/86518043-e1656a80-bde2-11ea-8dcd-d61e07bfa731.jpg)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48141945/86518043-e1656a80-bde2-11ea-8dcd-d61e07bfa731.jpg"  width="70%" />
+</p>
 
 **Pros:** By adding another one-way valve on the side, we were able to remove all of the water in the lower chamber of the new design. In the preservation state, pure ethanol will be injected into the filter casing and mixed with any leftover water. Less water in any chamber means that we will be able to obtain higher alcohol concentration in preservation.
 
@@ -36,6 +42,7 @@ All of the alcohol will be removed from the lower chamber to the upper chamber. 
 
 </details>
 
+---
 
 ### June 26, 2020 - Steps to reduce cross-contamination 
 Author: Bao Nguyen
