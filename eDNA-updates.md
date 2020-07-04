@@ -1,5 +1,40 @@
 ## eDNA - PolyWAG Updates
 
+### July 3, 2020 - New filter casing evaluation 
+Author: Bao Nguyen
+  * Developing eDNA V2
+<details>
+<summary>Show More</summary>
+
+The older filter design has posed some challenges for manufacturing, removal, and also filter paper extraction. It has too many parts and one has to be sourced from the ChemStore at Oregon State University. The connection to this scared part is also very weak and has failed in multiple units during normal transportation.
+ 
+ To address these issue, Alissa has designed a newer version that utilizes less 3D printed parts, more secured connection, and allow the filter to operate with the eDNA 2.0. The old design in on the left and newer is on the right.
+
+![20200703_180158](https://user-images.githubusercontent.com/48141945/86517934-d3631a00-bde1-11ea-9b87-6e383d298c3c.jpg)
+
+Before we dive into the quick review, here is how we would refer to the filter casing: upper chamber and lower chamber. In normal sample, water would enter from the lower chamber, flow against gravity out of the one-way valve of the upper chamber. The filter paper will sit between these two chambers and will be obtained easily in extraction.
+
+![image](https://user-images.githubusercontent.com/48141945/86518037-ceeb3100-bde2-11ea-8208-1c87eb9c6e6f.png)
+
+This is the major component of one filter casing (housing) before adding filter paper:
+
+![20200703_171142](https://user-images.githubusercontent.com/48141945/86518043-e1656a80-bde2-11ea-8dcd-d61e07bfa731.jpg)
+
+**Pros:** By adding another one-way valve on the side, we were able to remove all of the water in the lower chamber of the new design. In the preservation state, pure ethanol will be injected into the filter casing and mixed with any leftover water. Less water in any chamber means that we will be able to obtain higher alcohol concentration in preservation.
+
+**Cons:** Water or Alcohol can drain through the lower chamber (not through the 2nd one-way valve) when the filter casing is removed in the same orientation (shown above). Quick inversion or whole machine inversion can prevent draining.
+
+**Added extraction steps:** Remove filter casing from the machine and transfer it to the lab. Invert the filter and remove the lure-lock cap. Add a vacuum pump to the check valve of the Upper chamber. Draw water in this orientation.
+
+![image (1)](https://user-images.githubusercontent.com/48141945/86518066-1d98cb00-bde3-11ea-825b-0dca2ffe1d85.png)
+
+All of the alcohol will be removed from the lower chamber to the upper chamber. The housing now can be cracked and there will be no splashing over the lab bench.
+
+**Next step:** Cleaning method for these new filter housing?
+
+</details>
+
+
 ### June 26, 2020 - Steps to reduce cross-contamination 
 Author: Bao Nguyen
   * Developing eDNA V2
