@@ -26,7 +26,9 @@ This is the major component of one filter casing (housing) before adding filter 
 
 **Added extraction steps:** Remove filter casing from the machine and transfer it to the lab. Invert the filter and remove the lure-lock cap. Add a vacuum pump to the check valve of the Upper chamber. Draw water in this orientation.
 
-![image (1)](https://user-images.githubusercontent.com/48141945/86518066-1d98cb00-bde3-11ea-825b-0dca2ffe1d85.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48141945/86518066-1d98cb00-bde3-11ea-825b-0dca2ffe1d85.png" />
+</p>
 
 All of the alcohol will be removed from the lower chamber to the upper chamber. The housing now can be cracked and there will be no splashing over the lab bench.
 
