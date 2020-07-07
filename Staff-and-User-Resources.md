@@ -144,7 +144,7 @@ Circuit Skills: Electronics Enclosures
 <details>
 <summary>Communication</summary><br>
 
-* [2G FONA](https://www.adafruit.com/product/2468)
+* [SparkFun 4G LTE](https://www.sparkfun.com/products/14997?_ga=2.142042741.678886538.1594138664-1799566112.1582912915)
 * [Feather 32u4](https://www.adafruit.com/product/2771): LoRa, 2G FONA, Bluetooth
 * [Feather M0](https://www.adafruit.com/product/2772): WiFi, Bluetooth, LoRa
 * [FeatherWing](https://www.adafruit.com/product/2884): Ethernet
