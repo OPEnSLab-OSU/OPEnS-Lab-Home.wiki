@@ -39,7 +39,7 @@ Note: There are no pulled up resistors on the sensor. Add at most 10k ohm resist
 
 ## Source code - Design Files
 
-The code utilizes the [Arduino-SSC](https://github.com/OPEnSLab-OSU/eDNA/files/4887624/arduino-ssc.zip), [Mirror Link](https://code.google.com/archive/p/arduino-ssc/downloads) library which was designed for Honeywell TruStability™ SSC series. However, with some parameter modification, this library and its example code can work for Honeywell ABP pressure sensor series also. The code below has been modified to output correct data for only Honeywell ABPDANT030PG0D3.
+The code utilizes the [Arduino-SSC](https://github.com/OPEnSLab-OSU/eDNA/files/4887624/arduino-ssc.zip), [Mirror Link](https://code.google.com/archive/p/arduino-ssc/downloads) library which was designed for Honeywell TruStability™ SSC series. However, with some parameter modification, this library and its example code can work for Honeywell ABP pressure sensor series also. The code below has been modified to output correct data for only Honeywell ABPDANT030PG0D3 (Address 0x08).
 
 
 setMinPressure, and setMaxPressure is based on the Min/Max pressure on the datasheet for the ABPDANT030PG0D3. The max working pressure for ABPDANT030PG0D3 is 30 psi. 
