@@ -106,6 +106,8 @@ Last is to check the microSD card slot. This is a picture of a **passed solder**
   * Note: We only place component and reflow one side of the board. The back components are hand-soldered after the board comes out.
 
 * [How to calculate max current on PCB](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos/files/4605212/Temperature.Calculation.pdf)
+
+* [Testing / Troubleshooting](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Testing---Troubleshooting-Hypnos)
 <details>
 <summary> Using Hypnos with Loom for Deep Sleep </summary>
 
