@@ -5,8 +5,8 @@
 Project leads: **Bao Nguyen**   -  nguyenb5@oregonstate.edu  |  **Bryson Goto**   -  gotob@oregonstate.edu
  
 <p align="center">
- <img  src="https://user-images.githubusercontent.com/48141945/67116762-fbe4ae80-f195-11e9-9a96-2610e023e2e0.jpg" width="240">   
- <img src="https://user-images.githubusercontent.com/48141945/67116763-fc7d4500-f195-11e9-8e4b-1b0d26c35872.jpg" width="240">
+ <img  src="https://i.postimg.cc/wvYhQfXq/Hypnos-Top.jpg" width="240">   
+ <img src="https://i.postimg.cc/s2hYSdZH/Hypnos-Bottom.jpg" width="240">
 </p>
 
 ### *(3/10/2020) Hypnos V2 I2C line power leak fixed - I2C pull is now on 3.3Rail
@@ -17,7 +17,7 @@ Long term power conservation is very important in remote sensor package deployme
 ### Description
 Hypnos has the ability to completely cut off power for peripherals while keeping the feather awake to run deep sleep code. More than just a powerboard, the Hypnos board comes with high precision real-time clock DS3231 and a microSD card for logging data during operation.
 
-Note: Make sure you are using the Adafruit SAMD Boards version 1.5.7. Using a more recent version will prevent the SD from initializing in startup. 
+**Note:** Make sure you are using the Adafruit SAMD Boards version **1.5.7**. Using a more recent version will prevent the SD from initializing in startup. 
 
 ### Specification
 * Ability to fully control 3.3V rail **(0.4A Continuous)**, 5V rail **(0.5A Continuous)** (if USB powered), extra V+ rail **(2.0 A Continuous)**
@@ -50,7 +50,7 @@ Remember to power the 3.3Rail before initializing/communicating with uSD card, R
 
 ### Which rail to which?
 <p align="center">
-<img align="center" src="https://user-images.githubusercontent.com/48141945/67794045-3cb3b180-fa39-11e9-8b1f-e9f646836dad.PNG" width="50%">
+<img align="center" src="https://i.postimg.cc/fRQR8G30/Hypnos-Diagram-3-2.png" width="50%">
 </p>
 
 * **Feather Rail:** connect directly to your Feather. Anything connected to this rail will have their power constantly on and only turn off in **Shipment Mode**. Power Control will not work on this rail.
@@ -59,7 +59,7 @@ Remember to power the 3.3Rail before initializing/communicating with uSD card, R
 
 ### To control the power rails:
 
-<img align="right" src="https://user-images.githubusercontent.com/48141945/67118735-5ed84480-f19a-11e9-829d-0144a0476ff2.PNG" width="40%">
+<img align="right" src="https://i.postimg.cc/vmc9yRzH/Hypnos-Trace-1.png" width="40%">
 
 * **3v3 rail**: Set `pin 5` of the Feather to **LOW** for closed circuit (conduct), otherwise, the pin is pulled HIGH for open circuit (not conduct).
 
@@ -82,7 +82,7 @@ Short the `GND` and `EN` will turn off the 3.3V regulator temporarily. The male 
 <details>
 <summary>Quality Control</summary>
 
-<img align="right" src="https://user-images.githubusercontent.com/48141945/67117026-81685e80-f196-11e9-8e66-ba24c7a7dc99.jpg" width="170px">
+<img align="right" src="https://i.postimg.cc/wBXz7MFW/Hypnos-Front.jpg" width="170px">
 
 After stenciling, placed components need to be at the right location, check with the picture to see if you have placed your components correctly.
 
