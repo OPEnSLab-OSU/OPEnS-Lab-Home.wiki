@@ -1,10 +1,28 @@
 ## eGreenhouse Updates
 
+### July 11, 2020 - Code for the whole eGreenhouse system is Complete
 
+Author: Kenneth Kang
+ 
+*  Communication between two Hubs, HyperRail, and eGreenhouse Sensor Package is complete without any issues.
+*  Able to measure CO2, temperature, humanity, and light values in a certain location.
+*  Able to upload the X, Y, Z location, values of the Sensors, and RTC for both SD card and [GoogleSheets](https://docs.google.com/spreadsheets/u/1/d/1M0TS0sN5z6AMDMXzh-0gRyxqf6c6dWQTrbkpmNTeRXI/edit#gid=0).
+*  Able to get User Input from the Processing GUI for coordinates and move the Sensor Package to that location.
+
+<details>
+<summary>Show More</summary>
+
+Since January of 2020, the team wanted to improve the method of collecting data while having a 3D HyperRail. While the HyperRail team was developing the 3D Rail, the programming side shifted from Serial based code to Loom dependent code focus while having a system that can publish to GoogleSheets and backup storage on the SD card. 
+
+During that transition, there were parts that needed to do to start shifting to developing a new system such as implemented to Loom such as the K30 CO2 sensor, knowing and overcoming the limits with LoRa Radio Communication between boards. During this period, it took about 3 to 4 months. 
+
+Starting from May 2020, the programming side started working on the code. As the end result, there are 4 M0 feather boards with LoRa that was needed to use setup the system. The ideal goal was using 3, but there were conflict issues with LoRa Transmit and LoRa Receive while taking user input from the GUI. However, the remaining should be able to move a certain location and measure the sensor values. 
+
+For future development, especially for Kenneth Kang, the Loom team needs to integrate SleepNet into Loom that will break the limit of LoRa Communication Issue with the limit of 251 bytes. At the same time, it should reduce the number of boards into 3 rather than 4. 
 
 ---
 
- ### April 28, 2020 - K30 Implementation into Loom for Sensor Package
+### April 28, 2020 - K30 Implementation into Loom for Sensor Package
 
 Author: Kenneth Kang
  
