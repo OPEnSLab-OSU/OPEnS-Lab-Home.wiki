@@ -20,8 +20,8 @@ Starting from May 2020, the programming side started working on the code. As the
 
 For future development, especially for Kenneth Kang, the Loom team needs to integrate SleepNet into Loom that will break the limit of LoRa Communication Issue with the limit of 251 bytes. At the same time, it should reduce the number of boards into 3 rather than 4. 
 
+</details>
 ---
-
 ### April 28, 2020 - K30 Implementation into Loom for Sensor Package
 
 Author: Kenneth Kang
@@ -40,3 +40,5 @@ Over the past 2 years, we, eGreenhouse and Loom, were trying to implement the K3
 Also, there were issues when the eGreenhouse used Arduino Serial language to get the measurements of the K30 sensor. Therefore, we also added the K30 sensor setup guide into the Staff and User Resources. To check out, click this link: [K30](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/K30-CO2-Sensor-(SE-0018))
  
 </details>
+
+
