@@ -1,5 +1,24 @@
 ## eGreenhouse Updates
 
+### July 12, 2020 - WiKi for the eGreenhouse is **Almost** up to date
+Author: Kenneth Kang
+ 
+*  Updated Home, Setup for Sensor Package, and Setup for Hub.
+
+<details>
+<summary>Show More</summary>
+
+Rather than having a README.MD, having a Wiki seemed a better option to show the eGreenhouse project to the public. Therefore, currently, the eGreenhouse project is updated for the Home page and eGreenhouse Sensor Package fully while the Hub is not complete yet. I want to make sure if everyone likes to move on to this idea we have. Therefore, the Hub page is not fully updated, but it has contexts that have good references.
+
+At the same time, I do not know about setting up with the HyperRail. Therefore, I can't update the page yet. 
+
+For the future, I will update the Hub setup page by July 14th and adding some information for setting up the HyperRail Setup page. 
+
+</details>
+
+
+---
+
 ### July 11, 2020 - Code for the whole eGreenhouse system is Complete
 
 Author: Kenneth Kang
