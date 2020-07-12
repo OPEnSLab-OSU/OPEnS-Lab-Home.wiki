@@ -21,7 +21,11 @@ Starting from May 2020, the programming side started working on the code. As the
 For future development, especially for Kenneth Kang, the Loom team needs to integrate SleepNet into Loom that will break the limit of LoRa Communication Issue with the limit of 251 bytes. At the same time, it should reduce the number of boards into 3 rather than 4. 
 
 </details>
+
+
 ---
+
+
 ### April 28, 2020 - K30 Implementation into Loom for Sensor Package
 
 Author: Kenneth Kang
