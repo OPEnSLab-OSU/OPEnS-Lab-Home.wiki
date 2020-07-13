@@ -61,11 +61,11 @@ Remember to power the 3.3Rail before initializing/communicating with uSD card, R
 
 <img align="right" src="https://i.postimg.cc/vmc9yRzH/Hypnos-Trace-1.png" width="40%">
 
-* **3v3 rail**: Set `pin 5` of the Feather to **LOW** for closed circuit (conduct), otherwise, the pin is pulled HIGH for open circuit (not conduct).
+* **3v3 rail**: Set `PIN 5` of the Feather to **LOW** for closed circuit (conduct), otherwise, the pin is pulled HIGH for open circuit (not conduct).
 
-* **5V rail**: Set `pin 6` to **HIGH** for closed circuit (conduct), the PIN is pulled LOW for open circuit
+* **5V rail**: Set `PIN 6` to **HIGH** for closed circuit (conduct), the PIN is pulled LOW for open circuit
 
-* **+V rail**: This pin share control with the 5V rail. Set `pin 6` to **HIGH** for closed circuit (conduct), the PIN is pulled LOW for open circuit
+* **+V rail**: This pin share control with the 5V rail. Set `PIN 6` to **HIGH** for closed circuit (conduct), the PIN is pulled LOW for open circuit
 
 **SD card:** Chip Select `PIN 10`, **required** 3.3Rail power, normal SPI communication
 
@@ -109,7 +109,7 @@ Last is to check the microSD card slot. This is a picture of a **passed solder**
 
 * [How to calculate max current on PCB](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos/files/4605212/Temperature.Calculation.pdf)
 
-* [Testing / Troubleshooting](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Testing---Troubleshooting-Hypnos)
+* [Testing / Troubleshooting](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Testing-and-Troubleshooting-Hypnos)
 <details>
 <summary> Using Hypnos with Loom for Deep Sleep </summary>
 
