@@ -18,7 +18,7 @@
 * [Pied Piper](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Pied-Piper)
 * [PNNL Flux Tool](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/PNNL-Flux-Tool)
 * [Rain Gauge Calibrator](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Rain-Gauge-Calibrator)
-* [RainSavor] (https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/RainSavor)
+* [RainSavor](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/RainSavor)
 * [RFID Moisture](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/RFID-Moisture)
 * [Sap Flow Meter](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Sap-Flow-Meter)
 * [SitkaNet](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/SitkaNet)
