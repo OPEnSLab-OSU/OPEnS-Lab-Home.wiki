@@ -1,31 +1,38 @@
 # Testing the Hypnos board
 ## Overview
 The main parts of the Hypnos that needs to be tested is the SD, RTC, and power rails. To do so, the following materials are necessary:
-* Feather
+* Feather M0
    * Optional: Soldering [spring-loaded pins](https://www.digikey.com/product-detail/en/mill-max-manufacturing-corp/816-22-006-10-001101/ED10678-ND/6149708?utm_adgroup=Rectangular%20Connectors%20-%20Spring%20Loaded&utm_source=google&utm_medium=cpc&utm_campaign=Shopping_Connectors%2C%20Interconnects&utm_term=&utm_content=Rectangular%20Connectors%20-%20Spring%20Loaded&gclid=Cj0KCQjwka_1BRCPARIsAMlUmEpH8doDI5iClKlEIYsNEGnC6xI77CGTTBeR6uIBZHixcChrrbOmWrUaAqCEEALw_wcB) to the Feather would make testing multiple boards easier. 
-* uSD card
+* Micro SD card
 * USB cable
 * Multimeter
-* [Loom Hypnos example code](https://github.com/OPEnSLab-OSU/Loom/tree/master/examples/Lab%20Examples/Hypnos_SD) / [Adafruit's DS3231 RTC code](https://learn.adafruit.com/adafruit-ds3231-precision-rtc-breakout/arduino-usage)
+* [Loom Hypnos example code](https://github.com/OPEnSLab-OSU/Loom/tree/master/examples/Lab%20Examples/Hypnos_SD) & [Adafruit's DS3231 RTC code](https://learn.adafruit.com/adafruit-ds3231-precision-rtc-breakout/arduino-usage)
 
 ## Testing the Hypnos
-1. Plug in USB wire to Feather
+1. Plug in USB cable to Feather M0
 2. Upload Loom Hypnos example code to Feather
 3. Insert uSD card and 3V coin cell battery into Hypnos
 4. Attach Feather and Hypnos together through pins
 
-![Hypnos + Feather](https://i.postimg.cc/LX2XXkTQ/hypnos-usb.png)
+<p align="left">
+ <img  src="https://i.postimg.cc/LX2XXkTQ/hypnos-usb.png" width="420">   
+</p>
 
 5. Wait for Loom code to upload
 6. After uploading, verify the SD and RTC initialize and reading data at 9600 baud
 
-   a. The setup should say that the SD and RTC initialize were successful and the modules should list them below:
+   a. The setup should say that the SD and RTC initialize were successful and the modules should list them below: 
 
-![Hypnos with Loom](https://i.postimg.cc/Jhb0MYbB/hypnos-loom.png)
+<p align="left">
+ <img  src="https://i.postimg.cc/Jhb0MYbB/hypnos-loom.png" width="240">   
+</p>
+
 
    b. For the loop function, the data should be listed and updated as long as the Feather / Hypnos are connected. Here is what the RTC and SD should look like in the serial monitor:
 
-![Hypnos SD](https://i.postimg.cc/q7fgfHCT/hypnos-sd.png)
+<p align="left"> 
+ <img src="https://i.postimg.cc/q7fgfHCT/hypnos-sd.png" width="240">
+</p>
 
 7. Check that the 3VRail and 5VRail LEDs are on
 8. Use a multimeter to check the voltages of the rails
