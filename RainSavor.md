@@ -1,4 +1,4 @@
-# RainSavor | 
+# RainSavor | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/RainSavor-Updates)
 Project Leads: Cameron Clonch and Nathan Stageberg
 
 ## Overview
