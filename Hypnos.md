@@ -12,7 +12,7 @@ Project leads: **Bao Nguyen**   -  nguyenb5@oregonstate.edu  |  **Bryson Goto** 
 ### *(3/10/2020) Hypnos V2 I2C line power leak fixed - I2C pull is now on 3.3Rail
 
 ### Overview
-Long term power conservation is very important in remote sensor package deployment. Originally, the Feather M0 had a non-efficient deep sleep code and would require other sleep methods. The first solution was to completely cut the power to the Feather and its peripherals and only power back when back into operation. However, when Adafruit releases new firmware update for Feather M0 with very low sleep current, the power circuit can now be simplified and more add on is possible on the same footprint. The next version of OpenSPower is called Hypnos.
+Long term power conservation is very important in remote sensor package deployment. Originally, the Feather M0 had a non-efficient deep sleep code and would require other sleep methods. The first solution was to completely cut the power to the Feather and its peripherals and only power back up when back into operation. However, when Adafruit releases new firmware update for Feather M0 with very low sleep current, the power circuit can now be simplified and more add ons are possible on the same footprint. The next version of OpenSPower is called Hypnos.
 
 ### Description
 Hypnos has the ability to completely cut off power for peripherals while keeping the feather awake to run deep sleep code. More than just a powerboard, the Hypnos board comes with high precision real-time clock DS3231 and a microSD card for logging data during operation.
@@ -53,9 +53,9 @@ Remember to power the 3.3Rail before initializing/communicating with uSD card, R
 <img align="center" src="https://i.postimg.cc/fRQR8G30/Hypnos-Diagram-3-2.png" width="50%">
 </p>
 
-* **Feather Rail:** connect directly to your Feather. Anything connected to this rail will have their power constantly on and only turn off in **Shipment Mode**. Power Control will not work on this rail.
+* **Feather Rail:** connects directly to your Feather. Anything connected to this rail will have their power constantly on and only turn off in **Shipment Mode**. Power Control will not work on this rail.
 
-* **Sensor/Power Rail:** connect directly to your sensor board which you wish to turn the power on/off. The 5VUSB pin and 3V pin are controlled within the rail. Digital and Analog pin on this rail connect directly to the Feather. Extra 3V|5V with LEDs are for an external plug for prototyping.
+* **Sensor/Power Rail:** connects directly to your sensor board which you wish to turn the power on/off. The 5VUSB pin and 3V pin are controlled within the rail. Digital and Analog pins on this rail connect directly to the Feather. Extra 3V|5V with LEDs are for an external plug for prototyping.
 
 ### To control the power rails:
 
@@ -65,7 +65,7 @@ Remember to power the 3.3Rail before initializing/communicating with uSD card, R
 
 * **5V rail**: Set `PIN 6` to **HIGH** for closed circuit (conduct), the PIN is pulled LOW for open circuit
 
-* **+V rail**: This pin share control with the 5V rail. Set `PIN 6` to **HIGH** for closed circuit (conduct), the PIN is pulled LOW for open circuit
+* **+V rail**: This pin shares control with the 5V rail. Set `PIN 6` to **HIGH** for closed circuit (conduct), the PIN is pulled LOW for open circuit
 
 **SD card:** Chip Select `PIN 10`, **required** 3.3Rail power, normal SPI communication
 
@@ -84,7 +84,7 @@ Short the `GND` and `EN` will turn off the 3.3V regulator temporarily. The male 
 
 <img align="right" src="https://i.postimg.cc/wBXz7MFW/Hypnos-Front.jpg" width="170px">
 
-After stenciling, placed components need to be at the right location, check with the picture to see if you have placed your components correctly.
+After stenciling, place components where they need. Check with the picture to see if you have placed your components correctly.
 
 After baking, check for solder balls this size, smaller size solder balls can be ignored. Larger solder can fall off and short your circuit. Use a small tweezer to knock the ball off the board.
 
@@ -97,7 +97,7 @@ After baking, check for solder balls this size, smaller size solder balls can be
 Video for visual inspection: [Youtube](https://www.youtube.com/watch?v=yAT3aohWaak)
  
 
-Last is to check the microSD card slot. This is a picture of a **passed solder**. If there are multiple small solder balls around the pad, rework with solder gun is required to meet quality control. Just run a solder gun with fine cone tip pass all of the pin a couple time. The lab use lead-free so the melting point is very low so the soldering iron can be set at lower temperature (~250C).
+The last thing to check is the microSD card slot. This is a picture of a **passed solder**. If there are multiple small solder balls around the pad, rework with the solder gun is required to meet quality control. Just run a solder gun with a fine cone tip and pass all of the pins a couple times. The lab uses lead-free solder so the melting point is very low so the soldering iron can be set at lower temperature (~250C).
 
 <img src="https://user-images.githubusercontent.com/48141945/67117369-61856a80-f197-11e9-99ec-155c3279f8c4.JPG" width="400"> 
 
@@ -105,7 +105,7 @@ Last is to check the microSD card slot. This is a picture of a **passed solder**
 
 ### Resource List
 * [Build Guide](https://www.youtube.com/watch?v=zoqtSttL0x4)
-  * Note: We only place component and reflow one side of the board. The back components are hand-soldered after the board comes out.
+  * Note: We only place components and reflow one side of the board. The back components are hand-soldered after the board comes out.
 
 * [How to calculate max current on PCB](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos/files/4605212/Temperature.Calculation.pdf)
 
@@ -162,13 +162,13 @@ pinMode(24, OUTPUT);
 <details>
 <summary> Using microSD card without Loom (least power saving)</summary>
 
-In Setup(), SDcard need to be turn on before SD card initialization.
+In setup(), the SDcard needs to be turned on before SD card initialization.
 ```
 pinMode(5, OUTPUT);
 digitalWrite(5, LOW); // Sets pin 5 LOW to turn ON the micro SD card
 ```
 
-Then in the beginning of loop() add. This ensure if shutdown and restart at loop(), the SD card will turn on.
+Then in the beginning of loop() add the following line. This ensures if the board shuts down and restart at loop(), the SD card will turn on.
 ```
 digitalWrite(5, LOW); // Sets pin 5 LOW to turn ON the micro SD card
 /* Do whatever code with the SD card, sensor .... */
