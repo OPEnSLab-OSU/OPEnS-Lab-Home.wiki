@@ -6,7 +6,7 @@ The main parts of the Hypnos that needs to be tested is the SD, RTC, and power r
 * Micro SD card
 * USB cable
 * Multimeter
-* [Loom Hypnos example code](https://github.com/OPEnSLab-OSU/Loom/tree/master/examples/Lab%20Examples/Hypnos_SD) & [Adafruit's DS3231 RTC code](https://learn.adafruit.com/adafruit-ds3231-precision-rtc-breakout/arduino-usage)
+* [Loom Hypnos example code](https://github.com/OPEnSLab-OSU/Loom/tree/master/examples/Lab%20Examples/Hypnos_SD)
 
 ## Testing the Hypnos
 1. Plug in USB cable to Feather M0
@@ -21,12 +21,11 @@ The main parts of the Hypnos that needs to be tested is the SD, RTC, and power r
 5. Wait for Loom code to upload
 6. After uploading, verify the SD and RTC initialize and reading data at 9600 baud
 
-   a. The setup should say that the SD and RTC initialize were successful and the modules should list them below: 
+    a. The setup should say that the SD and RTC initialize were successful and the modules should list below. **Note**, if it is your first time uploading the code and checking the serial monitor after plugging it in, the text should read "RTC was not initialized". This will be important later. 
 
 <p align="left">
- <img  src="https://i.postimg.cc/Jhb0MYbB/hypnos-loom.png" width="240">   
+ <img  src="https://i.postimg.cc/pVsjdM9g/initialize1.png" width="240">   
 </p>
-
 
    b. For the loop function, the data should be listed and updated as long as the Feather / Hypnos are connected. Here is what the RTC and SD should look like in the serial monitor:
 
@@ -37,19 +36,17 @@ The main parts of the Hypnos that needs to be tested is the SD, RTC, and power r
 7. Check that the 3VRail and 5VRail LEDs are on
 8. Use a multimeter to check the voltages of the rails
 
-   a. Should be 3.3V and 5V respectively
-9. Disconnect USB wire
+    a. Should be 3.3V and 5V respectively
 
-   a. Make sure the 3V coin cell battery is still attached to the Hypnos
+9. Disconnect and reconnect the USB cable making sure the coin cell battery is still connected. This is testing if the coin cell battery gives power to the RTC
 
-   b. This will keep the RTC powered without the USB wire connected
-10. Reconnect USB wire and upload RTC code
+10. Press the reset button and check the Serial monitor again
 
-    a. If the first line states, “RTC lost power, lets set the time!” the battery is not powering the RTC
+    a. The text that said "RTC was not initialized" should not appear anymore. If that's the case, the coin cell battery is powering the RTC.
 
-    b. If the previous statement is not printed and it continues to print the time, the battery that powers the RTC works
-
-![Adafruit RTC code](https://i.postimg.cc/Vk05Hkvg/hypnos-adafruit.png)
+<p align="left"> 
+ <img src="https://i.postimg.cc/sfmYZZLH/initialize.png" width="240">
+</p>
 
 11. ***For 12V boards:
 
