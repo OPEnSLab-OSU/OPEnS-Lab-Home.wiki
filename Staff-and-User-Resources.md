@@ -32,7 +32,7 @@
 
 [Power Budget Instructions](https://docs.google.com/document/d/1jxpFynkOkrwNhAQKbfd7gO7529ifFAQ9Ym_0g3THln4/edit?usp=sharing)
 
-[How to Calculate Continuous Current at a Specific Temperature](https://bc3-production-blobs-us-east-2.s3.us-east-2.amazonaws.com/d8250f48-80d9-11ea-9251-a0369f740db1?response-content-disposition=inline%3B%20filename%3D%22Temperature%20Calculation.pdf%22%3B%20filename%2A%3DUTF-8%27%27Temperature%2520Calculation.pdf&response-content-type=application%2Fpdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAJA4YU4LL6QTTS55A%2F20200430%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Date=20200430T163907Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=5fe9f0242a331b66030ee52b7b673717a0cc849efa65a5fea7f98d328bf8d1fd)
+[How to Calculate Continuous Current at a Specific Temperature](https://drive.google.com/file/d/1s4OETVdw3oHwBO_ZEFaE3LyY4RLYND5E/view?usp=sharing)
 
 
 Where to buy electronic components:
