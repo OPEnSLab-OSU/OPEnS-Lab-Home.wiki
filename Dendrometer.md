@@ -59,6 +59,9 @@ The frame was designed using Autodesk Fusion 360 and printed on Fusion3 F410 pri
 
 ![](https://user-images.githubusercontent.com/43661519/63887283-4feec600-c991-11e9-91b6-2835ca75be49.jpg)<!--- {{ :dendrometer_prototype_1.jpg?300|}} -->
 
+## Mechanical Structure - Version 2 
+The frame was built using carbon fiber planks and the magnetic is held in place with a tension spring. The band securing the magnet to the spring a being used to track diurnal fluctuations of the grapevine is also made of carbon fiber.
+
 ## Citations
 
 
