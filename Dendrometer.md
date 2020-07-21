@@ -53,7 +53,7 @@ The sensor was tested for accuracy using digital calipers with 10 micron precisi
 
 A feather M0 and Adalogger Featherwing + RTC are used to store data collected by a linear potentiometer. Every 5 minutes a sample is collected by the sensor. When three samples have been stored, the average is taken and then written to the micro SD card, so that there will be one data point every 15 minutes. 
 
-### Mechanical Structure
+### Mechanical Structure - Version 1
 
 The frame was designed using Autodesk Fusion 360 and printed on Fusion3 F410 printer. Brass M2 Heat inserts provide hold for the screws and 30 mm long steel socket head screws are used to 
 
