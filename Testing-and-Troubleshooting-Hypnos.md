@@ -65,7 +65,7 @@ The main parts of the Hypnos that needs to be tested is the SD, RTC, and power r
    * Use a multimeter to check the continuity of the nodes
 * If the SD does not initialize:
    * Inspect the pins in the SD card holder
-      * Ensure none of the pins are connected
+      * Ensure none of the pins are connected to each other
       * Make sure the SD card holder connections are secured to the Hypnos board
    * In the code, check the config file to see if the SD is initialized with the correct parameters
       * For the Hypnos, the SD pin is 10
