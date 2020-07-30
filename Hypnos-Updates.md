@@ -1,5 +1,54 @@
 ## Hypnos updates
 
+### July 29, 2020 - First batch manufactured
+Author: Bao Nguyen
+  * At least 50units has passed quality control
+
+<details>
+<summary>Show More</summary>
+
+After set back for testing and redesign multiple, we finally decided to use a PCB/PCBA service right here in the US to make it happen. They assist the order in every step and respond with lightning speed, even for price quotes. Here is the picture of one board that got delivered.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48141945/88885269-0cc65400-d1ed-11ea-9a28-f1c33c4b3cbf.jpg"  height="600px" />
+<img src="https://user-images.githubusercontent.com/48141945/88885265-0afc9080-d1ed-11ea-9578-29f5b8124bd5.jpg"  height="600px" />
+</p>
+
+In response to the need for Hypnos V3.2, I have cut some time from eDNA and make some testing tool for anyone who would like to pick up the Hypnos V3.2 now and for later quality control. Want to get the same pogo pin? [Here](https://www.amazon.com/Magic-shell-100PCS-P75-E3-Conical/dp/B07QNVSR3B/ref=sr_1_28?dchild=1&keywords=pogo+pin&qid=1595362918&sr=8-28)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48141945/88885488-747c9f00-d1ed-11ea-9bb4-ea6e60543fc7.jpg"  width="70%" />
+</p>
+
+**Important**: This guide will mostly cover testing for uSD, RTC, and 3.3V rail. If you are worried about 5V rail and higher voltage rail, you should test them using a multi-meter. The code already covers activating those rails.
+
+Step1: Insert your uSD and coin cell into the Hypnos V3.2. USB cable to the Feather and hold them like a sandwich for electrical connection.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48141945/88885578-a0982000-d1ed-11ea-9e7e-965b8f0b41eb.jpg"  width="70%" />
+</p>
+
+Step2: Open Arduino Serial monitor (baudrate 9600) and you should see something like below. If not unplug your USB and reconnect, reopen your serial monitor ASAP.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48141945/88885612-aee63c00-d1ed-11ea-8886-136612ba6c5f.png"  width="70%" />
+</p>
+
+Step3: You should see the 3VRail LED turn on constantly while the 5VRail LED would blink around 3 seconds.
+
+Step4: Unplug and plug the USB again, you **should not** see "RTC lost power ....". This mean that the backup battery is working.
+
+Step5: Mark the uSD holder if pass, then go out and sense something!!
+
+Step6: Unplug the Feather to reset uSD info, repeat for the next board.
+
+If the PCB manufacture did everything right, these should be all of the steps you need for 3VRail quality control. 5V and higher voltage rail are not ICs and they are less likely to fail.
+
+Here is the code I use (non Loom): [RTC SD.zip](https://github.com/OPEnSLab-OSU/eDNA/files/4999057/RTC.SD.zip)
+
+</details>
+
+---
+
 ### January 27, 2020 - Diode Implemented
 Author: Bao Nguyen
   * uSD current leak is minimized down to ~1.9 uA
