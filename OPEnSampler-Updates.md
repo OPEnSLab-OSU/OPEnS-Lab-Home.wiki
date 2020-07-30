@@ -15,7 +15,7 @@ Due to the serge in sampling machines, we are taking the OpenSampler for a spin 
   <img src="https://user-images.githubusercontent.com/48141945/88981945-f7e4d180-d27b-11ea-9d38-a9631c99ffae.jpg"  width="70%" />
 </p>
 
-Deployment is planned for early next week. After the first deployment, we will resign OpenSampler to COVID Sampler with minimal hardware for much smaller footprint.
+Deployment is planned for early next week. After the first deployment, we will redesign OpenSampler to COVID Sampler with minimal hardware for much smaller footprint.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/48141945/88981581-1f876a00-d27b-11ea-8b5e-87546cb9e217.jpg"  height="600px" />
