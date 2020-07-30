@@ -1,5 +1,34 @@
 ## OPEnSampler Updates
 
+### July 30, 2020 - First spin against COVID-19
+Author: Bao Nguyen
+  * The OpenSampler code and hardware will be modified slightly for sewage water sampling
+
+<details>
+<summary>Show More</summary>
+
+Check out this quick article to see what sewage water can tell you: [Coronavirus found in Paris sewage points to early warning system](https://www.sciencemag.org/news/2020/04/coronavirus-found-paris-sewage-points-early-warning-system)
+
+Due to the serge in sampling machines, we are taking the OpenSampler for a spin and get it ready for tough manhole environment.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48141945/88981945-f7e4d180-d27b-11ea-9d38-a9631c99ffae.jpg"  width="70%" />
+</p>
+
+Deployment is planned for early next week. After the first deployment, we will resign OpenSampler to COVID Sampler with minimal hardware for much smaller footprint.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48141945/88981581-1f876a00-d27b-11ea-8b5e-87546cb9e217.jpg"  height="600px" />
+<img src="https://user-images.githubusercontent.com/48141945/88981582-1f876a00-d27b-11ea-93d2-e4e4eef00da5.jpg"  width="60%" />
+</p>
+
+That is Hadi, our hardware lead and Bao is behind the camera.
+
+</details>
+
+---
+
+
 <img align="right" src="https://user-images.githubusercontent.com/48141945/74388982-b043b980-4db1-11ea-812b-d5f3bf3352e8.JPG" width="26%">
 
 ### January 28, 2020 - Changing tubing vendor
