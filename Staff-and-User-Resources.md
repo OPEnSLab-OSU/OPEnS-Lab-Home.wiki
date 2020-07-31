@@ -377,7 +377,7 @@ will adhere to the bed of the printer. An angled face will not work very well.
 <summary>Show More</summary><br>
 
 ### Overview
-The T-962A re-flow oven is the cheapest way to obtain a re-flow oven for delicate surface mount soldering jobs. By adding solder paste to the pads, manually or stenciling, it can be very easy to place and solder components like surface mount logic chips. The oven is not perfect, so [modifications](https://github.com/UnifiedEngineering/T-962-improvements/wiki) were made to bring it up to functionally. It also includes a tool for stenciling, which spreads the solder paste over it. The oven's use should be considered for projects where soldering by hand is too tedious or nearly impossible.
+The T-962A re-flow oven is the cheapest way to obtain a re-flow oven for delicate surface mount soldering jobs. By adding solder paste to the pads, manually or stenciling, it can be very easy to place and solder components like surface mount logic chips. The oven is not perfect, so [modifications](https://github.com/UnifiedEngineering/T-962-improvements/wiki) were made to bring it up to functionally. It also includes a tool for stenciling, which spreads the solder paste over it. The oven's use should be considered for projects where soldering by hand is too tedious or nearly impossible. Prior to use, verify via specification sheet that all your components can safely withstand the temperature curve being utilized - see [manual](https://drive.google.com/file/d/1B3LeGBjcZwVVwfei0WDS7P2XHAJg7KJO/view?usp=sharing) for how to display the soldering temperature and duration for each curve. 
 
 ### Getting started
 The re-flow oven can be used for speedy soldering jobs or it can be used to placing delicate components which may require stenciling.
@@ -387,16 +387,18 @@ The T962 oven series of ovens are cheaply produced re-flow ovens so they can be 
 ### Usage and best practices
 A re-flow oven is designed to run for about 7 minutes with its heat up time and cool down time critical to the quality of the jobs they do on the PCB. Due to the fact the oven needed modifications to be used, the following procedure is recommended: 
 
+* Be aware of what is going to be on the board. If plastic or temperature sensitive (e.g. TE MS5803 pressure sensor) components are going to be placed on the board, attach them AFTER using the oven.
+* Use lead-free (e.g. Sn42/Bi57/Ag1) low temperature (melting point ~138°C) solder paste (e.g. [MG Chemicals 4902P-15G](https://www.mgchemicals.com/products/solder-and-accessories/solder-paste/lead-free-solder-paste/4902p-sn42bi57ag1-low-temperature-solder-paste) ). Note that solder paste should be refrigerated for longest shelf life.
+* [Solder Paste and Stenciling](https://www.sparkfun.com/tutorials/58) is a good guide to get started with stenciling.
+* Remember that stenciling may take a few attempts, so if you need to retry simply clean the stencil with rubbing alcohol (as long as this is safe for components). Do not let the rubbing alcohol stay on for too long.
+* Pick a curve appropriate to the solder paste melting point temperature and maximum temperature/time for soldering of components. For the OPEnS Lab oven, Curve #5, with a maximum temperature of 160°C, is recommended.
 * Place two PCB's on below the PCB being used and place them so they allow maximum airflow below and above the PCB of interest.
 * Stay within sight of the oven when using it.
 * When it is finished, be very careful when removing the PCB as it may be hot. Try using a tool to remove the PCB.
-* Be aware of what is going to be on the board. If plastic components are going to be placed on the board, do them after using the oven. 
-* [Solder Paste and Stenciling](https://www.sparkfun.com/tutorials/58) is a good guide to get started with stenciling.
-* Remember that stenciling may take a few attempts, so if you need to retry simply clean the stencil with rubbing alcohol. Do not let the rubbing alcohol stay on for too long.
-
+ 
 ### Safety Considerations
-* Be aware of the temperature sensitivity of what is already on the board and what is being soldered onto the board: 1) if there are plastic components soldered on the PCB, then it may not be advisable to use the oven as they may melt and produce fumes; 2) electronic components may have lower heat tolerances than the maximum temperature of the oven.
-* Do not use the oven repeatedly as it will take time to cool down, allow for 2-3 minutes between each use. 
+* Be aware of the temperature sensitivity of what is already on the board and what is being soldered onto the board: 1) if there are plastic components soldered on the PCB, then it may not be advisable to use the oven as they may melt and produce fumes; 2) electronic components may have lower heat tolerances than the maximum temperature of the oven for the chosen curve.
+* Do not use the oven repeatedly as it will take time to cool down; allow for 2-3 minutes between each use. 
 * Be aware the oven does not contain all of the heat, so the surrounding area will be very hot as well so be careful not to touch or put things around the oven in use.
 </details>
 
