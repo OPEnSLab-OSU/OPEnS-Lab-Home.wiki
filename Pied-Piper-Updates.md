@@ -13,7 +13,9 @@ The new vibration exciter and trap were tested, and the exciter can easily propa
 
 ### 4/27/2020 - Trap Modeled and Printed
 The trap for the Pied Piper has been modeled and printed and is now ready for use. Construction of the full Pied Piper system is underway and is on its way to be ready for full system testing by the following week.
-![TrapSide](https://user-images.githubusercontent.com/48225440/80526371-7cefe000-8947-11ea-9abe-d859c85a8aae.jpg) ![TrapTop](https://user-images.githubusercontent.com/48225440/80526310-66e21f80-8947-11ea-8650-908f03fdbff4.jpg) ![TrapBothTop](https://user-images.githubusercontent.com/48225440/80526210-431ed980-8947-11ea-9b6d-3b45231a6660.jpg) 
+![TrapSide](https://user-images.githubusercontent.com/48225440/80526371-7cefe000-8947-11ea-9abe-d859c85a8aae.jpg) 
+![TrapTop](https://user-images.githubusercontent.com/48225440/80526310-66e21f80-8947-11ea-8650-908f03fdbff4.jpg) 
+![TrapBothTop](https://user-images.githubusercontent.com/48225440/80526210-431ed980-8947-11ea-9b6d-3b45231a6660.jpg) 
 
 **Elijah Shumway**
 
