@@ -16,8 +16,8 @@ Goals:
  1. Ensure the magnet is moving linearly and level with the AS5311 sensor, retaining the distance between the top surface of the magnet and the sensor
  2. Successfully record data from the electronics prototype when connected to the mechanical structure
  3. Run tests on a grapevine for several days to see if data is collected and evaluate the accuracy of the data output
- 4. Improve installation process by installing the device on several vines and adjusting design to accommodate common issues/concerns
-a. Create a thorough implementation guide to accompany the design for field testing
+ 4. Improve installation process by installing the device on several vines and adjusting design to accommodate common issues/concerns 
+ a. Create a thorough implementation guide to accompany the design for field testing
  5. Fix issues with the code/electronics erroneously outputting random numbers
 
 ---
