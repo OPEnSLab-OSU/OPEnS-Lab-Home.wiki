@@ -18,6 +18,7 @@ Goals:
  3. Run tests on a grapevine for several days to see if data is collected and evaluate the accuracy of the data output
  4. Improve installation process by installing the device on several vines and adjusting design to accommodate common issues/concerns, then create a thorough implementation guide to accompany the design for field testing
  5. Fix issues with the code/electronics erroneously outputting random numbers
+6. Provide enclosure for protecting the dendrometer from weather, animals, etc. in the field
 
 ---
 
