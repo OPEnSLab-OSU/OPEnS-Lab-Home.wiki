@@ -2,6 +2,7 @@
 Project Leads: **Elijah Shumway shumwaye@oregonstate.edu**
 
 ## Overview
+![PiedPiper](https://user-images.githubusercontent.com/48225440/89575163-3a5d5f80-d7e2-11ea-9898-0d2952fc3c49.jpg)
 
 The Pied Piper is a microcontroller based system that analyzes incoming vibration signals for the presence of insects on vines, and then plays back a matching mating call to lure the bugs into a trap.
 ### Description
