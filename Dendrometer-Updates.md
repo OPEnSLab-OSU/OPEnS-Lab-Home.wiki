@@ -10,6 +10,8 @@ The design is being refined based on observations and considerations for system 
 
 We are also in the process of integrating the electronics prototype with the mechanical design, as well as testing their combined functionality.
 
+![image](https://user-images.githubusercontent.com/63613841/89564815-6d97f280-d7d2-11ea-9ae6-f970216eedaa.png)
+
 Goals:
  1. Ensure the magnet is moving linearly and level with the AS5311 sensor, retaining the distance between the top surface of the magnet and the sensor
  2. Successfully record data from the electronics prototype when connected to the mechanical structure
