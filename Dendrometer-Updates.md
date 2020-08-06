@@ -20,6 +20,8 @@ Goals:
      a. Create a thorough implementation guide to accompany the design for field testing
  5. Fix issues with the code/electronics erroneously outputting random numbers
 
+---
+
  ### May, 2020 - Mechanical System Progression
 
 Author: Mark Huynh
