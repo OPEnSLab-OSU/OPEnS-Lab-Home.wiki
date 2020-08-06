@@ -6,7 +6,17 @@ Author: Cameron Clonch
 
 A mechanical design is currently being tested, and small adjustments are being made in the process. The design utilizes zero-thermal expansion carbon fiber, mitigating inaccuracies from material behaviors. It also relies on spring tension to create and track movements from diurnal changes in the grapevine. Using a spring-based design prevents friction or other barriers from impeding on the motion created by the diurnal fluctuations. 
 
+The design is being refined based on observations and considerations for system installation/deployment (how easy it is to put on a grapevine and start getting data), stability, electrical compatibility, ease of maintenance and data collection, and improving measurement accuracy by evaluating the dendrometer's interaction with the vine/vine growth.
+
 We are also in the process of integrating the electronics prototype with the mechanical design, as well as testing their combined functionality.
+
+Goals:
+ 1. Ensure the magnet is moving linearly and level with the AS5311 sensor, retaining the distance between the top surface of the magnet and the sensor
+ 2. Successfully record data from the electronics prototype when connected to the mechanical structure
+ 3. Run tests on a grapevine for several days to see if data is collected and evaluate the accuracy of the data output
+ 4. Improve installation process by installing the device on several vines and adjusting design to accommodate common issues/concerns
+     a. Create a thorough implementation guide to accompany the design for field testing
+ 5. Fix issues with the code/electronics erroneously outputting random numbers
 
  ### May, 2020 - Mechanical System Progression
 
