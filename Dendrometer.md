@@ -55,12 +55,12 @@ A feather M0 and Adalogger Featherwing + RTC are used to store data collected by
 
 ### Mechanical Structure - Version 1
 
-The frame was designed using Autodesk Fusion 360 and printed on Fusion3 F410 printer. Brass M2 Heat inserts provide hold for the screws and 30 mm long steel socket head screws are used to 
+The frame was designed using Autodesk Fusion 360 and printed on Fusion3 F410 printer. Brass M2 Heat inserts provide hold for the screws and 30 mm long steel socket head screws are used as well.
 
 ![](https://user-images.githubusercontent.com/43661519/63887283-4feec600-c991-11e9-91b6-2835ca75be49.jpg)<!--- {{ :dendrometer_prototype_1.jpg?300|}} -->
 
 ## Mechanical Structure - Version 2 
-The frame was built using carbon fiber planks and the magnetic is held in place with a tension spring. The band securing the magnet to the spring a being used to track diurnal fluctuations of the grapevine is also made of carbon fiber.
+The frame was built using carbon fiber planks and the magnet is held in place with a tension spring. The mount securing the magnet to the spring is also made of carbon fiber. The magnet moves relative to the side of the vine opposite of where the dendrometer is primarily mounted; this movement corresponds to diurnal fluctuations of the grapevine and is tracked using the magnet/AS5311 sensor.
 
 ## Citations
 
