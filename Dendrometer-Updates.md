@@ -1,5 +1,13 @@
 ## Dendrometer Updates
 
+### August, 2020 - Mechanical System Development
+
+Author: Cameron Clonch
+
+A mechanical design is currently being tested, and small adjustments are being made in the process. The design utilizes zero-thermal expansion carbon fiber, mitigating inaccuracies from material behaviors. It also relies on spring tension to create and track movements from diurnal changes in the grapevine. Using a spring-based design prevents friction or other barriers from impeding on the motion created by the diurnal fluctuations. 
+
+We are also in the process of integrating the electronics prototype with the mechanical design, as well as testing their combined functionality.
+
  ### May, 2020 - Mechanical System Progression
 
 Author: Mark Huynh
