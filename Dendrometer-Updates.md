@@ -4,7 +4,11 @@
 
 Author: Cameron Clonch
 
-The magnet and sensor are working well together and outputting accurate data when tested using a serial monitor. Tests outside are being conducted on the branch of an apple tree to evaluate and refine the SD output and generate further considerations for the user interface/experience in all aspects of system design.
+The magnet and sensor are working well together and outputting accurate data when tested using a serial monitor in a controlled environment. Tests outside are being conducted on the branch of an apple tree to evaluate and refine the SD output and generate further considerations for the user interface/experience in all aspects of system design.
+
+We have adjusted the mechanism for securing the dendrometer to the vine so that the only point of contact for the piece responsible for moving the magnet (the T-shaped part) is at the back of the vine. This will maintain that motion is only being created by one point on the vine, reducing measurement uncertainty that could otherwise be produced by something that squeezes/touches the vine at multiple points. This change also makes installation easier - the piece securing the magnet (and its mount) to the back of the vine slides onto the rods (sandwiching them), then two nuts are used to tighten the apparatus together and against the vine.
+
+We are currently working on adding a feature that provides indication of proper setup so that all parameter requirements for the AS5311 sensor are maintained. We will also continue to perform outdoor tests and work to refine the design so that it is more user friendly and the product/process is easy to repeatedly duplicate.
 
 ![image](https://user-images.githubusercontent.com/63613841/91469055-bed25980-e847-11ea-903f-fe2bbffcedf0.png)
 24 hour test of the dendrometer in an apple tree outside.
