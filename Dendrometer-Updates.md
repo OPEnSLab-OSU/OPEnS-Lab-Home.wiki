@@ -1,6 +1,15 @@
 ## Dendrometer Updates
 
-### August, 2020 - Mechanical System Development
+### August 27, 2020 
+
+Author: Cameron Clonch
+
+The magnet and sensor are working well together and outputting accurate data when tested using a serial monitor. Tests outside are being conducted on the branch of an apple tree to evaluate and refine the SD output and generate further considerations for the user interface/experience in all aspects of system design.
+
+![image](https://user-images.githubusercontent.com/63613841/91469055-bed25980-e847-11ea-903f-fe2bbffcedf0.png)
+24 hour test of the dendrometer in an apple tree outside.
+
+### August 6, 2020 - Mechanical System Development
 
 Author: Cameron Clonch
 
