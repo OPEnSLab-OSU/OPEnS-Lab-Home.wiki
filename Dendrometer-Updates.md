@@ -11,7 +11,7 @@ We have adjusted the mechanism for securing the dendrometer to the vine so that 
 We are currently working on adding a feature that provides indication of proper setup so that all parameter requirements for the AS5311 sensor are maintained. We will also continue to perform outdoor tests and work to refine the design so that it is more user friendly and the product/process is easy to repeatedly duplicate.
 
 ![image](https://user-images.githubusercontent.com/63613841/91469055-bed25980-e847-11ea-903f-fe2bbffcedf0.png)
-24 hour test of the dendrometer in an apple tree outside.
+_24 hour test of the dendrometer in an apple tree outside_
 
 ### August 6, 2020 - Mechanical System Development
 
