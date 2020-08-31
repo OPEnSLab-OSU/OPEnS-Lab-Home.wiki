@@ -12,9 +12,6 @@ The electronics are enclosed in a waterproof "control box" which is attached to 
 
 Six V2 nodes have been deployed in the field and are collecting data. 
 
-![116335895_119823913146682_7544206737062690242_n](https://user-images.githubusercontent.com/12554159/91779438-68984a00-ebaa-11ea-9391-30c33d0f5623.jpg)
-
-
 ## Future
 Version 3 will incorporate 4G networking to increase flexibility of hub sites.
 
