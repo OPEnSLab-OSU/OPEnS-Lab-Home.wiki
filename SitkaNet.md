@@ -3,19 +3,19 @@ Project Leads: **Max Chu**
 
 ## Overview
 
-The SitkaNet project is a collaboration with Dr. Josh Roering and Dr. Annette Patton from the Department of Earth Sciences at the University of Oregon to gather and study soil and weather data to better understand the conditions that cause landslides. Each sensor node measures soil moisture and temperature, atmospheric pressure and temperature, humidity, well pressure, and rainfall. The node transmits the data wirelessly over LORA to hub which upload the data in real time. 
+The SitkaNet project is a collaboration with Dr. Josh Roering and Dr. Annette Patton from the Department of Earth Sciences at the University of Oregon to gather and study soil and weather data to better understand the conditions that cause landslides. Each sensor node measures soil moisture and temperature, atmospheric pressure and temperature, humidity, well pressure, and rainfall. The node transmits the data wirelessly over LORA to hubs which upload the data in real time. 
 
 ![image](https://user-images.githubusercontent.com/12554159/73896698-9eee3080-4838-11ea-9ad2-3f493481a988.png)
 
 ### Description
-The electronics are enclosed in a waterproof PVC "control box" which is attached to the top of the well pipe. The nodes are battery-powered, and transmit data wireless over the LORA communication protocol. Each node has 4 low cost soil moisture sensors as well as 2 pre-calibrated, expensive soil moisture sensors. This allows us to calibrate the lower cost sensors against the more expensive ones and lowers the cost of each node. The soil moisture sensors are buried at different depths in the soil up to 1m. Additionally, there is a well pipe installed into the soil with a pressure sensor at the bottom. This acts as a piezometer and measures groundwater levels. Within the control box, there is a temperature, humidity, and atmospheric pressure sensor. 
+The electronics are enclosed in a waterproof "control box" which is attached to the top of the well pipe. The nodes transmit data wirelessly over the LORA communication protocol and are designed to last over six months on battery power. Each node has a variety of sensors to measure soil moisture, temperature, humidity, rainfall, barometric pressure, and water table. The control box also houses an SD card for data backup.
 
-## Version 1 Outcomes
+## Version 2 Outcomes
 
-We were able to successfully gather data from the nodes, but the battery life of the nodes were much shorter than expected. Additionally, some of the sensors have failed due to water exposure. 
+Six V2 nodes have been deployed in the field and are collecting data. 
 
 ## Future
-Version 2 has been designed and built. The system is currently undergoing field testing in preparation for deployment in Sitka, Alaska in Summer 2020. We are also working on writing an article for the HardwareX journal.
+Version 3 will incorporate 4G networking to increase flexibility of hub sites.
 
 ## Resource List
 
