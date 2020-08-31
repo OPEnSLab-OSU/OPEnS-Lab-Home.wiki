@@ -13,5 +13,8 @@
 
  ### November 6, 2019 - V2 Development
  Version 2 is being developed. The first prototype should be done and ready to test by December 13. 
+
+### October 2019 - Version 1 Outcomes
+We were able to successfully gather data from the nodes, but the battery life of the nodes were much shorter than expected. Additionally, some of the sensors have failed due to water exposure.
  
  **Max Chu**`
