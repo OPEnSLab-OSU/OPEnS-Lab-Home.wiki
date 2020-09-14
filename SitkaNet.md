@@ -3,16 +3,24 @@ Project Leads: **Max Chu**
 
 ## Overview
 
-The SitkaNet project is a collaboration with Dr. Josh Roering and Dr. Annette Patton from the Department of Earth Sciences at the University of Oregon to gather and study soil and weather data to better understand the conditions that cause landslides. Each sensor node measures soil moisture and temperature, atmospheric pressure and temperature, humidity, well pressure, and rainfall. The node transmits the data wirelessly over LORA to hubs which upload the data in real time. 
+The SitkaNet project is a collaboration with Dr. Josh Roering and Dr. Annette Patton from the Department of Earth Sciences at the University of Oregon to gather and study soil and weather data to better understand the conditions that cause landslides. The goal of the project is to create a customized in-situ sensor system that allows for multiple potential landslide initiaon points to be monitored. Existing solutions are costly, bulky, and hard to install, limiting the number of sites that can be instrumented. Each sensor node measures soil moisture and temperature, atmospheric pressure and temperature, humidity, well pressure, and rainfall. The node transmits the data wirelessly over LoRa to a internet connected hub which uploads the data in real time. 
 
 ![image](https://user-images.githubusercontent.com/12554159/73896698-9eee3080-4838-11ea-9ad2-3f493481a988.png)
 
 ### Description
-The electronics are enclosed in a waterproof "control box" which is attached to the top of the well pipe. The nodes transmit data wirelessly over the LORA communication protocol and are designed to last over six months on battery power. Each node has a variety of sensors to measure soil moisture, temperature, humidity, rainfall, barometric pressure, and water table. The control box also houses an SD card for data backup.
+Each node houses three METER Group Teros 11 soil moisture sensors, three Adafruit STEMMA soil moisture sensors, two TE MS580302BA01 pressure and temperature sensors, an Adafruit SHT31D humidity sensor, a MMA8451 accelerometer, a Davis Instruments rainfall tipping bucket, and the control electronics and the batteries to power everything. The six soil moisture sensors are used to measure the saturation of the soil at different depths. The combination of industry proven Teros sensors and the hobbyist-grade STEMMA sensors allows for a reduction of cost without sacrificing accurate data. The STEMMA sensors were ruggedized and calibrated to the Teros sensors. One of the two pressure sensors and the humidity sensor measure the atmospheric conditions around the node. The other pressure sensor is used as a piezometer at the bottom of a one meter deep well pipe to measure the water table. A tipping bucket provides localized rainfall measurements. The accelerometer is constantly monitoring for any sudden movement to the node, which would indicate the area around the node is involved in a landslide. A microSD card is used to back up data and a real time clock provides timestamps for the data. The electronics are enclosed in a modified Pelican case which provides protection from wildlife and weather and is mounted to the top of a well pipe. The nodes transmit data wirelessly over the LoRa communication protocol and are designed to last over six months on battery power. Every five minutes, the node wakes up from a deep sleep mode, measurements from the sensors are taken, recorded to the microSD card, and transmitted to the hub which uploads the data to [this spreadsheet](https://docs.google.com/spreadsheets/d/1nBGiT9xXEZUDem4QkzAX9yA6SecjO0sqbVakNFKzRA4/edit#gid=1456141535)
+
+The node is based around the Arduino-compatible Adafruit Feather M0 with RFM95 LoRa Radio. A [Hypnos Board](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos) allows sensors to be fully powered down when not in use. Code for the SitkaNet is built using the [LOOM](https://github.com/OPEnSLab-OSU/Loom) project.
+
+![image](https://user-images.githubusercontent.com/12554159/93101165-cde64380-f65e-11ea-9cfb-43fd6f674e7c.png)
 
 ## Version 2 Outcomes
 
 Six V2 nodes have been deployed in the field and are collecting data. 
+
+![NodeLocations_200909](https://user-images.githubusercontent.com/12554159/93100738-5e705400-f65e-11ea-8eae-e0453d538e97.jpg)
+![IMG_1958](https://user-images.githubusercontent.com/12554159/93101072-b3ac6580-f65e-11ea-9a59-62b49650e702.jpeg)
+![IMG_1240](https://user-images.githubusercontent.com/12554159/93101088-b6a75600-f65e-11ea-8123-db8dd6b75c5a.jpeg)
 
 ## Future
 Version 3 will incorporate 4G networking to increase flexibility of hub sites.
