@@ -367,6 +367,7 @@ will adhere to the bed of the printer. An angled face will not work very well.
 * [Creating PDFs of your Board profile](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Creating-PDFs-of-your-board-file)
 * [Footprint and 3D package generator](https://www.element14.com/community/events/5368/l/uncovering-the-mysteries-of-the-autodesk-eagle-library-editor)
 * [Best Design Practices](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/PCB-Best-Practices)
+* [Modified Feather M0 Footprint](https://github.com/OPEnSLab-OSU/modifiedFeatherM0)
 
 ### Troubleshooting
 * [Hiding Air Wires](https://www.element14.com/community/thread/34994/l/how-do-i-hide-the-gnd-air-wires?displayFullThread=true)
