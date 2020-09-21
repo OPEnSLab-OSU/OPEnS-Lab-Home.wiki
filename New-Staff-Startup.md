@@ -1,12 +1,12 @@
 # New Staff Startup
-Welcome new OPEnS Lab staff member, We are excited to have you join our team! Follow these four steps to be fully integrated as a lab employee.
+Welcome new OPEnS Lab staff member! We are excited to have you join our team. Follow these four steps to be fully integrated as a lab employee.
 
 Read our OPEnS Staff Expectations. [This document is still in development] 
 
-If you have any questions about the steps below, feel free to contact Sam at edwarsam@oregonstate.edu 
+If you have any questions about the steps below, feel free to contact Cara Walter (cara.walter@oregonstate.edu) 
 
 ## Step 1: Become an Employee
-Before we can get you in the lab and working on a project, you need to become an OSU employee. You should receive an email from Dr. Chet Udell that will connect you with Jennifer Cohen who will send your information to OSU's HR. You will then receive correspondence from HR to get hired. It could take up to a week for them to send you an email.
+Before we can get you in the lab and working on a project, you need to become an OSU employee. You should receive an email from Dr. Chet Udell that will connect you with Jennifer Cohen (Administrative Manager for BEE) who will send your information to OSU's HR. You will then receive correspondence from HR to get hired. It could take up to a week for them to send you an email.
 
 **DO NOT move on to step 2 until you have completed this step. You cannot start work until the date HR specifies you are cleared to work.**
 
@@ -16,35 +16,36 @@ In the meantime, explore our wiki pages and read these documents:
 * [Information on break periods and leave for OSU student workers](https://fa.oregonstate.edu/stu-manual/800-workplace-expectations-and-conduct/802-break-periods-and-leave)
 * [OPEnS Promotion Guide](https://docs.google.com/document/d/1tpdgMz_eZvNKPUxLcHLdDpBroH3KhekemQE-MRYhD7U/edit?usp=sharing), This document outlines different titles you can achieve as an employee at the OPEnS Lab and gives an outline for creating a portfolio that will be reviewed to determine if you qualify for different titles.
 
-## Step 2: Safety information/Training
-Note that time spent on safety training should be logged as working hours.
-
-Print off this [Safety Acknowledgement Form](https://drive.google.com/open?id=1dyxM1iMZZ2xx90HS-TdvrltJaDRFsT9m) and complete the trainings linked on it. Be sure to fill out any and all surveys, acknowledgements, or quizzes at the end of trainings. Send Cara (cara.walter@oregonstate.edu) completion certificates.
-Contact Chet at udellc@oregonstate.edu when you have completed all the training and need to be walked through the "Emergency Preparations" section of the document.
-
-You will also need to read through the [OPEnS Lab Safety Page](http://www.open-sensing.org/access-safety) and take this [Written Knowledge Survey](https://docs.google.com/forms/d/e/1FAIpQLScoTpm1507ci6YLGxz3pnyrdpBdVuaXsf0t_e6RNtvm7aBTdw/viewform?c=0&w=1) about it. If you do not get 100% on your first try, re-take the survey until you do.
-
-Lastly, orient yourself with our specific [Shop Safety Rules](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Shop-Safety-Rules).
-
-If you have any questions about the safety acknowledgement form or the safety training, contact Cara at cara.walter@oregonstate.edu
-
-## Step 3: Get Oriented with OPEnS
-After you are hired and have completed all of your safety training, send Cara a message at cara.walter@oregonstate.edu to get access to lab and project resources including:
+On your start date, Cara Walter will give you access to lab and project resources including:
 * OPEnS Shared Google Drive
 * Github 
 * Basecamp (our project management resource)
 * The OPEnS Lab email list (for department related correspondence)
-* Adding your OSU ID to the lab door lock.
-
-Cara will also provide you with a project notebook.
 
 Read this document about [OPEnS Sites and Management Tools](https://docs.google.com/document/d/1SlreY52utJPd_L6BULHL6a4MImPD6i7Qg_wVPJRFQPo/edit?usp=sharing) to understand how we use all the items listed above.
 
-Read our [Ordering Guide](https://docs.google.com/document/d/1Z1Q1gteIotG0Ul7ixT4jTEZXGhDZROnQgfxBPnUYz-o/edit?usp=sharing).
+## Step 2: Safety information/Training
+Only begin this step on or after your start date. Note that time spent on safety training should be logged as working hours.
+
+Print off this [Safety Acknowledgement Form](https://drive.google.com/open?id=1dyxM1iMZZ2xx90HS-TdvrltJaDRFsT9m) and complete the trainings linked on it. Be sure to fill out any and all surveys, acknowledgements, or quizzes at the end of trainings. Send Cara (cara.walter@oregonstate.edu) completion certificates.
+Contact Chet at udellc@oregonstate.edu when you have completed all the training and need to be walked through the "Emergency Preparations" section of the document.
+
+Please read through the [OPEnS Lab Safety Page](http://www.open-sensing.org/access-safety) and take this [Written Knowledge Survey](https://docs.google.com/forms/d/e/1FAIpQLScoTpm1507ci6YLGxz3pnyrdpBdVuaXsf0t_e6RNtvm7aBTdw/viewform?c=0&w=1) about it. If you do not get 100% on your first try, re-take the survey until you do.
+
+Lastly, orient yourself with our specific [Shop Safety Rules](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Shop-Safety-Rules).
+
+There are additional considerations for work associated with COVID-19. Prior to coming into the lab after your start date, please review the current guidance from the [BEE department](https://drive.google.com/file/d/1K8RsnMvfrN70o7m8CdBdEQvJLHTXb788/view?usp=sharing) and for the [lab](https://drive.google.com/file/d/1BCnvfBmjHC-ssEBqgF6yWw--5C82lyq7/view?usp=sharing) for operations during COVID-19. You will need to complete the [Pandemic training in Bridge](https://oregonstate.bridgeapp.com/learner/programs/32170db5/enroll).
+
+If you have any questions about the safety acknowledgement form or the safety training, contact Cara at cara.walter@oregonstate.edu
+
+## Step 3: Get Oriented with OPEnS
+After you are hired and have completed all of your safety training, send Cara a message at cara.walter@oregonstate.edu to get physical access to the lab via your OSU ID. As stated in the OPEnS Research Resumption Plan, current use of lab spaces is restricted to tasks that cannot be effectively completed elsewhere (e.g. soldering, 3D printing, oscilloscope use, laser cutting, machine shop use). Please connect with Chet, Cara, and/or your project lead to determine how and where to do work for your project. 
 
 Take a peek at the [project wiki pages](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki) to familiarize yourself with all the projects being worked on at the lab.
 
-Find out when our mandatory lab maintenance and full lab meetings are for the current term. Any of our staff members should be able to tell you when these are, or you can reach out to [Sam](edwarsam@oregonstate.edu). Note that these meetings are mandatory, but exceptions are made for class/schedule conflicts. If you can not make the full lab meeting, you need to contact Chet via a Basecamp ping with 140 characters, prior to the meeting time, outlining what you are working on at that time. If you cannot make the lab maintenance time, make sure to spend time during the week cleaning stations you work at. That being said, you should always clean stations after using them. Make sure to put away anything you have been working on in the lab or expect it to be cleaned up into a undetermined location by someone else.
+Read our [Ordering Guide](https://docs.google.com/document/d/1Z1Q1gteIotG0Ul7ixT4jTEZXGhDZROnQgfxBPnUYz-o/edit?usp=sharing).
+
+Find out when our mandatory lab maintenance (not currently occurring), full lab meetings, and individual project meetings are for the current term. Any of our staff members should be able to tell you when these are, or you can reach out to [Cara](cara.walter@oregonstate.edu). Note that these meetings are mandatory, but exceptions are made for class/schedule conflicts. If you can not make the full lab meeting, you need to contact Chet via a Basecamp ping with 140 characters, prior to the meeting time, outlining what you are working on at that time. If you cannot make the lab maintenance time, make sure to spend time during the week cleaning stations you work at. That being said, you should always clean stations after using them. Make sure to put away anything you have been working on in the lab or expect it to be cleaned up into a undetermined location by someone else.
 
 
 ### Setting Up a New Project
@@ -59,4 +60,4 @@ If you are setting up a new project at the lab as you are joining, you will also
 There are just a couple steps left before you can get working!
 * Determine your weekly work schedule and send it to Cara at cara.walter@oregonstate.edu so she can add it to the [lab schedule](http://www.open-sensing.org/lab-calendar).
 * Send Cara a photo of yourself, a quick blurb about yourself, and a [media release form](https://drive.google.com/file/d/1X7ucc7KeTrhVPt_Ihsjt_rkRxow6b4Bh/view?usp=sharing) so we can add you to our [staff page](http://www.open-sensing.org/team).
-* If you haven't gotten your ID card programmed for lab access yet, contact Cara again and let her know you still need it done.
+* In the current conditions, the number of people in each of our spaces at a time are restricted, and masks must be worn when there is more than one person in a space. For contract tracing and to ensure that we do not overbook our spaces, all expected and actual use of our physical spaces on campus must be logged through our scheduling [Google Sheet](https://docs.google.com/spreadsheets/d/1YpXMb1FM2_8wZnpSMjJnhw4cOyFBwne7EwDY10-vvjo/edit?usp=sharing). There is a QR code posted on the entrance to each of our spaces that goes to this spreadsheet to facilitate logging in person.
