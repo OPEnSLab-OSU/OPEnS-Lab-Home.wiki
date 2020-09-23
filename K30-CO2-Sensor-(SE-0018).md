@@ -60,10 +60,10 @@ The above image is the layout of the MO feather board. The following list must b
 - **MO** --> **Sensor**
 - **USB** --> **G+**
 - **GND** --> **G0**
-- **D12** --> **TxD**
+- **D13** --> **TxD**
 - **D11** --> **RxD**
 
-**Note**: D12 and D11 are labeled as 12 and 11 in the image above. 
+**Note**: D13 and D11 are labeled as 13 and 11 in the image above. 
 
 Once you wire them correctly, you will get the following lights on the K30 sensor. 
 
@@ -105,8 +105,8 @@ LoomFactory<
 
 LoomManager Loom{ &ModuleFactory };
 
-// Create Serial SERCOM for K30 Sensor: RX pin 12, TX pin 11
-Uart Serial2 = Uart(&sercom1, 12, 11, SERCOM_RX_PAD_3, UART_TX_PAD_0);
+// Create Serial SERCOM for K30 Sensor: RX pin 13, TX pin 11
+Uart Serial2 = Uart(&sercom1, 13, 11, SERCOM_RX_PAD_1, UART_TX_PAD_0);
 
 void setup() {
   
@@ -116,9 +116,9 @@ void setup() {
   Loom.parse_config(json_config);
   Loom.print_config();
 
-  //Assign pins 10 & 11 SERCOM functionality
+  //Assign pins 13 & 11 SERCOM functionality
   pinPeripheral(11, PIO_SERCOM);
-  pinPeripheral(12, PIO_SERCOM);
+  pinPeripheral(13, PIO_SERCOM);
   
   Loom.K30().set_serial(&Serial2);
 
