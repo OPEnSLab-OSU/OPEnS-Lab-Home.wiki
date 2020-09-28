@@ -443,22 +443,3 @@ Potting Compound, Dispensing Gun, and Mixing Nozzle:
 <img src="https://user-images.githubusercontent.com/12554159/74359987-1b24ce80-4d79-11ea-8d81-3726101f20b4.jpg" width="400">
 
 </details>
-
-## Staff Promotions
-[Promotion Guide](https://docs.google.com/document/d/1tpdgMz_eZvNKPUxLcHLdDpBroH3KhekemQE-MRYhD7U/edit?usp=sharing)
-
-## Project Management Resources
-<details>
-<summary>Show More</summary><br>
-
-[Guide to making a timeline on Google Sheets](https://www.officetimeline.com/make-timeline/google-docs#manually-google-docs)
-
-[Ordering Guide](https://docs.google.com/document/d/1Z1Q1gteIotG0Ul7ixT4jTEZXGhDZROnQgfxBPnUYz-o/edit?usp=sharing)
-
-### Project Tracking Whiteboard:
-
-* [Project Tracking Whiteboard How to Guide](https://docs.google.com/document/d/1my7oF4pQ56UgXuu1NRsH5eWJrzBh2Fytemxv991NpC4/edit)
-* [Achievement Descriptions](https://docs.google.com/document/d/1TSKqpZSSkIp2dsMgPNSU8CucFxExqjkTbpdKHn0gIAI/edit?usp=sharing)
-* [Guide for mood indicators](https://docs.google.com/document/d/1sgIc62XEto6Ge7s4Q-3j60E-GheWiosiPfC-aUIQuyw/edit?usp=sharing)
-
-</details>
