@@ -1,6 +1,6 @@
 ### [Home](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki)
 
-### [Publications](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Publications)
+### [Publications](https://ctemps.org/opens-lab-environmental-sensing)
 
 ### [Project Progression Guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Project-Progression)
 
