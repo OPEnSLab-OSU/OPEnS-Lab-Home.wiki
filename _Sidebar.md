@@ -2,7 +2,7 @@
 
 ### [Publications](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Publications)
 
-### [OPEnS Project Progression Guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Project-Progression)
+### [Project Progression Guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Project-Progression)
 
 ### Projects
 * [CRES](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/CRES)
