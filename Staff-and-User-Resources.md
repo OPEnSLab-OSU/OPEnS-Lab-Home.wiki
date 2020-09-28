@@ -6,26 +6,6 @@
 
 *  [OPEnS Lab Safety Page](http://www.open-sensing.org/access-safety)
 
-
-## Staff Promotions
-[Promotion Guide](https://docs.google.com/document/d/1tpdgMz_eZvNKPUxLcHLdDpBroH3KhekemQE-MRYhD7U/edit?usp=sharing)
-
-## Project Management Resources
-<details>
-<summary>Show More</summary><br>
-
-[Guide to making a timeline on Google Sheets](https://www.officetimeline.com/make-timeline/google-docs#manually-google-docs)
-
-[Ordering Guide](https://docs.google.com/document/d/1Z1Q1gteIotG0Ul7ixT4jTEZXGhDZROnQgfxBPnUYz-o/edit?usp=sharing)
-
-### Project Tracking Whiteboard:
-
-* [Project Tracking Whiteboard How to Guide](https://docs.google.com/document/d/1my7oF4pQ56UgXuu1NRsH5eWJrzBh2Fytemxv991NpC4/edit)
-* [Achievement Descriptions](https://docs.google.com/document/d/1TSKqpZSSkIp2dsMgPNSU8CucFxExqjkTbpdKHn0gIAI/edit?usp=sharing)
-* [Guide for mood indicators](https://docs.google.com/document/d/1sgIc62XEto6Ge7s4Q-3j60E-GheWiosiPfC-aUIQuyw/edit?usp=sharing)
-
-</details>
-
 ## Electronics, An Overview
 <details>
 <summary>Show More</summary><br>
@@ -280,17 +260,9 @@ will adhere to the bed of the printer. An angled face will not work very well.
 * The printer will begin a heatup cycle; this should take several minutes. You are required to stay until the first layer is done printing. If the plastic is not adhering to the bed or if something goes wrong, stop the print and talk to a lab technician.
 
 **Additional Resources**
-* [About the Fusion3 F400](https://www.fusion3design.com/f410-3d-printer/)
-* [Certified Materials](https://www.fusion3design.com/material-options/)
-* [Fusion3 F400 manuals](https://www.fusion3design.com/manuals/)
+* [Certified Materials](https://www.fusion3design.com/3d-printer-filament/)
+* [Fusion3 F400 manuals](https://www.fusion3design.com/fusion3-f400-manuals-downloads/)
 * [Fusion3 3D printing tips](https://www.fusion3design.com/3d-printing-tips/)
-* [Free Training Classes](https://www.fusion3design.com/live-customer-training-classes/?utm_source=F410+Customers&utm_campaign=a3be1b0302-EMAIL_CAMPAIGN_2018_10_14_11_13_COPY_01&utm_medium=email&utm_term=0_e15ce5ef5a-a3be1b0302-337897269;)
-
-**Maintenance for Fusion 3 F400**
-* [Materials List](https://www.fusion3design.com/3d-printer-filament/?utm_source=F410+Customers&utm_campaign=a3be1b0302-EMAIL_CAMPAIGN_2018_10_14_11_13_COPY_01&utm_medium=email&utm_term=0_e15ce5ef5a-a3be1b0302-337897269;)
-* [Maintenance Guide](https://www.fusion3design.com/wp-content/uploads/2019/05/F410-Maintenance-Guide-2019.05.18.pdf?utm_source=F410+Customers&utm_campaign=a3be1b0302-EMAIL_CAMPAIGN_2018_10_14_11_13_COPY_01&utm_medium=email&utm_term=0_e15ce5ef5a-a3be1b0302-337897269;)
-* [Maintenance Checklist](https://fusion3design.us3.list-manage.com/track/click?u=545bfd195787bb7731e874a9b&id=f0b0fbcd5a&e=87f965d39a)
-</details>
 
 <details>
 <summary>Printing with Form 2</summary><br>
@@ -468,3 +440,24 @@ Potting Compound, Dispensing Gun, and Mixing Nozzle:
 6. Squeeze the handle of the dispensing gun and fill up the mold until the PCB is completely covered. Leave the sensor undisturbed to 24 hours to cure.
 <img src="https://user-images.githubusercontent.com/12554159/74359979-195b0b00-4d79-11ea-89d6-b24bcf4b354d.jpg" width="300">
 <img src="https://user-images.githubusercontent.com/12554159/74359987-1b24ce80-4d79-11ea-8d81-3726101f20b4.jpg" width="400">
+
+</details>
+
+## Staff Promotions
+[Promotion Guide](https://docs.google.com/document/d/1tpdgMz_eZvNKPUxLcHLdDpBroH3KhekemQE-MRYhD7U/edit?usp=sharing)
+
+## Project Management Resources
+<details>
+<summary>Show More</summary><br>
+
+[Guide to making a timeline on Google Sheets](https://www.officetimeline.com/make-timeline/google-docs#manually-google-docs)
+
+[Ordering Guide](https://docs.google.com/document/d/1Z1Q1gteIotG0Ul7ixT4jTEZXGhDZROnQgfxBPnUYz-o/edit?usp=sharing)
+
+### Project Tracking Whiteboard:
+
+* [Project Tracking Whiteboard How to Guide](https://docs.google.com/document/d/1my7oF4pQ56UgXuu1NRsH5eWJrzBh2Fytemxv991NpC4/edit)
+* [Achievement Descriptions](https://docs.google.com/document/d/1TSKqpZSSkIp2dsMgPNSU8CucFxExqjkTbpdKHn0gIAI/edit?usp=sharing)
+* [Guide for mood indicators](https://docs.google.com/document/d/1sgIc62XEto6Ge7s4Q-3j60E-GheWiosiPfC-aUIQuyw/edit?usp=sharing)
+
+</details>
