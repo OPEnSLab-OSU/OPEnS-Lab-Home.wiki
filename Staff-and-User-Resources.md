@@ -1,4 +1,4 @@
-# Staff and User Resources
+# Utilizing the OPEnS Lab
 
 ## Quick Safety References
 
