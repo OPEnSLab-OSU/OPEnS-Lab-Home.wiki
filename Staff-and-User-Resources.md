@@ -263,6 +263,7 @@ will adhere to the bed of the printer. An angled face will not work very well.
 * [Certified Materials](https://www.fusion3design.com/3d-printer-filament/)
 * [Fusion3 F400 manuals](https://www.fusion3design.com/fusion3-f400-manuals-downloads/)
 * [Fusion3 3D printing tips](https://www.fusion3design.com/3d-printing-tips/)
+</details>
 
 <details>
 <summary>Printing with Form 2</summary><br>
