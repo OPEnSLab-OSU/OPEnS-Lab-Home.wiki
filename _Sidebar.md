@@ -15,6 +15,7 @@
 * [HyperRail](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/HyperRail)
 * [Hypnos](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos)
 * [Loom](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom)
+  * [Getting Started](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Getting-Acquainted-with-Loom)
   * [Loom Deployment Guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom-Deployment-Guide)
 * [OPEnSampler](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnSampler)
 * [Pied Piper](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Pied-Piper)
@@ -42,7 +43,7 @@
   * [PCB Design](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#pcb-design)
   * [Reflow Oven](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#reflow-oven)
   * [Sensor Potting](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#sensor-potting-guide)
-* Staff Resources
+* [Staff Resources](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Staff-Resources)
   * [New Staff Startup](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/New-Staff-Startup)
   * [Ordering Guide](https://docs.google.com/document/d/1Z1Q1gteIotG0Ul7ixT4jTEZXGhDZROnQgfxBPnUYz-o/edit?usp=sharing)
   * [Field work/travel](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Field-Work-and-Travel-Checklist)
