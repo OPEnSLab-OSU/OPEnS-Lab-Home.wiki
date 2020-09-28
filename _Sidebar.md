@@ -47,8 +47,9 @@
   * [New Staff Startup](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/New-Staff-Startup)
   * [Ordering Guide](https://docs.google.com/document/d/1Z1Q1gteIotG0Ul7ixT4jTEZXGhDZROnQgfxBPnUYz-o/edit?usp=sharing)
   * [Field work/travel](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Field-Work-and-Travel-Checklist)
-  * [Promotion](https://docs.google.com/document/d/1tpdgMz_eZvNKPUxLcHLdDpBroH3KhekemQE-MRYhD7U/edit?usp=sharing)
+  * [Promotion Guide](https://docs.google.com/document/d/1tpdgMz_eZvNKPUxLcHLdDpBroH3KhekemQE-MRYhD7U/edit?usp=sharing)
 
 ### Wiki editing
 * [Contribute to the Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Contribute)
 * [Project Template](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Project-Template)
+* [Update Template](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Update-Template)
