@@ -1,12 +1,14 @@
-1. Must use the “Buddy System”. If you are by yourself in the shop your access will be terminated.
+Review and follow all guidelines in the [OSU Shop Safety Instructions](https://ehs.oregonstate.edu/sites/ehs.oregonstate.edu/files/pdf/si/shop_safety_si049.pdf)
 
-2. Never use machinery if you have not been properly trained and your knowledge of the machinery verified.
+1. Must use the “Buddy System”. If you are by yourself in the shop, your access will be terminated.
 
-3. Report ALL injuries (even “minor”) to the main office promptly!
+2. Never use machinery if you have not been properly trained and your knowledge of the machinery verified. 
+
+3. Report ALL injuries (even “minor”) to the main office (Gilmore 116) promptly!
 
 4. Report ALL unsafe conditions, actions, or near-miss incidents to the main office immediately.
 
-5. The use of alcohol or drugs prior to the use of shop machinery is strictly forbidden and is grounds for suspension or termination of shop access privileges. Be aware of other situations which may impair your ability to work safely, including illness,    tiredness, stress, hurrying, or the use of medication that could make you drowsy.
+5. The use of alcohol or drugs prior to the use of shop machinery is strictly forbidden and is grounds for suspension or termination of shop access privileges. Be aware of other situations which may impair your ability to work safely, including illness, tiredness, stress, hurrying, or the use of medication that could make you drowsy.
 
 6. No horseplay allowed. Do not distract anyone using equipment.
 
@@ -30,7 +32,7 @@
 
 16.   Never remove chips and shavings from machines with your bare hands. Always use a brush or a hook.
 
-17.   Clean up after yourself! Return tools to their appropriate location before you leave each day. Clean the areas and equipment of all sawdust to avoid fire hazards. If      you leave a mess, your shop access will be suspended or terminated.
+17.   Clean up after yourself! Return tools to their appropriate location before you leave each day. Clean the areas and equipment of all sawdust to avoid fire hazards. If you leave a mess, your shop access will be suspended or terminated.
 
 18.   Allow machines to come to a complete stop and disconnect the power before oiling, cleaning, or adjusting.
 
