@@ -2,6 +2,8 @@
 
 ### [Publications](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Publications)
 
+### [OPEnS Project Progression Guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Project-Progression)
+
 ### Projects
 * [CRES](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/CRES)
 * [Dendrometer](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Dendrometer)
@@ -29,26 +31,22 @@
 * [Archived Project Blogs](http://agsci-labs.oregonstate.edu/openslab/)
 
 ### Resources
-* [General Resources](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/General-Resources)
-  * [IDE Setup](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/IDE-setup)
-* [Sample Code](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Sample-Code)
-* [Staff and User Resources](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources)
-  * [OPEnS Lab Access and Safety](http://www.open-sensing.org/access-safety)
+* [Utilizing the OPEnS Lab](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources)
+  * [Access and Safety](http://www.open-sensing.org/access-safety)
   * [Machine Shop Safety Rules](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Shop-Safety-Rules)
   * [Electronics Overview](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#electronics-an-overview)
-  * [Sensors/Actuators Commonly Used in OPEnS Lab](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#sensorsactuators-commonly-used--opens-lab)
-  * [3D Printing in OPEnS Lab](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#3d-printing-an-overview)
-  * [Laser Cutting in OPEnS Lab](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#laser-cutter)
+  * [Sensors/Actuators](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#sensorsactuators-commonly-used--opens-lab)
+  * [Arduino IDE Setup](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/IDE-setup)
+  * [3D Printing](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#3d-printing-an-overview)
+  * [Laser Cutting](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#laser-cutter)
   * [PCB Design](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#pcb-design)
   * [Reflow Oven](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#reflow-oven)
-  * [Sensor Potting Guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#sensor-potting-guide)
-  * Staff
-    * [New Staff Startup](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/New-Staff-Startup)
-    * [OPEnS Project Progression](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Project-Progression)
-      * [Project Management Resources](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#project-management-resources)
-      * [OPEnS Staff Ordering Guide](https://docs.google.com/document/d/1Z1Q1gteIotG0Ul7ixT4jTEZXGhDZROnQgfxBPnUYz-o/edit?usp=sharing)
-    * [Field work/travel check list](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Field-Work-and-Travel-Checklist)
-    * [Promotion Guide](https://docs.google.com/document/d/1tpdgMz_eZvNKPUxLcHLdDpBroH3KhekemQE-MRYhD7U/edit?usp=sharing)
+  * [Sensor Potting](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#sensor-potting-guide)
+* Staff Resources
+  * [New Staff Startup](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/New-Staff-Startup)
+  * [Ordering Guide](https://docs.google.com/document/d/1Z1Q1gteIotG0Ul7ixT4jTEZXGhDZROnQgfxBPnUYz-o/edit?usp=sharing)
+  * [Field work/travel](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Field-Work-and-Travel-Checklist)
+  * [Promotion](https://docs.google.com/document/d/1tpdgMz_eZvNKPUxLcHLdDpBroH3KhekemQE-MRYhD7U/edit?usp=sharing)
 
 ### Wiki editing
 * [Contribute to the Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Contribute)
