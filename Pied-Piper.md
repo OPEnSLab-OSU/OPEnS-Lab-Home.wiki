@@ -42,9 +42,10 @@ This set up limits the incoming signal to a max Vrms of .1 volt, and a minimum o
 
 <img src="https://user-images.githubusercontent.com/48225440/85334031-72f1e580-b48f-11ea-8611-ae2e9f548997.jpg" width=300 align=left>
 <img src="https://user-images.githubusercontent.com/48225440/85334136-9a48b280-b48f-11ea-9ee5-36bbc0a93faf.jpg" width=300 align=right>
-![top_unpop](https://user-images.githubusercontent.com/48225440/85334031-72f1e580-b48f-11ea-8611-ae2e9f548997.jpg)
+
+
 ![top_pop](https://user-images.githubusercontent.com/48225440/85334084-87ce7900-b48f-11ea-8eb9-a11ad2623538.jpg)
-![bottom_unpop](https://user-images.githubusercontent.com/48225440/85334136-9a48b280-b48f-11ea-9ee5-36bbc0a93faf.jpg)
+
 ![bottom_pop](https://user-images.githubusercontent.com/48225440/85334202-af254600-b48f-11ea-9825-9f2631edcd79.jpg)
 
 ## Trap
