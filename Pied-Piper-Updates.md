@@ -1,10 +1,18 @@
 ## Pied Piper Updates | [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Pied-Piper) | [Github](https://github.com/OPEnSLab-OSU/PiedPiper)
 
+### 9/25/2020 - Second Field Test
+Second round of testing is currently being conducted to address some of the issues identified in the initial field testing. Additionally, battery capacity will be measured to determine project lifetime.
+
+<img src="https://user-images.githubusercontent.com/48225440/94725402-8aebc780-0310-11eb-87c6-12966367138a.png" width=300>
+<img src="https://user-images.githubusercontent.com/48225440/94725489-b2429480-0310-11eb-88de-96a18c0ed545.png" width=300>
+
+**Elijah Shumway**
+
 ### 9/3/2020 - First Field Test
 Two Pied Piper systems were placed out for field testing at Stag Hollow Vineyards. During this phase of testing, the Pied Piper was left in full detection mode to attempt to determine the presence of and attract treehoppers from the grape vines. One system was attached directly to a vine on the vineyard, while another was attached to a crab apple tree directly adjacent to the property
 
 <img src="https://user-images.githubusercontent.com/48225440/93123015-51faf400-f67c-11ea-934e-7e7d3db46779.png" width=300 align=left>
-<img src="https://user-images.githubusercontent.com/48225440/93123310-bae26c00-f67c-11ea-9d1d-0934d7669093.png" width=348 align=rightr>
+<img src="https://user-images.githubusercontent.com/48225440/93123310-bae26c00-f67c-11ea-9d1d-0934d7669093.png" width=348 align=right>
 
 **Elijah Shumway**
 
