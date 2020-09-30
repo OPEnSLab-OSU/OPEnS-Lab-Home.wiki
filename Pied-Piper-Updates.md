@@ -4,7 +4,7 @@
 Second round of testing is currently being conducted to address some of the issues identified in the initial field testing. Additionally, battery capacity will be measured to determine project lifetime.
 
 <img src="https://user-images.githubusercontent.com/48225440/94725402-8aebc780-0310-11eb-87c6-12966367138a.png" width=300>
-<img src="https://user-images.githubusercontent.com/48225440/94725489-b2429480-0310-11eb-88de-96a18c0ed545.png" width=300>
+<img src="https://user-images.githubusercontent.com/48225440/94725489-b2429480-0310-11eb-88de-96a18c0ed545.png" width=300 height=200>
 
 **Elijah Shumway**
 
