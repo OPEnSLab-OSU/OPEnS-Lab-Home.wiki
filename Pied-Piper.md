@@ -32,7 +32,8 @@ The PCB for the Pied Piper consists of a Feather m4 express for controlling the 
 This set up limits the incoming signal to a max Vrms of .1 volt, and a minimum of <250 uVrms. The signal is compressed at a 2:1 ratio at unity gain. These levels allow for sensitive readings of the vibrations of the insects while filtering out other sounds present on the substrate.
 
 **Pied Piper PCB**
-<img src="https://user-images.githubusercontent.com/48225440/85332125-340e6080-b48c-11ea-921e-70479f06c348.png" width=300>
+
+<img src="https://user-images.githubusercontent.com/48225440/85332125-340e6080-b48c-11ea-921e-70479f06c348.png">
 
 **Pied Piper Schematic**
 ![piedPiper3.0.sch](https://user-images.githubusercontent.com/48225440/85332302-90718000-b48c-11ea-8b88-0ef97e35767c.png)
