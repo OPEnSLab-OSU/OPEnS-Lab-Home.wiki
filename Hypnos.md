@@ -141,21 +141,23 @@ This sets up the DS3231 RTC for time stamping and interrupts, as well as the SD 
 
 **Before:**
 ```
-digitalWrite(5, HIGH); //< Disabling all pins before going to sleep.
+digitalWrite(5, HIGH); // Disabling all pins before going to sleep.
 digitalWrite(6, LOW);
-pinMode(23, INPUT);
+pinMode(23, INPUT);    // Disables SPI communication to SD before going to sleep
 pinMode(24, INPUT);
 pinMode(10, INPUT);
 ```
 
 **After:**
 ```
-digitalWrite(5, LOW); //< Enabling all pins after wake up has completed.
+digitalWrite(5, LOW); // Enabling all pins after wake up has completed.
 digitalWrite(6, HIGH);
-pinMode(10, OUTPUT);
+pinMode(10, OUTPUT);  // Enables SPI communication to SD after going to sleep
 pinMode(23, OUTPUT);
 pinMode(24, OUTPUT);
 ```
+This code turns off the power rails as well as turns off communication to the SD only. In order to minimize current during sleep, the pin modes need to be adjusted for all the pins that are communicating within the circuit. For example, if another sensor is communicating through SPI, the pins that are being used for that sensor needs to be set before and after sleep. The normal current reading with the Hypnos during sleep is around 0.3 mA as it is only running the RTC. 
+
 </details>
 
 <details>
