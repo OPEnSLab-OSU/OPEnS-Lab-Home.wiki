@@ -24,8 +24,7 @@ Contrast that to tests performed with the previous potentiometer design, where a
 
 ### Board
 
-A feather M0 and Adalogger Featherwing + RTC are used to store data collected by linear magnetic sensor. Every 5 minutes a sample is collected by the sensor. When three samples have been stored, the average is taken and then written to the micro SD card as well as written to a specified Google Sheet, so that there will be one data point every 15 minutes. 
-
+A Feather M0 Wifi board and Hypnos board are used to store data collected by linear magnetic sensor. Every 15 minutes, 16 samples are collected by the sensor. The average of these samples are then written to the micro SD card so there is one data point every 15 minutes. 
 ### Mechanical Structure
 
 Since this magnetic sensor does not require direct contact, it introduces the possibility of many different design choices. Our team is currently in the process of integrating a linear magnet design.
