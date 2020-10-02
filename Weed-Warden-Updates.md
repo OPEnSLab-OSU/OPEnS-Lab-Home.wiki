@@ -7,7 +7,8 @@ Author: **Liam Duncan, Brendan Miller, Colton Shaw, and Alyssa Berquist**
 The software has been updated to the latest release of Loom. The SD stores data for the current light state, NDVIB, EVI, and PSND values. The current light state allows us to know if the IR light was on or off. The device is being tested on a wagon with a shade cover. We are only using one IR light, but that may change with more testing. Details on the NDVIB, EVI, and PSND can be found here: [Possible Indices Used on Weed Warden](https://drive.google.com/file/d/1WLOaWJREfIg7ynkWmcn8RKyMNIiv3-Op/view?usp=sharing) 
 <br /> 
 
-![image](https://user-images.githubusercontent.com/43661519/94962463-5a8c6080-04ab-11eb-9ba9-1ab87230d6ef.jpg =200x200)
+![image](https://user-images.githubusercontent.com/43661519/94962463-5a8c6080-04ab-11eb-9ba9-1ab87230d6ef.jpg)
+<img src="https://user-images.githubusercontent.com/43661519/94962463-5a8c6080-04ab-11eb-9ba9-1ab87230d6ef.jpg" width="48">
 
 #### Testing <br /> 
 We are testing the minimal amount of green that the sensor is able to detect over a dirt landscape. We are also testing if an interchanging an IR light and testing other possible indices for any notable differences. 
