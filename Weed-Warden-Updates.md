@@ -1,3 +1,20 @@
+### October 2, 2020 - Film Trials and Special Considerations
+Author: **Liam Duncan, Brendan Miller, Colton Shaw, and Alyssa Berquist**
+<details>
+<summary>Update</summary>
+
+#### Overview <br /> 
+The software has been updated to the latest release of Loom. The SD stores data for the current light state, NDVIB, EVI, and PSND values. The current light state allows us to know if the IR light was on or off. The device is being tested on a wagon with a shade cover. We are only using one IR light, but that may change with more testing. Details on the NDVIB, EVI, and PSND can be found here: [Possible Indices Used on Weed Warden](https://drive.google.com/file/d/1WLOaWJREfIg7ynkWmcn8RKyMNIiv3-Op/view?usp=sharing) 
+<br /> 
+![image](https://user-images.githubusercontent.com/43661519/94962463-5a8c6080-04ab-11eb-9ba9-1ab87230d6ef.jpg)
+
+#### Testing <br /> 
+We are testing the minimal amount of green that the sensor is able to detect over a dirt landscape. We are also testing if an interchanging an IR light and testing other possible indices for any notable differences. 
+An image of a recent testing setup can be seen below. We are using a large whiteboard to provide additional shade cover. The sensor is elevated three feet to match the requirements. The IR light is turned on for one data collection cycle then is turned off for a data cycle and repeats. Currently, we are unable to detect plant life a quarter in diameter. 
+<br /> 
+
+</details>
+
 ### June 9, 2020 - Film Trials and Special Considerations
 Author: **Alyssa Berquist, Brendan Miller, Colton Shaw, and Zachary McLaughlin**
 <details>
