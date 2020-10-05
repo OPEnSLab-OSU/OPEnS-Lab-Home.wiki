@@ -17,8 +17,7 @@ Cosmic rays produce a flash of particles and electromagnetic energies. When the 
 
 **WATER MOLECULES IN SNOW ABSORB GAMMA RAYS**
 
-gamma_ray_flux_snow_image.png
-In the mountains rocks considered non-radioactive give off constant gamma rays for the location. When snow falls on these rocks, the water molecules in the snow absorb some of the gamma rays which is exemplified in the image to the right.
+In the mountains rocks considered non-radioactive give off constant gamma rays for the location. When snow falls on these rocks, the water molecules in the snow absorb some of the gamma rays which is exemplified in the image below.
 
 Beer’s law is applied to calculate the maximum water content of the snow for forecasting. The equation used is: I(snow) = I(initial) × exp(α×Z). Where I is intensity of the waves, α is the attenuation coefficient, and Z is the path length or distance of the medium; which in this case Z will be the water content of the snow. With a gamma ray detector the only unknown variable we will have is the path length, so the equation is rearranged to be: Z = -ln( I(snow)/I(initial) ) × 1/α.
 
@@ -30,36 +29,31 @@ Neutrons have an atomic mass of 1, and start off with a high energy level. In th
 
 ### Objectives
 
-*  Modify Cosmic Watch to detect gamma rays, and prevent other cosmic rays from interfering with gamma ray data. 
+*  Modify [Cosmic Watch](http://cosmicwatch.lns.mit.edu/) to detect gamma rays, and prevent other cosmic rays from interfering with gamma ray data. 
 
 *  Make use of scintillators to transform the Cosmic Watch to detect neutrons.
 
 *  Work with the Radiation Detection Group at Oregon State to implement and to test our equipment against theirs to ensure ours is working accurately.
 
-## Outcomes
-
-What are the results of the project? Include any graphs and pictures.
-
-
 ## Resource List
 
-*  [Sensors](https://github.com/spenceraxani/CosmicWatch-Desktop-Muon-Detector-v2/blob/master/Datasheets/MINERVA_scintillator.pdf)
+*  [Sensors: Minerva Scintillator](https://github.com/spenceraxani/CosmicWatch-Desktop-Muon-Detector-v2/blob/master/Datasheets/MINERVA_scintillator.pdf)
 
-*  [Videos](https://www.youtube.com/watch?v=UmirNBEoGYU&feature=youtu.be)
+*  [Videos: OSU Low-Cost, Miniature Gamma Spectrometer Demonstration](https://www.youtube.com/watch?v=UmirNBEoGYU&feature=youtu.be)
 
-*  [BOM](https://github.com/spenceraxani/CosmicWatch-Desktop-Muon-Detector-v2/blob/master/Purchasing%20List.xlsx)
+*  [CosmicWatch BOM](https://github.com/spenceraxani/CosmicWatch-Desktop-Muon-Detector-v2/blob/master/Purchasing%20List.xlsx)
 
 ### Tutorials
 
-*  [Tutorial1](https://www.youtube.com/watch?v=zdVC8El_Xt8&feature=youtu.be)
-
-*  [Tutorial2](https://www.youtube.com/watch?v=yFgin5wlw4I&feature=youtu.be)
+*  [CosmicWatch Tutorial1: Intro](https://youtu.be/e4IXzNiNxgU)
+*  [CosmicWatch Tutorial2: Main PCB](https://youtu.be/zdVC8El_Xt8)
+*  [CosmicWatch Tutorial3: SiPMPCB](https://youtu.be/yFgin5wlw4I)
 
 ## Keywords
 
 Muon, Gamma Ray, Neutrons, Detection, Arduino Nano, Cosmic Watch v2, scintillators, Water Density Sensing.
 
-## Refrences
+## References
 
 *  [1] “ARDUINO NANO–CHINA,” Sri Lakshmi Electronics, 01-Aug-2018. http://sle6.com/product/arduino-nano-china/. 
 
