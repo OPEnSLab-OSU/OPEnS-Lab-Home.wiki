@@ -27,14 +27,14 @@ Read this document about [OPEnS Sites and Management Tools](https://docs.google.
 ## Step 2: Safety information/Training
 Only begin this step on or after your start date. Note that time spent on safety training should be logged as working hours.
 
-Print off this [Safety Acknowledgement Form](https://drive.google.com/open?id=1dyxM1iMZZ2xx90HS-TdvrltJaDRFsT9m) and complete the trainings linked on it. Be sure to fill out any and all surveys, acknowledgements, or quizzes at the end of trainings. Send Cara (cara.walter@oregonstate.edu) completion certificates.
-Contact Chet at udellc@oregonstate.edu when you have completed all the training and need to be walked through the "Emergency Preparations" section of the document.
+Download this [Safety Acknowledgement Form](https://drive.google.com/open?id=1dyxM1iMZZ2xx90HS-TdvrltJaDRFsT9m) and complete the trainings linked on it. Be sure to fill out any and all surveys, acknowledgements, or quizzes at the end of trainings. Send Cara (cara.walter@oregonstate.edu) completion certificates for the Lab Safety and Pandemic trainings in Bridge.
+Contact Chet at udellc@oregonstate.edu when you have completed all the training and need to be walked through the "Emergency Preparations" section of the document. Once you have completed all trainings and met with Chet, contact Cara at cara.walter@oregonstate.edu to get the form setup via DocuSign for initialing and signing. 
 
 Please read through the [OPEnS Lab Safety Page](http://www.open-sensing.org/access-safety) and take this [Written Knowledge Survey](https://docs.google.com/forms/d/e/1FAIpQLScoTpm1507ci6YLGxz3pnyrdpBdVuaXsf0t_e6RNtvm7aBTdw/viewform?c=0&w=1) about it. If you do not get 100% on your first try, re-take the survey until you do.
 
 Lastly, orient yourself with our specific [Shop Safety Rules](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Shop-Safety-Rules).
 
-There are additional considerations for work associated with COVID-19. Prior to coming into the lab after your start date, please review the current guidance from the [BEE department](https://drive.google.com/file/d/1K8RsnMvfrN70o7m8CdBdEQvJLHTXb788/view?usp=sharing) and for the [lab](https://drive.google.com/file/d/1BCnvfBmjHC-ssEBqgF6yWw--5C82lyq7/view?usp=sharing) for operations during COVID-19. You will need to complete the [Pandemic training in Bridge](https://oregonstate.bridgeapp.com/learner/programs/32170db5/enroll).
+There are additional considerations for work associated with COVID-19. Prior to coming into the lab after your start date, please review the current guidance from the [BEE department](https://drive.google.com/file/d/1K8RsnMvfrN70o7m8CdBdEQvJLHTXb788/view?usp=sharing) and for the [lab](https://drive.google.com/file/d/1BCnvfBmjHC-ssEBqgF6yWw--5C82lyq7/view?usp=sharing) for operations during COVID-19. You will need to complete the [Pandemic training in Bridge](https://oregonstate.bridgeapp.com/learner/programs/32170db5/enroll) as indicated in the Safety Acknowledgement Form.
 
 If you have any questions about the safety acknowledgement form or the safety training, contact Cara at cara.walter@oregonstate.edu
 
