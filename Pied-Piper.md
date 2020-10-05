@@ -40,17 +40,20 @@ This set up limits the incoming signal to a max Vrms of .1 volt, and a minimum o
 
 **Pied Piper Board**
 
-<img src="https://user-images.githubusercontent.com/48225440/85334031-72f1e580-b48f-11ea-8611-ae2e9f548997.jpg" width=300 align=left>
-<img src="https://user-images.githubusercontent.com/48225440/85334136-9a48b280-b48f-11ea-9ee5-36bbc0a93faf.jpg" width=300 align=left>
-<img src="https://user-images.githubusercontent.com/48225440/85334084-87ce7900-b48f-11ea-8eb9-a11ad2623538.jpg" width=300 align=left>
-<img src="https://user-images.githubusercontent.com/48225440/85334202-af254600-b48f-11ea-9825-9f2631edcd79.jpg" width=300 align=left>
+<img src="https://user-images.githubusercontent.com/48225440/85334031-72f1e580-b48f-11ea-8611-ae2e9f548997.jpg" width=300>
+<img src="https://user-images.githubusercontent.com/48225440/85334136-9a48b280-b48f-11ea-9ee5-36bbc0a93faf.jpg" width=300>
+<br />
+<img src="https://user-images.githubusercontent.com/48225440/85334084-87ce7900-b48f-11ea-8eb9-a11ad2623538.jpg" width=300 height=265>
+<img src="https://user-images.githubusercontent.com/48225440/85334202-af254600-b48f-11ea-9825-9f2631edcd79.jpg" width=300>
 
 
 ## Trap
 **Pied Piper Trap**
-![TrapSide](https://user-images.githubusercontent.com/48225440/80526371-7cefe000-8947-11ea-9abe-d859c85a8aae.jpg) 
+<img src="https://user-images.githubusercontent.com/48225440/80526371-7cefe000-8947-11ea-9abe-d859c85a8aae.jpg" width=300>
+ 
 **Interior of Trap**
-![TrapBothTop](https://user-images.githubusercontent.com/48225440/80526210-431ed980-8947-11ea-9b6d-3b45231a6660.jpg) 
+<img src="https://user-images.githubusercontent.com/48225440/80526210-431ed980-8947-11ea-9b6d-3b45231a6660.jpg" width=300>
+
 ## Outcomes
 
 The Pied Piper is currently able to distinctly recognize a specific insect's mating call from other variations of insect mating calls. The system is 86.67% accurate at recognizing an insect's mating call at distances of 25 cm away from the source. Upon recognition, the system plays back the resulting insect call through a vibration motor into the substrate. 
