@@ -49,10 +49,12 @@ This set up limits the incoming signal to a max Vrms of .1 volt, and a minimum o
 
 ## Trap
 **Pied Piper Trap**
-<img src="https://user-images.githubusercontent.com/48225440/80526371-7cefe000-8947-11ea-9abe-d859c85a8aae.jpg" width=300>
+<br />
+<img src="https://user-images.githubusercontent.com/48225440/80526371-7cefe000-8947-11ea-9abe-d859c85a8aae.jpg" width=500>
  
 **Interior of Trap**
-<img src="https://user-images.githubusercontent.com/48225440/80526210-431ed980-8947-11ea-9b6d-3b45231a6660.jpg" width=300>
+<br />
+<img src="https://user-images.githubusercontent.com/48225440/80526210-431ed980-8947-11ea-9b6d-3b45231a6660.jpg" width=500>
 
 ## Outcomes
 
@@ -60,7 +62,7 @@ The Pied Piper is currently able to distinctly recognize a specific insect's mat
 
 ## Future
 
-As development continues on, the sensitivity and accuracy of the PiedPiper will be improved upon to reach a 90% detection rate at distances of up to one meter. The overall power consumption of the board will also be improved to lengthen the battery life in the field. The Pied Piper has currently entered its testing phase and two prototypes will be developed and tested extensively to determine accuracy and effectiveness. 
+As development continues on, the sensitivity and accuracy of the PiedPiper will be improved upon to reach a 90% detection rate at distances of up to one meter. The overall power consumption of the board will also be improved to lengthen the battery life in the field. The Pied Piper has entered its testing phase and two prototypes are currently being tested in field to determine its effectiveness at recognizing and attracting insects. A new version of the Pied Piper is also being worked on and will include i2c potentiometers and an improved board design.  
 
 
 ## References  
