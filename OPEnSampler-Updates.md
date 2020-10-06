@@ -129,6 +129,6 @@ More update will be posted later!!!
 
 ---
 
-### [Updates for previous development](http://www.open-sensing.org/opensamplerblog/)
+### [Updates for previous development](http://agsci-labs.oregonstate.edu/openslab/category/opensampler/)
 
 Thank you Mitch Nelke, for setting the ground work for the machine. He was the first hardware developer for the previous versions of the OPEnSampler before the OPEnSlab decided to migrate to GitHub.
