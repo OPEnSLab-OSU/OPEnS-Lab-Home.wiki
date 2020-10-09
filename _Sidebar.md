@@ -3,6 +3,14 @@
 ### [Publications](https://ctemps.org/opens-lab-environmental-sensing)
 
 ### [Project Progression Guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Project-Progression)
+* [Project Planning](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Project-Progression#project-planning)
+* [Prototyping](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Project-Progression#prototyping)
+* [Synthesis](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Project-Progression#synthesis)
+* [Lab Testing](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Project-Progression#lab-testing)
+* [Field Testing](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Project-Progression#field-testing)
+* [Finalization/Production](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Project-Progression#finalization--production)
+* [Poster/Presentation](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Project-Progression#poster--presentation)
+* [Publication](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Project-Progression#publication)
 
 ### Projects
 * [CRES](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/CRES)
