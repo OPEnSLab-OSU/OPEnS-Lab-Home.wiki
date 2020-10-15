@@ -20,7 +20,7 @@ Project pages should be a full overview of your project and its goals. Updates s
 For a great example of a project page and updates, reference the project [eDNA Sampler](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eDNA-Sampler).
 
 ## GitHub Repository 
-Each project has a repository in the OPEnS GitHub. These repositories are used for posting external facing code, design files, and documentation for download and use. Make sure to include a link to your project wiki page.This will eventually be packaged up in a DOI snapshot by Zenodo to use as part of publication material (paper material for HardwareX for example).
+Each project has a repository in the [OPEnS GitHub](https://github.com/OPEnSLab-OSU). These repositories are used for posting external facing code, design files, and documentation for download and use. Make sure to include a link to your project wiki page. This will eventually be packaged up in a DOI snapshot by [Zenodo](https://zenodo.org/) to use as part of publication material (paper material for HardwareX for example).
 
 
 ## Basecamp
