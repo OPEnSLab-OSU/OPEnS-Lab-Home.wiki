@@ -62,7 +62,7 @@ During the Prototyping phase, project teams purchase materials to build the proj
 
 [OPEnS Shopping List](https://docs.google.com/spreadsheets/d/1JKoZQMVj0zM7bE1lgtLmlvrHz_k6JAPh9Pu0cDh3WpM/edit?usp=sharing)
 
-* [OPEnS Ordering guide](https://docs.google.com/document/d/1Z1Q1gteIotG0Ul7ixT4jTEZXGhDZROnQgfxBPnUYz-o/edit?usp=sharing)
+* [OPEnS Ordering guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Ordering-Guide)
 
 [New Staff Startup](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/New-Staff-Startup)
 
@@ -121,7 +121,7 @@ Loom Resources:
 
 [OPEnS Shopping List](https://docs.google.com/spreadsheets/d/1JKoZQMVj0zM7bE1lgtLmlvrHz_k6JAPh9Pu0cDh3WpM/edit?usp=sharing)
 
-* [OPEnS Ordering guide](https://docs.google.com/document/d/1Z1Q1gteIotG0Ul7ixT4jTEZXGhDZROnQgfxBPnUYz-o/edit?usp=sharing)
+* [OPEnS Ordering guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Ordering-Guide)
 
 </details>
 
@@ -273,7 +273,7 @@ During the Publication phase, project teams write a paper to be published in an 
 <details>
 <summary>Resources</summary><br>
 
-[Publication Examples](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Publications)
+[Publication Examples](https://ctemps.org/opens-lab-environmental-sensing)
 
 [Journal Finder](https://journalfinder.elsevier.com/)
 
