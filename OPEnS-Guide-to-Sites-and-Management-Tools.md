@@ -1,5 +1,5 @@
-# open-sensing.org Website
-The OPEnS Lab’s website is a base for general lab information and a landing page for general world-wide incoming traffic. As a staff member, you will not edit the website but you may use it for reference and information. What you will find on the website:
+# OPEnS Lab Website
+The [OPEnS Lab’s website](open-sensing.org) is a base for general lab information and a landing page for general world-wide incoming traffic. As a staff member, you will not edit the website but you may use it for reference and information. What you will find on the website:
 * [Overview of the lab](https://open-sensing.org/)
 * [List of team members and bios](https://open-sensing.org/opens/about/your-team)
 * [List and descriptions of our equipment](https://open-sensing.org/opens/about/your-resources)
@@ -10,7 +10,7 @@ The OPEnS Lab’s website is a base for general lab information and a landing pa
 # GitHub Wiki
 The GitHub Wiki is where you will put the description and updates for your project. This is a technical interface between your project and the rest of the world (stakeholders, open source community, etc...). The wiki is also an internal resource for staff members. Various guides and documents are posted in our different resource pages. 
 
-## Your project team is responsible for:
+**Your project team is responsible for:**
 * Keeping information on your project’s wiki page up to date
 * Posting updates on your project’s update page at a **minimum every other week**
 Templates for each of these can be found here: [Project Page](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Project-Template), [Update Page](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Update-Template)
