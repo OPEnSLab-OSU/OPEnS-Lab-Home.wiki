@@ -7,12 +7,12 @@ All staff must complete this [Safety Acknowledgement Form](https://drive.google.
 
 Food and drink are only allowed in the lab on the south side (seated worksurfaces) of the middle stairway. Wash your hands prior to eating and drinking, especially if you have been soldering or working with chemicals. 
 
-# Teamwork:
+# Teamwork
 OPEnS Lab is a dynamic melting pot of disciplines, experiences, and interests. You comprise an important piece of this community and we couldn’t imagine the OPEnS Lab without your contribution. If there is something you need to know or learn, there is often someone nearby who can point you to the way forward. You should also expect to be available in this manner for others. While you will likely have one or two projects of primary focus, you’ll help others team-lift aspects from different projects, and certain aspects of your project will be better off team-lifted as well. These transactions can be coordinated during weekly OPEnS Lab Team Meetings.
 
 Likewise, being part of a lab superorganism, your demeanor and attitude can make a huge impact on our environment. We value positivity, constructive feedback, enthusiasm, and open communication. Realistically, life can be stressful and complicated. Oregon State offers a great many wellness, resilience, and counseling resources for students at [CAPS](https://counseling.oregonstate.edu/) and you’re encouraged to make use of them as needed.
 
-# Presence:
+# Presence
 You are expected to work at least 10 hours a week in order to make progress on your projects. We understand that you are at Oregon State first to be students, and classwork takes priority especially during exam time periods. Please communicate with Chet to brainstorm strategies for remaining effective if maintaining at least 10 hours per week will not be possible for an extended period of time or term. During normal operations, we expect you to be present for all of your scheduled hours unless you have spoken to Chet and Cara in advance about taking specific time off. Exceptions will be accepted for sickness, jury duty, travel, and other. If you are sick, you should alert Chet and Cara as soon as you know you will not be present at the lab for your scheduled hours.
 
 You’re expected to attend weekly scheduled lab meetings. If you have a course conflict, you are expected to send Chet 140 characters or less explaining your project highlights for the week. These include accomplishments, barriers, and goals for the following week.
@@ -26,13 +26,13 @@ You’re expected to attend weekly scheduled lab meetings. If you have a course 
 Weekly Director Check-ins: Fill out beginning of term Doodle polls to schedule your 30min check ins with the director.
 * _Leaving the Lab:_ For graduation, other opportunities or circumstances, please notify the director as soon as possible (see Transitions above). Also be sure all OPEnS Lab equipment and components are promptly returned by the end of your last day to the Lab or project partner.
 
-# Purchasing:
+# Purchasing
 Staff members are expected to follow the [OPEnS Ordering Guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Ordering-Guide) when making any purchases. Ordering typically takes place once-per-week to increase efficiency and reduce shipping costs. Be mindful about when you need parts and order them well in advance to anticipate the ordering schedule.
 
-# Lab Maintenance:
+# Lab Maintenance
 Think of our lab space like a professional kitchen. Please do your best to keep communal areas clean and to leave it better off than when you first started using it. Attend full lab cleaning sessions if possible and clean workstations when you are done using them. Your time here is but one period in a series of generations of students. Please use and maintain equipment to preserve it for the students who come after you. Note COVID-19 specific cleaning protocols in the [OPEnS 2020-21 Scheduling Access_Cleaning sheet](https://docs.google.com/spreadsheets/d/1YpXMb1FM2_8wZnpSMjJnhw4cOyFBwne7EwDY10-vvjo/edit?pli=1#gid=847184832).
 
-# Logging Hours and Submitting Timecard:
+# Logging Hours and Submitting Timecard
 Submit your timecards on EMP center by the end of the day on the 15th of each month. Here are instructions on [filling out your timesheet](https://surplus.oregonstate.edu/sites/fa.oregonstate.edu/files/bc/aabc/documents/student_temp_timesheet_quick_reference_guide.pdf). The [maximum allowable work hours per week](https://fa.oregonstate.edu/stu-manual/600-maximum-allowable-work-hours-overtime-and-volunteer-work) varies by term (summer vs. fall, winter, and spring) and enrollment level.
 Make sure to take required breaks as described in the [Student Employment Manual](https://fa.oregonstate.edu/stu-manual/800-workplace-expectations-and-conduct/802-break-periods-and-leave).
 
@@ -43,4 +43,4 @@ We are lucky to work in a place with a reputation for security, but rare occurre
 * Stranger Danger: If you see someone you don’t recognize, introduce yourself and ask what work they are doing in the lab. If it appears they are just visiting, please take their info and direct them to meet the lab director. 
 
 # Acknowledgement
-All OPEnS staff are **required** to acknowledge that they have read and will abide by this document in this [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSf0pV0GOBSmmhHtpjN_lqDUvj18_PX9yTQvaDT2w8pSlbKvXQ/viewform?usp=sf_link).
+All OPEnS staff are **required** to acknowledge that they have read and will abide by this document via this [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSf0pV0GOBSmmhHtpjN_lqDUvj18_PX9yTQvaDT2w8pSlbKvXQ/viewform?usp=sf_link).
