@@ -4,7 +4,7 @@
 
 *  [Shop Safety Rules](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Shop-Safety-Rules)
 
-*  [OPEnS Lab Safety Page](http://www.open-sensing.org/access-safety)
+*  [OPEnS Lab Safety Page](https://open-sensing.org/opens/lab-access/access-safety)
 
 ## Electronics, An Overview
 <details>
@@ -196,8 +196,8 @@ will adhere to the bed of the printer. An angled face will not work very well.
 
 * **Print area and tolerances:** Vary by printer, refer to the specifications on the OPEnS [Equipment Page](http://www.open-sensing.org/resources)
 * **Required print file type:** Stereolithography file, with an STL extension (.stl). Most CAD programs can save or export in this format, as can other free 3D modeling software packages, such as Sketchup Make, AutoCAD's 123D, TinkerCAD and Blender.
-* **Cost:** The cost for 3D printing in the OPEnS Lab is determined by the amount of filament (including support material), type of filament, and printer used for your model. Billing will be conducted through ONID and will show up as a 3D printing charge on your account. Prices are available on the [Equipment](http://www.open-sensing.org/resources) webpage.
-* **Access**: See Lab Access page for [OPEnS 3D printing etiquette](http://www.open-sensing.org/access-safety)
+* **Cost:** The cost for 3D printing in the OPEnS Lab is determined by the amount of filament (including support material), type of filament, and printer used for your model. Billing will be conducted through ONID and will show up as a 3D printing charge on your account. Prices are available on the [Equipment](https://open-sensing.org/opens/about/your-resources) webpage.
+* **Access**: See Lab Access page for [OPEnS 3D printing etiquette](https://open-sensing.org/opens/lab-access/access-safety)
 * **Starting the print for all printers**:
   * Scan the QR code for logging your print, and fill out the form completely.
   * Check the filament spool (or resin reservoir) currently loaded in the printer. Consider the weight of your part (as given by the slicer program) and know that each spool starts with 1KG of material. If it appears to not have enough plastic or you are unsure, ask a lab technician for assistance.
