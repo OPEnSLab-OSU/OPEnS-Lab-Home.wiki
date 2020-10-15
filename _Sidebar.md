@@ -41,7 +41,7 @@
 
 ### Resources
 * [Utilizing the OPEnS Lab](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources)
-  * [Access and Safety](http://www.open-sensing.org/access-safety)
+  * [Access and Safety](https://open-sensing.org/opens/lab-access/access-safety)
   * [Machine Shop Safety Rules](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Shop-Safety-Rules)
   * [Electronics Overview](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#electronics-an-overview)
   * [Sensors/Actuators](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#sensorsactuators-commonly-used--opens-lab)
@@ -56,7 +56,7 @@
   * [Staff Expectations](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Staff-Expectations)
   * [Ordering Guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Ordering-Guide)
   * [Field work/travel](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Field-Work-and-Travel-Checklist)
-  * [Promotion Guide](https://docs.google.com/document/d/1tpdgMz_eZvNKPUxLcHLdDpBroH3KhekemQE-MRYhD7U/edit?usp=sharing)
+  * [Promotion Guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Promotion-Guide)
 
 ### Wiki editing
 * [Contribute to the Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Contribute)
