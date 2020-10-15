@@ -42,3 +42,4 @@ We are lucky to work in a place with a reputation for security, but rare occurre
 * Under no circumstances is the lab to be open with no staff present. If you need to step out even for a brief moment, please take the time to lock up. 
 * Stranger Danger: If you see someone you don’t recognize, introduce yourself and ask what work they are doing in the lab. If it appears they are just visiting, please take their info and direct them to meet the lab director. 
 
+All OPEnS staff are required to acknowledge their review of this document in this [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSf0pV0GOBSmmhHtpjN_lqDUvj18_PX9yTQvaDT2w8pSlbKvXQ/viewform?usp=sf_link).
