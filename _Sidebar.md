@@ -53,7 +53,8 @@
   * [Sensor Potting](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#sensor-potting-guide)
 * [Staff Resources](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Staff-Resources)
   * [New Staff Startup](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/New-Staff-Startup)
-  * [Ordering Guide](https://docs.google.com/document/d/1Z1Q1gteIotG0Ul7ixT4jTEZXGhDZROnQgfxBPnUYz-o/edit?usp=sharing)
+  * [Staff Expectations](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Staff-Expectations)
+  * [Ordering Guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Ordering-Guide)
   * [Field work/travel](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Field-Work-and-Travel-Checklist)
   * [Promotion Guide](https://docs.google.com/document/d/1tpdgMz_eZvNKPUxLcHLdDpBroH3KhekemQE-MRYhD7U/edit?usp=sharing)
 
