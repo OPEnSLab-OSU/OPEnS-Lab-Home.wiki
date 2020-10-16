@@ -1,5 +1,7 @@
 * [New Staff Startup](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/New-Staff-Startup)
 
+* [Staff Expectations](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Staff-Expectations)
+
 * [OPEnS Project Progression](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Project-Progression)
 
 * [Guide to making a timeline on Google Sheets](https://www.officetimeline.com/make-timeline/google-docs#manually-google-docs)
