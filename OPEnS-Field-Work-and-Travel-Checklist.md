@@ -4,7 +4,7 @@
 4. Review [BEE Resources](https://bee.oregonstate.edu/biological-and-ecological-engineering/receipt-reimbursements-and-travel-reimbursements):
    1. [Travel and Reimbursements - Presentation on how to do them](https://bee.oregonstate.edu/sites/agscid7/files/bee/travel_reimbursements_presentation_2019.pdf)
    2. [Travel Reminders - Directions for planning and Reservations](https://bee.oregonstate.edu/sites/agscid7/files/bee/travel_instructions_-_planning_and_reservations.pdf)
-5. Fill out and send [Travel Pre-authorization form](https://bee.oregonstate.edu/sites/agscid7/files/bee/travel_preapproval.pdf) to Cara for submission at least 1 week prior to travel
+5. If traveling outside of Oregon, fill out and send [Travel Pre-authorization form](https://bee.oregonstate.edu/sites/agscid7/files/bee/travel_preapproval.pdf) to Cara for submission at least 1 week prior to travel
 6. Make vehicle and accommodation reservations through Cara Walter or Cat Mullins. If attending a conference, coordinate with Jennifer Cohen for registration.
 7. If traveling to do field work:
    1. Review [OSU EH&S Remote Field Work Safety Guide](https://ehs.oregonstate.edu/sites/ehs.oregonstate.edu/files/pdf/remotefieldworksafetyguide.pdf)
