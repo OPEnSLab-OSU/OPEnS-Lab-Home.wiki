@@ -10,6 +10,7 @@ We have tried multiple Thermal Mass Flow Sensors like this [IDT mass flowsensor]
 <p align="center">
   <img src="https://user-images.githubusercontent.com/48141945/97674138-41df7e00-1a4a-11eb-9ea1-9b2d37bb8b64.png"  width="70%" />
 </p>
+<p align="center"> Posifa sensor reading</p>
 
 * Slowly driving average reading: we sample the data at the max speed of the device, then average them over 30 readings. The reading comes out much less spiky but we slowly see drifting in the average value over a short period of time. 
 
