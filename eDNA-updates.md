@@ -12,7 +12,7 @@ We have tried multiple Thermal Mass Flow Sensors like this [IDT mass flowsensor]
 </p>
 <p align="center"> Posifa sensor reading</p>
 
-* Slowly driving average reading: we sample the data at the max speed of the device, then average them over 30 readings. The reading comes out much less spiky but we slowly see drifting in the average value over a short period of time. 
+* Slowly drifting average reading: we sample the data at the max speed of the device, then average them over 30 readings. The reading comes out much less spiky but we slowly see drifting in the average value over a short period of time. 
 
 We did not try to use the turbine flow sensor due to our expectation of high flow associate with this type of device. A quick google search yields a reading range in the order of 1L/min and above. Our current pump and filter need the flow to be around 100mL/min to 400mL/min. However, after trying a different kind of thermal flow sensor, we finally found a low flow turbine sensor that works for this low range and give us exceptional linear result over the range.
 <p align="center">
