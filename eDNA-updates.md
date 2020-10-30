@@ -1,4 +1,28 @@
 ## eDNA - PolyWAG Updates
+### October 30, 2020 - Working flowmeter identified
+Author: Bao Nguyen
+  * New flow sensor testing shows exactly what we were looking for
+<details>
+<summary>Show More</summary>
+
+We have tried multiple Thermal Mass Flow Sensors like this [IDT mass flowsensor](https://www.mouser.com/ProductDetail/IDT/FS2012-1002-LQ?qs=%2Fha2pyFaduh8IXQ0wUyPg0yYUomxl%252Bkavxfjh3PmzOCdGcT0F8GDAw%3D%3D), and the [Posifa Liquid Flow Sensor](https://posifatech.com/PLF2000/) but the result was not within our spec. Here is the overall break down of the result:
+* Constant spike in reading: this is due to the pulsation of the peristaltic pump. However, feeding the water to a pulse dampener or changing the source to the lab faucet did not change much in the spike reading.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48141945/97674138-41df7e00-1a4a-11eb-9ea1-9b2d37bb8b64.png"  width="70%" />
+</p>
+
+* Slowly driving average reading: we sample the data at the max speed of the device, then average them over 30 readings. The reading comes out much less spiky but we slowly see drifting in the average value over a short period of time. 
+
+We did not try to use the turbine flow sensor due to our expectation of high flow associate with this type of device. A quick google search yields a reading range in the order of 1L/min and above. Our current pump and filter need the flow to be around 100mL/min to 400mL/min. However, after trying a different kind of thermal flow sensor, we finally found a low flow turbine sensor that works for this low range and give us exceptional linear result over the range.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48141945/97674775-4fe1ce80-1a4b-11eb-8d0d-35c515658635.png"  width="70%" />
+</p>
+
+Let's not diving into too much detail, but this is the reading when the motor is hooked up directly to the flow sensor without any pulse damper. The sensor just works! We will soon incorporate this device into the eDNA Sampler as the last missing sensor piece for the whole system.
+
+</details>
+
+---
 
 ### July 3, 2020 - New filter casing evaluation 
 Author: Bao Nguyen
