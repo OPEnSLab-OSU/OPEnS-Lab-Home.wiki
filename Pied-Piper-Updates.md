@@ -1,5 +1,16 @@
 ## Pied Piper Updates | [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Pied-Piper) | [Github](https://github.com/OPEnSLab-OSU/PiedPiper)
 
+### 11/3/2020 - Algorithm Update
+A new version of the detection algorithm is in the process of development and testing. This new algorithm detects the time distance between peaks instead of the number of peaks per second to eliminate false positives caused by high frequency noise. Additionally, a digital low pass filter is being considered to eliminate magnitudes at high frequencies to focus the detection algorithm only on the frequency band of the Treehoppers. Further updates of the effectiveness of this algorithm vs the original will be posted as development and testing continues
+
+**Elijah Shumway**
+
+### 10/12/2020 - Second Field Test Complete
+After the second round of field testing, the collected data was analyzed. This data showed a large quantity of false positives that had not showed up in lab testing. Most of these false positives can be attributed to high frequency peaks in amplitude from noise on the vine that tripped the peak detection component of the detection algorithm. This discovery has led to the detection algorithm to be reanalyzed for efficacy. The peak detection algorithm is being refined to calculate the time difference between peaks instead of counting the number of peaks in a set time period to attempt to remove these false positives
+
+**Elijah Shumway**
+ 
+
 ### 9/25/2020 - Second Field Test
 Second round of testing is currently being conducted to address some of the issues identified in the initial field testing. Additionally, battery capacity will be measured to determine project lifetime.
 
