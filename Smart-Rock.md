@@ -80,6 +80,8 @@ General Description/ How it works:
 
 Smart Rock Use Validation:
 	The Smart Rock is using the Hypnos to keep temperature compensated time as well as storing all the data read by the sensors while in the stream bed. Smart Rock takes data every 10 minutes and this device allows such to happen. The RTC sends a square wave signal to a digital pin on the feather to wake the device from the power sleep to take data. Having this RTC allows for the device to keep time even in a low-power sleep mode.
+
+More information about the Hypnos Board can be found [here](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos).
 </details>
 
 <!--
