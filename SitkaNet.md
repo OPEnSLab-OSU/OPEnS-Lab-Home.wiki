@@ -3,7 +3,7 @@ Project Leads: **Max Chu**
 
 ## Overview
 
-The SitkaNet project is a collaboration with Dr. Josh Roering and Dr. Annette Patton from the Department of Earth Sciences at the University of Oregon to gather and study soil and weather data to better understand the conditions that cause landslides. The goal of the project is to create a customized in-situ sensor system that allows for multiple potential landslide initiaon points to be monitored. Existing solutions are costly, bulky, and hard to install, limiting the number of sites that can be instrumented. Each sensor node measures soil moisture and temperature, atmospheric pressure and temperature, humidity, well pressure, and rainfall. The node transmits the data wirelessly over LoRa to a internet connected hub which uploads the data in real time. 
+The SitkaNet project is a collaboration with Dr. Josh Roering and Dr. Annette Patton from the Department of Earth Sciences at the University of Oregon to gather and study soil and weather data to better understand the conditions that cause landslides. The goal of the project is to create a customized in-situ sensor system that allows for multiple potential landslide initiation points to be monitored. Existing solutions are costly, bulky, and hard to install, limiting the number of sites that can be instrumented. Each sensor node measures soil moisture and temperature, atmospheric pressure and temperature, humidity, well pressure, and rainfall. The node transmits the data wirelessly over LoRa to a internet connected hub which uploads the data in real time. 
 
 <p align="center">
 <img width="500" src="https://user-images.githubusercontent.com/12554159/93101088-b6a75600-f65e-11ea-8123-db8dd6b75c5a.jpeg">
