@@ -11,6 +11,13 @@ Using a cup and siphon design, rain water will be collected and then released ev
 The system of the cup and siphon relies on gravity and potential energy to "push" the water out. Fluid behavior retains pressure throughout the entire volume. Once the maximum fluid height is reached, which is when the height of the fluid in the container and the maximum siphon height match, the fluid is able to flow downward, to a lower pressure (like water flowing down a mountain). The siphon now behaves like a vacuum since there is nothing to break the flow of the fluid until air is able to enter. However, air can't enter the siphon until all of the fluid has been removed and the base of the siphon is exposed. 
 ![image](https://user-images.githubusercontent.com/63613841/87632908-306aa400-c6ef-11ea-8a86-66b931c7a3ef.png)
 
+### 3D Printed Reservoir and Siphon
+The current design employs the Form 2 printer with SLA resin to create a see-through mechanism that enables the user to observe water passing through the system. The siphon drains at increments of approximately 2mL of water collection. Water is collected by way of funnel, then stored in a small reservoir, where the electrical conductivity is able to be measured; the water simultaneously fills a small siphon connected to the reservoir. The siphon also houses the interrupt probes, which trigger electrical conductivity readings just before a draining event occurs.
+
+### Housing
+The funnel/reservoir/siphon trio will be contained in a cylindrical frame with a mechanism for keeping debris out of the system. This aspect of the technology is currently being designed. All electronics will be kept inside a Pelican box, which is a weatherproof storage system that will protect everything from getting damaged. The mechanical and electrical design will be connected by way of CAT5 cables between the funnel setup (outside the Pelican) and electronics(inside the Pelican). 
+
+
 ### Electrical Design
 The goal of the electrical system is to measure electrical conductivity and temperature of the water and store the electrical conductivity onto an SD card for future analysis. This is done using an EC (electrical conductivity) circuit utilizing an oscillator to exercise an AC current between two probes placed in the analyzed water which will output an analog voltage related to the electrical conductivity. After measurement this analog voltage is fed to a 16 bit ADC which communicates the information to the Feather micro-controller over an I2C bus. The micro-controller then uses this data and information from an on board temperature sensor to calculate the EC of the water and log that information, time, and date to the SD card. The current goal is to measure electrical conductivity at every 10-15 mm of rainfall and be able to run the system for 2 months on a single battery charge. 
 
@@ -30,8 +37,11 @@ The RainSavor system requires two separate conductive probe pairs to be in conta
 * Measure electrical conductivity of storm water
 
 ## Outcomes
+Siphon Size Tests:
+After testing various siphon sizes, aiming to achieve the smallest amount of water collection while maintaining accurate results, a water collection volume minimum of approximately 2mL has been determined.
 
 ## Future
+In the coming weeks, RainSavor aims to integrate mechanical and electrical design to conduct prototype tests during rain events in Corvallis, Oregon. The project is also looking to improve methods for removing debris and keeping the siphon mechanism clear of any potential blockage sources.
 
 ## Resource List
 
