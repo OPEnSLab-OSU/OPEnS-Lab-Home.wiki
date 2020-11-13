@@ -1,5 +1,6 @@
 # Sap Flow Meter | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/sap-flow-meter-updates) | [Github](https://github.com/OPEnSLab-OSU/)
-Project Leads: **Marshal Horn**, **Joshua Barksdale**, **Vladimir Vesely**
+Project Leads: **Ryan Bohl**, **Jackson Miller**, **Stephen Good**
+Past Team:  **Marshal Horn**, **Joshua Barksdale**, **Vladimir Vesely**
 
 ## Overview
 
@@ -77,7 +78,7 @@ In mid-April we will be simultaneously deploying 6-10 probes at a farm near Oreg
 
 ## Resource List
 
-*  [Bill of Materials](https://docs.google.com/spreadsheets/d/15PNktu-4qXqEEFRva7ZjI1rklx6ROOsIEkaVweonL1Y/edit?usp=sharing)
+*  [Bill of Materials](https://docs.google.com/spreadsheets/d/1jbjz2JIk6myMRL4v5k-S3q_fC6cAR19Av14QS87rkHA/edit?usp=sharing)
 - [SdFat](https://github.com/greiman/SdFat "SdFat")
 - [OPEnS RTC](https://github.com/OPEnSLab-OSU/OPEnS_RTC "OPEnS_RTC")
 - [Low-Power](https://github.com/rocketscream/Low-Power "Low-Power")
@@ -92,7 +93,6 @@ In mid-April we will be simultaneously deploying 6-10 probes at a farm near Oreg
 ### Tutorials
 
 *  [Learning About Adafruit Feathers](https://learn.adafruit.com/adafruit-feather)
-*  [Installing a webserver on Raspberry pi](https://pchelp.ricmedia.com/setup-lamp-server-raspberry-pi-3-complete-diy-guide/)
 *  [Surface-mount soldering](https://www.sparkfun.com/tutorials/59)
 
 ## Project Summary Video
