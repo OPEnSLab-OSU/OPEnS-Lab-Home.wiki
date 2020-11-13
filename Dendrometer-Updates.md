@@ -1,5 +1,15 @@
 ## Dendrometer Updates
 
+### November, 2020
+
+Author: Cameron Clonch, Mark Huynh, Bryson Goto
+
+After performing multiday tests on a grapevine at Woodhall vineyards, we have gained several insights on current functionality of the system. The data continues to show that the dendrometer readings are largely independent of ambient temperature fluctuations and changes in grapevine diameter were recorded that match expected values. We are continuing to test the dendrometer on plants and on Pyrex cylinders to further identify necessary improvement and affirm that the data is truly temperature-independent.
+
+For the mechanical design, we are in the process of evaluating the use of a waterjet cutter for producing dendrometer parts. If successful, the waterjet cutter could significantly reduce production time and improve accuracy in the machining process.
+
+To improve the integration of the electronics and mechanical design, as well as to make the dendrometer more intuitive for user, we are working on incorporating an LED and push-button sensor check mechanism. 
+
 ### August 27, 2020 
 
 Author: Cameron Clonch
