@@ -35,7 +35,9 @@ After several field tests, the team collected data that met our objective. The s
 **Probes**
 <details>
 <summary>Show More</summary>
-Last year a set of 1.5 mm PCB probes was created to allow users to reuse probes.  While they allowed for multiple installations, they would often stick out from smaller tree trunks, increasing the risk of damage from passerbys.  
+There are several circuit boards that are used in this setup, three of which have been custom designed.
+
+The first of these custom PCBs is used for inserting the probe into the tree. Last year a set of 1.5 mm PCB probes was created to allow users to reuse probes.  While they allowed for multiple installations, they would often stick out from smaller tree trunks, increasing the risk of damage from passerbys.  
 
 We experimented with flex PCBs. Using flexible probes allows a single set of probes to be easily reused in trees of multiple sizes without brittle protrusions.  Small steel rods are attached to allow for easy insertion and removal. After much experimentation, we finalized our design for the probe that is inserted into the tree. Below is a document on how to assemble theses:
 
@@ -45,9 +47,30 @@ https://docs.google.com/document/d/1wbhKZ7hJILpoxzh39oMzBVgAY_POKnyIKdOmsA6iYOg/
 
 ![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/20191126_165032.jpg)
 
-In the following year, the team designed the housing for the flex probe and Smart probe
+The second of the custom PCBs is the Smart Probe. It contains a filter and an ADC for reading the temperature values of the flex probes. The picture below has the smart probe on the left and the flex probe it connects to on the right:
 
-![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/intree2.jpg)
+![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/circuits.jpg)
+
+The smart probe connects to a Sparkfun I2C breakout which allows the smart probe to send its readings over a long distance CAT5 (Ethernet) cable:
+
+![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/14589-SparkFun_Differential_I2C_Breakout_-_PCA9615__Qwiic_-01.jpg)
+
+There is another I2C Breakout board for the other male end of the CAT5 cable which connects it to the custom Sapflow wing board which has circuitry for voltage regulation, heater control, a real time clock, as well as an SD card slot for logging the data. This is where the 12v battery is connected to.
+
+![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/20200330_193354%20(1).jpg)
+
+Lastly, This sits on top of the Adafruit Feather M0 microcontroller. It helps with controlling the system, and it has capabilities of broadcasting data over a LoRa radio frequency (covered below)
+
+![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/thumb.jpg)
+
+
+In the following year, the team designed the housing for the flex probe and Smart probe. It is assembled with various PVC pipes. Three holes are drilled for the flex probe. The smart probe and an I2C Breakout are located inside the housing, with the CAT5 cable being fed out the bottom. There is a adjustable cord grip that the user can twist on the bottom to hold the cable in place and prevent strain.
+
+![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/Intree3.jpg)
+
+In the field, the CAT5 cable feeds into an Apache Weatherproof Case that contains the rest of the contents used in the setup
+
+![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/20200505_130747.jpg)
 
 </details>
 
@@ -82,16 +105,14 @@ Our next round of tests will involve a wider temperature range to more accuratel
 <summary>Show More</summary>
 Once sap flow has been measured, it is transmitted back to the Feather M0 via an I2C line.  Using I2C drivers allows for the connection of multiple long lines to the microcontroller, decreasing the number of microcontrollers that must be purchased.
 
-Once data is at the Feather, it is stored in a CSV file on its SD card.  At the same time, the Feather converts the data into the JSON data format, and transmits it over LoRa.
+Once data is at the Feather, it is stored in a CSV file on its SD card.  We had hoped that at the same time, the Feather could convert the data into the JSON data format, and transmit it over LoRa, but this has not been very effective to this point and it is a point of emphasis for this project going forward..
 
 LoRa is a wireless transmission protocol similar to wifi.  However, it is optimized for lower power, longer range communications.  With direct line of sight between the transmitter and receiver, LoRa systems have been documented to be able to transmit over a 3 Km distance.  Our experiments have shown reliable transmission through orchards up to 650 meters.  With directional antennas this range can be extended.
 </details>
 
 ## Future
 
-In mid-April we will be simultaneously deploying 6-10 probes at a farm near Oregon State University.  These will gather data for 2 weeks to evaluate the scalability of our system.
-
-In the project's current state, we have ach
+In the project's current state, we have achieved very good data, but there is still work to be done in amplifying and increasing the accuracy of our sap flow measurements. Increasing the manufacturability of our overall setup is a major focus for our team, as with so many parts to the design, hardware failures were common and difficult to diagnose. We also hope to improve the LoRa transmission functionality as well as introducing software that can display the received data. We hope to improve the system's capabilities for attaching multiple probes to a single logger. This project has gone on for much longer than intended, and it is unlikely that this current team will work on developing this project further. If someone were to pick this project up again, they would have plenty of work they could do.
 
 ## Resource List
 
