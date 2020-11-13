@@ -27,7 +27,7 @@ The Talking Tree is a sap flow meter that utilizes the Heat Ratio Method (HRM) f
 
 ## Outcomes
 
-After several field tests, the team collected data that met our objective. The software used in calculating the sap flow needs some work
+After several field tests, the team collected data that met our objective. The software used in calculating the sap flow needs some work, as the signal is very low. When the data is processed off of the micro sd card and this signal is amplified, it is very similar to a commercial probe (Dynamax) that is installed in the same tree. In its current state, the only way to read the sap flow data is by removing and reading the micro sd card after turning the system off. We hope to improve this with LoRa communications in the future. 
 
 ![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/Figure5_1.png)
 
@@ -55,7 +55,7 @@ The smart probe connects to a Sparkfun I2C breakout which allows the smart probe
 
 ![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/14589-SparkFun_Differential_I2C_Breakout_-_PCA9615__Qwiic_-01.jpg)
 
-There is another I2C Breakout board for the other male end of the CAT5 cable which connects it to the custom Sapflow wing board which has circuitry for voltage regulation, heater control, a real time clock, as well as an SD card slot for logging the data. This is where the 12v battery is connected to.
+There is another I2C Breakout board for the other male end of the CAT5 cable which connects it to the custom Sapflow wing board which has circuitry for voltage regulation, heater control, a real time clock, as well as a micro SD card slot for logging the data. This is where the 12v battery is connected to.
 
 ![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/20200330_193354%20(1).jpg)
 
