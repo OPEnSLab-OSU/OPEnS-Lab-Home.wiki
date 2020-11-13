@@ -15,7 +15,8 @@ System Diagram
 
 ### Description
 
-The Talking Tree is a sap flow meter that utilizes the Heat Ratio Method (HRM) for measuring the rate that sap is flowing in a tree.  It is designed to be easy to build by anyone with basic soldering skills.  We are in the process of de developing the underlying hardware and software for logging, transmitting, and displaying data.
+The Talking Tree is a sap flow meter that utilizes the Heat Ratio Method (HRM) for measuring the rate that sap is flowing in a tree.  It is designed to be easy to build by anyone with basic soldering skills. Every component used for measuring the sap flow has been assembled and tested successfully. It is our hope that in the future more features such as transmitting data and attaching multiple probes to a single logger become implemented since the hardware has the capability of introducing these features. There is still work to be done in developing the software for logging, transmitting, and displaying data.
+
 
 ### Objectives
 
@@ -26,7 +27,9 @@ The Talking Tree is a sap flow meter that utilizes the Heat Ratio Method (HRM) f
 
 ## Outcomes
 
-What are the results of the project? Include any graphs and pictures.
+After several field tests, the team collected data that met our objective. The software used in calculating the sap flow needs some work
+
+![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/Figure5_1.png)
 
 ## Focus Areas
 **Probes**
@@ -38,6 +41,10 @@ This year, we are experimenting with flex PCBs.  Using flexible probes allows a 
 
 ![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/20191126_165032.jpg)
 </details>
+
+In the following year, the team designed a a housing for 
+
+![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/intree2.jpg)
 
 **Power**
 <details>
@@ -76,6 +83,8 @@ LoRa is a wireless transmission protocol similar to wifi.  However, it is optimi
 ## Future
 
 In mid-April we will be simultaneously deploying 6-10 probes at a farm near Oregon State University.  These will gather data for 2 weeks to evaluate the scalability of our system.
+
+In the project's current state, we have ach
 
 ## Resource List
 
