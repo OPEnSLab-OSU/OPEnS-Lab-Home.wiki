@@ -1,6 +1,7 @@
 # Sap Flow Meter | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/sap-flow-meter-updates) | [Github](https://github.com/OPEnSLab-OSU/)
 Project Leads: **Ryan Bohl**, **Jackson Miller**, **Stephen Good**
-Past Team:  **Marshal Horn**, **Joshua Barksdale**, **Vladimir Vesely**
+
+*Past Team:  **Marshal Horn**, **Joshua Barksdale**, **Vladimir Vesely**
 
 ## Overview
 
