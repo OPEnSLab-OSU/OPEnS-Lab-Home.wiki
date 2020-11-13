@@ -1,7 +1,7 @@
 # Sap Flow Meter | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/sap-flow-meter-updates) | [Github](https://github.com/OPEnSLab-OSU/)
-Project Leads: **Ryan Bohl**, **Jackson Miller**, **Stephen Good**
+Current Project Leads: **Ryan Bohl**, **Jackson Miller**, **Stephen Good**
 
-*Past Team:  **Marshal Horn**, **Joshua Barksdale**, **Vladimir Vesely**
+*Past Project Leads:  **Marshal Horn**, **Joshua Barksdale**, **Vladimir Vesely**
 
 ## Overview
 
@@ -37,14 +37,21 @@ After several field tests, the team collected data that met our objective. The s
 <summary>Show More</summary>
 Last year a set of 1.5 mm PCB probes was created to allow users to reuse probes.  While they allowed for multiple installations, they would often stick out from smaller tree trunks, increasing the risk of damage from passerbys.  
 
-This year, we are experimenting with flex PCBs.  Using flexible probes allows a single set of probes to be easily reused in trees of multiple sizes without brittle protrusions.  Small steel rods are attached to allow for easy insertion and removal.
+We experimented with flex PCBs. Using flexible probes allows a single set of probes to be easily reused in trees of multiple sizes without brittle protrusions.  Small steel rods are attached to allow for easy insertion and removal. After much experimentation, we finalized our design for the probe that is inserted into the tree. Below is a document on how to assemble theses:
+
+https://docs.google.com/document/d/1wbhKZ7hJILpoxzh39oMzBVgAY_POKnyIKdOmsA6iYOg/edit#heading=h.d757edivllcs
+
+
 
 ![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/20191126_165032.jpg)
-</details>
 
-In the following year, the team designed a a housing for 
+In the following year, the team designed the housing for the flex probe and Smart probe
 
 ![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/intree2.jpg)
+
+</details>
+
+
 
 **Power**
 <details>
