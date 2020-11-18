@@ -3,7 +3,7 @@ Project Leads: Hadi Al-Agele, Bao Nguyen, Liam Zimmermann
 
 ## Overview
 
-An overview of the project.
+What if you could tell if an area was exposed to COVID19 well before symptomatic people report to a hospital for testing? Analyzing sewage water for pathogens like the COVID19 virus could enable early detection of infected areas. Samples are usually taken from one location over one day, then combined before testing. However, manual sampling is a labor-intensive task and makes it difficult to increase the number of sampling locations. In response to the rising demand for wastewater testing, the OPEnS Lab at OSU has developed a water sampler using open-source hardware/software and off-the-shelf components for rapid assembly. The COVID Sampler aims to provide a fully automated composite sampler. The system is equipped with a 3L container, a lightweight frame, and a battery that can last multiple sampling days. We designed the sampler to fit into a regular manhole for better concealment and security. 
 
 ### Description
 
