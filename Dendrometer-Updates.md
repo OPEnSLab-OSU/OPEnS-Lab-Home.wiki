@@ -8,7 +8,9 @@ After performing multiday tests on a grapevine at Woodhall vineyards, we have ga
 
 For the mechanical design, we are in the process of evaluating the use of a waterjet cutter for producing dendrometer parts. If successful, the waterjet cutter could significantly reduce production time and improve accuracy in the machining process.
 
-To improve the integration of the electronics and mechanical design, as well as to make the dendrometer more intuitive for user, we are working on incorporating an LED and push-button sensor check mechanism. 
+To improve the integration of the electronics and mechanical design, as well as to make the dendrometer more intuitive for user, we are working on incorporating an LED and push-button sensor check mechanism. Another thing that is currently being worked on is a custom PCB to connect all of the electronics. Having a custom PCB would remove the need to hand solder the wires and make it easy to connect / disconnect wires for assembling and disassembling the circuit. 
+
+<a href="https://ibb.co/zffYXgZ"><img src="https://i.ibb.co/ryySxhH/dendro-PCB.png" alt="dendro-PCB" border="0"></a>
 
 ### August 27, 2020 
 
