@@ -3,7 +3,7 @@ Project Members: **Brendan Miller**, **Colton Shaw**, **Alissa Bergquist**, and 
 
 ## Overview
 
-The Weed Warden projet was created to maintain weed growth on farms of any size. The device detects green then sets off a power relay for a set amount of time. Connected to the power relay will be a weed harvester. The Weed Warden devices can be set up three feet apart over any distance that is necessary to cover the area of any farm. Our goal is to reduce the cost of weed eliminating technology. 
+The Weed Warden project was created to manage weed growth on farms of any size. The device detects green then sets off a power relay for a set amount of time. Connected to the power relay will be a weed harvester. The Weed Warden devices can be set up three feet apart over any distance that is necessary to cover the area of any farm. Our goal is to reduce the cost of weed eliminating technology. 
 ![](https://user-images.githubusercontent.com/43661519/65984914-9bcfd780-e435-11e9-82a5-3c97e9c1f548.jpg)
 
 ### Description
