@@ -8,7 +8,7 @@ Manufacturing: **Aaron S Arvidson** + **Nikhil Wandhekar** + **Torrey Menne**
 
 Software: **Kawin Pechetratanapanit** 
 
-Electrical: **Bao Nguyen** + **Stephen More**
+Electrical: **Bao Nguyen**
 
 
 ## Overview
