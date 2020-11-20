@@ -4,6 +4,8 @@ Project team:
 
 Mechanical: **Alissa Bergquist**
 
+Manufacturing: **Aaron S Arvidson** + **Nikhil Wandhekar** + **Torrey Menne**
+
 Software: **Kawin Pechetratanapanit** 
 
 Electrical: **Bao Nguyen** + **Stephen More**
