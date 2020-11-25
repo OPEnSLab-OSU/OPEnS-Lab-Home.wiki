@@ -21,30 +21,21 @@ Contrast that to tests performed with the previous potentiometer design, where a
 
 ![chart (1)](https://user-images.githubusercontent.com/46464630/78179697-7d638c80-7416-11ea-88e8-e06c0dc70443.png)
 
-
 ### Board
 
 A Feather M0 Wifi board and Hypnos board are used to store data collected by linear magnetic sensor. Every 15 minutes, 16 samples are collected by the sensor. The average of these samples are then written to the micro SD card so there is one data point every 15 minutes. 
-### Mechanical Structure
-
-Since this magnetic sensor does not require direct contact, it introduces the possibility of many different design choices. Our team is currently in the process of integrating a linear magnet design.
 
 ![download](https://user-images.githubusercontent.com/46464630/78180597-dd0e6780-7417-11ea-8ff3-22815db0bc02.jpg)
-
-### Sensor
-The AS5311 sensor was tested for accuracy using digital calipers with 10 micron precision to move and track the motion of the magnet. The values produced by the calipers and the linear sensor were compared to ensure that the sensor was accurately recording the changing movements of the magnet. 
-![image](https://user-images.githubusercontent.com/63613841/84579758-9f1db000-ad85-11ea-9e18-924bd6ce7d2f.png) 
-
-### Board
-
-A feather M0 and Adalogger Featherwing + RTC are used to store data collected by a linear potentiometer. Every 5 minutes a sample is collected by the sensor. When three samples have been stored, the average is taken and then written to the micro SD card, so that there will be one data point every 15 minutes. 
 
 ## Mechanical Structure - Version 2 
 The frame was built using carbon fiber planks and the magnet is held in place with a tension spring. The mount securing the magnet to the spring is also made of carbon fiber. The magnet moves relative to the side of the vine opposite of where the dendrometer is primarily mounted; this movement corresponds to diurnal fluctuations of the grapevine and is tracked using the magnet/AS5311 sensor.
 
-### Old Version of Mechanical Structure
 
-![](https://user-images.githubusercontent.com/43661519/63887283-4feec600-c991-11e9-91b6-2835ca75be49.jpg)<!--- {{ :dendrometer_prototype_1.jpg?300|}} -->
+## Outcomes
+
+### Sensor Validation
+The AS5311 sensor was tested for accuracy using digital calipers with 10 micron precision to move and track the motion of the magnet. The values produced by the calipers and the linear sensor were compared to ensure that the sensor was accurately recording the changing movements of the magnet. 
+![image](https://user-images.githubusercontent.com/63613841/84579758-9f1db000-ad85-11ea-9e18-924bd6ce7d2f.png)  
 
 ## Citations
 
