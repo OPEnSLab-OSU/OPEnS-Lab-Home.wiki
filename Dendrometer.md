@@ -32,12 +32,25 @@ The frame was built using carbon fiber planks and the magnet is held in place wi
 
 
 ## Outcomes
+### Deployment at Woodhall III Vineyards (Alpine, OR)
+Two dendrometers were deployed simultaneously at an OSU research facility for 10 days starting October 3, 2020. One dendrometer was implemented on an 11-year old vine with Merlot grapes. The other was installed nearby on a Pyrex graduated cylinder (known to have no thermal expansion) to evaluate potential temperature dependency present in dendrometer data. 
+
+Results:
+* Consistently tracking daily stem diameter changes of approximately 150-200µm
+* Slight drift over time
+* Device is mostly insensitive to temperature fluctuations - maximum 30µm recorded movement per day on Pyrex cylinder
 
 ### Sensor Validation
 The AS5311 sensor was tested for accuracy using digital calipers with 10 micron precision to move and track the motion of the magnet. The values produced by the calipers and the linear sensor were compared to ensure that the sensor was accurately recording the changing movements of the magnet. 
 ![image](https://user-images.githubusercontent.com/63613841/84579758-9f1db000-ad85-11ea-9e18-924bd6ce7d2f.png)  
 
-## Citations
+## Future
+Eventually, LoRa (Long Range Communication) will enable dendrometer data to be transmitted up to 15-20km, allowing farmers and researchers to obtain information regarding the growth of their vines without physically interacting with the system.
 
+Additionally, waterjet cutter
+
+Furthermore, mechanisms for further reducing any possible interference from weather are being developed to improve the overall robustness of the design and ensure a high level of data accuracy.
+
+## Citations
 
 Conesa, M. R., Torres, R., Domingo, R., Navarro, H., Soto, F., & Pérez-Pastor, A. (2016). Maximum daily trunk shrinkage and stem water potential reference equations for irrigation scheduling in table grapes. Elsevier. Retrieved July 22, 2019.
