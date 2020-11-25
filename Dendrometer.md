@@ -32,13 +32,13 @@ A Feather M0 Wifi board and Hypnos board are used to store data collected by lin
 
 ### Mechanical Structure - Version 2 
 The frame was built using carbon fiber planks and the magnet is held in place with a tension spring. The mount securing the magnet to the spring is also made of carbon fiber. The magnet moves relative to the side of the vine opposite of where the dendrometer is primarily mounted; this movement corresponds to diurnal fluctuations of the grapevine and is tracked using the magnet/AS5311 sensor.
+
 ![Dendrometer Model Capture](https://user-images.githubusercontent.com/63613841/100190272-bfa87500-2ea2-11eb-9a59-3aa831e8330a.JPG)
 
 ## Outcomes
 ### Deployment at Woodhall III Vineyards (Alpine, OR)
 Two dendrometers were deployed simultaneously at an OSU research facility for 10 days starting October 3, 2020. One dendrometer was implemented on an 11-year old vine with Merlot grapes. The other was installed nearby on a Pyrex graduated cylinder (known to have no thermal expansion) to evaluate potential temperature dependency present in dendrometer data. 
 ![WoodhallDataPlot](https://user-images.githubusercontent.com/63613841/100190216-a0a9e300-2ea2-11eb-8d91-7fe99510e9b7.jpg)
-
 _Displacement is recorded as a distance from initial position._
 
 ![WoodhallTempTestPlot](https://user-images.githubusercontent.com/63613841/100190224-a4d60080-2ea2-11eb-855c-3ed11693e12b.jpg)
@@ -46,6 +46,7 @@ Results:
 * Consistently tracking daily stem diameter changes of approximately 150-200µm
 * Slight drift over time
 * Device is mostly insensitive to temperature fluctuations - maximum 30µm recorded movement per day on Pyrex cylinder
+
 ![Woodhall3-cropped](https://user-images.githubusercontent.com/63613841/100190255-b4ede000-2ea2-11eb-8083-da8f9961c015.jpg)
 
 ### Sensor Validation
