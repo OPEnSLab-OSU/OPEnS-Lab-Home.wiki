@@ -3,9 +3,10 @@
 ***Changes are actively being made, check updates for current progress***
 
 ## Overview of Novel Linear Magnetic Sensor Design
-The dendrometer is a low-cost system to measure diurnal changes of plant stems or vines; the OPEnS dendrometer is tailored for grapevines. Measurements of daily fluctuations in trunk size can be used to determine the amount of water stress a plant is under, as well as predict veraison of the fruit.
+The dendrometer is a low-cost system to measure diurnal changes in diameter of plant stems or vines; the OPEnS dendrometer is tailored for grapevines. Measurements of daily fluctuations in trunk size can be used to determine the amount of water stress a plant is under, as well as predict veraison of the fruit.
 
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSSa1G5RXpA7uS5ru9Dg8P958dC_NdkULbdM-to_sE5GN_vQlIn&usqp=CAU)<!--- {{ :assembly_1_pic2.png?400|}} -->
+![MDS Fernandez](https://user-images.githubusercontent.com/63613841/100190178-8a9c2280-2ea2-11eb-82f5-c45278c9ce0e.JPG)
+_Figure 1: Shows general pattern of diurnal fluctuations in plant stems. Expected Maximum Daily Shrinkage (MDS) in grapevines is around 200um._
 
 Working with Dr. Alexander Levin, the base modular system is being developed to measure the radial trunk fluctuations for a grapevine with a diameter between 25 and 50 mm. 
 
@@ -31,11 +32,14 @@ A Feather M0 Wifi board and Hypnos board are used to store data collected by lin
 ### Mechanical Structure - Version 2 
 The frame was built using carbon fiber planks and the magnet is held in place with a tension spring. The mount securing the magnet to the spring is also made of carbon fiber. The magnet moves relative to the side of the vine opposite of where the dendrometer is primarily mounted; this movement corresponds to diurnal fluctuations of the grapevine and is tracked using the magnet/AS5311 sensor.
 
+![Dendrometer Model Capture](https://user-images.githubusercontent.com/63613841/100190272-bfa87500-2ea2-11eb-9a59-3aa831e8330a.JPG)
 
 ## Outcomes
 ### Deployment at Woodhall III Vineyards (Alpine, OR)
 Two dendrometers were deployed simultaneously at an OSU research facility for 10 days starting October 3, 2020. One dendrometer was implemented on an 11-year old vine with Merlot grapes. The other was installed nearby on a Pyrex graduated cylinder (known to have no thermal expansion) to evaluate potential temperature dependency present in dendrometer data. 
-
+![WoodhallDataPlot](https://user-images.githubusercontent.com/63613841/100190216-a0a9e300-2ea2-11eb-8d91-7fe99510e9b7.jpg)
+![WoodhallTempTestPlot](https://user-images.githubusercontent.com/63613841/100190224-a4d60080-2ea2-11eb-855c-3ed11693e12b.jpg)
+![Woodhall3-cropped](https://user-images.githubusercontent.com/63613841/100190255-b4ede000-2ea2-11eb-8083-da8f9961c015.jpg)
 Results:
 * Consistently tracking daily stem diameter changes of approximately 150-200µm
 * Slight drift over time
