@@ -1,5 +1,8 @@
 ## RainSavor Updates
 
+### November, 2020
+Final design parameters have been selected and evaluations of expected collection conditions specified. Various siphons have been tested for functionality - all of which seem to be successfully creating siphon events at approximately equival intervals of water collection. The frame that will be used for primary water collection is modelled and siphon designs ready for printing. We are in the process of integrating electrical and mechanical design components and aim to perform field tests in the next couple weeks.
+
 ### August, 2020
 Electronics prototypes are being built and tested; experimentation with probe functionality in various conditions is also being researched to determine the capabilites of the EC measurement system. Additionally, design drawings and various mechanical prototypes involving different styles of siphoning and EC measurement collecting are being developed.
 
