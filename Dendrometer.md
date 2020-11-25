@@ -3,7 +3,7 @@
 ***Changes are actively being made, check updates for current progress***
 
 ## Overview of Novel Linear Magnetic Sensor Design
-The dendrometer is a low-cost system to measure the diurnal change in grape trunk diameter for varying sizes of grapevines. Measurements of daily fluctuations in trunk size can be used to determine the amount of water stress a plant is under, as well as predict veraison of the fruit.
+The dendrometer is a low-cost system to measure the diurnal change plants stems or vines. The OPEnS dendrometes is tailored for grapevines of various diameters. Measurements of daily fluctuations in trunk size can be used to determine the amount of water stress a plant is under, as well as predict veraison of the fruit.
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSSa1G5RXpA7uS5ru9Dg8P958dC_NdkULbdM-to_sE5GN_vQlIn&usqp=CAU)<!--- {{ :assembly_1_pic2.png?400|}} -->
 
@@ -13,11 +13,11 @@ Working with Dr. Alexander Levin, the base modular system is being developed to 
 
 The new sensor that this design is integrating is an extremely high-resolution magnetic linear sensor, the [AS5311](https://ams.com/documents/20143/36005/AS5311_DS000200_2-00.pdf). According to its data sheet, along with rough in lab testing, this linear sensor is able to precisely measure linear movement with a resolution of up to ~488nm. Contrast this to the previous design, which utilized a 3048L linear potentiometer and had a precision of ~12.5 microns.
 
-Additionally, tests have indicated that the previous design had a serious temperature dependency that resulted in inaccurate readings that prevent it from being deploy-able. In response to that, lab tests were conducted with the new sensor with temperatures ranging up to 42 degrees Celsius. As a result, it has been demonstrated that this magnetic sensor has an error of ~.002% within this temperature range. As can be seen in the chart below, with fluctuating temperatures and humidity, the magnetic sensor is able to output a consistent value.
+Additionally, tests have indicated that the previous design had a serious temperature dependency that resulted in inaccurate readings that prevent it from being deploy-able. In response to that, lab tests were conducted with the new sensor with temperatures ranging up to 42 degrees Celsius. The results demonstrate that this magnetic sensor has an error of ~.002% within this temperature range. As can be seen in the chart below, with fluctuating temperatures and humidity, the magnetic sensor is able to output a consistent value.
 
 ![chart](https://user-images.githubusercontent.com/46464630/78179510-29f13e80-7416-11ea-9265-a8bdfa15eb1f.png)
 
-Contrast that to tests performed with the previous potentiometer design, where a slight fluctuation in temperature was able to significantly impact the data outputted. Furthermore, the AS5311 magnetic sensor is less than half the price of the previous potentiometer when this wiki was written.
+Contrast that to tests performed with the previous potentiometer design, where a slight fluctuation in temperature made a significant impact ton he data outputted. Furthermore, the AS5311 magnetic sensor is less than half the price of the previous potentiometer.
 
 ![chart (1)](https://user-images.githubusercontent.com/46464630/78179697-7d638c80-7416-11ea-88e8-e06c0dc70443.png)
 
