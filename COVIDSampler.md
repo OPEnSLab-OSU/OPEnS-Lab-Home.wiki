@@ -5,7 +5,7 @@ Project Leads: Hadi Al-Agele, Bao Nguyen, Liam Zimmermann
 
 What if you could tell if an area was exposed to COVID19 well before symptomatic people report to a hospital for testing? Analyzing sewage water for pathogens like the COVID19 virus could enable early detection of infected areas. Samples are usually taken from one location over one day, then combined before testing. However, manual sampling is a labor-intensive task and makes it difficult to increase the number of sampling locations. In response to the rising demand for wastewater testing, the OPEnS Lab at OSU has developed a water sampler using open-source hardware/software and off-the-shelf components for rapid assembly. The COVID Sampler aims to provide a fully automated composite sampler. The system is equipped with a 3L container, a lightweight frame, and a battery that can last multiple sampling days. We designed the sampler to fit into a regular manhole for better concealment and security. 
 
-![COVIDSampler](https://oregonstate.box.com/s/zqxkn5slsgchmqy1gwk7y4as1uzqv3x7)
+![COVIDSampler_front_top_combo](https://user-images.githubusercontent.com/11322073/100800316-4a293100-33db-11eb-998a-d0c8be86127d.png)
 
 ### Objectives
 
@@ -33,15 +33,15 @@ The interior space of the COVIDSampler is split into four sections from top to 
 
 1. Electronics: Topside acrylic disc showing elements visible when the enclosure is opened: pump, valves, electronics box.
 
-![Electronics](https://oregonstate.box.com/s/dkflcuicvjgjbq9yk6p2gmnlo7qtf3yk)
+![COVIDSampler_top separate](https://user-images.githubusercontent.com/11322073/100800436-75138500-33db-11eb-8764-93b4a7f148bf.png)
 
 2. Battery, pump motor, attachments: Underside of acrylic disc showing pump motor, battery, load cell with a hook for the bag, pressure sensor, and valve connections.
 
-![Battery, pump, etc.](https://oregonstate.box.com/s/bgtekj4su3arqktlulgdd0ihdq6hdkvu) 
+![COVIDSampler_underside_labeled](https://user-images.githubusercontent.com/11322073/100800486-85c3fb00-33db-11eb-8615-c5c4342b2f1e.png) 
 
 3. Sample (left) Ice (right)
 
-![Bottom inside of COVIDSampler](https://oregonstate.box.com/s/o6j4g3hhwrx7yr4syoqhht7ipru9i22b)
+![COVIDSampler_empty](https://user-images.githubusercontent.com/11322073/100800272-3b427e80-33db-11eb-883a-1d02ffa36223.png)
 
 ### Description of Major Design Elements
 
@@ -70,12 +70,12 @@ The interior space of the COVIDSampler is split into four sections from top to 
 ### Overview of the electronic system
 
 Power Module controls all of the actuators/pumps, Logic Module controls the machine state and Sensor Module collects data from peripherals.
-![Electronics system](https://drive.google.com/file/d/1YfiV-LtfR5gRSQ9lLCH1s6zoxGlGtG8m/view?usp=sharing)
+![COVIDSampler_electronics_system](https://user-images.githubusercontent.com/11322073/100800229-2665eb00-33db-11eb-8337-497afc627606.png)
 
 ### Software, Usage
 
 #### Operational state machine
-![Operational State Machine](https://drive.google.com/file/d/1Yg-AAe5dFmy6DteQIQUX_CYG2CLtXlKW/view?usp=sharing)
+![COVIDSampler_operational_state_machine](https://user-images.githubusercontent.com/11322073/100800375-64fba580-33db-11eb-9489-a09d60416928.png)
 
 #### Button interface
 
