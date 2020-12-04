@@ -22,7 +22,7 @@
 * [FloDar](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/FloDar)
 * [HyperRail](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/HyperRail)
 * [Hypnos](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos)
-* [Loom](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom)
+* [Loom](https://github.com/OPEnSLab-OSU/Loom/wiki)
   * [Getting Started](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Getting-Acquainted-with-Loom)
   * [Loom Deployment Guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom-Deployment-Guide)
 * [OPEnSampler](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnSampler)
