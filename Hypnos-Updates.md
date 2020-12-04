@@ -1,5 +1,23 @@
 ## Hypnos updates
 
+### December 4, 2020 - HardwareX article and AGU conference
+Author: Bryson Goto
+  * Publications and Community Sharing
+
+<details>
+
+For the past couple of months, we have been working on writing a HardwareX article about the Hypnos board with the help of some other lab projects. As an open source project, we want our work to be shared with the community which is what inspired us to do this. It is in review right now and will be published in the future! Here is an abstract:
+
+"Open source in-situ environmental sensor hardware continues to expand across the geosphere to a variety of applications. These systems typically perform three fundamental tasks: sample sensors at a specified time or period, save data onto retrievable media, and switch power to components on and off in between sample cycles to conserve battery energy and increase field operation time. This is commonly accomplished through integrating separate off-the-shelf components into the desired system such as: power relays, SD card hardware, Real-Time Clocks (RTCs), and coin cell batteries. To enable faster prototyping, the Openly Published Environmental Sensing Lab abstracted all of these requirements into a single PCB that can be dropped into any project to achieve these commonly-required capabilities. The hardware is laid out in a "Feather" form factor, a popular configuration in the open-source hardware community, to easily mate with other industry standard products. The onboard RTC acts as an alarm clock that wakes a user-attached microcontroller from low-power sleep modes in between sample cycles. By integrating all these components into a single PCB, we save cost while significantly reducing physical system size. The design as well as a suite of code functions that enable the user to configure all the Hypnos board features are detailed."
+
+We are also presenting at the American Geophysical Union (AGU) Conference next week. There, we will be able to share our work with the community that include other engineers, scientists, researchers, and others! 
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/55998145/101214328-f3f8ff80-361f-11eb-99d9-170298ab124a.png"  height="600px" />
+</p>
+
+</details>
+
 ### July 29, 2020 - First batch manufactured
 Author: Bao Nguyen
   * At least 50units has passed quality control
