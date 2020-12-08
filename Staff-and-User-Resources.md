@@ -7,19 +7,16 @@
 *  [OPEnS Lab Safety Page](https://open-sensing.org/opens/lab-access/access-safety)
 
 ## Electronics, An Overview
-<details>
-<summary>Show More</summary><br>
-
-[Power Budget Instructions](https://docs.google.com/document/d/1jxpFynkOkrwNhAQKbfd7gO7529ifFAQ9Ym_0g3THln4/edit?usp=sharing)
-
-[How to Calculate Continuous Current at a Specific Temperature](https://drive.google.com/file/d/1s4OETVdw3oHwBO_ZEFaE3LyY4RLYND5E/view?usp=sharing)
-
 
 Where to buy electronic components:
 * [Sparkfun](https://www.sparkfun.com/account/make) (They offer an academic discount if you 
 make a student account)
 * [Adafruit](https://www.adafruit.com/)
 * [Fritzing](http://fritzing.org/home/)
+
+[Power Budget Instructions](https://docs.google.com/document/d/1jxpFynkOkrwNhAQKbfd7gO7529ifFAQ9Ym_0g3THln4/edit?usp=sharing)
+
+[How to Calculate Continuous Current at a Specific Temperature](https://drive.google.com/file/d/1s4OETVdw3oHwBO_ZEFaE3LyY4RLYND5E/view?usp=sharing)
 
 <details>
 <summary>Upgrade your gray matter: Watch these videos on electronics </summary>
@@ -73,7 +70,6 @@ Circuit Skills: Electronics Enclosures
 
 [![Circuit Skills: Electronics Enclosures](https://img.youtube.com/vi/jzs2Zo_mc4c/0.jpg)](https://www.youtube.com/watch?v=jzs2Zo_mc4c)
 
-</details>
 </details>
 
 ## Sensors/Actuators Commonly Used @ OPEnS Lab
@@ -278,8 +274,6 @@ will adhere to the bed of the printer. An angled face will not work very well.
 </details>
 
 ## Laser Cutter
-<details>
-<summary>Show More</summary><br>
 
 ### Safety
 *  [OSU Safety Training](https://ehs.oregonstate.edu/laser/training/introduction)
@@ -297,39 +291,53 @@ will adhere to the bed of the printer. An angled face will not work very well.
 * Eye protection and other safety gear as appropriate shall be worn during laser operation
 * Trained OPEnS technicians alone are authorized to operate the laser cutter
 
-### [Quick start guide and maintenance (for trained OPEnS staff only)](https://docs.google.com/document/d/1LpGP2CI4Uy9dJ9jxGfhXWE6bQ8V5VnlFlmToSEwqrfM/edit?usp=sharing)
+### For OPEnS Staff only
 
-### [Laser Cutter Training - Internal Use](https://youtu.be/C9s5979no94)
+#### [Laser Cutter Training - Internal Use](https://youtu.be/C9s5979no94)
 
+#### [Quick start guide and maintenance](https://docs.google.com/document/d/1LpGP2CI4Uy9dJ9jxGfhXWE6bQ8V5VnlFlmToSEwqrfM/edit?usp=sharing)
 
-### Maintenance
+#### Maintenance
+<details>
+<summary>Show More</summary><br>
   * Clean five reflectors and focus lens prior to each use (use Kimwipes and 99% isopropyl alcohol)
   * Clean the cutting chamber to ensure it is free of dust prior to each use
   * Clean water tank and change circulating water weekly. Use purified water.
   * Clean guard rail every 2 weeks.
   * Clean exhaust fan as needed.
+</details>
+
 #### Check prior to power on
+<details>
+<summary>Show More</summary><br>
   * No bubble in water laser tube
   * All electrical wire terminals intact
   * Pull laser head to check smooth movement 
   * Move crossbeam front and back to confirm noise free
+</details>
+
 #### Check while on
+<details>
+<summary>Show More</summary><br>
   * Exhaust fan is not noisy (indicates it is dirty)
   * No excursion in light path (all reflectors are lined up appropriately)
   * Press direction key to test normal movement of laser head
+</details>
 
 ### Troubleshooting
-*  [Obtain Laser Cutter setting](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Obtain-laser-cutter-setting)
+<details>
+<summary>Show More</summary><br>
+*  [Obtain Laser Cutter settings](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Obtain-laser-cutter-setting)
 *  [Laser cutter is not cutting through material](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Laser-cutter-not-cutting)
 *  [Laser cutter head touches the floor and refuses to move](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Laser-cutter-head-stuck)
 *  [Mirror alignment](https://www.youtube.com/watch?time_continue=106&v=rYX0zfWFnIM&feature=emb_title)
 </details>
 
 ## PCB Design
-<details>
-<summary>Show More</summary><br>
 
 ### Get Started with Eagle CAD
+<details>
+<summary>Show More</summary><br>
 * [Get Eagle CAD](https://www.autodesk.com/education/free-software/eagle)
 * [Integrate Fusion 360 and Eagle](https://www.autodesk.com/products/eagle/blog/fusion-360-integration-eagle/)
 * [Setup](https://learn.sparkfun.com/tutorials/how-to-install-and-setup-eagle/all)
@@ -341,24 +349,31 @@ will adhere to the bed of the printer. An angled face will not work very well.
 * [Footprint and 3D package generator](https://www.element14.com/community/events/5368/l/uncovering-the-mysteries-of-the-autodesk-eagle-library-editor)
 * [Best Design Practices](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/PCB-Best-Practices)
 * [Modified Feather M0 Footprint](https://github.com/OPEnSLab-OSU/modifiedFeatherM0)
+</details>
 
 ### Troubleshooting
 * [Hiding Air Wires](https://www.element14.com/community/thread/34994/l/how-do-i-hide-the-gnd-air-wires?displayFullThread=true)
 </details>
 
 ## Reflow Oven 
-<details>
-<summary>Show More</summary><br>
 
 ### Overview
+<details>
+<summary>Show More</summary><br>
 The T-962A re-flow oven is the cheapest way to obtain a re-flow oven for delicate surface mount soldering jobs. By adding solder paste to the pads, manually or stenciling, it can be very easy to place and solder components like surface mount logic chips. The oven is not perfect, so [modifications](https://github.com/UnifiedEngineering/T-962-improvements/wiki) were made to bring it up to functionally. It also includes a tool for stenciling, which spreads the solder paste over it. The oven's use should be considered for projects where soldering by hand is too tedious or nearly impossible. Prior to use, verify via specification sheet that all your components can safely withstand the temperature curve being utilized - see [manual](https://drive.google.com/file/d/1B3LeGBjcZwVVwfei0WDS7P2XHAJg7KJO/view?usp=sharing) for how to display the soldering temperature and duration for each curve. 
+</details>
 
 ### Getting started
+<details>
+<summary>Show More</summary><br>
 The re-flow oven can be used for speedy soldering jobs or it can be used to placing delicate components which may require stenciling.
 
 The T962 oven series of ovens are cheaply produced re-flow ovens so they can be bought in the range of hundreds of dollars rather than several thousand. However, the reason they are much cheaper than standard re-flow ovens is that physical, circuitry, and [firmware](https://github.com/UnifiedEngineering/T-962-improvements) updates may be needed dependent upon the specific oven model. More about oven models can be found in from [Unified Engineering](https://github.com/UnifiedEngineering/T-962-improvements/wiki/Hardware-variants) though more variations may exist. 
+</details>
 
 ### Usage and best practices
+<details>
+<summary>Show More</summary><br>
 A re-flow oven is designed to run for about 7 minutes with its heat up time and cool down time critical to the quality of the jobs they do on the PCB. Due to the fact the oven needed modifications to be used, the following procedure is recommended: 
 
 * Be aware of what is going to be on the board. If plastic or temperature sensitive (e.g. TE MS5803 pressure sensor) components are going to be placed on the board, attach them AFTER using the oven.
@@ -369,8 +384,11 @@ A re-flow oven is designed to run for about 7 minutes with its heat up time and 
 * Place two PCB's on below the PCB being used and place them so they allow maximum airflow below and above the PCB of interest.
 * Stay within sight of the oven when using it.
 * When it is finished, be very careful when removing the PCB as it may be hot. Try using a tool to remove the PCB.
- 
+</details> 
+
 ### Safety Considerations
+<details>
+<summary>Show More</summary><br>
 * Be aware of the temperature sensitivity of what is already on the board and what is being soldered onto the board: 1) if there are plastic components soldered on the PCB, then it may not be advisable to use the oven as they may melt and produce fumes; 2) electronic components may have lower heat tolerances than the maximum temperature of the oven for the chosen curve.
 * Do not use the oven repeatedly as it will take time to cool down; allow for 2-3 minutes between each use. 
 * Be aware the oven does not contain all of the heat, so the surrounding area will be very hot as well so be careful not to touch or put things around the oven in use.
@@ -378,18 +396,21 @@ A re-flow oven is designed to run for about 7 minutes with its heat up time and 
 
 
 ## Sensor Potting Guide
-<details>
-<summary>Show More</summary><br>
 
 Encasing sensors in potting compound helps increase their durability by protecting them from physical damage and water intrusion/corrosion. 
 
-### Materials Required:
+### Materials Required
+<details>
+<summary>Show More</summary><br>
 * Potting Compound- MG Chemical 832HD
 * Dispensing Gun- MG Chemical 8DG-50-1-1
 * Mixing Nozzle- MG Chemical 8MT-50
 * Mold
+</details>
 
 ### Mold Design
+<details>
+<summary>Show More</summary><br>
 The simplest design for a mold is a single piece with an open top. This minimizes the chance of a leak and is easy to 3D print without supports. Here are a couple of examples. 
 
 Adafruit Capacitive Soil Moisture Sensor
@@ -406,8 +427,11 @@ MS5803 Pressure Sensor
 ![image](https://user-images.githubusercontent.com/12554159/67530162-1b3a7a80-f673-11e9-8af7-cb83b0aed1d3.png)
 
 The mold design must allow the potting compound to completely cover any exposed electronics without interfering with the sensing elements/areas of the sensor. Part of the wires leading to the sensor should also be covered by the potting compound. This provides some strain relief to the solder pads and ensures the wire won’t break at the connection point to the sensor. The mold must also be watertight so the potting compound doesn’t leak. Super glue can be used on the outside of the molds to seal the mold. 
+</details>
 
-### STEMMA Sensor Directions:
+### STEMMA Sensor Directions
+<details>
+<summary>Show More</summary><br>
 
 1. Connect the wires to the STEMMA Sensor, then solder and heatshrink the wires to the male threaded connector.
 
