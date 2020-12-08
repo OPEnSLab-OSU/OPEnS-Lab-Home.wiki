@@ -242,13 +242,39 @@ During the Poster / Presentation phase, a poster is created for the project and 
 <details>
 <summary>Resources</summary><br>
 
-[Poster Template](https://docs.google.com/presentation/d/1KTX3OXdpFAGeT-PuWxgqbKf-dbGGU3kwEN6wp4ZkfPE/edit#slide=id.p1)
+* [Guide to Writing an AGU Abstract](https://eos.org/agu-news/a-guide-to-writing-an-agu-abstract)
 
-[Guide to Writing an AGU Abstract](https://eos.org/agu-news/a-guide-to-writing-an-agu-abstract)
+* [In Person Poster Template](https://docs.google.com/presentation/d/1KTX3OXdpFAGeT-PuWxgqbKf-dbGGU3kwEN6wp4ZkfPE/edit#slide=id.p1)
 
-Example Posters:
-* [Smart Rock 2019](https://docs.google.com/presentation/d/1zl202jTDNdIoCDNVasPxSygHUUwOkmTSmD_ZskDV6ZI/edit?usp=sharing)
-* [Slide Sentinel 2019](https://docs.google.com/presentation/d/1GMoCYH0avcK2Wv4SQiBlcPbICi2opc9LGDn32i6ziT8/edit?usp=sharing)
+* OPEnS Guide to Poster Content
+  * Posters are powerful marketing tools of cutting-edge technology for immediate problem-solving
+  * For ePosters, the initial view of the poster should be brief enough to be comprehensively scanned in just a few minutes but detailed enough to entice interested viewers to explore deeper
+  * Your poster is the best advertisement for your prowess in instrument design
+  * Posters should be aimed at least indirectly at potential grad schools and employers
+
+* Example Posters:
+  * [Smart Rock 2019](https://docs.google.com/presentation/d/1zl202jTDNdIoCDNVasPxSygHUUwOkmTSmD_ZskDV6ZI/edit?usp=sharing)
+  * [Slide Sentinel 2019](https://docs.google.com/presentation/d/1GMoCYH0avcK2Wv4SQiBlcPbICi2opc9LGDn32i6ziT8/edit?usp=sharing)
+
+<details>
+<summary>Example sections</summary><br>
+
+* What is it?
+  * A network of sensors to monitor ___, ___, and ___ in .
+  * Sensor output is collected by ___.
+  * Sensor data are collated and transmitted to ___.
+* How does it work?
+  * Currently installed sensors include ...
+* Where is it currently deployed and why?
+* Operation and maintenance
+  * Exemplary data
+  * Battery life
+  * Data backup and manual collection
+* Future modifications
+  * Replace the thing-a-ma-jig with a do-hickey to ___
+* Other potential applications
+</details>
+
 
 </details>
 
@@ -273,25 +299,21 @@ During the Publication phase, project teams write a paper to be published in an 
 <details>
 <summary>Resources</summary><br>
 
-[Publication Examples](https://ctemps.org/opens-lab-environmental-sensing)
+* OPEnS Specific
+  * [OPEnS Publication Examples](https://ctemps.org/opens-lab-environmental-sensing)
+  * [OPEnS Internal Paper Writing Guidance](https://drive.google.com/file/d/1HbGltAmfD9dAUhAyRjTD9AwoKbzYRm34/view?usp=sharing)
+  * [OPEnS Funding Acknowledgement](https://drive.google.com/file/d/13a6n8AFwDSya4ZjALan9pUwwuqQOBm5D/view?usp=sharing)
+  * [OPEnS Guide to Making a Zenodo Repo](https://docs.google.com/document/d/1hsODt9zHBERBuSjLAcwh7w5XgoVYx7r3ti8jB_tI0OM/edit?usp=sharing)
+  * [Example OPEnS Zenodo Repo](https://zenodo.org/record/2459494)
 
-[Journal Finder](https://journalfinder.elsevier.com/)
-
-[Understanding the Publishing Process](https://www.elsevier.com/understand-publishing)
-
-[Video: How to submit your scientific hardware article to HardwareX](https://www.journals.elsevier.com/hardwarex/submit-your-hardware/how-to-submit-your-scientific-hardware-article-to-hardwarex?utm_campaign=STMJ_109076_CALLP_OA&utm_medium=email&utm_dgroup=109076_SCO_NOAB_SGL_ALL&utm_acid=21546477&SIS_ID=0&dgcid=STMJ_109076_CALLP_OA&CMX_ID=&utm_in=DM659654&utm_source=AC_30&utm_term=109076_CALLP-OA_SCO_NOAB_SINGLE_ALL)
-
-[HardwareX author guidelines website](https://www.elsevier.com/journals/hardwarex/2468-0672/guide-for-authors)
-
-[HardwareX Guide for Authors (.pdf)](https://www.elsevier.com/wps/find/journaldescription.cws_home/739118?generatepdf=true)
-
-[HardwareX Templates](https://zenodo.org/record/3374752#.XrW4gWhKg_4)
-
-[Zenodo.org](https://zenodo.org/)
-
-[How to Make a Citable GitHub Archive using Zenodo](https://guides.github.com/activities/citable-code/)
-
-[Example OPEnS Zenodo Repo](https://zenodo.org/record/2459494)
+* External
+  * [Elsevier: Understanding the Publishing Process](https://www.elsevier.com/understand-publishing)
+  * [Elsevier Video: How to submit your scientific hardware article to HardwareX](https://www.journals.elsevier.com/hardwarex/submit-your-hardware/how-to-submit-your-scientific-hardware-article-to-hardwarex?utm_campaign=STMJ_109076_CALLP_OA&utm_medium=email&utm_dgroup=109076_SCO_NOAB_SGL_ALL&utm_acid=21546477&SIS_ID=0&dgcid=STMJ_109076_CALLP_OA&CMX_ID=&utm_in=DM659654&utm_source=AC_30&utm_term=109076_CALLP-OA_SCO_NOAB_SINGLE_ALL)
+  * [Website for HardwareX Author Guidelines](https://www.elsevier.com/journals/hardwarex/2468-0672/guide-for-authors)
+  * [HardwareX Guide for Authors (.pdf)](https://www.elsevier.com/wps/find/journaldescription.cws_home/739118?generatepdf=true)
+  * [HardwareX Templates](https://zenodo.org/record/3374752#.XrW4gWhKg_4)
+  * [Github Guide: How to Make a Citable GitHub Archive using Zenodo](https://guides.github.com/activities/citable-code/)
+  * [Zenodo.org](https://zenodo.org/)
 
 </details>
 
