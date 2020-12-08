@@ -13,6 +13,7 @@
 * [Publication](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Project-Progression#publication)
 
 ### Projects
+* [COVIDSampler](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/COVIDSampler)
 * [CRES](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/CRES)
 * [Dendrometer](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Dendrometer)
 * [Djinn](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Djinn)
@@ -54,6 +55,7 @@
 * [Staff Resources](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Staff-Resources)
   * [New Staff Startup](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/New-Staff-Startup)
   * [Staff Expectations](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Staff-Expectations)
+  * [Project Progression](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Project-Progression)
   * [Ordering Guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Ordering-Guide)
   * [Field work/travel](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Field-Work-and-Travel-Checklist)
   * [Promotion Guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Promotion-Guide)
