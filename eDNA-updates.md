@@ -1,4 +1,99 @@
 ## eDNA - PolyWAG Updates
+### Dec 21, 2020 - DC motor noise on 12V line
+Author: Bao Nguyen
+  * Electrical noise found in some eDNA and COVIDsampler motors
+<details>
+<summary>Show More</summary>
+
+* Reported issue: COVIDsampler would experience a system hang and I2C pressure sensor reading out the wrong value
+* Tested issue: eDNA 2.0 with one of the wrapped-up motor see a higher amount of noise from the 12V rail when brushed DC motor start. Noise then reduces in normal operation but the pk-pk value is often more than 10% of the rail voltage.
+
+We first gather the waveform of all of the power rail on the system including:
+* 12V: come from the battery terminal.
+* 5V: output of buck converter 12V->5V, input cap 10uF, output cap 47uF
+* 3.3V: output from Feather M0 onboard regulator (SPX3819), LDO, input cap 10uF, output cap 11uF
+
+At the H-bridge, there is a 0.1uF ceramic + 470uF electrolytic cap. There are 3 more 470uF caps at further distance for 12V solenoids.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48141945/102856487-6e28d280-43db-11eb-94e7-59ce92a4e79f.png"  width="70%" />
+</p>
+<p align="center"> H-bridge set up</p>
+
+**Initial waveform**
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48141945/102858889-ded1ee00-43df-11eb-8fa8-3716b87db832.jpg"  width="70%" />
+</p>
+<p align="center"> 12V rail - when motor start</p>
+
+---------------------------------
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48141945/102858979-045ef780-43e0-11eb-8d0c-365b63dcfb6b.jpg"  width="70%" />
+</p>
+<p align="center"> 5V rail - when motor start</p>
+
+---------------------------------
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48141945/102858993-0a54d880-43e0-11eb-9121-055e28fd4142.jpg"  width="70%" />
+</p>
+<p align="center"> 3.3V rail - when motor start</p>
+
+
+**Test 1**: Adding more capacitor for H-bridge decoupling
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48141945/102858387-0c6a6780-43df-11eb-9e6a-8af29aa22ea9.jpg"  width="70%" />
+</p>
+<p align="center"> Added 220uF electrolyte and 22uF ceramic cap</p>
+
+**Test 2**: Moving power input next to the H-bridge (T configuration)
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48141945/102858265-cf05da00-43de-11eb-9297-d0b22f0b9c20.jpg"  width="70%" />
+</p>
+<p align="center"> Battery V+ (yellow jumper wire), Battery V- (blue jumper wire)</p>
+
+**Test 3**: Add a fast switching Schottky diode at 5V buck regulator input cap
+
+This solution was suggested by [Andy aka on the StackExchange post](https://electronics.stackexchange.com/questions/537820/input-voltage-swing-when-starting-a-dc-brushed-motor).
+
+
+**Test 4**: Checking motor for Terminals-Case capacitors
+
+
+**Test 5**: Shielded 22AWG wire, GNDed shielding
+
+The two conductors have a thin foil wrap around that can act as the shield. One end of the foil is soldered to the motor case, another hooked up to the GND next to the H-bridge.
+
+At the H-bridge, there is a 0.1uF ceramic + 470uF electrolytic cap. There are 3 more 470uF caps at further distance for 12V solenoids.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48141945/102856961-6cabda00-43dc-11eb-8242-b944abffdc35.jpg"  width="70%" />
+</p>
+<p align="center"> Shielded wire set up</p>
+
+---------------------------------
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48141945/102857176-d330f800-43dc-11eb-830a-8e87dcfac33c.jpg"  width="70%" />
+</p>
+<p align="center"> 22AWG with foil, GNDed</p>
+
+---------------------------------
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48141945/102857328-0ecbc200-43dd-11eb-8330-2ae54cc475cd.jpg"  width="70%" />
+</p>
+<p align="center"> 22AWG with foil, not GNDed</p>
+
+
+Keeping everything the same, return the system back to the 18AWG non-shielded wire
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48141945/102857471-55212100-43dd-11eb-8d9a-08c562391192.jpg"  width="70%" />
+</p>
+<p align="center"> 18AWG no foil</p>
+
+**Conclusion**: The best method of reducing input rail voltage fluctuation is to use all 3 0.1uF capacitors, one between terminals and two between terminals to the motor case. Using a large conductor also help with the noise and conductors shielding/GNDing is not recommended. 
+
+</details>
+
+---
+
 ### October 30, 2020 - Working flowmeter identified
 Author: Bao Nguyen
   * New flow sensor testing shows exactly what we were looking for
