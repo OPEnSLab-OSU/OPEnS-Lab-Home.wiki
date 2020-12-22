@@ -37,12 +37,15 @@ At the H-bridge, there is a 0.1uF ceramic + 470uF electrolytic cap. There are 3 
 </p>
 <p align="center"> 3.3V rail - when motor start</p>
 
+As we can see that the shape of the waveform is the same overall voltage rail. This is suspected that voltage change in the 12V rail is to fast for the 5V and 3V rail to respond. Would this due to bad grounding and the GND potential is different at different locations of the board? Further tests in **Test 2** shows that there are no differences in the waveform when the GND reference for the scope is next to the H-bridge or on the micro controller far GND.
 
 **Test 1**: Adding more capacitor for H-bridge decoupling
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/48141945/102858387-0c6a6780-43df-11eb-9e6a-8af29aa22ea9.jpg"  width="70%" />
+  <img src="https://user-images.githubusercontent.com/48141945/102869132-05982080-43f0-11eb-9dee-e4a3dea80ead.jpg"  width="70%" />
 </p>
 <p align="center"> Added 220uF electrolyte and 22uF ceramic cap</p>
+
+Result: No significant difference in all waveform
 
 **Test 2**: Moving power input next to the H-bridge (T configuration)
 
@@ -55,13 +58,55 @@ At the H-bridge, there is a 0.1uF ceramic + 470uF electrolytic cap. There are 3 
 
 This solution was suggested by [Andy aka on the StackExchange post](https://electronics.stackexchange.com/questions/537820/input-voltage-swing-when-starting-a-dc-brushed-motor).
 
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48141945/102865894-46416b00-43eb-11eb-9fdf-7f1872b1cf91.png"  width="70%" />
+</p>
+<p align="center"> Diode before input cap for 5V buck</p>
+
+---------------------------------
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48141945/102865999-6cffa180-43eb-11eb-84f8-5dc4087529d7.jpg"  width="70%" />
+</p>
+<p align="center"> 12V waveform - Diode before input cap for 5V buck</p>
+
+Result: Minimal difference, might just due to measurement noise.
 
 **Test 4**: Checking motor for Terminals-Case capacitors
 
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48141945/102866690-88b77780-43ec-11eb-9324-a82b19ec1652.png"  width="70%" />
+</p>
+<p align="center"> Motor capacitor configuration</p>
+
+---------------------------------
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48141945/102867507-bbae3b00-43ed-11eb-8232-eea66c62df63.jpg"  width="70%" />
+</p>
+<p align="center"> Motors that did not prepared as planned</p>
+
+---------------------------------
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48141945/102867686-f912c880-43ed-11eb-9e02-32c9e8bdeb94.jpg"  width="70%" />
+</p>
+<p align="center"> Motor with 3x 0.1uF capacitors, 18AWG wires no-shielding</p>
+
+---------------------------------
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48141945/102868701-59563a00-43ef-11eb-9cbd-4771a12938da.jpg"  width="70%" />
+</p>
+<p align="center"> Before: 12V Waveform - Motor with 1x 0.1uF capacitors, 18AWG wires no-shielding</p>
+
+---------------------------------
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48141945/102868391-fb295700-43ee-11eb-9435-763ce74d2987.jpg"  width="70%" />
+</p>
+<p align="center"> After: 12V Waveform - Motor with 3x 0.1uF capacitors, 18AWG wires no-shielding</p>
+
+Result: We can see that there was a major improvement from 800mV pk-pk to 120mV pk-pk. The capacitor configuration is supposed to be like this but due to a mistake, we forgot to add the side capacitors.
 
 **Test 5**: Shielded 22AWG wire, GNDed shielding
 
-The two conductors have a thin foil wrap around that can act as the shield. One end of the foil is soldered to the motor case, another hooked up to the GND next to the H-bridge.
+The two conductors have a thin foil wrap around that can act as the shield. One end of the foil is soldered to the motor case, another hooked up to the GND next to the H-bridge. The capacitor still has 3x 0.1uF caps as in the previous configuration.
 
 At the H-bridge, there is a 0.1uF ceramic + 470uF electrolytic cap. There are 3 more 470uF caps at further distance for 12V solenoids.
 <p align="center">
