@@ -54,6 +54,8 @@ Result: No significant difference in all waveform
 </p>
 <p align="center"> Battery V+ (yellow jumper wire), Battery V- (blue jumper wire)</p>
 
+Result: Minimal difference, might just due to measurement noise.
+
 **Test 3**: Add a fast switching Schottky diode at 5V buck regulator input cap
 
 This solution was suggested by [Andy aka on the StackExchange post](https://electronics.stackexchange.com/questions/537820/input-voltage-swing-when-starting-a-dc-brushed-motor).
