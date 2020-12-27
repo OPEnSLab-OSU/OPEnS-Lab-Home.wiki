@@ -141,7 +141,7 @@ _*Note that the image above does not include full electronics or official electr
 
 ## Outcomes
 
-Current capabilities of Smart Rock sensors are depth measurement with accuracy within 0.13 mbar resolution as compared to an out of water pressure sensor, temperature accuracy of fewer than 0.01°C, turbidity measured in JTU, and a salinity measurement with an accuracy of less than 5 parts per million. Future developments will have <!--pH sensing and--> flow sensing from the use of multiple high-accuracy pressure sensors. Battery life for Smart Rock is up to 3 months with low power sleep, a function that limits power usage from the device when dormant. This can be extended by taking data less often than once every 20 minutes. The device currently costs ~ $200 with these specifications and custom parts and takes about 10 hours to assemble and program.
+Current capabilities of Smart Rock sensors are depth measurement with accuracy within 0.13 mbar resolution as compared to an out of water pressure sensor, temperature accuracy of fewer than 0.01°C, turbidity measured in JTU, and a salinity measurement with an accuracy of less than 5 parts per million. Future developments will have flow sensing from the use of multiple high-accuracy pressure sensors. Battery life for Smart Rock is up to 3 months with low power sleep, a function that limits power usage from the device when dormant. This can be extended by taking data less often than once every 20 minutes. The device currently costs ~ $200 with these specifications and custom parts and takes about 10 hours to assemble and program.
 
 ### Field Test January 2020
 ![FieldTestphoto](https://user-images.githubusercontent.com/22950096/98614763-ef099000-22ad-11eb-8338-27d382e8bbb8.JPG)
@@ -154,6 +154,8 @@ Current capabilities of Smart Rock sensors are depth measurement with accuracy w
 
 Updating the Smart Rock to improve reliability and ease of use. Simplifying electronics so that the salinity sensor board is built into the main feather breakout and replacing all the dupont wires and standardizing to JST connectors to make assembly straightforward and user-friendly.
  
+Preparing for manufacturing Smart Rock Rev. 3
+
 Preparing for CUAHSI workshop in summer 2020.
 
 ## Resource List
