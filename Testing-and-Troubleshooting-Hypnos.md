@@ -66,7 +66,7 @@ The main parts of the Hypnos that needs to be tested is the SD, RTC, and power r
 * If the SD does not initialize:
    * Inspect the pins in the SD card holder
       * Ensure none of the pins are connected to each other
-      * Make sure the SD card holder connections are secured to the Hypnos board
+      * Make sure the SD card holder connections are secured to the Hypnos board. IF doesn't work, check [uSD rework](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/uSD-rework)
    * In the code, check the config file to see if the SD is initialized with the correct parameters
       * For the Hypnos, the SD pin is 10
 * If the LEDs are not powered:
