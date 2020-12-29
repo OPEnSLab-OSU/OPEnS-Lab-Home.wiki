@@ -7,6 +7,7 @@ The main parts of the Hypnos that needs to be tested is the SD, RTC, and power r
 * USB cable
 * Multimeter
 * [Loom Hypnos example code](https://github.com/OPEnSLab-OSU/Loom/tree/master/examples/Lab%20Examples/Hypnos_SD)
+* [uSD holder rework article](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/uSD-rework)
 
 ## Testing the Hypnos
 1. Plug in USB cable to Feather M0
