@@ -109,6 +109,8 @@ The last thing to check is the microSD card slot. This is a picture of a **passe
 * [How to calculate max current on PCB](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos/files/4605212/Temperature.Calculation.pdf)
 
 * [Testing / Troubleshooting](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Testing-and-Troubleshooting-Hypnos)
+
+* [uSD holder rework article](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/uSD-rework)
 <details>
 <summary> Using Hypnos with Loom for Deep Sleep </summary>
 
