@@ -8,7 +8,7 @@ However, turning the uSD holder over show sign of solder paste overflow
 
 ![Bottom inspection](https://user-images.githubusercontent.com/48141945/103264381-5e6f3800-495f-11eb-9f4f-937e48b027dc.JPG)
 
-![Bottom Close-up](https://user-images.githubusercontent.com/48141945/103264381-5e6f3800-495f-11eb-9f4f-937e48b027dc.JPG)
+![Bottom Close-up](https://user-images.githubusercontent.com/48141945/103342788-48d13f80-4a3f-11eb-81e4-bb48ac01229f.JPG)
 
 Quick reflow of the back will fix it. After that, give the uSD another try on your PCB.
 
