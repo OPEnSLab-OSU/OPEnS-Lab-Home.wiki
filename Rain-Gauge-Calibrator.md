@@ -1,19 +1,13 @@
 # Rain Gauge Calibrator | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Rain-Gauge-Calibrator-updates) | [Github](https://github.com/OPEnSLab-OSU/)
 Project Lead: **Manuel Lopez**
 
-RainGaugeCalibrator@lists.oregonstate.edu
-
-![Picture1](https://user-images.githubusercontent.com/55994278/67986348-0c5e4580-fbe8-11e9-9b77-972ddd0018fb.png) ![Picture2](https://user-images.githubusercontent.com/55994278/67986654-bfc73a00-fbe8-11e9-86f3-4a07b1a5a3a4.png)
+![Picture1](https://user-images.githubusercontent.com/55994278/67986348-0c5e4580-fbe8-11e9-9b77-972ddd0018fb.png) ![Picture2](https://user-images.githubusercontent.com/55994278/67986654-bfc73a00-fbe8-11e9-86f3-4a07b1a5a3a4.png) ![calibrator_with_flask](https://user-images.githubusercontent.com/11322073/103420171-e7969280-4b4a-11eb-9538-ffb2bb17533a.jpg)
 
 
 
 ## Overview
 
 The objective of this project was to develop and validate a freely downloadable, open-source, 3D printed rain gauge calibrator that can be adjusted for a wide range of gauges. The proposed calibrator provides for applying low, medium, and high intensity flow, and allows the user to modify the design to conform to unique system specifications based on parametric design, which may be modified and printed using computer-aided design (CAD) software. Currently available devices for this purpose tend to be designed for specific rain gauges, are expensive, employ low-precision water reservoirs, and do not offer the flexibility needed to test the ever more popular small-aperture rain gauges. To overcome the fact that different 3D printers yield different print qualities, we devised a simple post-printing step that controlled critical dimensions to assure robust performance. Specifically, the three orifices of the calibrator are drilled to reach the three target flow rates.  Laboratory tests showed that flow rates were consistent between prints, and between trials of each part, while the total applied water was precisely controlled by the use of a volumetric flask as the reservoir.
-
-### Description
-
-A more in-depth explanation of the purpose of the project. Only needed to go in further detail of the overview.
 
 ### Objectives
 
@@ -44,6 +38,10 @@ It can be noticed that the performance of the calibrator was more consistent tha
 
 When the small apertures in the device are drilled post-printing, the multi-rate rain gauge calibrator performs to our specifications and can be readily modified, printed and employed in the field. We demonstrate that without post-printing drilling, small orifices will have enough variability between prints and between printers to yield unacceptable performance.  We also note that the most critical aspect of calibration of the rain gauge, that a known total volume of water is applied, is guaranteed to less than 0.1% deviation through use of a part-by-part calibrated volumetric flask, purchased for this effort for under $5 and made from high-impact polypropylene.
 
+## Publication
+
+* Lopez Alcala, J. M., Udell, C. J., & Selker, J. (2019). A User-Printable Three-Rate Rain Gauge Calibration System. _Frontiers in Earth Science_. [https://doi.org/10.3389/feart.2019.00338](https://doi.org/10.3389/feart.2019.00338)
+
 ## Resource List
 
 *  [CAD](https://github.com/OPEnSLab-OSU/Rain-Catchment-Add-Ons/blob/master/Calibrator/Fusion360Files/Links.md)
@@ -58,7 +56,7 @@ When the small apertures in the device are drilled post-printing, the multi-rate
 
 Rain Gauge Calibrator, Calibrator, Mariotte Stopper, Fusion360 
 
-## Refrences
+## References
 
 *  Bergmann, H., H. Breinhälter, O. Hable, & R. Krainer. (2001). Calibration of tipping bucket hyetographs, Phys. Chem. Earth, Part C Solar, Terr. Planet. Sci., 26(10), 731–736, doi:10.1016/S1464-1917(01)95017-2.
 Habib, Emad, Alemseged Tamiru Haile, Yudong Tian, & Robert J. Joyce. (2012). Evaluation of the High-Resolution CMORPH Satellite Rainfall Product Using Dense Rain Gauge Observations and Radar-Based Estimates. Journal of Hydrometeorology 13 (6): 1784–98. doi:10.1175/JHM-D-12-017.1.
