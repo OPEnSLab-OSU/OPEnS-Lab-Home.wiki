@@ -1,4 +1,4 @@
-Content created by **Bao Nguyen**
+Content created by **Bao Nguyen** (outdated - sensor unstable for eDNA purpose)
 
 Date: September 20th, 2019
 # [GitHub: Code + PCB](https://github.com/OPEnSLab-OSU/eDNA/tree/master/Hardware/Electrical%20Components/Sensor%20-%20Flow)
