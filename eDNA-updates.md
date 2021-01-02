@@ -300,7 +300,7 @@ To fix the issue with the 2.2Vcc node dropping below 2V during RTC_INT being pul
 Logic V3 System Current Sleep Mode = 118uA
 
 
-Logic V3 System Current Wake Mode = 40.5uA
+Logic V3 System Current Wake Mode = 405uA
 
 
 Sleep Mode Voltage @ D flip flop VCC = 2.290V
