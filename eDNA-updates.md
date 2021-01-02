@@ -1,4 +1,20 @@
 ## eDNA - PolyWAG Updates
+### Jan 2, 2021 - Un-expected wake up from sleep
+Author: Bao Nguyen
+  * eDNA logic board will wake up with a gentle tap on the acrylic case
+<details>
+<summary>Show More</summary>
+
+On today's electronic test, a gentle tap on the acrylic case is enough to wake the machine up. The machine also wake up when a sensor is being disconnected or connected.
+
+Suspect, there is a floating pin on wake logic, or the coin-cell is loose causing the RTC to reset. Or the voltage level is too close to the border which allows noise to change the state of the system. A board that has been testing for 3 months, there is a 0.1uF cap across CLR! and GND. This was thought to reduce noise. This board will get swap into the current electronic to see if this solution fixed the issue.
+
+![0.1uF extra cap](https://user-images.githubusercontent.com/48141945/103468192-81a53900-4d0b-11eb-92c4-a9e2759800ce.png)
+
+</details>
+
+---------------------------------
+
 ### Jan 1, 2021 - Reduce motor wire radiation 
 Author: Bao Nguyen
   * Solution to run motor power wire near dataline
