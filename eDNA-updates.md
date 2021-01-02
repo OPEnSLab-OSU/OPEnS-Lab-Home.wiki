@@ -1,4 +1,37 @@
 ## eDNA - PolyWAG Updates
+### Jan 1, 2021 - Reduce motor wire radiation 
+Author: Bao Nguyen
+  * Solution to run motor power wire near dataline
+<details>
+<summary>Show More</summary>
+In the previous update, I was just looking at the noise generated on the 12+ power rail by the motor. This noise propergate through the 5+ buck regulator and also our 3.3V linear regulator. The noise was measure at different GND point with the same waveform, this indicate that GND wasn't shifting but it was the 12+ rail shifting up and down. Please check out the previous update for the best motor prep solution.
+
+In this update article, we will loke at different motor power cable to see their effect on electro/magnetic radiation on near by electronic, in our case is I2C data/clk lines.
+
+The test was performed at home so there wasn't waveform result but only pass/fail from each run cycle. The testing sequence include the motor turn on, intake water valve on, and filter valve sequently turn on from valve 0 to 23 (24 valves total). At the same time, sensors data will get updated through WiFi to a computer every 1 second.
+
+* A pass is when the system run through all 24 valves without hanging
+
+* A fail is when the system hang halfway, server no reponse
+ 
+Here are the list of the test performed:
+
+* Test1: Parallel conductor, underneath sensitive dataline
+* Test2: Parallel conductor, 1 cm away sensitive dataline
+* Test3: Parallel conductor, 4 cm away from sensitive dataline
+* Test4: Twisted pair conductors, underneath sensitive dataline
+
+| Test number | # of test | Pass percentage |
+|-------------|-----------|-----------------|
+| 1           | 3         | 0%              |
+| 2           | 3         | 66%             |
+| 3           | 7         | 85%             |
+| 4           | 10        | 100%            |
+
+</details>
+
+---------------------------------
+
 ### Dec 21, 2020 - DC motor noise on 12V line
 Author: Bao Nguyen
   * Electrical noise found in some eDNA and COVIDsampler motors
