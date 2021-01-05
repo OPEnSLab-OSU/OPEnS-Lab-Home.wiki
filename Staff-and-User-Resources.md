@@ -300,6 +300,7 @@ will adhere to the bed of the printer. An angled face will not work very well.
 #### Maintenance
 <details>
 <summary>Show More</summary><br>
+
   * Clean five reflectors and focus lens prior to each use (use Kimwipes and 99% isopropyl alcohol)
   * Clean the cutting chamber to ensure it is free of dust prior to each use
   * Clean water tank and change circulating water weekly. Use purified water.
@@ -310,6 +311,7 @@ will adhere to the bed of the printer. An angled face will not work very well.
 #### Check prior to power on
 <details>
 <summary>Show More</summary><br>
+
   * No bubble in water laser tube
   * All electrical wire terminals intact
   * Pull laser head to check smooth movement 
@@ -319,6 +321,7 @@ will adhere to the bed of the printer. An angled face will not work very well.
 #### Check while on
 <details>
 <summary>Show More</summary><br>
+
   * Exhaust fan is not noisy (indicates it is dirty)
   * No excursion in light path (all reflectors are lined up appropriately)
   * Press direction key to test normal movement of laser head
@@ -327,6 +330,7 @@ will adhere to the bed of the printer. An angled face will not work very well.
 ### Troubleshooting
 <details>
 <summary>Show More</summary><br>
+
 *  [Obtain Laser Cutter settings](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Obtain-laser-cutter-setting)
 *  [Laser cutter is not cutting through material](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Laser-cutter-not-cutting)
 *  [Laser cutter head touches the floor and refuses to move](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Laser-cutter-head-stuck)
@@ -338,6 +342,7 @@ will adhere to the bed of the printer. An angled face will not work very well.
 ### Get Started with Eagle CAD
 <details>
 <summary>Show More</summary><br>
+
 * [Get Eagle CAD](https://www.autodesk.com/education/free-software/eagle)
 * [Integrate Fusion 360 and Eagle](https://www.autodesk.com/products/eagle/blog/fusion-360-integration-eagle/)
 * [Setup](https://learn.sparkfun.com/tutorials/how-to-install-and-setup-eagle/all)
@@ -352,6 +357,7 @@ will adhere to the bed of the printer. An angled face will not work very well.
 </details>
 
 ### Troubleshooting
+
 * [Hiding Air Wires](https://www.element14.com/community/thread/34994/l/how-do-i-hide-the-gnd-air-wires?displayFullThread=true)
 </details>
 
