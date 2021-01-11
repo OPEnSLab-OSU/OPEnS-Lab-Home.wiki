@@ -13,13 +13,13 @@ Electrical: **Bao Nguyen**
 
 ## Overview
 
-<img align="right" src="https://user-images.githubusercontent.com/48141945/64069186-6eef9100-cbf9-11e9-83eb-04731cd2a60e.jpg" width="30%">
-
 Organisms leave traces of DNA as they move through their environments. The extraction of these DNA traces is known as environmental DNA (eDNA). eDNA provides scientists and researchers a non-invasive and sensitive way to detect and quantify species. However, traditional eDNA sampling consists of manually filtering water, which is labor and cost-intensive for remote locations. Furthermore, commercialized solutions are expensive and require a field operator. This eDNA sampler project aims to provide an affordable, open-sourced, remotely deployable, fully automated, and customizable alternative. 
 
 ## Description
 
 The eDNA Sampler can run up to 24 inline filter units with support for different conditions including pressure, time and volume limit. The pumps can deliver maximum 350mL/min of flow with solenoid valves separating each inline filter to minimize cross-contamination. At the end of each sample, the desired stabilizing solution can be injected to fully submerge the filter for long term storage. An optional river depth sensor can provide a proxy for flow to correct eDNA concentrations to allow for improved quantification of organisms. Data acquired during operation including water depth, pressure, temperature, and flow rate will be stored on microSD card as a CSV file, which allows easier data export and analysis. A web application is specially designed for the eDNA Sampler for in-field programming, real-time sensor updates, scheduling tasks, and manual operations. The full sampler is estimated to be $2500 each, with add-on river depth sensor and 10ah 12V battery.
+
+<img align="center" src="https://user-images.githubusercontent.com/48141945/104244661-c457c700-5417-11eb-93db-56765fe9d33a.jpg" width="70%">
 
 ## Objectives
 
