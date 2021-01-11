@@ -3,7 +3,7 @@
 
 #### Welcome to the official wiki site for OPEnS Lab at Oregon State University.
 
-This wiki is where you will find the most up to date information about OPEnS Lab and it's current projects.
+This wiki is where you will find the most up to date information about OPEnS Lab and its current projects.
 
 #### Purpose
 
