@@ -79,7 +79,8 @@ In the field, the CAT5 cable feeds into an Apache Weatherproof Case that contain
 **Power**
 <details>
 <summary>Show More</summary>
-To ensure power efficiency, we used a switching topology.  Switching power supplies have efficiencies that can be up to 10% more efficient than linear regulators.  This is of chief importance in maintaining a long operating time without battery change.  We chose the MAX5033 buck converter as our voltage regulator because of its high voltage input range, efficiency, and simple application circuit.  
+To ensure power efficiency, we used a switching topology.  Switching power supplies have efficiencies that can be up to 10% more efficient than linear regulators.  This is of chief importance in maintaining a long operating time without battery change.  We chose the MAX5033 buck converter as our voltage regulator because of its high voltage input range, efficiency, and simple application circuit. With these design considerations, the 12V batteries have been able to power the Sapflow meter for over 3 weeks without recharging in our field testing. Battery life varies with weather conditions, with colder temperatures reducing operation time. 
+
 </details>
 
 **Measurement**
@@ -105,18 +106,18 @@ Our next round of tests will involve a wider temperature range to more accuratel
 <summary>Show More</summary>
 Once sap flow has been measured, it is transmitted back to the Feather M0 via an I2C line.  Using I2C drivers allows for the connection of multiple long lines to the microcontroller, decreasing the number of microcontrollers that must be purchased.
 
-Once data is at the Feather, it is stored in a CSV file on its SD card.  We had hoped that at the same time, the Feather could convert the data into the JSON data format, and transmit it over LoRa, but this has not been very effective to this point and it is a point of emphasis for this project going forward..
+Once data is at the Feather, it is stored in a CSV file on its SD card.  We had hoped that at the same time, the Feather could convert the data into the JSON data format, and transmit it over LoRa, but this has not been very effective to this point and it is a point of emphasis for this project going forward.
 
 LoRa is a wireless transmission protocol similar to wifi.  However, it is optimized for lower power, longer range communications.  With direct line of sight between the transmitter and receiver, LoRa systems have been documented to be able to transmit over a 3 Km distance.  Our experiments have shown reliable transmission through orchards up to 650 meters.  With directional antennas this range can be extended.
 </details>
 
 ## Future
 
-In the project's current state, we have achieved very good data, but there is still work to be done in amplifying and increasing the accuracy of our sap flow measurements. Increasing the manufacturability of our overall setup is a major focus for our team, as with so many parts to the design, hardware failures were common and difficult to diagnose. We also hope to improve the LoRa transmission functionality as well as introducing software that can display the received data. We hope to improve the system's capabilities for attaching multiple probes to a single logger. This project has gone on for much longer than intended, and it is unlikely that this current team will work on developing this project further. If someone were to pick this project up again, they would have plenty of work they could do.
+In the project's current state, we have achieved good data that has a 0.88 r value when compared to the commercial Dynamax probe. but there is still work to be done in amplifying and increasing the accuracy of our sap flow measurements. Increasing the manufacturability of our overall setup is a major focus for our team, as with so many parts to the design, hardware failures were common and difficult to diagnose. We also hope to improve the LoRa transmission functionality as well as introducing software that can display the received data. We hope to improve the system's capabilities for attaching multiple probes to a single logger. With this data, the door is open to future RD with new team members.
 
 ## Resource List
 
-*  [Bill of Materials](https://docs.google.com/spreadsheets/d/1jbjz2JIk6myMRL4v5k-S3q_fC6cAR19Av14QS87rkHA/edit?usp=sharing)
+*  [Bill of Materials](https://osf.io/4k3vc/)
 - [SdFat](https://github.com/greiman/SdFat "SdFat")
 - [OPEnS RTC](https://github.com/OPEnSLab-OSU/OPEnS_RTC "OPEnS_RTC")
 - [Low-Power](https://github.com/rocketscream/Low-Power "Low-Power")
