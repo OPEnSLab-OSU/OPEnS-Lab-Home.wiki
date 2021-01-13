@@ -20,14 +20,14 @@ The Talking Tree is a sap flow meter that utilizes the Heat Ratio Method (HRM) f
 
 ### Objectives
 
-* Low cost (less than $150 per module)
+* Relatively Low cost (less than $300 per module)
 * Long battery life (continuous four week operation on single battery charge)
-* High accuracy (better than 0.8 R to commercial sap flow meter)
+* High accuracy (Greater than 0.8 R to commercial sap flow meter)
 
 
 ## Outcomes
 
-After several field tests, the team collected data that met our objective. The software used in calculating the sap flow needs some work, as the signal is very low. When the data is processed off of the micro sd card and this signal is amplified, it is very similar to a commercial probe (Dynamax) that is installed in the same tree. In its current state, the only way to read the sap flow data is by removing and reading the micro sd card after turning the system off. We hope to improve this with LoRa communications in the future. 
+After several field tests, the team collected data that met our objective. The software used in calculating the sap flow needs more development time, as the data values are very low. When the data is processed off of the micro sd card and multiplied by a constant, it within 0.8 R value to a commercial probe (Dynamax) that is installed in the same tree. In its current state, the only way to read the sap flow data is by removing and reading the micro sd card after turning the system off. We hope to improve this with LoRa communications in the future. 
 
 ![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/Figure5_1.png)
 
