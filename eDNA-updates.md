@@ -11,7 +11,7 @@ Suspect, there is a floating pin on wake logic, or the coin-cell is loose causin
 
 ![0.1uF extra cap](https://user-images.githubusercontent.com/48141945/103468192-81a53900-4d0b-11eb-92c4-a9e2759800ce.png)
 
-**Solution:** Add 0.1uF cap at drawn location help reduce the random walk-up noise too almost completely
+**Solution:** Add 0.1uF cap at drawn location help reduce the random wake-up noise to almost completely
 
 </details>
 
