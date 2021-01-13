@@ -121,7 +121,6 @@ Once data is at the Feather, it is stored in a CSV file on its SD card.  We had 
 
 LoRa is a wireless transmission protocol similar to wifi.  However, it is optimized for lower power, longer range communications.  With direct line of sight between the transmitter and receiver, LoRa systems have been documented to be able to transmit over a 3 Km distance.  Our experiments have shown reliable transmission through orchards up to 650 meters.  With directional antennas this range can be extended.
 
-In practice, LoRa communication was ultimately ineffective in field deployments
 
 </details>
 
