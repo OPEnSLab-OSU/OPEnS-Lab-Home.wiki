@@ -4,10 +4,12 @@ Author: **Liam Duncan**
 <summary>Update</summary> 
 
 #### Overview <br /> 
-Since the last update, a calibration sequence has been added to the software in order to make readings adaptable to different environments. The calibration sequence takes 10 scans of a bare patch of dirt, averages their NDVI values, then adds .02 to the average value. 
+Since the last update, a calibration sequence has been added to the software to make readings adaptable to different environments. The calibration sequence takes ten scans of a bare patch of dirt, averages their NDVI values, then adds .02 to the average value. 
 
-The idea behind this is that the spectral sensor is sensitive to changes in lighting conditions and environment so it is necessary to calibrate it in its current environment. The rationale for adding .02 to the baseline NDVI value
+The idea behind this is that the spectral sensor is sensitive to changes in lighting conditions and environment, so it is necessary to calibrate it in its current environment. The rationale for adding .02 to the baseline NDVI value is to prevent false positive triggers from small fluctuations in NDVI values. 
 <br />
+
+
 
 
 </details>
