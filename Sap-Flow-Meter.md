@@ -23,7 +23,7 @@ The Talking Tree is a sap flow meter that utilizes the Heat Ratio Method (HRM) f
 
 ![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/Probe%20Block.png)
 
-![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/logger%20block.png)
+![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/Datalogger%20Block.png)
 
 
 System Diagram
