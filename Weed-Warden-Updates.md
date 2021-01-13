@@ -9,10 +9,12 @@ Since the last update, a calibration sequence has been added to the software to 
 The idea behind this is that the spectral sensor is sensitive to changes in lighting conditions and environment, so it is necessary to calibrate it in its current environment. The rationale for adding .02 to the baseline NDVI value is to prevent false positive triggers from small fluctuations in NDVI values. 
 <br />
 
-<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/NDVI_Values_2Ft_Large_Graph.png" width="850">
 
 
 #### Testing <br /> 
+
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/NDVI_Values_2Ft_Large_Graph.png" width="850">
+
 The graph above shows testing data with the sensor 2 feet above the ground. The high points on the graph are when a bundle of grass was placed under the sensor and the low points are when there was no grass under the sensor. This data is promising for the future of Weed Warden because the difference between grass and no grass are clearly defined. This is an ideal dataset and not all dataset are this well defined. 
 
 <img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/3Ft_Small_3.png" width="850">
