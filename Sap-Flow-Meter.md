@@ -59,9 +59,6 @@ https://docs.google.com/document/d/1wbhKZ7hJILpoxzh39oMzBVgAY_POKnyIKdOmsA6iYOg/
 
 Final Flex probe design with shielding
 
-
-![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/20191126_165032.jpg)
-
 The second of the custom PCBs is the Smart Probe, which is connected to the flex probe inside the probe housing. It contains a filter and an ADC for reading the temperature values of the flex probes. The silkscreen at the top of the PCB outlines 8 through hole connections--these connect to the flex probe within the Probe housing:
 
 ![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/20210113_152415.jpg)
