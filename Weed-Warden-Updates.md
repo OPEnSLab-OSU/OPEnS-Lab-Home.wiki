@@ -1,5 +1,6 @@
 ### January 13, 2021 - Calibration Sequence and Getting Ready for HardwareX
 Author: **Liam Duncan** 
+<details>
 <summary>Update</summary> 
 
 #### Overview <br /> 
