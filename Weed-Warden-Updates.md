@@ -8,6 +8,8 @@ Since the last update, a calibration sequence has been added to the software in 
 
 The idea behind this is that the spectral sensor is sensitive to changes in lighting conditions and environment so it is necessary to calibrate it in its current environment. The rationale for adding .02 to the baseline NDVI value
 
+<details>
+
 
 ### October 2, 2020 - Film Trials and Special Considerations
 Author: **Liam Duncan, Brendan Miller, Colton Shaw, and Alyssa Berquist**
