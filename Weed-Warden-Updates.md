@@ -17,8 +17,7 @@ The graph above shows testing data with the sensor 2 feet above the ground. The 
 
 <img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/3Ft_Small_3.png" width="850">
 
-The System is not perfect. As can be seen in the picture above, the NDVI values are not always clearly high or low. This could be due to a number of factors such as the effective area of the sensor at 3 feet, interference from moving the grass bundle in and out of the field of view of the sensor, or changes in environment because this data was taken while it was raining. 
-
+The System is not perfect. As can be seen in the picture above, the NDVI values are not always clearly high or low. This could be due to a number of factors such as the effective area of the sensor at 3 feet, interference from moving the grass bundle in and out of the field of view of the sensor, or changes in environment because this data was taken while it was raining. A more consistent testing procedure should be developed to eliminate as many external factors as possible. Also the effective area of the sensor should be tested at three feet and at 2 feet. 
 <br /> 
 
 
