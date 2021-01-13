@@ -11,10 +11,10 @@ Author: Ryan Bohl
 
 <details>
 <summary>show more</summary>
-Deployed 9 probes into 9 cherry trees. Ran into several issues:
+Deployed 1 probe into 1 tree:
 
 - Modified sleep times to reduce current draw and increase battery life
-- New flex probes were manufactured with a lot of thermal paste
+- New flex probes were manufactured with increased thermal paste
 - Removed LoRa functionality in previous deployment. We hope to test LoRa again with more RD time
 
 ---
