@@ -70,18 +70,18 @@ The smart probe connects to a Sparkfun I2C breakout which allows the smart probe
 
 ![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/14589-SparkFun_Differential_I2C_Breakout_-_PCA9615__Qwiic_-01.jpg)
 
-The final custom PCB is the Sapflow wing board which has circuitry for voltage regulation, heater control, a real time clock, as well as a micro SD card slot for logging the data. This is where the 12v battery is connected to.
+The final custom PCB is the Sapflow wing board which has circuitry for voltage regulation, heater control, a real time clock, as well as a micro SD card slot for logging the data. This is where the 12v battery is connected.
 
-![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/20200330_193354%20(1).jpg)
+![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/20210113_151029.jpg)
 
-Lastly, The spflow wing sits on top of the Adafruit Feather M0 microcontroller. It helps with controlling the system, and it has capabilities of broadcasting data over a LoRa radio frequency (covered below)
+Lastly, The sapflow wing connects to the top of the Adafruit Feather M0 microcontroller. It helps with controlling the system, and it has capabilities of broadcasting data over a LoRa radio frequency (covered below)
 
 ![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/thumb.jpg)
 
 
 In the following year, the team designed the housing for the flex probe and Smart probe. It is assembled with various PVC pipes. Three holes are drilled for the flex probe. The smart probe and an I2C Breakout are located inside the housing, with the CAT5 cable being fed out the bottom. There is a adjustable cord grip that the user can twist on the bottom to hold the cable in place and prevent strain.
 
-
+![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/20210113_151611.jpg)
 
 </details>
 
