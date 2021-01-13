@@ -13,4 +13,4 @@ Deployed 9 probes into 9 cherry trees. Ran into several issues:
 
 - Modified sleep times to reduce current draw and increase battery life
 - New flex probes were manufactured with a lot of thermal paste
-- Abandoned LoRa transmission range was only 500m with 1/4 wavelength whip antennas
+- Removed LoRa functionality in previous deployment. We hope to test LoRa again with more RD time
