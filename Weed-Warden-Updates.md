@@ -13,9 +13,11 @@ The idea behind this is that the spectral sensor is sensitive to changes in ligh
 
 
 #### Testing <br /> 
-The graph above shows testing data with the sensor 2 feet above the ground. The high points on the graph are when a bundle of grass was placed under the sensor and the low points are when there was no grass under the sensor. This data is promising for the future of Weed Warden because the difference between grass and no grass are clearly defined. 
+The graph above shows testing data with the sensor 2 feet above the ground. The high points on the graph are when a bundle of grass was placed under the sensor and the low points are when there was no grass under the sensor. This data is promising for the future of Weed Warden because the difference between grass and no grass are clearly defined. This is an ideal dataset and not all dataset are this well defined. 
 
 <img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/3Ft_Small_3.png" width="850">
+
+The System is not perfect. As can be seen in the picture above, the NDVI values are not always clearly high or low. This could be due to a number of factors such as the effective area of the sensor at 3 feet, interference from moving the grass bundle in and out of the field of view of the sensor, or changes in environment because this data was taken while it was raining. 
 
 <br /> 
 
