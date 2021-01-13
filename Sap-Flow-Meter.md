@@ -62,15 +62,15 @@ Final Flex probe design with shielding
 
 ![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/20191126_165032.jpg)
 
-The second of the custom PCBs is the Smart Probe, which is connected to the flex probe inside the probe housing. It contains a filter and an ADC for reading the temperature values of the flex probes. The picture below has the smart probe on the left and the flex probe it connects to on the right:
+The second of the custom PCBs is the Smart Probe, which is connected to the flex probe inside the probe housing. It contains a filter and an ADC for reading the temperature values of the flex probes. The silkscreen at the top of the PCB outlines 8 through hole connections--these connect to the flex probe within the Probe housing:
 
-![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/circuits.jpg)
+![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/20210113_152415.jpg)
 
-The smart probe connects to a Sparkfun I2C breakout which allows the smart probe to send its readings over a long distance CAT5 (Ethernet) cable. There are 2 of these: one is encased inside the probe housing and the other receives the Smart probe data inside the enclosure with the datalogger:
+The smart probe connects to a Sparkfun I2C breakout which allows the smart probe to send its readings over a long distance CAT5 (Ethernet) cable where they will be received by the datalogger. There are 2 breakouts: one is encased inside the probe housing and the other is located inside the enclosure with the datalogger:
 
 ![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/14589-SparkFun_Differential_I2C_Breakout_-_PCA9615__Qwiic_-01.jpg)
 
-The final custom PCB is the Sapflow wing board which has circuitry for voltage regulation, heater control, a real time clock, as well as a micro SD card slot for logging the data. This is where the 12v battery is connected.
+The final custom PCB is the Sapflow wing board which has circuitry for voltage regulation, heater control, a real time clock, as well as a micro SD card slot for logging the data. the 12v battery is connects to this PCB, which is how the user will power the system on and off.
 
 ![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/20210113_151029.jpg)
 
@@ -120,6 +120,9 @@ Once sap flow has been measured, it is transmitted back to the Feather M0 via an
 Once data is at the Feather, it is stored in a CSV file on its SD card.  We had hoped that at the same time, the Feather could convert the data into the JSON data format, and transmit it over LoRa, but this has not been very effective to this point and it is a point of emphasis for this project going forward.
 
 LoRa is a wireless transmission protocol similar to wifi.  However, it is optimized for lower power, longer range communications.  With direct line of sight between the transmitter and receiver, LoRa systems have been documented to be able to transmit over a 3 Km distance.  Our experiments have shown reliable transmission through orchards up to 650 meters.  With directional antennas this range can be extended.
+
+In practice, LoRa communication was ultimately ineffective in field deployments
+
 </details>
 
 ## Future
