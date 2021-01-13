@@ -1,3 +1,13 @@
+### January 13, 2021 - Calibration Sequence and Getting Ready for HardwareX
+Author: **Liam Duncan** 
+<summary>Update</summary> 
+
+#### Overview <br /> 
+Since the last update, a calibration sequence has been added to the software in order to make readings adaptable to different environments. The calibration sequence takes 10 scans of a bare patch of dirt, averages their NDVI values, then adds .02 to the average value. 
+
+The idea behind this is that the spectral sensor is sensitive to changes in lighting conditions and environment so it is necessary to calibrate it in its current environment. The rationale for adding .02 to the baseline NDVI value
+
+
 ### October 2, 2020 - Film Trials and Special Considerations
 Author: **Liam Duncan, Brendan Miller, Colton Shaw, and Alyssa Berquist**
 <details>
