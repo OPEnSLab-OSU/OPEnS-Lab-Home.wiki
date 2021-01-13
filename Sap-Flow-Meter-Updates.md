@@ -20,6 +20,8 @@ Deployed 9 probes into 9 cherry trees. Ran into several issues:
 - Possible hardware issues related to RTC time
 - LoRa range was only 500m with 1/4 wavelength whip antennas
 
+---
+
  ### January 12, 2021 - 
 
 Author: Ryan Bohl
