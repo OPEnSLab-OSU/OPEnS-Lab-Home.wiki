@@ -130,7 +130,7 @@ Circuit Skills: Electronics Enclosures
 
 ## 3D Printing, An Overview
 
-You will need to either 1) Create your own 3D model and export to a .stl file (see below) or 2) Find the model you need on [Thingiverse](https://www.thingiverse.com/) or a similar website, download and export to a .stl file.
+You will need to either 1) Create your own 3D model and export to a .stl file (see below) or 2) Find the model you need on [Thingiverse](https://www.thingiverse.com/) or a similar website, download and export to a .stl file. All prints must be scheduled in advance and usage reported via [our website](https://open-sensing.org/opens/lab-access/schedule-lab-time).
 
 See [here](https://business.oregonstate.edu/DAMlab/guides/3d-printing-guide) for another guide.
 
