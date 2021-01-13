@@ -5,6 +5,10 @@ Current Project Leads: **Ryan Bohl**, **Jackson Miller**, **Stephen Good**
 
 ## Overview
 
+![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/20200505_130747.jpg)
+
+![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/Intree3.jpg)
+
 Measuring the amount of water consumed by a plant is crucial for targeted irrigation and fruit yield calculations.  A very precise method of determining water intake is sap flow measurement.
 
 At the present time, there are few options for measuring tree sap flow that are both cost effective and easy to construct / deploy.  Davis et al [1] showed that custom made probes can approach the accuracy of commercial probes for a fraction of the cost.  However, the standard method for creating DIY probes involves custom wrapping thermocouples.  Previous iterations of the Sap Flow project found that even with an experienced assembler, 30% of thermocouples would be dysfunctional immediately upon creation.  Once a working probe was inserted, it would be nearly impossible to remove without damage.  Sap Flow intends to change this, and provide a durable and affordable device with comparable accuracy to commercial systems.
@@ -70,11 +74,7 @@ Lastly, This sits on top of the Adafruit Feather M0 microcontroller. It helps wi
 
 In the following year, the team designed the housing for the flex probe and Smart probe. It is assembled with various PVC pipes. Three holes are drilled for the flex probe. The smart probe and an I2C Breakout are located inside the housing, with the CAT5 cable being fed out the bottom. There is a adjustable cord grip that the user can twist on the bottom to hold the cable in place and prevent strain.
 
-![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/Intree3.jpg)
 
-In the field, the CAT5 cable feeds into an Apache Weatherproof Case that contains the rest of the contents used in the setup
-
-![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/20200505_130747.jpg)
 
 </details>
 
