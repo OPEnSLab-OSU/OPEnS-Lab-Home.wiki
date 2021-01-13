@@ -10,7 +10,7 @@ The idea behind this is that the spectral sensor is sensitive to changes in ligh
 <br />
 
 
-<details>
+</details>
 
 
 ### October 2, 2020 - Film Trials and Special Considerations
