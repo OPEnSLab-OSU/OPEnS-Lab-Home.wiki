@@ -12,7 +12,7 @@ At the present time, there are few options for measuring tree sap flow that are 
 
 ![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/20200505_130747.jpg)
 
-![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/Intree3.jpg)
+![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/installed.jpg)
 
 
 
@@ -51,27 +51,30 @@ There are several circuit boards that are used in this setup, three of which hav
 
 The first of these custom PCBs is used for inserting the probe into the tree. Last year a set of 1.5 mm PCB probes was created to allow users to reuse probes.  While they allowed for multiple installations, they would often stick out from smaller tree trunks, increasing the risk of damage from passerbys.  
 
-We experimented with flex PCBs. Using flexible probes allows a single set of probes to be easily reused in trees of multiple sizes without brittle protrusions.  Small steel rods are attached to allow for easy insertion and removal. After much experimentation, we finalized our design for the probe that is inserted into the tree. Below is a document on how to assemble theses:
+We experimented with flex PCBs. Using flexible probes allows a single set of probes to be easily reused in trees of multiple sizes without brittle protrusions.  Small steel rods are attached to allow for easy insertion and removal. After much experimentation, we finalized our design for the probe that is inserted into the tree. The Below is a document on how to assemble theses:
 
 https://docs.google.com/document/d/1wbhKZ7hJILpoxzh39oMzBVgAY_POKnyIKdOmsA6iYOg/edit#heading=h.d757edivllcs
 
+![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/20210113_150322.jpg)
+
+Final Flex probe design with shielding
 
 
 ![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/20191126_165032.jpg)
 
-The second of the custom PCBs is the Smart Probe. It contains a filter and an ADC for reading the temperature values of the flex probes. The picture below has the smart probe on the left and the flex probe it connects to on the right:
+The second of the custom PCBs is the Smart Probe, which is connected to the flex probe inside the probe housing. It contains a filter and an ADC for reading the temperature values of the flex probes. The picture below has the smart probe on the left and the flex probe it connects to on the right:
 
 ![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/circuits.jpg)
 
-The smart probe connects to a Sparkfun I2C breakout which allows the smart probe to send its readings over a long distance CAT5 (Ethernet) cable:
+The smart probe connects to a Sparkfun I2C breakout which allows the smart probe to send its readings over a long distance CAT5 (Ethernet) cable. There are 2 of these: one is encased inside the probe housing and the other receives the Smart probe data inside the enclosure with the datalogger:
 
 ![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/14589-SparkFun_Differential_I2C_Breakout_-_PCA9615__Qwiic_-01.jpg)
 
-There is another I2C Breakout board for the other male end of the CAT5 cable which connects it to the custom Sapflow wing board which has circuitry for voltage regulation, heater control, a real time clock, as well as a micro SD card slot for logging the data. This is where the 12v battery is connected to.
+The final custom PCB is the Sapflow wing board which has circuitry for voltage regulation, heater control, a real time clock, as well as a micro SD card slot for logging the data. This is where the 12v battery is connected to.
 
 ![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/20200330_193354%20(1).jpg)
 
-Lastly, This sits on top of the Adafruit Feather M0 microcontroller. It helps with controlling the system, and it has capabilities of broadcasting data over a LoRa radio frequency (covered below)
+Lastly, The spflow wing sits on top of the Adafruit Feather M0 microcontroller. It helps with controlling the system, and it has capabilities of broadcasting data over a LoRa radio frequency (covered below)
 
 ![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/thumb.jpg)
 
