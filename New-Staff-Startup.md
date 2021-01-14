@@ -23,9 +23,11 @@ Contact Chet at udellc@oregonstate.edu when you have completed all the training 
 
 Please read through the [OPEnS Lab Safety Page](https://open-sensing.org/opens/lab-access/access-safety) and take this [Written Knowledge Survey](https://docs.google.com/forms/d/e/1FAIpQLScoTpm1507ci6YLGxz3pnyrdpBdVuaXsf0t_e6RNtvm7aBTdw/viewform?c=0&w=1) about it. If you do not get 100% on your first try, re-take the survey until you do.
 
+Note that all 3D printing and laser cutting must be scheduled and usage reported through our [website](https://open-sensing.org/opens/lab-access/schedule-lab-time). Please schedule an orientation with Gurpreet Singh prior to 3D printing in the lab. A laser practical with senior staff is required prior to laser cutting.
+
 Lastly, orient yourself with our specific [Shop Safety Rules](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Shop-Safety-Rules).
 
-There are additional considerations for work associated with COVID-19. Prior to coming into the lab after your start date, please review the current guidance from the [BEE department](https://drive.google.com/file/d/1K8RsnMvfrN70o7m8CdBdEQvJLHTXb788/view?usp=sharing) and for the [lab](https://drive.google.com/file/d/1BCnvfBmjHC-ssEBqgF6yWw--5C82lyq7/view?usp=sharing) for operations during COVID-19. You will need to complete the [Pandemic training in Bridge](https://oregonstate.bridgeapp.com/learner/programs/32170db5/enroll) as indicated in the Safety Acknowledgement Form.
+There are currently additional considerations for in person work associated with COVID-19. Prior to coming into the lab after your start date, please review the current guidance from the [BEE department](https://drive.google.com/file/d/1K8RsnMvfrN70o7m8CdBdEQvJLHTXb788/view?usp=sharing) and for the [lab](https://drive.google.com/file/d/1BCnvfBmjHC-ssEBqgF6yWw--5C82lyq7/view?usp=sharing) for operations during COVID-19. All in person usage of lab spaces must be scheduled via our [spreadsheet](https://docs.google.com/spreadsheets/d/1YpXMb1FM2_8wZnpSMjJnhw4cOyFBwne7EwDY10-vvjo/edit?usp=sharing), and follow OSU, BEE, and OPEnS guidelines. In addition, you will need to complete the [Pandemic training in Bridge](https://oregonstate.bridgeapp.com/learner/programs/32170db5/enroll) as indicated in the Safety Acknowledgement Form.
 
 If you have any questions about the safety acknowledgement form or the safety training, contact Cara at cara.walter@oregonstate.edu
 
