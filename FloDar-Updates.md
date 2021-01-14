@@ -10,9 +10,29 @@ Author: Andrew Walker
 <summary>Show More</summary>
 
 ### Description
+To ensure the Ultrasonic Flowmeter selected for this system would provide accurate results, an experiment was devised to test the percent error in relation to the flow rate within the Calibration System mentioned below. The sensor's technical manual describes a limit to the accuracy associated with low flows, which was also seen in the experiment. However, the experiment also showed that as the flow rate increased the error rate decreased for most trials. Because mean error for the error rate increased between the final two flow settings, the experiment may need to be conducted again with higher flows to see if the error rate is parabolic or if the error rate truly shows a exponential approaching zero. 
+
+Testing Methodology:
+1) Turn on the pump at 20% of maximum flow rate
+2) Wait until all bubbles and air gaps have been removed from system
+* If some gaps will not leave the system, turn the flow rate up to 40% until they leave and then turn back down to 20%
+3) Place your 500mL volumetric measuring equipment into the collection basin
+4) Turn on USFM
+5) Reset your stopwatch to zero
+6) With one hand, place outflow tube over your 500mL volumetric measuring equipment, starting the timer immediately
+7) Wait until 500mL has been reached then immediately stop the stopwatch
+8) Record trial
+9) Look at reading on USFM, record trial
+10) Turn off USFM
+11) Empty 500mL volumetric measuring equipment
+12) Repeat steps 3-11 until you have at least 5 trials for flow rate
+13) Repeat steps 3-12 for 30%, 40%, 50%, & 60%
 
 <img align="center" src="https://user-images.githubusercontent.com/54047049/104539490-8521a580-55d2-11eb-8943-635de4b68933.JPG" width="100%">
+Table 1: Statistical Results of the Accuracy vs. Flow Rate Experiment
+
 <img align="center" src="https://user-images.githubusercontent.com/54047049/104539985-75ef2780-55d3-11eb-988d-8839536569fd.JPG" width="100%">
+Graph 1: Display of Percent Error vs. Flow Rate for Each Trial and Each Condition 
 
 
 
