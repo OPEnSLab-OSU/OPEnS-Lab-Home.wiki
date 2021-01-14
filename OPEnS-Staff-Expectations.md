@@ -29,6 +29,11 @@ Weekly Director Check-ins: Fill out beginning of term Doodle polls to schedule y
 # Purchasing
 Staff members are expected to follow the [OPEnS Ordering Guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Ordering-Guide) when making any purchases. Ordering typically takes place once-per-week to increase efficiency and reduce shipping costs. Be mindful about when you need parts and order them well in advance to anticipate the ordering schedule.
 
+# Lab Resources
+In order to keep the lab stocked and funded, resources used for projects need to be accounted and paid for. 
+* If you use lab stock for your project or use up consumables (e.g. solder wire, solder paste, 3D printer filament), please put replacement parts on the shopping list noting the associated project. 
+* All 3D printing and laser cutting must be scheduled and usage reported through our [website](https://open-sensing.org/opens/lab-access/schedule-lab-time). This ensures predictable access for staff, prevents interference with maintenance schedules, and ensures payment happens for materials and staff time.
+
 # Lab Maintenance
 Think of our lab space like a professional kitchen. Please do your best to keep communal areas clean and to leave it better off than when you first started using it. Attend full lab cleaning sessions if possible and clean workstations when you are done using them. Your time here is but one period in a series of generations of students. Please use and maintain equipment to preserve it for the students who come after you. Note COVID-19 specific cleaning protocols in the [OPEnS 2020-21 Scheduling Access_Cleaning sheet](https://docs.google.com/spreadsheets/d/1YpXMb1FM2_8wZnpSMjJnhw4cOyFBwne7EwDY10-vvjo/edit?pli=1#gid=847184832).
 
