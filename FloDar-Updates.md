@@ -1,6 +1,6 @@
 # FloDar Updates
 ---
-<img align="right" src="https://user-images.githubusercontent.com/54047049/79061228-af5cc600-7c42-11ea-8516-f0d8b0dba47f.jpg" width="30%">
+
  
 ### April 11, 2020 - New Lab System 
 
@@ -10,7 +10,7 @@ Author: Andrew Walker
 
 <details>
 <summary>Show More</summary>
-
+<img align="right" src="https://user-images.githubusercontent.com/54047049/79061228-af5cc600-7c42-11ea-8516-f0d8b0dba47f.jpg" width="30%">
 ### Description
 
 <img align="center" src="https://user-images.githubusercontent.com/54047049/79081420-14abc800-7cd2-11ea-8a88-1f896f707376.jpg" width="80%">
