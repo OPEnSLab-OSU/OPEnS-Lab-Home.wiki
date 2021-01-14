@@ -290,6 +290,7 @@ will adhere to the bed of the printer. An angled face will not work very well.
 * Show up at your scheduled time with labeled materials and your design as a .DXF file
 * Eye protection and other safety gear as appropriate shall be worn during laser operation
 * Trained OPEnS technicians alone are authorized to operate the laser cutter
+* Laser cutter use must be reported through our [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSfYNBah4IviPTNrho-H40W7fZgfPUJA7Ppxg0SWcfkSfQSkUQ/viewform?usp=sf_link).
 
 ### For OPEnS Staff only
 
