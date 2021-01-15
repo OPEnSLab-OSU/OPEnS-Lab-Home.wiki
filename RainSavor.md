@@ -65,7 +65,9 @@ The main job of the electrical system is to measure the EC value of the water an
 
 All of the tuning for the EC sensor is done using stock solutions. Each PCB will have slight variations but the same behavior should be observable. The first major test and comparison of the system is verification against the initial calibration data against these stock solutions. The next two graphs show a curve with generic probes and a curve with the siphon used for RainSavor. These curves are expected and similar data should be seen for this sensor. 
 
-[ENTER GRAPHS]
+![image](https://user-images.githubusercontent.com/47796820/104777081-f4f97280-572f-11eb-913b-2e04f1674194.png)
+
+![image](https://user-images.githubusercontent.com/47796820/104777128-06427f00-5730-11eb-93db-86e8b16537c0.png)
 
  
 ### Objectives
