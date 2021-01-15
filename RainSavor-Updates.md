@@ -1,6 +1,6 @@
 ## RainSavor Updates
 
-### January, 2020
+### January, 2021
 The siphon design has been adapted to fit the Davis Instruments funnel and the electronics are almost complete. We are preparing to conduct field tests in a couple locations around the Oregon State University campus. During these tests, we will also experiment with mounting systems to determine the most effective method for final deployment. 
 
 ### November, 2020
