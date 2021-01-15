@@ -69,6 +69,26 @@ All of the tuning for the EC sensor is done using stock solutions. Each PCB will
 
 ![image](https://user-images.githubusercontent.com/47796820/104777128-06427f00-5730-11eb-93db-86e8b16537c0.png)
 
+Paying attention to the siphon measurements the resolution of the data is a poor fit for the system expectations. Our specifications detail that the range of measured EC is between 0 and 100 uS/cm whish has a very small range of readings from the initial measurements. The highest value shown is an EC value that is very outside the expected range. Better utilizing the tuning variable resistor will help to give a much larger resolution. There are two variable resistors that can be used between the 10k ohm and 100kohm base. The next graph will show the 10k ohm range on 100 uS solution, showing a linear relationship between the increased resistor tuning and the EC measurement. 
+
+![image](https://user-images.githubusercontent.com/47796820/104777817-3b030600-5731-11eb-956c-98eb5a96d22e.png)
+
+This resistor sets the upper value of our circuit and since our high end if 100 uS it is useful to increase this value as high as possible. Since the maximum reading of the sensor is around 13000 there is still lots of room to use, allowing for good use of the larger tuning resistor value.
+
+To better show the resolution changes when updating the resistor value, the next graph will display how the data reading is effected. 
+
+![image](https://user-images.githubusercontent.com/47796820/104778039-8fa68100-5731-11eb-981b-ee4cc5e1e241.png)
+
+The full measurements of the EC reading as the EC sensor is swept is valuable information for determining what value of resistor is best for the application. The next graph shows some data that can be useful in this goal.
+
+![image](https://user-images.githubusercontent.com/47796820/104778145-c1b7e300-5731-11eb-9eda-73d7fcf7fad4.png)
+
+If an even greater resolution is required the larger 100k ohm version of the resistor can be used on the board instead. When running the same tests as above similar results are seen but with larger values.
+
+![image](https://user-images.githubusercontent.com/47796820/104778347-0f345000-5732-11eb-85ca-4990099a3214.png)
+
+![image](https://user-images.githubusercontent.com/47796820/104778648-8ff34c00-5732-11eb-839f-43e0ceec7ec0.png)
+
  
 ### Objectives
 * Capture and release equal volumes of rain water repeatedly
