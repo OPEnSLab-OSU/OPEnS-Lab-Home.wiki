@@ -1,5 +1,10 @@
 ## Pied Piper Updates | [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Pied-Piper) | [Github](https://github.com/OPEnSLab-OSU/PiedPiper)
 
+### 1/19/2021 - Testing Update
+In order to facilitate testing without access to live insects, two new methods have been developed. The first generates a replica of the male mating call with a user controlled signal to noise ratio(SNR). This will allow the team to test the response of the system under controlled noisy situations, allowing us to judge the minimum SNR required for a successful detection. The second is a tool that allows for live spectrogram readings of an incoming signal into the Pied Piper system. This will allow the team to visualize any incoming signal in the frequency domain, furthering the effectiveness of detection and the ability to adjust the audio conditioning IC parameters.
+**Elijah Shumway**
+
+
 ### 11/3/2020 - Algorithm Update
 A new version of the detection algorithm is in the process of development and testing. This new algorithm detects the time distance between peaks instead of the number of peaks per second to eliminate false positives caused by high frequency noise. Additionally, a digital low pass filter is being considered to eliminate magnitudes at high frequencies to focus the detection algorithm only on the frequency band of the Treehoppers. Further updates of the effectiveness of this algorithm vs the original will be posted as development and testing continues
 
