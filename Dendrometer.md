@@ -16,11 +16,11 @@ Working with Dr. Alexander Levin, the base modular system is being developed to 
 |  | Metric | Value| Metric | Value | 
 | Senses Linear Motion   | µm  | 0.5 | cm | 0-1.5 |
 | Senses Ambient Temperature |	℃ | 1 | ℃ | 0-45 |
-| Fits Grapevines around Stem Diameter | -- | -- | mm | 25-40 | 
-| Battery life	| -- | -- | Months  | 9 |
 | Data Collection Frequency | Sec | 1 |	Min | 15 |
-| Low Cost | --	| -- | $ | <300 |
-| Logs Data to SD | --	| -- | time | date/hour/min |		
+| Fits Grapevines around Stem Diameter | :-: | :-: | mm | 25-40 | 
+| Battery life	| :-: | :-: | Months  | 9 |
+| Low Cost | :-: | :-: | $ | <300 |
+| Logs Data to SD | :-:	| :-: | time | date/hour/min |		
 | SD and USB are easily accessible |		
 | Removable for winter time |
 
