@@ -20,7 +20,7 @@ Working with Dr. Alexander Levin, the base modular system is being developed to 
 | Battery life	| -- | -- | Months  | 9 |
 | Data Collection Frequency | Sec | 1 |	Min | 15 |
 | Low Cost | --	| -- | $ | <300 |
-| Logs Data to SD | time | date/hour |		
+| Logs Data to SD | --	| -- | time | date/hour/min |		
 | SD and USB are easily accessible |		
 | Removable for winter time |
 
