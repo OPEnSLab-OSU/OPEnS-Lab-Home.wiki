@@ -11,6 +11,19 @@ _Figure 1: Shows general pattern of diurnal fluctuations in plant stems. Expecte
 
 Working with Dr. Alexander Levin, the base modular system is being developed to measure the radial trunk fluctuations for a grapevine with a diameter between 25 and 50 mm. 
 
+| Specification  | Accuracy Range | Full Range
+|  |Metric | Value| Metric | Value| 
+| ------------- | ------------- | ------------- |
+| Senses Linear Motion   | µm  | 0.5 | cm | 0-1.5 |
+| Senses Ambient Temperature |	℃ | 1 | ℃ | 0-45 |
+| Fits Grapevines around Stem Diameter | -- | -- | mm | 25-40 | 
+| Battery life	| -- | -- | Months  | 9 |
+| Data Collection Frequency | Sec | 1 |	Min | 15 |
+| Low Cost | --	| -- | $ | <300 |
+| Logs Data to SD | time | date/hour |		
+| SD and USB are easily accessible |		
+| Removable for winter time |
+
 ## Project Description
 Understanding plant response to water deficit not only provides valuable information regarding plant physiology, but can inform decision support systems that assist producers in more effective irrigation management. The OPEnS dendrometer will help improve irrigation management methods by providing continuous, accurate, and precise measurements of plant water status. The refinement of this technology is crucial for conserving valuable freshwater resources, and advancing agriculture towards a more sustainable future.
 
