@@ -11,7 +11,7 @@ _Figure 1: Shows general pattern of diurnal fluctuations in plant stems. Expecte
 
 Working with Dr. Alexander Levin, the base modular system is being developed to measure the radial trunk fluctuations for a grapevine with a diameter between 25 and 50 mm. 
 
-| Specification  | Accuracy Range | Full Range
+| Specification  | Accuracy Range | Full Range |
 | -- | Metric | Value| Metric | Value| 
 | ------------- | ------------- | ------------- |
 | Senses Linear Motion   | µm  | 0.5 | cm | 0-1.5 |
