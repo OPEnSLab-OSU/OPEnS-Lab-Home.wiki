@@ -5,8 +5,23 @@ Project Leads: **Elijah Shumway shumwaye@oregonstate.edu**
 ![PiedPiper](https://user-images.githubusercontent.com/48225440/89575163-3a5d5f80-d7e2-11ea-9898-0d2952fc3c49.jpg)
 
 The Pied Piper is a microcontroller based system that analyzes incoming vibration signals for the presence of insects on vines, and then plays back a matching mating call to lure the bugs into a trap.
+
+### Target Specifications
+|Specification | Range |
+|--------------|-------|
+|Insect Detection Accuracy|95%|
+|Detection Range| 1 m|
+|Insect Attraction|90%|
+|Output Amplitude|1mm/s at 1m|
+|Battery Life|3 Months|
+|Low Cost|<250|
+|Weatherproofing|IP66|
+
 ### Description
 The system consists of a feather m4 express, a contact microphone, and a 30mm Dayton audio exciter. The PiedPiper "listens" to vibrations along the vine upon which the microphone is attached to, and then passes the resulting signal through a detection algorithm. If the algorithm determines that an insect is present, the audio exciter is activated and the matching female mating call is played back at the entrance to a trap. Additionally, at time of detection the incoming signal is sampled and recorded at 37.5kHz. 
+
+
+
 
 **State Machine Diagram of Pied Piper**
 ![PiedPiperFull](https://user-images.githubusercontent.com/48225440/80749449-4945bf00-8adb-11ea-9911-eac400f8da14.jpg)
