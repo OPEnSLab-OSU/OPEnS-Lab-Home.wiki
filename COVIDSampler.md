@@ -97,6 +97,7 @@ Power Module controls all of the actuators/pumps, Logic Module controls the mach
 
 ## Resource List
 
+* [Single Sampler Info Sheet](https://docs.google.com/document/d/13y3t-bIpsMumDjlDg-aN1g_fTpepajRzCWrgx0rnNZU/edit#heading=h.o6554n5eunqf)
 * [Covid Sampler Video Demonstration](https://drive.google.com/drive/u/0/folders/1u5S3OCk5vBrjzzduLD4mDafwhwkTKiDT)
 * [How to Change Covid Sampler Parameters with Arduino IDE](https://drive.google.com/drive/u/0/folders/1ppzIZYRPWstKruFJ-rZ_z--GYjzM8LlG)
 * [Loom GitHub](https://github.com/OPEnSLab-OSU/Loom)
