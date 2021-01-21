@@ -97,6 +97,7 @@ Power Module controls all of the actuators/pumps, Logic Module controls the mach
 
 ## Resource List
 
+* [Bill of Materials](https://docs.google.com/spreadsheets/d/1A4wVjXk7ajEdqRW4KA_7IjkSnRmmeGCj1bDFF8HqeQc/edit#gid=0)
 * [Quick start guide](https://docs.google.com/document/d/1ZD09mKggdMEbBrxTypCKNG2dzLxJIquLO6VnpD-IWb8/edit)
 * [Single Sampler Info Sheet](https://docs.google.com/document/d/13y3t-bIpsMumDjlDg-aN1g_fTpepajRzCWrgx0rnNZU/edit#heading=h.o6554n5eunqf)
 * [Covid Sampler Video Demonstration](https://drive.google.com/drive/u/0/folders/1u5S3OCk5vBrjzzduLD4mDafwhwkTKiDT)
