@@ -24,9 +24,13 @@ This project will first be introduced in the field for data collection in areas 
 | DF Robot Turbidity | 5         |       N/A                |   N/A                   |          NTU         |  Not Stated        | Qualitative*        |
 | Thermocouple       | 3.3       |          N/A             |      N/A                |   °C                 |    ±2°C to ±6°C    |*                    | 
 | Hypnos             | 3.3, 5    | 1 microamp            |      <1 microamp*    |           N/A        |    N/A             | N/A                 |
-| TalentCell Battery | 5, 12     |12V 6000mAh/5V 12000mAh|          N/A            |      N/A               |      N/A              |   N/A                  |
+| ADS1115            | 3.3       |N/A|N/A|N/A|N/A|N/A|
+| TalentCell Battery | 5, 12     |12V 6000mAh/5V 12000mAh|          N/A            |      N/A               |      N/A              |   N/A             |
 
 *Still Testing
+
+### Circuit
+![](https://user-images.githubusercontent.com/54047049/105549289-a3b02c80-5cb5-11eb-9c44-f3d4a0efc9d8.jpg)
 
 ### TUF-2000M Technical Manual
 https://images-na.ssl-images-amazon.com/images/I/91CvZHsNYBL.pdf
