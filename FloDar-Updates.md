@@ -1,5 +1,12 @@
 # FloDar Updates
 ---
+
+### [Current Gantt Chart](https://docs.google.com/spreadsheets/d/1TNkQBXQy0qusBkv9vE0QN-KX5LpCrWjgkfWWk5THLzs/edit#gid=0)
+
+### Current Project Phase: Lab/Field Testing
+
+***
+
 ### January 13, 2021 - Accuracy Testing
 
 Author: Andrew Walker
