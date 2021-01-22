@@ -16,7 +16,16 @@ The main objective of this project if to create a water tight, easily to impleme
 ## Future
 This project will first be introduced in the field for data collection in areas of high erosion potential near roads and interstate highways in Oregon. This application and the analysis of the data acquired is headed by the OSU Forestry Dept. Associated Professor, Dr. Ben Leschinsky, in association with the Oregon Department of Transportation. The areas of study will contain rain collection systems, channelling flow from collection tiles through pipes and into a central station where the Flo Dar system will be located. The information acquired from locations around Oregon will be used to create alert systems for storm events giving ODOT advanced notice of any activity associated with landslides or flooding. This early warning system will allow for safe travel due to early closures in areas of risk as well as expedite response time if such an event occurs.
 
-## Resource List
+## Resource & Specifications List
+
+| Sensor/Part        | Voltage   | "On" Amperage Use | "Sleep" Amperage Use | Units of Measurement | Technical Accuracy | Lab Tested Accuracy |
+|--------------------|-----------|-------------------|----------------------|----------------------|--------------------|---------------------|
+| TUF-2000M          | 12        | 13 microamps      |          0           |         Flow (LPM)   |          <1%       |Varies from 25%-1.5%*|
+| DF Robot Turbidity | 5         |                   |                      |          NTU         |  Not Stated        | Qualitative*        |
+| Thermocouple       | 3.3       |                   |                      |   °C                 |    ±2°C to ±6°C    |*                    | 
+| Hypnos             | 3.3, 5, 12| 1 microamp        |      <1 microamp*    |           N/A        |    N/A             | N/A                 |
+
+*Still Testing
 
 ### TUF-2000M Technical Manual
 https://images-na.ssl-images-amazon.com/images/I/91CvZHsNYBL.pdf
