@@ -18,12 +18,13 @@ This project will first be introduced in the field for data collection in areas 
 
 ## Resource & Specifications List
 
-| Sensor/Part        | Voltage   | "On" Amperage Use | "Sleep" Amperage Use | Units of Measurement | Technical Accuracy | Lab Tested Accuracy |
-|--------------------|-----------|-------------------|----------------------|----------------------|--------------------|---------------------|
-| TUF-2000M          | 12        | 13 microamps      |          0           |         Flow (LPM)   |          <1%       |Varies from 25%-1.5%*|
-| DF Robot Turbidity | 5         |                   |                      |          NTU         |  Not Stated        | Qualitative*        |
-| Thermocouple       | 3.3       |                   |                      |   °C                 |    ±2°C to ±6°C    |*                    | 
-| Hypnos             | 3.3, 5, 12| 1 microamp        |      <1 microamp*    |           N/A        |    N/A             | N/A                 |
+| Sensor/Part        | Voltage   | "On" Amperage Use     | "Sleep" Amperage Use | Units of Measurement | Technical Accuracy | Lab Tested Accuracy |
+|--------------------|-----------|-----------------------|----------------------|----------------------|--------------------|---------------------|
+| TUF-2000M          | 12        | 13 microamps          |          0           |         Flow (LPM)   |          <1%       |Varies from 25%-1.5%*|
+| DF Robot Turbidity | 5         |       N/A                |   N/A                   |          NTU         |  Not Stated        | Qualitative*        |
+| Thermocouple       | 3.3       |          N/A             |      N/A                |   °C                 |    ±2°C to ±6°C    |*                    | 
+| Hypnos             | 3.3, 5    | 1 microamp            |      <1 microamp*    |           N/A        |    N/A             | N/A                 |
+| TalentCell Battery | 5, 12     |12V 6000mAh/5V 12000mAh|          N/A            |      N/A               |      N/A              |   N/A                  |
 
 *Still Testing
 
