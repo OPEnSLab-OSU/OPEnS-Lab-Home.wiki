@@ -10,13 +10,29 @@ The SitkaNet project is a collaboration with Dr. Josh Roering and Dr. Annette Pa
 <img width="500" src="https://user-images.githubusercontent.com/12554159/93102900-cfb10680-f660-11ea-83de-f3282d5d72bd.png">
 </p>
 
-### Target Specifications Table
+### Target Specifications Tables
+General Components:
 |Specification|Value|Notes|
 |-------------|-----|-----|
 |Battery Life|6 months||
 |Solar Panel|1 unit||
 |Sensor Wire Length|>10 ft|Armored|
+|Measurement Interval|5 min||
+|Data Logging|microSD Card||
+|Wireless Communication|LORA|Utilize Current Hub Software|
 
+Sensors:
+|Specification|Value|Notes|
+|-------------|-----|-----|
+|Soil Moisture|6 total, 3 analog|3 Teros 11, 3 Adafruit STEMMA|
+|Soil Moisture-- V2 Extended Node|9 total, 6 analog|Requires external ADC, 3 Teros 11|
+|Pressure/Temperature|2 total|TE MS580302BA01|
+|Humidity|1 total|Adafruit SHT31D|
+|Rainfall|1 total|Davis Instruments Tipping Bucket with Cable|
+|Accelerometer|1 total|MMA8451|
+
+Enclosure:
+Hinged waterproof box that is airtight with desiccant packs, easy to install, easy to troubleshoot and replace parts, no standing water in enclosure
 
 ### Description
 Each node houses three METER Group Teros 11 soil moisture sensors, three Adafruit STEMMA soil moisture sensors, two TE MS580302BA01 pressure and temperature sensors, an Adafruit SHT31D humidity sensor, a MMA8451 accelerometer, a Davis Instruments rainfall tipping bucket, and the control electronics and the batteries to power everything. The six soil moisture sensors are used to measure the saturation of the soil at different depths. The combination of industry proven Teros sensors and the hobbyist-grade STEMMA sensors allows for a reduction of cost without sacrificing accurate data. The STEMMA sensors were ruggedized and calibrated to the Teros sensors. One of the two pressure sensors and the humidity sensor measure the atmospheric conditions around the node. The other pressure sensor is used as a piezometer at the bottom of a one meter deep well pipe to measure the water table. A tipping bucket provides localized rainfall measurements. The accelerometer is constantly monitoring for any sudden movement to the node, which would indicate the area around the node is involved in a landslide. A microSD card is used to back up data and a real time clock provides timestamps for the data. The electronics are enclosed in a modified Pelican case which provides protection from wildlife and weather and is mounted to the top of a well pipe. The nodes transmit data wirelessly over the LoRa communication protocol and are designed to last over six months on battery power. Every five minutes, the node wakes up from a deep sleep mode, measurements from the sensors are taken, recorded to the microSD card, and transmitted to the hub which uploads the data to [this spreadsheet](https://docs.google.com/spreadsheets/d/1nBGiT9xXEZUDem4QkzAX9yA6SecjO0sqbVakNFKzRA4/edit#gid=1456141535)
