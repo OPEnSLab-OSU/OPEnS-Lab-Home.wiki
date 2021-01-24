@@ -10,7 +10,7 @@ The SitkaNet project is a collaboration with Dr. Josh Roering and Dr. Annette Pa
 <img width="500" src="https://user-images.githubusercontent.com/12554159/93102900-cfb10680-f660-11ea-83de-f3282d5d72bd.png">
 </p>
 
-### Target Specifications Tables
+## Target Specifications Tables
 General Components:
 |Specification|Value|Notes|
 |-------------|-----|-----|
@@ -54,6 +54,7 @@ Six V2 nodes have been deployed in the field and are collecting [data](https://d
 
 
 ## Future
+Work is being done with V2 nodes to add circumstantial batch transmissions to save power during low-risk seasons. 
 Version 3 will incorporate 4G networking to increase flexibility of hub sites.
 
 ## Resource List
