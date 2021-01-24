@@ -11,7 +11,7 @@ The SitkaNet project is a collaboration with Dr. Josh Roering and Dr. Annette Pa
 </p>
 
 ## Target Specifications Tables
-General Components:
+_General Components:_
 |Specification|Value|Notes|
 |-------------|-----|-----|
 |Battery Life|6 months||
@@ -21,7 +21,7 @@ General Components:
 |Data Logging|microSD Card||
 |Wireless Communication|LoRa|Utilize Current Hub Software|
 
-Sensors:
+_Sensors:_
 |Specification|Value|Notes|
 |-------------|-----|-----|
 |Soil Moisture|6 total, 3 analog|3 Teros 11, 3 Adafruit STEMMA|
@@ -31,7 +31,7 @@ Sensors:
 |Rainfall|1 total|Davis Instruments Tipping Bucket with Cable|
 |Accelerometer|1 total|MMA8451|
 
-Enclosure:
+_Enclosure:_
 Hinged waterproof box that is airtight with desiccant packs, easy to install, easy to troubleshoot and replace parts, no standing water in enclosure
 
 ### Description
