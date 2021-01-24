@@ -19,7 +19,7 @@ General Components:
 |Sensor Wire Length|>10 ft|Armored|
 |Measurement Interval|5 min||
 |Data Logging|microSD Card||
-|Wireless Communication|LORA|Utilize Current Hub Software|
+|Wireless Communication|LoRa|Utilize Current Hub Software|
 
 Sensors:
 |Specification|Value|Notes|
