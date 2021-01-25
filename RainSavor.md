@@ -13,10 +13,10 @@ Using a cup and siphon design, 5mL of rain water will be collected and then rele
 | Reads electrical conductivity of water  | µs/cm  | 0-100 | Yes |
 | Records data at specified rainfall increments/intervals | mm | 0.1 - 1 | In Testing |
 | Holds rainwater and then disposes | mL | 5 | In Testing |
-| Logs Data to SD | time | date/hour | Yes |
-| Serviceable for battery changing and clogging | Yes |		
-| SD and USB are easily accessible | Yes |	
-| Removable for winter time | Yes |		
+| Logs Data to SD | time | date/hour | | | Yes |
+| Serviceable for battery changing and clogging | | | Yes |		
+| SD and USB are easily accessible | | | Yes |	
+| Removable for winter time | | | Yes |		
 
 ### Mechanical Design
 The system of the cup and siphon relies on gravity and potential energy to "push" the water out. Fluid behavior retains pressure throughout the entire volume. Once the maximum fluid height is reached, which is when the height of the fluid in the container and the maximum siphon height match, the fluid is able to flow downward, to a lower pressure (like water flowing down a mountain). The siphon now behaves like a vacuum since there is nothing to break the flow of the fluid until air is able to enter. However, air can't enter the siphon until all of the fluid has been removed and the base of the siphon is exposed. 
