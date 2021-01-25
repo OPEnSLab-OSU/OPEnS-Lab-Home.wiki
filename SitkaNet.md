@@ -19,7 +19,7 @@ _General Components:_
 |Battery Life|6 months||
 |Solar Panel|1 unit||
 |Sensor Wire Length|>10 ft|Armored|
-|Measurement Interval|5 min||
+|Measurement Interval|5 min|15 min at VER sites|
 |Data Logging|microSD Card||
 |Wireless Communication|LoRa|Utilize Current Hub Software|
 
