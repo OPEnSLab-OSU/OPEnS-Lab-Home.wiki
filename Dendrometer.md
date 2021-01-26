@@ -5,9 +5,7 @@
 ## Overview of Novel Linear Magnetic Sensor Design
 The dendrometer is a low-cost system to measure diurnal changes in diameter of plant stems or vines; the OPEnS dendrometer is tailored for grapevines. Measurements of daily fluctuations in trunk size can be used to determine the amount of water stress a plant is under, as well as predict veraison of the fruit.
 
-![MDS Fernandez](https://user-images.githubusercontent.com/63613841/100190178-8a9c2280-2ea2-11eb-82f5-c45278c9ce0e.JPG)
-
-_Figure 1: Shows general pattern of diurnal fluctuations in plant stems. Expected Maximum Daily Shrinkage (MDS) in grapevines is around 200um._
+![Woodhall3-cropped](https://user-images.githubusercontent.com/63613841/100190255-b4ede000-2ea2-11eb-8083-da8f9961c015.jpg)
 
 Working with Dr. Alexander Levin, the base modular system is being developed to measure the radial trunk fluctuations for a grapevine with a diameter between 25 and 50 mm. 
 
@@ -27,6 +25,10 @@ Working with Dr. Alexander Levin, the base modular system is being developed to 
 
 ## Project Description
 Understanding plant response to water deficit not only provides valuable information regarding plant physiology, but can inform decision support systems that assist producers in more effective irrigation management. The OPEnS dendrometer will help improve irrigation management methods by providing continuous, accurate, and precise measurements of plant water status. The refinement of this technology is crucial for conserving valuable freshwater resources, and advancing agriculture towards a more sustainable future.
+
+![MDS Fernandez](https://user-images.githubusercontent.com/63613841/100190178-8a9c2280-2ea2-11eb-82f5-c45278c9ce0e.JPG)
+
+_Figure 1: Shows general pattern of diurnal fluctuations in plant stems. Expected Maximum Daily Shrinkage (MDS) in grapevines is around 200um._
 
 ### Sensor
 The new sensor that this design is integrating is an extremely high-resolution magnetic linear sensor, the [AS5311](https://ams.com/documents/20143/36005/AS5311_DS000200_2-00.pdf). According to its data sheet, along with rough in lab testing, this linear sensor is able to precisely measure linear movement with a resolution of up to ~488nm. Contrast this to the previous design, which utilized a 3048L linear potentiometer and had a precision of ~12.5 microns.
@@ -60,8 +62,6 @@ Results:
 * Consistently tracking daily stem diameter changes of approximately 150-200µm
 * Slight drift over time
 * Device is mostly insensitive to temperature fluctuations - maximum 30µm recorded movement per day on Pyrex cylinder
-
-![Woodhall3-cropped](https://user-images.githubusercontent.com/63613841/100190255-b4ede000-2ea2-11eb-8083-da8f9961c015.jpg)
 
 ### Sensor Validation
 The AS5311 sensor was tested for accuracy using digital calipers with 10 micron precision to move and track the motion of the magnet. The values produced by the calipers and the linear sensor were compared to ensure that the sensor was accurately recording the changing movements of the magnet. 
