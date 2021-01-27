@@ -11,32 +11,31 @@ Controlling weeds during the off season is essential for farmers to protect reso
 
 ### Description
 
-Weed Warden consists of a camera, spectroscopy sensor, power relay, 5V battery, and Adafruit Feather M0 with SD storage. The sensor takes a measurement then determines if the area consists of green. If the spectroscopy sensor detects green, the camera will take a picture and trigger the relay. The picture is saved to SD, and the data is saved to a spreadsheet for green data. If it does not, the data will be sent to a spreadsheet containing all spectroscopy readings. In its enclosure and using the weatherproof camera, the device is completely weatherproof and can be powered by a battery.
+Weed Warden consists of a spectroscopy sensor, OPEnS Lab Hypnos Board, 5V battery, and Adafruit Feather M0 with SD storage. The spectral triad sensor will take a reading of the ground and determine if weeds are present. If weeds are present this will trigger the 12V relay on the Hypnos board to dispose of the weed. The method used to determine if a weed is present is called the normalized difference vegetation index (NDVI). This algorithm will compare the near-infrared (which vegetation strongly reflects) and red light (which vegetation absorbs) to output a value between -1 and +1. By setting a benchmark NDVI value on a patch of bare dirt and comparing that value to new value the presence of weeds can be accurately determined.  
+
+A graph of typical Weed Warden operation can be found below. 
+
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/3ft_LRG.png" align = "center" width="1000">
+
+The Graph above shows the NDVI value pulled from the sensor in grey, the threshold value in blue, and the presence of grass in green. When the NDVI value (grey) crosses the threshold value (blue) the 12V relay will be triggered.  
+
 
 ### Objectives
 
-*  Enhance green algorithm
+*  Optimize Code for small weeds
 
-*  Distinguish between live and dead plants
-
-*  Test NDVI for use in distinguishing plants
-
-## Outcomes
-
-The current outcome of Weed Warden is that every time the spectral triad sensor detects green, the camera takes a snapshot and the relay sets off for 3 seconds. However, during testing, the camera takes a snapshot every time the spectral sensor takes a measurement for we can make alterations to the algorithm as needed. A snapshot and the spectroscopy sensor readings are saved on a ten-second interval for data collection purposes.
+* Add support for 12V power jack 
 
 
 ## Resource List
 
 *  [Spectral Triad](https://www.sparkfun.com/products/15050)
 
-*  [TTL Weatherproof Camera](https://www.adafruit.com/product/613)
+*  [Hypnos Board](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos) 
 
 ### Tutorials
 
 *  [Spectral Triad Hookup Guide](https://learn.sparkfun.com/tutorials/spectral-triad-as7265x-hookup-guide/all)
-
-*  [TTL Weatherproof Camera Guide](https://learn.adafruit.com/ttl-serial-camera/)
 
 ## [WeedWarden Updates](Weed-Warden-Updates)
 
