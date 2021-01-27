@@ -1,3 +1,26 @@
+
+
+### January 27, 2021 - Better Graphs, HardwareX, and Mock Stakeholder Presentation
+Author: **Liam Duncan** 
+<details>
+<summary>Update</summary> 
+
+#### Overview <br /> 
+Since the last update, the graphs of the data have been revised to better show the workings of the Weed Warden, there was a Mock stakeholder update presentation that can be found [here](https://docs.google.com/presentation/d/1fkBaz1227CJmIb6rby_nY1JOpqLajdWchxU44ezRlPg/edit?usp=sharing), and the abstract as well as a few other parts of the HardwareX paper have been written. 
+<br />
+
+
+
+#### Graphs! <br /> 
+
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/3ft_LRG.png" width="850">
+
+The graph above shows testing data with the sensor at 3 feet off the ground using a large bundle of grass. The NDVI value from the spectral sensor is in grey, the threshold value in blue, and the grass indicator in green. This graph represents the information much better than previous graphs by adding the threshold calibration value and the grass indicator so that the accuracy of the model can be observed. 
+<br /> 
+
+
+</details>
+
 ### January 13, 2021 - Calibration Sequence and Getting Ready for HardwareX
 Author: **Liam Duncan** 
 <details>
