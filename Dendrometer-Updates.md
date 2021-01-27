@@ -2,13 +2,23 @@
 
 ### January, 2021
 
-Author: Cameron Clonch
+Author: Cameron Clonch and Bryson Goto
 
-The addition of an LED indication system is almost complete, save for a couple small issues with the code. We are continuing to work on documentation, including an instructional video, and building more prototypes. Plans for further testing on a Hydrangea plant in Corvallis, OR are set to commence in the couple weeks.
+<details>
+<summary>Show More</summary>
+
+The addition of an LED indication system is almost complete, save for a couple small issues with the code. We are continuing to work on documentation, including an instructional video, and building more prototypes. Plans for further testing on a Hydrangea plant in Corvallis, OR are set to commence in the couple weeks. Efforts are also being made to submit an open-source paper about this project to HardwareX very soon! 
+
+</details>
+
+---
 
 ### November, 2020
 
 Author: Cameron Clonch, Mark Huynh, Bryson Goto
+
+<details>
+<summary>Show More</summary>
 
 After performing multiday tests on a grapevine at Woodhall vineyards, we have gained several insights on current functionality of the system. The data continues to show that the dendrometer readings are largely independent of ambient temperature fluctuations and changes in grapevine diameter were recorded that match expected values. We are continuing to test the dendrometer on plants and on Pyrex cylinders to further identify necessary improvement and affirm that the data is truly temperature-independent.
 
@@ -16,11 +26,18 @@ For the mechanical design, we are in the process of evaluating the use of a wate
 
 To improve the integration of the electronics and mechanical design, as well as to make the dendrometer more intuitive for user, we are working on incorporating an LED and push-button sensor check mechanism. Another thing that is currently being worked on is a custom PCB to connect all of the electronics. Having a custom PCB would remove the need to hand solder the wires and make it easy to connect / disconnect wires for assembling and disassembling the circuit. 
 
-<a href="https://ibb.co/zffYXgZ"><img src="https://i.ibb.co/ryySxhH/dendro-PCB.png" alt="dendro-PCB" border="0"></a>
+![image](https://user-images.githubusercontent.com/55998145/106064975-ae483880-609e-11eb-8e2e-c2081fc1ecdc.png)
+
+</details>
+
+---
 
 ### August 27, 2020 
 
 Author: Cameron Clonch
+
+<details>
+<summary>Show More</summary>
 
 The magnet and sensor are working well together and outputting accurate data when tested using a serial monitor in a controlled environment. Tests outside are being conducted on the branch of an apple tree to evaluate and refine the SD output and generate further considerations for the user interface/experience in all aspects of system design.
 
@@ -29,11 +46,19 @@ We have adjusted the mechanism for securing the dendrometer to the vine so that 
 We are currently working on adding a feature that provides indication of proper setup so that all parameter requirements for the AS5311 sensor are maintained. We will also continue to perform outdoor tests and work to refine the design so that it is more user friendly and the product/process is easy to repeatedly duplicate.
 
 ![image](https://user-images.githubusercontent.com/63613841/91469055-bed25980-e847-11ea-903f-fe2bbffcedf0.png)
+
 _24 hour test of the dendrometer in an apple tree outside_
+
+</details>
+
+---
 
 ### August 6, 2020 - Mechanical System Development
 
 Author: Cameron Clonch
+
+<details>
+<summary>Show More</summary>
 
 A mechanical design is currently being tested, and small adjustments are being made in the process. The design utilizes zero-thermal expansion carbon fiber, mitigating inaccuracies from material behaviors. It also relies on spring tension to create and track movements from diurnal changes in the grapevine. Using a spring-based design prevents friction or other barriers from impeding on the motion created by the diurnal fluctuations. 
 
@@ -50,6 +75,8 @@ Goals:
  4. Improve installation process by installing the device on several vines and adjusting design to accommodate common issues/concerns, then create a thorough implementation guide to accompany the design for field testing
  5. Fix issues with the code/electronics erroneously outputting random numbers
 6. Provide enclosure for protecting the dendrometer from weather, animals, etc. in the field
+
+</details>
 
 ---
 
@@ -71,15 +98,27 @@ Having recently obtained new 2mm pole length magnets, our team can start plannin
 ---
 
  ### March, 2020 - Loom Integration and Spring Plans
+
+<details>
+<summary>Show More</summary>
+
 #### Loom Integration
 The [Hypnos Board](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos) was added to this project, which incorporates SD card and RTC functionality. In addition to this, [Loom](https://github.com/OPEnSLab-OSU/Loom) software was integrated, allowing old code to be remove and have the functionality offloaded to this library. In the future, this will potentially allow for the use of Sleep mode which allows for less power consumption once deployed.
 
 #### Spring Plans
 For this upcoming Spring, a mechanical specialist will be on-boarded for this project and will focus on the mechanics of the system. In the meantime, we are trying to get a hold of a viable magnet supplier in order to be able to perform future tests with various magnet shapes and sizes.
 
- ** Mark Huynh **`
+** Mark Huynh **
+
+</details>
+
+---
 
  ### February, 2020 - New Magnetic Sensor Testing and WiFi Integration
+
+<details>
+<summary>Show More</summary>
+
 #### New Sensor (AS5311)
 After determining that the previous potentiometer design was too temperature dependent, a magnetic linear encoder was introduced as a possible solution. 
 
@@ -100,11 +139,16 @@ For convenience with testing and deployment, the data that is outputted by the s
 
 While a mechanical specialist focuses on incorporating the new sensor onto the single point attachment style for future testing, the software will slowly migrate to become integrated with [Loom](https://github.com/OPEnSLab-OSU/Loom). Capabilities such as SD writing, temperature sensing, and possibly Google Sheet logging will become offloaded onto the Loom platform to allow robustness and will help will power efficiency in the future of this project.
 
- ** Mark Huynh **`
+**Mark Huynh**
 
-***
+</details>
+
+---
 
  ### November, 2019 - Sensor Testing and Redesign
+
+<details>
+<summary>Show More</summary>
 
 #### Collar Redesign
 
@@ -136,7 +180,6 @@ In October we discovered we were having some significant problems with temperatu
 
 For the last month we have been doing tests on other possible linear motion potentiometers. To start, we have been testing the [P3 LMC8](https://p3america.com/lmc8-series/), [P3 LMC8R](https://p3america.com/lmcr8-series/) (same as first sensor listed but with a spring return), and [Sensata 9610](https://www.digikey.com/product-detail/en/sensata-bei-sensors/9610R3.4KL2.0/1724-1064-ND/6244983?WT.z_cid=ref_neda_dkc_buynow&utm_source=ecia&utm_medium=aggregator&utm_campaign=buynow). 
 
+ ** Gabie Griffin **
 
-***
-
- ** Gabie Griffin **`
+</details>
