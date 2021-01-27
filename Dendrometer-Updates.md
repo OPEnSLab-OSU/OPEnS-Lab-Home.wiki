@@ -1,5 +1,8 @@
 ## Dendrometer Updates
 
+### January, 2021
+The addition of an LED indication system is almost complete, save for a couple small issues with the code. We are continuing to work on documentation, including an instructional video, and building more prototypes. Plans for further testing on a Hydrangea plant in Corvallis, OR are set to commence in the couple weeks.
+
 ### November, 2020
 
 Author: Cameron Clonch, Mark Huynh, Bryson Goto
