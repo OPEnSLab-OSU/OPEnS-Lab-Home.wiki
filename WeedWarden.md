@@ -3,8 +3,14 @@ Project Members: **Liam Duncan**
 
 ## Overview
 
-Controlling weeds during the off season is essential for farmers to protect resources and maximize crop yield [1]. Traditionally weeds are taken care of by spraying herbicides on the field. This approach is expensive, wasteful, and harmful to the environment. Robotic weeders are a good solution to minimize environmental impact and save money on herbicides, but they are expensive (>$100,000). The Weed Warden is a low-cost (<$500) weed detection sensor that can be mounted on rovers or tractors. The Weed Warden uses a spectral triad sensor to detect weeds and can then trigger a weed removal system such as a sprayer when weeds are detected.  The system uses the normalized difference vegetation index (NDVI) to measure the difference between near-infrared (which vegetation strongly reflects) and red light (which vegetation absorbs) to produce a value that ranges from -1 to +1 which will indicate if there is plant life under the sensor. Weed Warden is a low-cost alternative to robotic weeders that can help reduce costs and pollution in agricultural settings. 
+Controlling weeds during the off season is essential for farmers to protect resources and maximize crop yield. Traditionally weeds are taken care of by spraying herbicides on the field. This approach is expensive, wasteful, and harmful to the environment. Robotic weeders are a good solution to minimize environmental impact and save money on herbicides, but they are expensive (>$100,000). The Weed Warden is a low-cost (<$500) weed detection sensor that can be mounted on rovers or tractors. The Weed Warden uses a spectral triad sensor to detect weeds and can then trigger a weed removal system such as a sprayer when weeds are detected.  
 
+The system uses the normalized difference vegetation index (NDVI) to measure the difference between near-infrared (which vegetation strongly reflects) and red light (which vegetation absorbs) to produce a value that ranges from -1 to +1 which will indicate if there is plant life under the sensor. Weed Warden is a low-cost alternative to robotic weeders that can help reduce costs and pollution in agricultural settings. 
+
+
+
+
+**Picture of the Weed Warden:**
 
 <img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/Physical_Picture.jpg" align = "center" width="500">
 
