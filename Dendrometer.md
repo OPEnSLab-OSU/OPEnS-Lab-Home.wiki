@@ -23,8 +23,8 @@ Working with Dr. Alexander Levin, the base modular system is being developed to 
 | SD and USB are easily accessible |		
 | Removable for winter time |
 
-## Project Description
-Understanding plant response to water deficit not only provides valuable information regarding plant physiology, but can inform decision support systems that assist producers in more effective irrigation management. The OPEnS dendrometer will help improve irrigation management methods by providing continuous, accurate, and precise measurements of plant water status. The refinement of this technology is crucial for conserving valuable freshwater resources, and advancing agriculture towards a more sustainable future.
+## Hardware in Context
+Understanding the water stress that crops are experiencing provides valuable information regarding plant development and gives feedback that can assist in more effective irrigation schedules. Water scarcity in regions common for fruit production, coupled with an increasing world population makes the use of precise irrigation techniques in orchards unavoidable [2]. Past research indicates a tendency to over-irrigate early in the season, when water supplies are plentiful, leading to enhanced drought in later months and sacrificing overall crop health. Continuous measurements of plant water stress can conserve water, leading to healthier crops and sustaining essential ecosystems. This increased robustness can have long-lasting effects on the overall well-being of agricultural areas. 
 
 ![MDS Fernandez](https://user-images.githubusercontent.com/63613841/100190178-8a9c2280-2ea2-11eb-82f5-c45278c9ce0e.JPG)
 
@@ -76,6 +76,6 @@ Furthermore, mechanisms for further reducing any possible interference from weat
 Vineyard, Woody Plants, Arduino, Carbon Fiber, Irrigation, Water-stress indicator, Maximum daily shrinkage, Trunk growth rate
 
 ## Citations
-Conesa, M. R., Torres, R., Domingo, R., Navarro, H., Soto, F., & Pérez-Pastor, A. (2016). Maximum daily trunk shrinkage and stem water potential reference equations for irrigation scheduling in table grapes. Elsevier. Retrieved July 22, 2019.
+[1] Conesa, M. R., Torres, R., Domingo, R., Navarro, H., Soto, F., & Pérez-Pastor, A. (2016). Maximum daily trunk shrinkage and stem water potential reference equations for irrigation scheduling in table grapes. Elsevier. Retrieved July 22, 2019.
 
-J.E. Fernandez and M.V. Cuevas, “Irrigation scheduling from stem diameter variations: A review,” Agricultural and Forest Meteorology, no.10, pp.136-149, Nov. 2009, doi: 10.1016/j.agrformet.2009.11.006.
+[2] J.E. Fernandez and M.V. Cuevas, “Irrigation scheduling from stem diameter variations: A review,” Agricultural and Forest Meteorology, no.10, pp.136-149, Nov. 2009, doi: 10.1016/j.agrformet.2009.11.006.
