@@ -5,7 +5,7 @@
 ## Overview of Novel Linear Magnetic Sensor Design
 The dendrometer is a low-cost system to measure diurnal changes in diameter of plant stems or vines; the OPEnS dendrometer is tailored for grapevines. Measurements of daily fluctuations in trunk size can be used to determine the amount of water stress a plant is under, as well as predict veraison of the fruit.
 
-<img src="![Woodhall3-cropped](https://user-images.githubusercontent.com/63613841/100190255-b4ede000-2ea2-11eb-8083-da8f9961c015.jpg)" width="100" height="60"/>
+<img src="![Woodhall3-cropped](https://user-images.githubusercontent.com/63613841/100190255-b4ede000-2ea2-11eb-8083-da8f9961c015.jpg)" width="1000" height="600"/>
 
 
 Working with Dr. Alexander Levin, the base modular system is being developed to measure the radial trunk fluctuations for a grapevine with a diameter between 25 and 50 mm. 
