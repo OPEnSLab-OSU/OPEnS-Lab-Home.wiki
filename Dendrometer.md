@@ -57,9 +57,12 @@ Two dendrometers were deployed simultaneously at an OSU research facility for 10
 ![Woodhall Comprehensive Data](https://user-images.githubusercontent.com/63613841/105965604-7c9c8680-6038-11eb-930b-945c9fb7ac8f.png)
 _Displacement is recorded as a distance from initial position._
 
+Results from Woodhall Vineyard Deployment:
 * Consistently tracking daily stem diameter changes of approximately 150-200µm
-* Slight drift over time
-* Device is mostly insensitive to temperature fluctuations - maximum 30µm recorded movement per day on Pyrex cylinder
+* Device is mostly insensitive to temperature fluctuations
+* * Maximum 30µm recorded movement per day on Pyrex cylinder
+
+Note: There are some initial jumps in displacement from the Dendrometer on Pyrex; the source of these jumps has not been identified. However, the measurements seem to stabilize after about 1.5 days. Additionally, gaps in the data exist from removed data values. At times, the Dendrometer recorded a serial position that did not reflect true position, which was evident because the data would jump to the beginning or end of the serial values (either 0 or 4095). To reduce noise in the graph, these values were removed. 
 
 ### Sensor Validation
 The AS5311 sensor was tested for accuracy using digital calipers with 10 micron precision to move and track the motion of the magnet. The values produced by the calipers and the linear sensor were compared to ensure that the sensor was accurately recording the changing movements of the magnet. 
