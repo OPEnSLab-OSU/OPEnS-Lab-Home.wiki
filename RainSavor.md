@@ -9,7 +9,7 @@ Using a cup and siphon design, 5mL of rain water will be collected and then rele
 
 | Specification  | Metric | Value| Met |
 | ------------- | ------------- | ------------- | ------------- |
-| Battery life	| Months  | 2 | Yes |
+| Battery life	| Months  | 2 | In Testing |
 | Reads electrical conductivity of water  | µs/cm  | 0-100 | Yes |
 | Records data at specified rainfall increments/intervals | mm | 0.1 - 1 | In Testing |
 | Holds rainwater and then disposes | mL | 5 | In Testing |
