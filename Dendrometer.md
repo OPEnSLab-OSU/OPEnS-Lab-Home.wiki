@@ -60,7 +60,7 @@ _Displacement is recorded as a distance from initial position._
 Results from Woodhall Vineyard Deployment:
 * Consistently tracking daily stem diameter changes of approximately 150-200µm
 * Device is mostly insensitive to temperature fluctuations
-* * Maximum 30µm recorded movement per day on Pyrex cylinder
+  * Maximum 30µm recorded movement per day on Pyrex cylinder
 
 Note: There are some initial jumps in displacement from the Dendrometer on Pyrex; the source of these jumps has not been identified. However, the measurements seem to stabilize after about 1.5 days. Additionally, gaps in the data exist from removed data values. At times, the Dendrometer recorded a serial position that did not reflect true position, which was evident because the data would jump to the beginning or end of the serial values (either 0 or 4095). To reduce noise in the graph, these values were removed. 
 
