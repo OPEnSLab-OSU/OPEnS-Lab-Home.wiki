@@ -35,7 +35,7 @@ The new sensor that this design is integrating is an extremely high-resolution m
 
 Additionally, tests have indicated that the previous design had a serious temperature dependency that resulted in inaccurate readings that prevent it from being deploy-able. In response to that, lab tests were conducted with the new sensor with temperatures ranging up to 42 degrees Celsius. The results demonstrate that this magnetic sensor has an error of ~.002% within this temperature range. As can be seen in the chart below, with fluctuating temperatures and humidity, the magnetic sensor is able to output a consistent value.
 
-![chart](https://user-images.githubusercontent.com/46464630/78179510-29f13e80-7416-11ea-9265-a8bdfa15eb1f.png)
+![Oven Test Graphical Analysis](https://user-images.githubusercontent.com/63613841/106110218-4a099100-60ff-11eb-9895-611c672e3756.jpg)
 
 Contrast that to tests performed with the previous potentiometer design, where a slight fluctuation in temperature made a significant impact on the data outputted. Furthermore, the AS5311 magnetic sensor is less than half the price of the previous potentiometer.
 
