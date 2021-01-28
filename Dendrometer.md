@@ -17,7 +17,7 @@ Working with Dr. Alexander Levin, the base modular system is being developed to 
 | Senses Humidity | % | 3 | %RH | 20-80 |
 | Data Collection Frequency | Seconds | 1 | Minutes | 15 |
 | Fits Grapevines around Stem Diameter |  |  | mm | 25-40 | 
-| Battery life	|  |  | Months  | 9 |
+| Battery life (2000mAh)	|  |  | Months  | 9 |
 | Low Cost |  |  | $ | <300 |
 | Logs Data to SD |  |  | Time | date/hour/min |		
 | SD and USB are easily accessible |		
