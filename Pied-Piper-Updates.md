@@ -1,5 +1,10 @@
 ## Pied Piper Updates | [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Pied-Piper) | [Github](https://github.com/OPEnSLab-OSU/PiedPiper)
 
+### 1/28/2021 - Power Mode Update
+New power modes have been implemented into the SAMD51 architecture of the FeatherM4. Currently supported for Pied Piper are the OFF, HIBERNATE, and BACKUP modes. There are still issues with the Watchdog timer in the IDLE mode that cause the board to wake immediately. The Hypnos board will soon be integrated to wake the Pied Piper system after a set amount of time, drastically improving the power draw of the system.
+
+**Elijah Shumway**
+
 ### 1/19/2021 - Testing Update
 In order to facilitate testing without access to live insects, two new methods have been developed. The first generates a replica of the male mating call with a user controlled signal to noise ratio(SNR). This will allow the team to test the response of the system under controlled noisy situations, allowing us to judge the minimum SNR required for a successful detection. The second is a tool that allows for live spectrogram readings of an incoming signal into the Pied Piper system. This will allow the team to visualize any incoming signal in the frequency domain, furthering the effectiveness of detection and the ability to adjust the audio conditioning IC parameters.
 
