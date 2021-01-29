@@ -4,7 +4,7 @@
 <img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/tally.jpg" width="20%">
 
 ### January 15th-29th - Slide Sentinel Team Update
-Authors: Cyrus Swihart, Aleks Vidmantis, Isaac Goshay
+Authors: Cyrus Swihart, Aleks Vidmantas, Isaac Goshay
 
 <details>
 <summary>Show More</summary>
