@@ -39,7 +39,7 @@ Hinged waterproof box that is airtight with desiccant packs, easy to install, ea
 The SitkaNet system is expected to operate year-round in the relatively wet and cold climate of SE Alaska. Currently, most nodes are placed in the wilderness outside Sitka, AK. There is a possibility for increased transmits during the fall and winter seasons when landslides are more frequent due to wet soil conditions.
 
 ### Timeline
-Currently working on troubleshooting the deployed V2 nodes and development of V3. 6 nodes have been deployed in Sitka and are currently being monitored.
+Currently working on troubleshooting the deployed V2 nodes and development of V3. Six nodes and two hubs have been deployed in Sitka and are currently being monitored.
 
 ### Additional Logistics
 [Bill of Materials](https://docs.google.com/spreadsheets/d/1A4Z1zk-D27lzVKCuTbyohSxKy7ioe4bNE2YbUjVZL40/edit?usp=sharing)\
