@@ -166,9 +166,13 @@ The last week I was able to talk with Cara about the data of our second deployme
 <br> The write up concerning the deployment and updates for the stakeholders is still being made. I still need to add more information from the meeting with Cara. The idea is to lay out what we have so far in terms of functionality, expectations from the system, and our current set up / specs. Also to add our goals for the next deployment also to ask more about what they are expecting from this project. 
 
 <h4> Aleks Update </h4>
-<br> The 2nd Base/Rover set is nearly complete however there is a radio communication issue that prevents the Rover from handshaking with the Base. Both radios work perfectly when in the Dev Kit, and the Rover does send the handshake to the Base radio. The issue lies somewhere along the communication pipeline between Base Radio and the Base Feather.
+<br> The 2nd Base/Rover set is nearly complete however there is a radio communication issue that prevents the Rover from handshaking with the Base. Both radios work perfectly when in the Dev Kit, and the Rover does send the handshake to the Base radio. The issue lies somewhere along the communication pipeline between Base Radio and the Base Feather. At first, I thought the issue was related to the selection of the Z9-T as the base radio rather than the Z9-C, since the T has never been used as a Base. After updating and configuring a Z9-C, the exact same error appeared: "No ACK from Server". 
 
 ![Pipeline detail](https://raw.githubusercontent.com/AleksVidmantas/is-banana/master/Blank%20diagram(1).png)
+
+By attempting to read the raw serial data at the correct baud rate (115200), the issue can be narrowed down to physical, or software. If communication does get through, the issue is software related, if not, hardware.
+
+This issue has prevented a deployment of the second set so it is crucial that it is solved immediately. After this is fixed, a short 1-day test of wall-powered deployment will commence, and if successful, a 2-week field deployment can take place immediately after.
 
 
 
