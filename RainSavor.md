@@ -133,6 +133,22 @@ The second test shows similar data to test 1. Both of these tests react appropri
 
 ### Field Testing
 
+The first set of data shown in this section was taken with the entire system put into the field with a prototype field testing setup which will be used for future tests while the final field setup is being finalized. The system looked as follows.
+
+![image](https://user-images.githubusercontent.com/47796820/106322644-fdbb6f80-622a-11eb-88ef-ffabd765e0d0.png)
+
+The Davis instrument funnel at the top has our 3D printed siphon attached via screws at the output, allowing the small 3D printed component to have a larger surface area for rain to fall in. The water then drains out from the bottom of the Davis instrument. The wires run out from the printed siphon and into a pelican box mounted on the t post holding our electronics and battery which will run the signal processing and data logging. Unfortunately no rain was forecasted for on the day this first test was done. The purpose of this field test was to make sure this physical setup would work with water draining and was simple to install. The data we gathered with this setup was done with the same stock solutions all previous data was gathered with. 
+
+![image](https://user-images.githubusercontent.com/47796820/106322886-6276ca00-622b-11eb-83d0-acf9f5ee3802.png)
+![image](https://user-images.githubusercontent.com/47796820/106322923-6dc9f580-622b-11eb-961f-9760cd77c7ff.png)
+
+The above graphs show the data we collected with this excursion. It is worth noting that the data is only accurate for the first few hundred samples. We only had the system setup for about 10 minutes (as no rain was forecasted), but the electronics box was zip tied shut so we were not able to unplug the battery for a while. To take advantage of the situation we left it running for a few hours to see how the battery and the system behaved. The system was transported in a backpack and was repeatedly jostled as it was walked around. Interestingly the hang ups returned a few times, especially later when it changed to a room temperature environment. The data is accurate to the point of being able to read the reported EC values which correctly correspond to the used stock solutions. This test is successful enough to go forward with a longer test of 24 hours with forecasted rain over this weekend. 
+
+A quick rainwater test was shown above in the wiki in the calibration section but will be shown here as well.
+
+![image](https://user-images.githubusercontent.com/47796820/104779292-b960a780-5733-11eb-9a8c-96d61b08cc17.png)
+
+These tests were done in a lab setting with rainwater collected with a bucket. The system was able to detect the changes in EC from rainwater and was about the EC value we expected from generic rain which isn't a very high EC. This also means our resolution is small enough to easily pick up the differences in rainwater EC. The future outdoor trials and field tests will be compared to this initial data to ensure our EC measurements are accurate. Data validation with a known instrument will still need to be done. 
 
 
 ### Next Steps
