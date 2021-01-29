@@ -11,7 +11,7 @@ The SitkaNet project is a collaboration with Dr. Josh Roering and Dr. Annette Pa
 <img width="500" src="https://user-images.githubusercontent.com/12554159/93102900-cfb10680-f660-11ea-83de-f3282d5d72bd.png">
 </p>
 
-## Target Specifications Tables
+### Target Specifications Tables
 _General Components:_
 |Specification|Value|Notes|
 |-------------|-----|-----|
