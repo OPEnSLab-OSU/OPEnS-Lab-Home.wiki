@@ -168,8 +168,7 @@ The last week I was able to talk with Cara about the data of our second deployme
 <h4> Aleks Update </h4>
 <br> The 2nd Base/Rover set is nearly complete however there is a radio communication issue that prevents the Rover from handshaking with the Base. Both radios work perfectly when in the Dev Kit, and the Rover does send the handshake to the Base radio. The issue lies somewhere along the communication pipeline between Base Radio and the Base Feather.
 
-Type Here.
-</details>
+![Pipeline detail](https://raw.githubusercontent.com/AleksVidmantas/is-banana/master/Blank%20diagram(1).png)
 
 
 
