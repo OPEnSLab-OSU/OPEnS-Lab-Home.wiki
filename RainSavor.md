@@ -5,27 +5,9 @@ Project Leads: Cameron Clonch and Cameron Whitlow
 Working with Dr. Catalina Segura and the OSU Department of Forestry, a rainwater collection system is being developed to test the electrical conductivity of rainwater during storms in Oregon.
 
 ### Current Timeline
-Putting a 1 in a cell turns it black, 0 turns it green		Week 3							Week 4							Week 5							Week 6							Week 7						
-Task	Responsible																																			
-																																				
-		SU	M	T	W	TH	F	SA	SU	M	T	W	TH	F	SA	SU	M	T	W	TH	F	SA	SU	M	T	W	TH	F	SA	SU	M	T	W	TH	F	SA
-		17	18	19	20	21	22	23	24	25	26	27	28	29	30	31	1	2	3	4	5	6	7	8	9	10	11	12	13	14	15	16	17	18	19	20
-Initial field setup for testing made	Both C's			0	0	0	1																													
-Permanent field setup	CC 			0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1											
-Debugging impedance? Issue	CW					0	0	0	0	0	0	0	0	1	1																					
-Make custom wire connections	CW										0	0	0	0	1																					
-Power budget	CW										0	0	0	0	0	0	0	0	0	1	1															
-Run field tests, field test for longer periods of time	Both C's												0	0	0	0	0	0	0	1	1															
-3D printing (depends on state of OPEnS printers)	CC 									0	0	0	0	0	0	0	0	0	1																	
-Wiki updating	Both											0	0	1																						
-																																				
-																																				
-																																				
-																																				
-																																				
-																																				
-																																				
 
+![image](https://user-images.githubusercontent.com/47796820/106319146-d44c1500-6225-11eb-8988-4c0927cee715.png)
+																																	
 ### Description 
 Using a cup and siphon design, 5mL of rain water will be collected and then released every 1mm of rainfall (about once every 15 minutes), with electrical conductivity measurements taken of the rain prior to the water's release. The data will be used to evaluate how conductive storm water is, indicating a presence of various minerals from the ocean and/or other nearby relevant geological sites.
 
