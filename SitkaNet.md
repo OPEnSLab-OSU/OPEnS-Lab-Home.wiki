@@ -26,7 +26,7 @@ _Sensors:_
 |-------------|-----|-----|
 |Soil Moisture|6 total, 3 analog|3 Teros 11, 3 Adafruit STEMMA|
 |Pressure/Temperature|2 total|TE MS580302BA01|
-|Humidity|1 total|Adafruit SHT31D|
+|Humidity|1 total|Adafruit SHT30|
 |Rainfall|1 total|Davis Instruments Tipping Bucket with Cable|
 |Accelerometer|1 total|MMA8451|
 
