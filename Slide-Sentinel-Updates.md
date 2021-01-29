@@ -166,6 +166,8 @@ The last week I was able to talk with Cara about the data of our second deployme
 <br> The write up concerning the deployment and updates for the stakeholders is still being made. I still need to add more information from the meeting with Cara. The idea is to lay out what we have so far in terms of functionality, expectations from the system, and our current set up / specs. Also to add our goals for the next deployment also to ask more about what they are expecting from this project. 
 
 <h4> Aleks Update </h4>
+<br> The 2nd Base/Rover set is nearly complete however there is a radio communication issue that prevents the Rover from handshaking with the Base. Both radios work perfectly when in the Dev Kit, and the Rover does send the handshake to the Base radio. The issue lies somewhere along the communication pipeline between Base Radio and the Base Feather.
+
 Type Here.
 </details>
 
