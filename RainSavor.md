@@ -119,6 +119,17 @@ In addition to suppressing the hang ups to a open sensor value the data is now g
 
 ### Lab Testing
 
+With the anomalies seen in the first few tests, such as the one shown above, a few more lab tests are ran. Two more tests were completed to try to show similar results.
+
+![image](https://user-images.githubusercontent.com/47796820/106321036-93093480-6228-11eb-9c00-04f67930e37d.png)
+![image](https://user-images.githubusercontent.com/47796820/106321280-e5e2ec00-6228-11eb-99f3-ce8fac4162c4.png)
+
+The first test did not show any of the hang ups present in the previous sections results. The small bumps from the DI water are still present which isn't unexpected at this point. Data without these hang ups is promising, as the issue that causes them isn't debilitating for the system and isn't always present. Between the inconsistency and how it can be fixed in post processing this issue will be looked into deeply at a later date when the system is field testing. A second test was done to see how consistent the system is. 
+
+![image](https://user-images.githubusercontent.com/47796820/106321647-6efa2300-6229-11eb-9cfb-c1f01fcacbbd.png)
+![image](https://user-images.githubusercontent.com/47796820/106321806-ae287400-6229-11eb-8da8-db160caab34c.png)
+
+The second test shows similar data to test 1. Both of these tests react appropriately, or as expected, as different EC stock solutions are introduced to the sensor. There is a hang up in the data at the end of test 2 which corresponds to when the connector wires are being unplugged from the siphon and PCB. This reaction leads me to believe that these hang ups are caused by changes in impedance of the transmission lines between the PCB circuitry and the probes for the water. All together the data is promising for field testing. 
 
 ### Field Testing
 
