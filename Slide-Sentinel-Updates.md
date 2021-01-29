@@ -15,8 +15,14 @@ These past two weeks I worked on some issues with the code. We ran into issues i
 
 <br>On a side note, while attempting to clean up old repositories last week, I accidently deleted the "Photo Hosting" repository. Fortunately, 
 <a href = https://docs.github.com/en/github/administering-a-repository/restoring-a-deleted-repository> This article from GitHub<a> gives an easy way for the host to recover the repository.
+
 <h4> Isaac Update </h4>
-Type here.
+The last week I was able to talk with Cara about the data of our second deployment. We looked at a two week period where the system was gathering RTK fixes consistently. In that two week spread we were able to see the spread of the data, and notice that the furthest points were at three centimeters apart ( plus or minus 1.5 cm from middle). Also in that two week we were able to get about 157 RTK fixes out of the total 170 points collected ( roughly 92 %). Overall we got the impression that the system in that two week span was a good set of data, and this is what we should expecting from now on with out future deployments. 
+
+<br> Things to improve on with the next deployment would be to make sure that we are able to more consistent. The system was out for more than a month and we were only able to get a good two week stretch. in order to improve we would need to make sure that our battery is fully charged or to get a new battery that can power the base for two or three weeks without being recharged. The calculations for the new battery  has been done and will be verified soon. 
+
+<br> The write up concerning the deployment and updates for the stakeholders is still being made. I still need to add more information from the meeting with Cara. The idea is to lay out what we have so far in terms of functionality, expectations from the system, and our current set up / specs. Also to add our goals for the next deployment also to ask more about what they are expecting from this project. 
+
 <h4> Aleks Update </h4>
 Type Here.
 </details>
