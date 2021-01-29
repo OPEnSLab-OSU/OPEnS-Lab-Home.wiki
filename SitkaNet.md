@@ -41,7 +41,6 @@ Currently working on troubleshooting the deployed V2 nodes and development of V3
 
 ### Additional Logistics
 [Bill of Materials](https://docs.google.com/spreadsheets/d/1A4Z1zk-D27lzVKCuTbyohSxKy7ioe4bNE2YbUjVZL40/edit?usp=sharing)\
-_Napkin Drawing_\
 _Power Budget Proposal_
 
 ## Description
