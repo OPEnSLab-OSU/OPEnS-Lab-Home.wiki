@@ -34,7 +34,7 @@ The current design employs the Form 2 printer with SLA resin to create a see-thr
 ![5mL Ramp Woo Low Flow v8](https://user-images.githubusercontent.com/63613841/104225475-48e81c80-53fb-11eb-861f-d69a3ce509d5.jpg)
 
 ### Housing
-The funnel/reservoir/siphon trio will be contained in a frame similar to the Davis Instruments Rain Gauge and will include a mechanism for keeping debris out of the system. This aspect of the technology is currently being designed. All electronics will be kept inside a Pelican box, which is a weatherproof storage system that will protect everything from getting damaged. The mechanical and electrical design will be connected by way of CAT5 cables between the funnel setup (outside the Pelican) and electronics (inside the Pelican). 
+The funnel/reservoir/siphon trio will be contained in a frame used in the Davis Instruments Rain Gauge (which includes a mechanism for keeping debris out of the system). This aspect of the technology is currently being designed. All electronics will be kept inside a Pelican box, which is a weatherproof storage system that will protect everything from getting damaged. The mechanical and electrical design will be connected by way of CAT5 cables between the funnel setup (outside the Pelican) and electronics (inside the Pelican). 
 ![RainFunnel v3](https://user-images.githubusercontent.com/63613841/100192151-3dba4b00-2ea6-11eb-8107-b33e72502b24.png)
 
 ### Electrical Design
