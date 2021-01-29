@@ -78,27 +78,20 @@ Authors: Cyrus Swihart, Aleks Vidmantas, Isaac Goshay
 </tr>
   <tr>
     <td> Rover 1 </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
+    <td> OK </td>
+    <td> OK </td>
+    <td> OK </td>
+    <td> OK</td>
+    <td> OK </td>
   </tr>
-  <tr>
-    <td>Rover 2 </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-  </tr>
+
   <tr>
     <td> Base </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
+    <td> UNKNOWN </td>
+    <td> NA </td>
+    <td> OK </td>
+    <td> UNKNOWN </td>
+    <td> FAULTY</td>
   </tr>
 </table>
 
