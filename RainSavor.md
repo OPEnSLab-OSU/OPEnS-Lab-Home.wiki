@@ -19,7 +19,7 @@ Using a cup and siphon design, 5mL of rain water will be collected and then rele
 | Reads electrical conductivity of water  | µs/cm  | 0-100 | Yes |
 | Records data at specified rainfall increments/intervals | mm | 0.1 - 1 | In Testing |
 | Holds rainwater and then disposes | mL | 5 | In Testing |
-| Logs Data to SD | time | date/hour | | | Yes |
+| Logs Data to SD | time | date/hour | Yes |
 | Serviceable for battery changing and clogging | | | Yes |		
 | SD and USB are easily accessible | | | Yes |	
 | Removable for winter time | | | Yes |		
