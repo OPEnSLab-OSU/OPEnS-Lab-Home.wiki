@@ -16,7 +16,6 @@ _General Components:_
 |Specification|Value|Notes|
 |-------------|-----|-----|
 |Battery Life|6 months||
-|Solar Panel|1 unit||
 |Sensor Wire Length|>10 ft|Armored|
 |Measurement Interval|5 min|15 min at VER sites|
 |Data Logging|microSD Card||
@@ -26,7 +25,6 @@ _Sensors:_
 |Specification|Value|Notes|
 |-------------|-----|-----|
 |Soil Moisture|6 total, 3 analog|3 Teros 11, 3 Adafruit STEMMA|
-|Soil Moisture-- V2 Extended Node|9 total, 6 analog|Requires external ADC, 3 Teros 11|
 |Pressure/Temperature|2 total|TE MS580302BA01|
 |Humidity|1 total|Adafruit SHT31D|
 |Rainfall|1 total|Davis Instruments Tipping Bucket with Cable|
