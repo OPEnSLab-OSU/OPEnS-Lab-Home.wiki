@@ -33,24 +33,24 @@ Authors: Cyrus Swihart, Aleks Vidmantis, Isaac Goshay
     <td> </td>
     <td> </td>
     <td> </td>
-    <td> </td>
+    <td>OK </td>
     <td> </td>
   </tr>
   <tr>
     <td>Rover 2 </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
+    <td>OK </td>
+    <td>OK </td>
+    <td>OK </td>
+    <td>OK </td>
+    <td>OK </td>
   </tr>
   <tr>
     <td> Base </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
+    <td>OK </td>
+    <td>N/A </td>
+    <td>OK </td>
+    <td>OK </td>
+    <td>OK </td>
   </tr>
 </table>
 
