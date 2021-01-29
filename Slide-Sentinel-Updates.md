@@ -14,8 +14,9 @@ These past two weeks I worked on some issues with the code. We ran into issues i
 Another feature I implemented was a macro called SATCOM_ENABLE. This can be set to TRUE or FALSE and was implemented to make testing easier. If the value is set to FALSE, then none of the code involving the Rockblock+ module will be ran. Previously, if we forgot to comment out Satcomm controller code while testing with an inactive Rockblock+ then the base would fail to initialize.
 
 <h4> Isaac Update </h4>
-
+Type here.
 <h4> Aleks Update </h4>
+Type Here.
 </details>
 
 
