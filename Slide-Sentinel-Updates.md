@@ -13,6 +13,8 @@ These past two weeks I worked on some issues with the code. We ran into issues i
 
 <br>Another feature I implemented was a macro called SATCOM_ENABLE. This can be set to TRUE or FALSE and was implemented to make testing easier. If the value is set to FALSE, then none of the code involving the Rockblock+ module will be ran. Previously, if we forgot to comment out Satcomm controller code while testing with an inactive Rockblock+ then the base would fail to initialize.
 
+<br>On a side note, while attempting to clean up old repositories last week, I accidently deleted the "Photo Hosting" repository. Fortunately, 
+<a href = https://docs.github.com/en/github/administering-a-repository/restoring-a-deleted-repository> This article from GitHub<a> gives an easy way for the host to recover the repository.
 <h4> Isaac Update </h4>
 Type here.
 <h4> Aleks Update </h4>
