@@ -8,6 +8,149 @@ Authors: Cyrus Swihart, Aleks Vidmantis, Isaac Goshay
 
 <details>
 <summary>Show More</summary>
+
+<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+
+<h2>Slide Sentinel 1st set</h2>
+<table style="width:100%">
+  <tr>
+    <th> </th>
+    <th> PCB</th>
+    <th> Accelerometer </th> 
+    <th> GNSS</th>
+    <th> Radio </th>
+    <th> SD Card </th>
+   
+
+
+</tr>
+  <tr>
+    <td> Rover 1 </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+  </tr>
+  <tr>
+    <td>Rover 2 </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+  </tr>
+  <tr>
+    <td> Base </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+  </tr>
+</table>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+
+<h2>Slide Sentinel 2nd set</h2>
+<table style="width:100%">
+  <tr>
+    <th> </th>
+    <th> PCB</th>
+    <th> Accelerometer </th> 
+    <th> GNSS</th>
+    <th> Radio </th>
+    <th> SD Card </th>
+   
+
+
+</tr>
+  <tr>
+    <td> Rover 1 </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+  </tr>
+  <tr>
+    <td>Rover 2 </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+  </tr>
+  <tr>
+    <td> Base </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+  </tr>
+</table>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+
+<h2>Slide Sentinel 3rd set</h2>
+<table style="width:100%">
+  <tr>
+    <th> </th>
+    <th> PCB</th>
+    <th> Accelerometer </th> 
+    <th> GNSS</th>
+    <th> Radio </th>
+    <th> SD Card </th>
+   
+
+
+</tr>
+  <tr>
+    <td> Rover 1 </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+  </tr>
+  <tr>
+    <td>Rover 2 </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+  </tr>
+  <tr>
+    <td> Base </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+  </tr>
+</table>
+
+</body>
+</html>
 <h4> Cyrus Update </h4>
 These past two weeks I worked on some issues with the code. We ran into issues in the past with the rover failing to initialize because of the SD card. I wanted to put guards on all of the SD logging functionality so that if the SD failed to initialize then it wouldn't prevent the system from failing. Now, if the SD fails to initialize, the system will still run properly. At the beginning of each wake cycle, the system determines again whether the SD is initialized. If it is not, it will attempt to reinitialize it before proceeding to the HANDSHAKE state. 
 
