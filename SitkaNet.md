@@ -35,6 +35,12 @@ _Sensors:_
 _Enclosure:_
 Hinged waterproof box that is airtight with desiccant packs, easy to install, easy to troubleshoot and replace parts, no standing water in enclosure
 
+### Expected Operating Conditions
+The SitkaNet system is expected to operate year-round in the relatively wet and cold climate of SE Alaska. Currently, most nodes are placed in the wilderness outside Sitka, AK. There is a possibility for increased transmits during the fall and winter seasons when landslides are more frequent due to wet soil conditions.
+
+### Timeline
+Currently working on troubleshooting the deployed V2 nodes and development of V3. 6 nodes have been deployed in Sitka and are currently being monitored.
+
 ### Description
 Each node houses three METER Group Teros 11 soil moisture sensors, three Adafruit STEMMA soil moisture sensors, two TE MS580302BA01 pressure and temperature sensors, an Adafruit SHT31D humidity sensor, a MMA8451 accelerometer, a Davis Instruments rainfall tipping bucket, and the control electronics and the batteries to power everything. The six soil moisture sensors are used to measure the saturation of the soil at different depths. The combination of industry proven Teros sensors and the hobbyist-grade STEMMA sensors allows for a reduction of cost without sacrificing accurate data. The STEMMA sensors were ruggedized and calibrated to the Teros sensors. One of the two pressure sensors and the humidity sensor measure the atmospheric conditions around the node. The other pressure sensor is used as a piezometer at the bottom of a one meter deep well pipe to measure the water table. A tipping bucket provides localized rainfall measurements. The accelerometer is constantly monitoring for any sudden movement to the node, which would indicate the area around the node is involved in a landslide. A microSD card is used to back up data and a real time clock provides timestamps for the data. The electronics are enclosed in a modified Pelican case which provides protection from wildlife and weather and is mounted to the top of a well pipe. The nodes transmit data wirelessly over the LoRa communication protocol and are designed to last over six months on battery power. Every five minutes, the node wakes up from a deep sleep mode, measurements from the sensors are taken, recorded to the microSD card, and transmitted to the hub which uploads the data to [this spreadsheet](https://docs.google.com/spreadsheets/d/1nBGiT9xXEZUDem4QkzAX9yA6SecjO0sqbVakNFKzRA4/edit#gid=1456141535)
 
