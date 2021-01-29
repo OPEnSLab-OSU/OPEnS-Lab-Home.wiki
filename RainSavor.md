@@ -151,8 +151,12 @@ A quick rainwater test was shown above in the wiki in the calibration section bu
 These tests were done in a lab setting with rainwater collected with a bucket. The system was able to detect the changes in EC from rainwater and was about the EC value we expected from generic rain which isn't a very high EC. This also means our resolution is small enough to easily pick up the differences in rainwater EC. The future outdoor trials and field tests will be compared to this initial data to ensure our EC measurements are accurate. Data validation with a known instrument will still need to be done. 
 
 
-### Next Steps
-There are still a few barriers to project completion that will need to be met. Electrically the final system needs to be constructed for rigorous field testing. Currently non permanent connections are made between the PCB and siphon to allow for faster swapping and testing. Custom cables will be constructed with heat shrink to create solid connections. A final battery also needs to be decided alongside a power budget test to make sure we have a long enough field lifetime. Currently the battery does work for some amount of time but a higher maH may be needed for the specified two month operational period. There are potentially minor modifications for the PCB to allow for slightly easier construction as the tolerances for the non SMD components may be too tight but this will not change how the circuit operates. Mechanically a finalized mounting system will be formed to allow for the siphon to be posted well above the ground out of animal reach while being able to keep the siphon level and within range of the electronics without extensive lengths of wire. 
+## Next Steps
+### Physical System Updates
+Some things will need to be updated and changed in our system. The wires need to be remade to be cleaner and color coordinated and better waterproofed with heat shrink for the connections done outside of the pelican box. Additionally the siphon has suffered a crack while in transport. This siphon was printed with less durable materials for fast printing and testing. More printing is in progress to make suitable siphons with more durable materials. 
+
+### Testing
+More outdoor testing will begin this weekend (1/30) days after the data shown above with our prototype setup. The following week the system will be put through longer outdoor tests. As physical components, such as the new siphons, are ready the system will be physically update around tests allowing us to analyze new data and check circuit behaviors. 
 
  
 ### Objectives
