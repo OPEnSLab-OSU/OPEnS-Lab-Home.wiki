@@ -1,4 +1,4 @@
-# eDNA Sampler | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eDNA-updates) | [Senior Design Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eDNA-Senior-Design-Updates) | [Github](https://github.com/OPEnSLab-OSU/eDNA)
+# eDNA Sampler | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eDNA-updates) | [Senior Design Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eDNA-Senior-Design-Updates) | [Github](https://github.com/OPEnSLab-OSU/eDNA) | [ednaUI](https://github.com/OPEnSLab-OSU/ednaUI) | [ednaServer](https://github.com/OPEnSLab-OSU/ednaServer)
 
 Project team:
 
