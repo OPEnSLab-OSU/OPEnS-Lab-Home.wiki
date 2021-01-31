@@ -12,26 +12,13 @@ The SitkaNet project is a collaboration with Dr. Josh Roering and Dr. Annette Pa
 </p>
 
 ### Target Specifications Tables (under construction)
-_General Components:_
-|Specification|Value|Notes|
-|-------------|-----|-----|
-|Battery Life|6 months||
-|Sensor Wire Length|>10 ft|Armored|
-|Measurement Interval|5 min|15 min at VER sites|
-|Data Logging|microSD Card||
-|Wireless Communication|LoRa|Utilize Current Hub Software|
+_Sensors in each Node:_
+|Brand|Model|Quantity|Purpose|Accuracy|
+|-----|-----|--------|-------|--------|
+|METER Group|Teros 11|3|Industry Standard Soil Moisture Sensor (Volumetric Water Content)|Accuracy of ±0.03 m^3/m^3\Range up to 0.70 m^3/m^3|
+|Adafruit|STEMMA Soil Sensor|3|Low Cost Soil Moisture Sensor (Capacitive Measurement)|returns readings from 200 (very dry) to 2000 (very wet)|
+|TE Connectivity|MS5803-02ba|2|Pressure and Temperature Sensor(mbar and °C)|Pressure accuracy of ±2.5 mbar (from -25 to +80 °C)\Temperature accuracy of ±0.8 °C|
 
-_Sensors:_
-|Specification|Value|Notes|
-|-------------|-----|-----|
-|Soil Moisture|6 total, 3 analog|3 Teros 11, 3 Adafruit STEMMA|
-|Pressure/Temperature|2 total|TE MS580302BA01|
-|Humidity|1 total|Adafruit SHT30|
-|Rainfall|1 total|Davis Instruments Tipping Bucket with Cable|
-|Accelerometer|1 total|MMA8451|
-
-_Enclosure:_
-Hinged waterproof box that is airtight with desiccant packs, easy to install, easy to troubleshoot and replace parts, no standing water in enclosure
 
 ### Expected Operating Conditions
 The SitkaNet system is expected to operate year-round in the relatively wet and cold climate of SE Alaska. Currently, most nodes are placed in the wilderness outside Sitka, AK. There is a possibility for increased transmits during the fall and winter seasons when landslides are more frequent due to wet soil conditions.
