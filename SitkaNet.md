@@ -15,10 +15,12 @@ The SitkaNet project is a collaboration with Dr. Josh Roering and Dr. Annette Pa
 _Sensors in each Node:_
 |Brand|Model|Quantity|Purpose|Accuracy|
 |-----|-----|--------|-------|--------|
-|METER Group|Teros 11|3|Industry Standard Soil Moisture Sensor (Volumetric Water Content)|Accuracy of ±0.03 m^3/m^3\Range up to 0.70 m^3/m^3|
+|METER Group|Teros 11|3|Industry Standard Soil Moisture Sensor (Volumetric Water Content)|Accuracy of ±0.03 m^3/m^3, Range up to 0.70 m^3/m^3|
 |Adafruit|STEMMA Soil Sensor|3|Low Cost Soil Moisture Sensor (Capacitive Measurement)|returns readings from 200 (very dry) to 2000 (very wet)|
-|TE Connectivity|MS5803-02ba|2|Pressure and Temperature Sensor(mbar and °C)|Pressure accuracy of ±2.5 mbar (from -25 to +80 °C)\Temperature accuracy of ±0.8 °C|
-
+|TE Connectivity|MS5803-02ba|2|Pressure and Temperature Sensor (mbar and °C)|Pressure accuracy of ±2.5 mbar (from -25 to +80 °C), Temperature accuracy of ±0.8 °C|
+|Adafruit|SHT-30|1|Humidity Sensor (Relative Humidity)|Accuracy of ±2% relative humidity (RH)|
+|Adafruit|MMA8451|1|Accelerometer (Gravitational Acceleration)|Range of ±2g to ±8g, Sensitivity of up 1026 to 4096 count/g|
+|Davis Instruments|Aerocone|1|Rainfall Tipping Bucket|0.01 in/0.2 mm per tip, 33.2 in^2 collection area, Accuracy of ±3% of total during rainfall of up to 10 in/hr (250 mm/hr)|
 
 ### Expected Operating Conditions
 The SitkaNet system is expected to operate year-round in the relatively wet and cold climate of SE Alaska. Currently, most nodes are placed in the wilderness outside Sitka, AK. There is a possibility for increased transmits during the fall and winter seasons when landslides are more frequent due to wet soil conditions.
