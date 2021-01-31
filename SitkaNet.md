@@ -22,6 +22,8 @@ _Sensors in each Node:_
 |Adafruit|MMA8451|1|Accelerometer (Gravitational Acceleration)|Range of ±2g to ±8g, Sensitivity of up 1026 to 4096 count/g|
 |Davis Instruments|Aerocone|1|Rainfall Tipping Bucket|0.01 in/0.2 mm per tip, 33.2 in^2 collection area, Accuracy of ±3% of total during rainfall of up to 10 in/hr (250 mm/hr)|
 
+_All Components for the Node/Hub found in Bill of Materials (See Additional Logistics)_
+
 ### Expected Operating Conditions
 The SitkaNet system is expected to operate year-round in the relatively wet and cold climate of SE Alaska. Currently, most nodes are placed in the wilderness outside Sitka, AK. There is a possibility for increased transmits during the fall and winter seasons when landslides are more frequent due to wet soil conditions.
 
