@@ -31,7 +31,7 @@ The SitkaNet system is expected to operate year-round in the relatively wet and 
 Currently working on troubleshooting the deployed V2 nodes and development of V3. Six nodes and two hubs have been deployed in Sitka and are currently being monitored.
 
 ### Additional Logistics
-[Bill of Materials](https://docs.google.com/spreadsheets/d/1A4Z1zk-D27lzVKCuTbyohSxKy7ioe4bNE2YbUjVZL40/edit?usp=sharing)\
+[Bill of Materials](https://docs.google.com/document/d/19cZ0YMVZCJsr3RqWjr7PbHFU7fv0YksR-HEuSA8tA-k/edit?usp=sharing)
 _Power Budget Proposal_
 
 ## Description
