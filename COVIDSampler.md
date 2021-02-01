@@ -89,6 +89,14 @@ Power Module controls all of the actuators/pumps, Logic Module controls the mach
 * Arduino based interaction for changing time, pressure, and weight thresholds
 
 ## Future
+* Sampler Pressure Tare
+  The code:
+  The new state will be right after set up, called tare pressure using a lambda in setcondition(), which is run every update, we will: wait 40 seconds 
+  (max time for water to reach the pump in the flush state) than for ~20 average the pressure every update and get a new pressure value then, using that, 
+  we will create a range (for example max = avg_pressure + 50mBar, min = avg_pressure - 50mBar) to use during the samples. The machine will then run as 
+  normal. We will need empirical testing to find a reasonable range - unless we want to use the range found in the tare state, but that has potential for 
+  error (for example, an extreme 1 frame pressure spike that would otherwise be skipped over by normal pressure noise-canceling logic would be registered 
+  as a  maximum or minimum). This empirical testing can be done simultaneously to development. After this, we would want to test the machine.
 
 * Improve manufacturability
 * Higher accuracy reading in loadcell
