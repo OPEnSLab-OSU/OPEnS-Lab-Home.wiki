@@ -90,6 +90,7 @@ Power Module controls all of the actuators/pumps, Logic Module controls the mach
 
 ## Future
 * Sampler Pressure Tare
+  
   The code:
   The new state will be right after set up, called tare pressure using a lambda in setcondition(), which is run every update, we will: wait 40 seconds 
   (max time for water to reach the pump in the flush state) than for ~20 average the pressure every update and get a new pressure value then, using that, 
