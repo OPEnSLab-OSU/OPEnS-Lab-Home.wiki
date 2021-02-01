@@ -100,8 +100,9 @@ Power Module controls all of the actuators/pumps, Logic Module controls the mach
   as a  maximum or minimum). This empirical testing can be done simultaneously to development. After this, we would want to test the machine.
 
 * Add a lift system to the Covid Sampler
-  In the current version of Covid Sampler, it is hard for the user to change the bag and the battery. For the second version, we are adding a lift system 
-  to the Covid Sampler so that one person can easily change the bag without having to hold up the whole system.
+  
+  In the current version of Covid Sampler, it is hard for the user to change the bag and the battery. For the second version, we are adding a lift 
+  system to the Covid Sampler so that one person can easily change the bag without having to hold up the whole system.
   
 * Improve manufacturability
 * Higher accuracy reading in loadcell
