@@ -103,7 +103,7 @@ Power Module controls all of the actuators/pumps, Logic Module controls the mach
   In the current version of Covid Sampler, it is hard for the user to change the bag and the battery. For the second version, we are adding a lift system 
   to the Covid Sampler so that one person can easily change the bag without having to hold up the whole system.
   
-  ![](https://drive.google.com/drive/u/0/folders/13XKTarMKdkn4bDBWZNBAbnNlKZ2ecJRT)
+  [Covid Sampler Lift System1](https://drive.google.com/file/d/16J-d_cov8VQYbEJ6_j-S91XZLPT8iyvr/view?usp=sharing)
   
 * Improve manufacturability
 * Higher accuracy reading in loadcell
