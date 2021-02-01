@@ -6,7 +6,7 @@ Mechanical: **Alissa Bergquist**
 
 Manufacturing: **Aaron S Arvidson** + **Nikhil Wandhekar** + **Torrey Menne**
 
-Software: **Kawin Pechetratanapanit** 
+Software: **Kawin Pechetratanapanit** **Nathan I Jesudason**
 
 Electrical: **Bao Nguyen**
 
