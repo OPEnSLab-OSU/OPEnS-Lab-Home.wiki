@@ -36,6 +36,21 @@ System Diagram
 * Long battery life (continuous four week operation on single battery charge)
 * High accuracy (Greater than 0.8 R to commercial sap flow meter)
 
+| Property  | Customer Requirement | Engineering requirement | Met? |
+| ------------- | ------------- | ------------- | ------------- |
+| Accuracy  | The system must have accurate readings | Measurements must be with 0.8 R value of a commercial probe | Yes  |
+| Affordable  | The system must be affordable | The system shall cost less than $200 | No |
+| Documentation  | The system must be well-documented | The documentation conforms to customer-provided style guide | Yes  |
+| Easily Serviceable  | The system must be easily serviceable | The SD card can be removed within 60 seconds | Yes  |
+| Low Power | system must have low power consumption | Average power consumption must be under 500mW | Yes|
+| Protrusion  | The probes should not stick out too far | Probes should not protrude more than 3cm from the tree. | No  |
+| On a stake  | The enclosure must be high off the ground | mountable at least 50cm from the ground  | Yes  |
+| Standard Batteries  | The system must accept 12V batteries | The system must accept power input of at least 12V  | Yes  |
+| Transportable  | The system must be compact  | Can fit in a box of 50cm x 50cm x 30cm size  | Yes  |
+| Twitter updates  | The system shall post live updates to Twitter | post updates at intervals of 2 hours or less | No |
+| Waterproof enclosure  | The system must be weather resistant | can be submerged under 5cm of water for 1 minute | Yes  |
+
+
 
 ## Outcomes
 
