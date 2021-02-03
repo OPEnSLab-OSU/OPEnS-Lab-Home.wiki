@@ -5,7 +5,7 @@
 
 Author: Ryan Bohl
  
-*  The first draft of the Hardwarex paper has been submitted! 
+*  The first draft of the Hardwarex paper has been completed! 
 *  There was a build party on 1/26/2021 for assembling one more probe setup and documenting the process.
    Videos of the assembly can be viewed in the OPEnS drive in the Sapflow meter project folder. There is a folder here titled "build videos."
    It was difficult to get footage in focus. Therefore, several photos were taken. These can be found in:
