@@ -80,6 +80,10 @@ In the following year, the team designed the housing for the flex probe and Smar
 
 ![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/20210113_151611.jpg)
 
+The sparkfun I2C driver, Smart probe, and flex probe connect to each other in the top half of the probe enclosure as seen below. The CAT5 cable going into the probe connects to the I2C driver
+
+![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/20200414_115230.jpg)
+
 </details>
 
 
@@ -116,14 +120,21 @@ Once sap flow has been measured, it is transmitted back to the Feather M0 via an
 
 Once data is at the Feather, it is stored in a CSV file on its SD card.  We had hoped that at the same time, the Feather could convert the data into the JSON data format, and transmit it over LoRa, but this has not been very effective to this point and it is a point of emphasis for this project going forward.
 
-LoRa is a wireless transmission protocol similar to wifi.  However, it is optimized for lower power, longer range communications.  With direct line of sight between the transmitter and receiver, LoRa systems have been documented to be able to transmit over a 3 Km distance.  Our experiments have shown reliable transmission through orchards up to 650 meters.  With directional antennas this range can be extended.
+LoRa is a wireless transmission protocol similar to wifi.  However, it is optimized for lower power, longer range communications.  With direct line of sight between the transmitter and receiver, LoRa systems have been documented to be able to transmit over a 3 Km distance.  Our experiments have shown possible transmission through orchards up to 650 meters, but this has been inconsistent in testing.  With directional antennas this range can be extended.
 
+Currently, the only way to access the Sapflow data is to turn off the system, remove the SD card from the sapflow wing and read it on a computer. There will be 3 files--A syslog.txt file that describes the system behavior with timestamps. This is primarily useful for debugging purposes. There is also a tree#_log.csv file in the image below which shows the rtd temperature readings (Celsius) at each second. Column B Shows the instantaneous temperature at the upper rtd, Column C shows the bottom RTD temperature, and Column D shows the temperature of the Middle RTD next to the heater resistor.
+
+![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/Screenshot%202021-02-03%20114802.jpg)
+
+The temperature log values are used in the formula below to calculate the Sapflow values every 15 minutes. Upper and lower RTD temperature is averaged every 40 seconds during measurement period. These average temperatures are logged in columns B and C of the Sapflow log seen above. The current temperature averages in the logging process are compared with the previous average temperature values, and the difference in these values become the V1 and V2 variable in the formula below. The formula ultimately calculates the Sapflow in cm/hr. The sapflow values are logged to column D in the sapflow log (seen above)
+
+![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/Screenshot%202021-02-03%20115851.jpg)
 
 </details>
 
 ## Future
 
-In the project's current state, we have achieved good data that has a 0.88 r value when compared to the commercial Dynamax probe. but there is still work to be done in amplifying and increasing the accuracy of our sap flow measurements. Increasing the manufacturability of our overall setup is a major focus for our team, as with so many parts to the design, hardware failures were common and difficult to diagnose. We also hope to improve the LoRa transmission functionality as well as introducing software that can display the received data. We hope to improve the system's capabilities for attaching multiple probes to a single logger. With this data, the door is open to future RD with new team members.
+In the project's current state, we have achieved good data that has a 0.88 r value when compared to the commercial Dynamax probe. but there is still work to be done in amplifying and increasing the accuracy of our sap flow measurements. Increasing the manufacturability of our overall setup is a major focus for our team, as with so many parts to the design, hardware failures were common and difficult to diagnose. We also hope to improve the LoRa transmission functionality as well as introducing software that can display the received data. Additionally we hope to improve the system's capabilities for attaching multiple probes to a single logger to help reduce the cost/probe setup. With our data from the previous deployment, the door is open to future RD with new team members.
 
 ## Resource List
 
