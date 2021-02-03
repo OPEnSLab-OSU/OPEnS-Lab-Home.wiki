@@ -5,7 +5,9 @@
 ## Overview of Novel Linear Magnetic Sensor Design
 The dendrometer is a low-cost system to measure diurnal changes in diameter of plant stems or vines; the OPEnS dendrometer is tailored for grapevines. Measurements of daily fluctuations in trunk size can be used to determine the amount of water stress a plant is under, as well as predict veraison of the fruit.
 
-![Woodhall3-cropped](https://user-images.githubusercontent.com/63613841/100190255-b4ede000-2ea2-11eb-8083-da8f9961c015.jpg) 
+<p align="center">
+ <img  src="https://user-images.githubusercontent.com/63613841/100190255-b4ede000-2ea2-11eb-8083-da8f9961c015.jpg" width="650">   
+</p>
 
 Working with Dr. Alexander Levin, the base modular system is being developed to measure the radial trunk fluctuations for a grapevine with a diameter between 25 and 50 mm. 
 
@@ -26,24 +28,34 @@ Working with Dr. Alexander Levin, the base modular system is being developed to 
 ## Hardware in Context
 Understanding the water stress that crops are experiencing provides valuable information regarding plant development and gives feedback that can assist in more effective irrigation schedules. Water scarcity in regions common for fruit production, coupled with an increasing world population makes the use of precise irrigation techniques in orchards unavoidable [2]. Past research indicates a tendency to over-irrigate early in the season, when water supplies are plentiful, leading to enhanced drought in later months and sacrificing overall crop health. Continuous measurements of plant water stress can conserve water, leading to healthier crops and sustaining essential ecosystems. This increased robustness can have long-lasting effects on the overall well-being of agricultural areas. 
 
-![MDS Fernandez](https://user-images.githubusercontent.com/63613841/100190178-8a9c2280-2ea2-11eb-82f5-c45278c9ce0e.JPG)
+<p align="center">
+ <img  src="https://user-images.githubusercontent.com/63613841/100190178-8a9c2280-2ea2-11eb-82f5-c45278c9ce0e.JPG" width="600">   
+</p>
 
 _Figure 1: Shows general pattern of diurnal fluctuations in plant stems. Expected Maximum Daily Shrinkage (MDS) in grapevines is around 200um._
 
 ### Board
 A Feather M0 Wifi board and Hypnos board are used to store data collected by linear magnetic sensor. Every 15 minutes, 16 samples are collected by the sensor. The average of these samples are then written to the micro SD card so there is one data point every 15 minutes. 
 
-![download](https://user-images.githubusercontent.com/46464630/78180597-dd0e6780-7417-11ea-8ff3-22815db0bc02.jpg)
+<p align="center">
+ <img  src="https://user-images.githubusercontent.com/46464630/78180597-dd0e6780-7417-11ea-8ff3-22815db0bc02.jpg" width="600">   
+</p>
 
 ### Mechanical Structure - Version 2 
 The frame was built using carbon fiber planks and the magnet is held in place with a tension spring. The mount securing the magnet to the spring is also made of carbon fiber. The magnet moves relative to the side of the vine opposite of where the dendrometer is primarily mounted; this movement corresponds to diurnal fluctuations of the grapevine and is tracked using the magnet/AS5311 sensor.
 
-![Dendro Diagram](https://user-images.githubusercontent.com/63613841/105966162-267c1300-6039-11eb-8e5a-597ac4b57150.png)
+<p align="center">
+ <img  src="https://user-images.githubusercontent.com/63613841/105966162-267c1300-6039-11eb-8e5a-597ac4b57150.png" width="700">   
+</p>
 
 ## Outcomes
 ### Deployment at Woodhall III Vineyards (Alpine, OR)
 Two dendrometers were deployed simultaneously at an OSU research facility for 10 days starting October 3, 2020. One dendrometer was implemented on an 11-year old vine with Merlot grapes. The other was installed nearby on a Pyrex graduated cylinder (known to have no thermal expansion) to evaluate potential temperature dependency present in dendrometer data. 
-![Woodhall Comprehensive Data](https://user-images.githubusercontent.com/63613841/105965604-7c9c8680-6038-11eb-930b-945c9fb7ac8f.png)
+
+<p align="center">
+ <img  src="https://user-images.githubusercontent.com/63613841/105965604-7c9c8680-6038-11eb-930b-945c9fb7ac8f.png" width="700">   
+</p>
+
 _Displacement is recorded as a distance from initial position._
 
 Results from Woodhall Vineyard Deployment:
@@ -60,16 +72,23 @@ The new sensor that this design is integrating is an extremely high-resolution m
 
 Additionally, tests have indicated that the previous design had a serious temperature dependency that resulted in inaccurate readings that prevent it from being deploy-able. In response to that, lab tests were conducted with the new sensor with temperatures ranging up to 42 degrees Celsius. The results demonstrate that this magnetic sensor has an error of ~.002% within this temperature range. As can be seen in the chart below, with fluctuating temperatures and humidity, the magnetic sensor is able to output a consistent value.
 
-![Oven Test Graphical Analysis](https://user-images.githubusercontent.com/63613841/106110218-4a099100-60ff-11eb-9895-611c672e3756.jpg)
+<p align="center">
+ <img  src="https://user-images.githubusercontent.com/63613841/106110218-4a099100-60ff-11eb-9895-611c672e3756.jpg" width="700">   
+</p>
 
 Contrast that to tests performed with the previous potentiometer design, where a slight fluctuation in temperature made a significant impact on the data outputted. Furthermore, the AS5311 magnetic sensor is less than half the price of the previous potentiometer.
 
-![chart (1)](https://user-images.githubusercontent.com/46464630/78179697-7d638c80-7416-11ea-88e8-e06c0dc70443.png)
+<p align="center">
+ <img  src="https://user-images.githubusercontent.com/46464630/78179697-7d638c80-7416-11ea-88e8-e06c0dc70443.png" width="700">   
+</p>
 
 **Measurement Accuracy**
 
 The AS5311 sensor was tested for accuracy using digital calipers with 10 micron precision to move and track the motion of the magnet. The values produced by the calipers and the linear sensor were compared to ensure that the sensor was accurately recording the changing movements of the magnet. 
-![image](https://user-images.githubusercontent.com/63613841/84579758-9f1db000-ad85-11ea-9e18-924bd6ce7d2f.png)  
+
+<p align="center">
+ <img  src="https://user-images.githubusercontent.com/63613841/84579758-9f1db000-ad85-11ea-9e18-924bd6ce7d2f.png" width="700">   
+</p>
 
 ## Future
 Eventually, LoRa (Long Range Communication) will enable dendrometer data to be transmitted up to 15-20km, allowing farmers and researchers to obtain information regarding the growth of their vines without physically interacting with the system.
