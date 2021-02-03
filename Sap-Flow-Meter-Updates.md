@@ -18,8 +18,9 @@ Additionally,
 
 *  I am leaving the project within a week. I have revised the wiki to more closely reflect the current state of the project. 
 *  I will work to create another functioning unit to store in the lab cabinet where it can be accessed by Jackson.
+*  Other Materials (Non PCBs) will be stored in OPEnS shed
 *  I will commit the current revision of the arduino code into github where it can be linked to the hardwarex paper through Zenodo
-*  There will not be any technical developments in the project for the forseeable future.
+*  Further Research and Development on the project is put on hold.
 
 I will still be able to be reached through the hardwarex revision process. 
 
