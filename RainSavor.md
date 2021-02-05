@@ -170,13 +170,24 @@ A quick rainwater test was shown above in the wiki in the calibration section bu
 
 These tests were done in a lab setting with rainwater collected with a bucket. The system was able to detect the changes in EC from rainwater and was about the EC value we expected from generic rain which isn't a very high EC. This also means our resolution is small enough to easily pick up the differences in rainwater EC. The future outdoor trials and field tests will be compared to this initial data to ensure our EC measurements are accurate. Data validation with a known instrument will still need to be done. 
 
+###First long field test
+The first multiple hour field test was done during a long term forecast for rain to retrieve as much data as possible for the battery life. This test didn't include a deep sleep mode in part to find out how long the battery lasts when running full time and taking data points very frequently. 
+
+![image](https://user-images.githubusercontent.com/47796820/107090473-1ab8eb00-67b5-11eb-99c7-333195184db3.png)
+
+The raw data from the SD card shows nothing very unexpected, although the high plateaus from the sensor readings are still present. As stated before these can be fixed with some data processing. Other than that there are many variations along the data line, some more extreme than others, that would correspond with rain being funneled through the siphon. The goal is to now determine how frequently these are happening to determine a battery life for the system. Additionally the data can be shown alongside a temperature graph to show how the outdoor temps change EC in water. 
+
+![image](https://user-images.githubusercontent.com/47796820/107091148-1fca6a00-67b6-11eb-838c-d068a554b63c.png)
+![image](https://user-images.githubusercontent.com/47796820/107091180-2d7fef80-67b6-11eb-921b-da19d74459b7.png)
+
+The top graphs show the raw data after some processing and converting to EC values. The second graph then shows temperature logged by the hour at a nearby weather station. This is interesting to include as it is well known that temperature changes the EC of water which has a visible effect on the EC graph when compared to the temperature. 
 
 ## Next Steps
 ### Physical System Updates
 Some things will need to be updated and changed in our system. The wires need to be remade to be cleaner and color coordinated and better waterproofed with heat shrink for the connections done outside of the pelican box. Additionally the siphon has suffered a crack while in transport. This siphon was printed with less durable materials for fast printing and testing. More printing is in progress to make suitable siphons with more durable materials. 
 
 ### Testing
-More outdoor testing will begin this weekend (1/30) days after the data shown above with our prototype setup. The following week the system will be put through longer outdoor tests. As physical components, such as the new siphons, are ready the system will be physically update around tests allowing us to analyze new data and check circuit behaviors. 
+The current goal is to put the system through more tests, making needed updates, and readying the system for full time use. The electrical system currently needs a better way to check for water existing in the siphon, the current interrupt handling isn't always successful. There are potential small circuits that can be wired together than may fix this issue, testing this is the first step. There are other software solutions that may also be fruitful. 
 
  
 ### Objectives
