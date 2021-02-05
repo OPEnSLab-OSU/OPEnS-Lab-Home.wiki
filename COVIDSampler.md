@@ -122,4 +122,4 @@ Power Module controls all of the actuators/pumps, Logic Module controls the mach
 * [Loom GitHub](https://github.com/OPEnSLab-OSU/Loom)
 * [OPEnSampler Github Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnSampler)
 * [eDNA Sampler Github Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eDNA-Sampler)
-* [.zenodo.json.txt](https://github.com/alageleh/Fusion360/files/5935521/default.zenodo.json.txt)
+
