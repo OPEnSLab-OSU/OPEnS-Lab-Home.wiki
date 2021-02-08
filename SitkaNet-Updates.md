@@ -1,4 +1,7 @@
 ## SitkaNet Updates
+ ### Feb 8, 2021
+ Trip was made to the HAR6 node. Found issues with both data transfer to CSV and the node time clock. Troubleshooting continues for these issues in addition to antennae mounting, internet/ethernet, and other small technical issues. Team is considering sending 1-2 people to Alaska soon if issues cannot be resolved remotely. Currently testing a new antennae and plan to send new antennae as well as battery charging supplies to Sitka.
+
  ### Jan 29, 2021
  After experiencing some issues with the internet connections at the hub locations, 4G routers have been added to both hubs provide a more reliable connection. The hubs have also been updated to log received data packets to SD card to aid in troubleshooting and to streamline manually collecting data if uploading to the spreadsheet fails. The nodes have experienced issues with false accelerometer readings, which has drained the batteries of several nodes. Also, the cold weather seems to have affected the batteries more than expected, further decreasing the battery life of the nodes. To solve these issues, the nodes are being reprogrammed to remove the accelerometer "panic mode" functionality and to increase data collection intervals to 15min. This should allow the nodes to reach the planned 6 month battery life. Directional antennas for the nodes are being considered to improve LoRa signal strength. 
 
