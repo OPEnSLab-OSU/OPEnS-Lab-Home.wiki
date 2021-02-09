@@ -182,6 +182,10 @@ The raw data from the SD card shows nothing very unexpected, although the high p
 
 The top graphs show the raw data after some processing and converting to EC values. The second graph then shows temperature logged by the hour at a nearby weather station. This is interesting to include as it is well known that temperature changes the EC of water which has a visible effect on the EC graph when compared to the temperature. 
 
+Another way to view the data is to compare what was collected with measured rain rates. Some weather stations report a rate of rain fall for different intervals of time. Data was pulled from the KVCO station at the Corvallis airport. 
+
+![image](https://user-images.githubusercontent.com/47796820/107438419-4bff2700-6ae5-11eb-8bae-48c3afa995fd.png)
+
 ## Next Steps
 ### Physical System Updates
 Some things will need to be updated and changed in our system. The wires need to be remade to be cleaner and color coordinated and better waterproofed with heat shrink for the connections done outside of the pelican box. Additionally the siphon has suffered a crack while in transport. This siphon was printed with less durable materials for fast printing and testing. More printing is in progress to make suitable siphons with more durable materials. 
