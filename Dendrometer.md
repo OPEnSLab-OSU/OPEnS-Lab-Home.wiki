@@ -81,6 +81,7 @@ Contrast that to tests performed with the previous potentiometer design, where a
 <p align="center">
  <img  src="https://user-images.githubusercontent.com/46464630/78179697-7d638c80-7416-11ea-88e8-e06c0dc70443.png" width="700">   
 </p>
+Data from Version 1 Potentiometer Design. Temperature caused the displacement measurements to vary substantially.
 
 **Measurement Accuracy**
 
