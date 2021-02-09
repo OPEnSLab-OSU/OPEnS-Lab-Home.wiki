@@ -186,6 +186,8 @@ Another way to view the data is to compare what was collected with measured rain
 
 ![image](https://user-images.githubusercontent.com/47796820/107438419-4bff2700-6ae5-11eb-8bae-48c3afa995fd.png)
 
+The additional data provides more context towards what the sensors are reading. During higher rain rates the data sampled by the sensor represents a saw wave like signal with faster oscillations. This is due to the fact that with more rain falling the siphon will drain at faster intervals. There seems to be some semblance of a pattern between the EC measurement and the rain fall which may be due to temperature differences in the water and air in the siphon or some other type of issue. 
+
 ## Next Steps
 ### Physical System Updates
 Some things will need to be updated and changed in our system. The wires need to be remade to be cleaner and color coordinated and better waterproofed with heat shrink for the connections done outside of the pelican box. Additionally the siphon has suffered a crack while in transport. This siphon was printed with less durable materials for fast printing and testing. More printing is in progress to make suitable siphons with more durable materials. 
