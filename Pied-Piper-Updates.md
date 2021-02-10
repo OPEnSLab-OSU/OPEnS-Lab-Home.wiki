@@ -1,5 +1,16 @@
 ## Pied Piper Updates | [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Pied-Piper) | [Github](https://github.com/OPEnSLab-OSU/PiedPiper)
 
+### 2/7/2021 - Spectrogram Debug Tool
+A spectrogram tool (and a corresponding new operating mode) has been developed for plotting live audio data from a Pied Piper unit. The tool can be used to visualize how digital processing affects the incoming signal, and to help with calibrating settings on the audio conditioning IC.
+
+**Example of audio spectrum data:**
+
+![](https://i.imgur.com/wO8wSIA.png)
+
+The tool is implemented in Python, and it is run on a computer connected via serial COM port to a Pied Piper unit. The unit must be put into the LiveSpectrogram operating mode in order to begin streaming data, which is achieved by setting the board's DIP switches to [1 0 0]. Both raw audio samples and audio spectrum data can be displayed.
+
+**Vincent Vaughn**
+
 ### 1/28/2021 - Power Mode Update
 New power modes have been implemented into the SAMD51 architecture of the FeatherM4. Currently supported for Pied Piper are the OFF, HIBERNATE, and BACKUP modes. There are still issues with the Watchdog timer in the IDLE mode that cause the board to wake immediately. The Hypnos board will soon be integrated to wake the Pied Piper system after a set amount of time, drastically improving the power draw of the system.
 
