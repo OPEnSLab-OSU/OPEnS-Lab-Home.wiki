@@ -1,7 +1,7 @@
 # RFID Moisture | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/RFID-Moisture-updates) | [Github](https://github.com/mattguo5/RFID-VWC)
 Project Team:
 
-Electrical & Firmware Lead: **Matt Guo**
+Electrical & Firmware Lead: **Natalie Clouse**
 
 Mechanical Lead: **Max Chu**
 
