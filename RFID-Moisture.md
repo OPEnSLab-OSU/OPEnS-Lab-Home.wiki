@@ -20,6 +20,8 @@ According to the World Wildlife Fund, agriculture consumes 70% of the planet’s
 Another impact of overwatering is agricultural runoff. When soil is oversaturated, the resulting runoff carries environmentally hazardous pollutants and fertilizer into local water systems. Fertilizers consist of nitrogen-based compounds that are harmful to freshwater ecosystems. This runoff also depletes soil of its nutrients, further exacerbating the need for fertilizer.
 
 Precision irrigation systems exist and can substantially reduce agricultural water use; the current bottleneck for these systems is soil moisture data. Without corresponding moisture data the water savings for these systems largely go unrealized. The soil moisture sensors that exist are either too costly, obstructive, or too inaccurate to use in conjunction with precision irrigation. In the following section we describe these limitations.
+### Block Diagram 
+<img align="center" src="https://github.com/OPEnSLab-OSU/RFID-VWC/blob/master/Documentation/BLOCKDIAGRAM.jpg" width="65%" height="50%">
 
 ### Current Solutions
 
