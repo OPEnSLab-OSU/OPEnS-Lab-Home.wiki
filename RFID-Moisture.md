@@ -1,4 +1,4 @@
-![image](https://drive.google.com/file/d/1nL0mNOC7CjF3tyHME3jdnBtaGRbe38Jx/view?usp=sharing)# RFID Moisture | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/RFID-Moisture-updates) | [Github](https://github.com/mattguo5/RFID-VWC)
+# RFID Moisture | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/RFID-Moisture-updates) | [Github](https://github.com/mattguo5/RFID-VWC)
 Project Team:
 
 Electrical & Firmware Lead: **Natalie Clouse**
