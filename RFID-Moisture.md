@@ -24,7 +24,7 @@ Precision irrigation systems exist and can substantially reduce agricultural wat
 ### Hardware Description 
 The main components of this system are the Passive RFID Tags, RFID reader, Adafruit Feather M0, and a relay. Passive RFID tags are inserted into the soil of a potted plant the rest of the components are housed in a pelican case that is attached to an irrigation boom with the antenna also attached to the boom. Inside the pelican case the relay, feather M0 LoRa, hypnos board, and RFID reader are stacked on top of each other. The feather M0 gets power via a 5V 2A AC to DC wall power adapter through micro USB the feather then supplies the hypnos and the relay with 3.3V and the RFID reader with 5V. 
 
-<img align="center" src="https://github.com/OPEnSLab-OSU/RFID-VWC/blob/master/Documentation/labled_boards.jpg" width="25%" height="25%"> 
+<img align="center" src="https://github.com/OPEnSLab-OSU/RFID-VWC/blob/master/Documentation/labled_boards.jpg" width="30%" height="30%"> 
 
 Block Diagram
 
