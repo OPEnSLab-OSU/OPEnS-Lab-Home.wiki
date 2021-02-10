@@ -1,4 +1,4 @@
-# RFID Moisture | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/RFID-Moisture-updates) | [Github](https://github.com/mattguo5/RFID-VWC)
+# RFID Moisture | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/RFID-Moisture-updates) | [Github](https://github.com/OPEnSLab-OSU/RFID-VWC/tree/master)
 Project Team:
 
 Electrical & Firmware Lead: **Natalie Clouse**
@@ -7,7 +7,7 @@ Mechanical Lead: **Max Chu**
 
 ## Overview
 
-<img align="right" src="https://user-images.githubusercontent.com/39818100/80893023-98c6ef00-8c83-11ea-9660-f8b067734ab7.png" width="65%" height="50%">
+<img align="right" src="https://github.com/OPEnSLab-OSU/RFID-VWC/blob/master/picture%20of%20project.jpg" width="65%" height="50%">
 
 OPEnS RFID aims to address common overwatering and financially demanding issues to agricultural grown by providing a cheap, wireless, battery-less solution to large area moisture sensing. OPEnS RFID integrates the newest advances in ultra-high frequency (UHF) radio frequency identification (RFID) technology into our sensors, which make them a fraction of the cost of other sensors. When set up on an irrigation boom at a common greenhouse, all moisture processing can be done locally onboard a powerful microcontroller, allowing for precise and autonomous control over the watering of these crops.
 
