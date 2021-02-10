@@ -13,7 +13,7 @@ OPEnS RFID aims to address common overwatering and financially demanding issues 
 
 ### Current Problem
 
-Overwatering is ubiquitous in agriculture. Whole fields are grossly overwatered to ensure that no single plant experiences water stress. Farmers typically overwater their crops by 20-50% as a precautionary measure6. Higher yields and low water costs make this behavior rational. However, recent improvements in water sensors and precision irrigation will make it possible to significantly reduce agricultural water use while maintaining yields.
+Overwatering is ubiquitous in agriculture. Whole fields are grossly overwatered to ensure that no single plant experiences water stress. Farmers typically overwater their crops by 20-50% as a precautionary measure. Higher yields and low water costs make this behavior rational. However, recent improvements in water sensors and precision irrigation will make it possible to significantly reduce agricultural water use while maintaining yields.
 
 According to the World Wildlife Fund, agriculture consumes 70% of the planet’s accessible freshwater1. For comparison, 8% of water is used municipally for drinking, sewage and industry. In water strained regions like California, Northern China, and Pakistan, increasing agricultural and municipal demands compete for a finite waters supply.
 
