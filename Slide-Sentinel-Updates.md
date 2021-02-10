@@ -1,13 +1,57 @@
 * ## Slide Sentinel Updates
 ---
+### Oct-Nov Deployment Data Analysis
+Authors: Aleks Vidmantas
 
+<details>
+
+
+<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+This deployment lasted from October 29th to November 14th, for a total of 16 days. The original goal of 2 weeks was not met due to a faulty base battery. Here are some quick over-arching statistics for the deployment:
+
+| Statistic      | Value |
+| ----------- | ----------- |
+| Entries in Datasheet      | 225       |
+| Number with complete GPS   | 175        |
+| Number of complete GPS fixes   | 162        |
+| Incomplete due to Accel. Log   | 30        |
+| Number of GPS fragments   | 20        |
+| RTK Fix Rate of complete GPS Logs | 92.6% |
+| Overall RTK Fix Rate of all transmission | 72%|
+| SD of 160* RTK Fixes |  **1.11 cm** |
+
+![Deployment Image Overview](https://raw.githubusercontent.com/AleksVidmantas/is-banana/master/overview.PNG)
+
+
+_The dark purple points are RTK fixes_
+
+***
+
+![RTK fix graphic](https://raw.githubusercontent.com/AleksVidmantas/is-banana/master/rtkfixes.PNG)
+
+
+_Here you can see the two groups of RTK fixes. The second, smaller group, represent RTK fixes that occurred at the very end of the deployment, leading to potentially skewed data, so it was not included in the SD statistic._
+
+
+
+
+
+
+
+</body>
+</html>
 <img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/tally.jpg" width="20%">
+
+
+</details>
 
 ### January 15th-29th - Slide Sentinel Team Update
 Authors: Cyrus Swihart, Aleks Vidmantas, Isaac Goshay
-
 <details>
-<summary>Show More</summary>
 
 <!DOCTYPE html>
 <html>
@@ -168,6 +212,7 @@ By attempting to read the raw serial data at the correct baud rate (115200), the
 This issue has prevented a deployment of the second set so it is crucial that it is solved immediately. After this is fixed, a short 1-day test of wall-powered deployment will commence, and if successful, a 2-week field deployment can take place immediately after.
 
 
+</details>
 
  ### May 1st, 2020 - First Impression, Tallysman 33-HC882-28
 Author: Kamron Ebrahimi
