@@ -4,7 +4,10 @@ post newest updates at the top and have dividing lines between them:
 
 ### February 10, 2021- Heat sink added to the enclosure 
 
-A heat sink was added to the front of the box where the RFID reader is attached since the reader can get hot when in use. 
+A heat sink was added to the front of the box where the RFID reader is attached since the reader can get hot when in use.
+
+<details>
+<summary>Show More</summary> 
 <img src=https://github.com/OPEnSLab-OSU/RFID-VWC/blob/master/Documentation/heatsink%20added.jpg>
 
 </details>
