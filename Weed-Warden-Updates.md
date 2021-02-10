@@ -31,10 +31,11 @@ Some important points from the meeting are:
 * If attached to a tractor, the minimum speed will likely be about 4mph 
 * The system should be shock and dust resilient 
 * The system should be powered by a 12V DC jack 
+* Want to think about ways to attach an array of sensors to the main controller
 <br /> 
 
 #### Next Steps <br /> 
-With the latest information about how the Weed Warden will be used it will allow us to fine tune the system for the desired requirements. This means that we should obtain some of the plants that are most common weeds, fine tune the algorithm to work at 2 feet with baseball sized weeds, and install a 12V jack with a DC-DC 12V to 5V converter. 
+With the latest information about how the Weed Warden will be used it will allow us to fine tune the system for the desired requirements. This means that we should obtain some of the plants that are most common weeds, fine tune the algorithm to work at 2 feet with baseball sized weeds, and install a 12V jack with a DC-DC 12V to 5V converter. We would also like to investigate an effective way to attach multiple spectral triad sensors to the main controller. This should be fairly easy because they are all controlled by I2C. 
 <br /> 
 
 
