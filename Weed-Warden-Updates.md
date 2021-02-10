@@ -1,4 +1,44 @@
+### February 10, 2021 - 1 Foot Tests and Better Requirements 
+Author: **Liam Duncan** 
+<details>
+<summary>Update</summary> 
 
+#### Overview <br /> 
+Some Highlights from this week include running some tests at 1 foot off the ground with a 5-inch grass bundle and a meeting with one of our stakeholders to get a better idea of what the requirements for the system are. The 1-foot tests showed that the system can detect exceedingly small vegetation when at lower heights and the stakeholder meeting gave a better idea of how the system will be deployed and what type of terrain it will need to tackle. 
+<br />
+
+
+#### 1 Foot Tests <br /> 
+
+The picture below shows the sample 5-inch piece of grass that was used to do the 1-foot tests. 
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/5inchBundlePic.jpg" width="850">
+
+This picture shows the testing setup for the Weed Warden at 1 foot off the ground. 
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/1FootSetup.jpg" width="850">
+
+The Final picture is the graph generated from the 1-foot testing showing that Weed Warden has the capability for detecting small weeds when it is closer to the ground. On the graph, the grey line represents the NDVI indicator line, the green lines represent the presence of vegetation underneath the sensor, and the orange and blue lines represent thresholds for classifying the sample as vegetation. Simply put, if the grey line crosses the blue line or orange line then the Weed Warden will classify it as vegetation. 
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/5inch1foot.png" width="1200">
+<br /> 
+
+#### Requirments Update <br /> 
+After the meeting with our stakeholder, we have gained some valuable information about how this system will be used. 
+
+Some important points from the meeting are: 
+* The desired height for weed detection will be at 2 feet for a tractor boom and 1 foot for a rover
+* The Weed Warden should be able to detect plants that are the size of a baseball 
+* The most common plants that will need to be detected are Russian Thistle, Prickly Lettuce, Kochia, and Tumble Mustard
+* Dust will be a problem and there should be a way to detect if there is dust covering the sensor 
+* If attached to a tractor, the minimum speed will likely be about 4mph 
+* The system should be shock and dust resilient 
+* The system should be powered by a 12V DC jack 
+<br /> 
+
+#### Next Steps <br /> 
+With the latest information about how the Weed Warden will be used it will allow us to fine tune the system for the desired requirements. This means that we should obtain some of the plants that are most common weeds, fine tune the algorithm to work at 2 feet with baseball sized weeds, and install a 12V jack with a DC-DC 12V to 5V converter. 
+<br /> 
+
+
+</details>
 
 ### January 27, 2021 - Better Graphs, HardwareX, and Mock Stakeholder Presentation
 Author: **Liam Duncan** 
