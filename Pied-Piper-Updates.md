@@ -1,5 +1,10 @@
 ## Pied Piper Updates | [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Pied-Piper) | [Github](https://github.com/OPEnSLab-OSU/PiedPiper)
 
+### 2/9/2021 - Digital Bandpass Filter Testing
+A 1st order butterworth bandpass filter is in the process of being tested for its efficacy at removing high frequency and electrical noise from the input to the system. The filter will be tested against a variety of signals including pure white noise, the male treehopper mating call, and the male mating call with added noise. The magnitude and frequency plots will be compared to determine the effectiveness of the filter at removing excess noise from the incoming signal
+
+**Elijah Shumway** 
+
 ### 2/7/2021 - Spectrogram Debug Tool
 A spectrogram tool (and a corresponding new operating mode) has been developed for plotting live audio data from a Pied Piper unit. The tool can be used to visualize how digital processing affects the incoming signal, and to help with calibrating settings on the audio conditioning IC.
 
