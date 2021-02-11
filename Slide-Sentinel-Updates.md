@@ -44,7 +44,7 @@ _Here you can see the two groups of RTK fixes. The second, smaller group, repres
 
 </body>
 </html>
-<img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/tally.jpg" width="20%">
+<img align="right" src="https://raw.githubusercontent.com/AleksVidmantas/SlideSentinel/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/tally.jpg" width="20%">
 
 
 </details>
@@ -64,11 +64,11 @@ Authors: Cyrus Swihart, Aleks Vidmantas, Isaac Goshay
   <tr>
     <th> </th>
     <th> PCB</th>
-    <th> Accelerometer </th> 
+    <th> Accelerometer </th>
     <th> GNSS</th>
     <th> Radio </th>
     <th> SD Card </th>
-   
+
 
 
 </tr>
@@ -112,11 +112,11 @@ Authors: Cyrus Swihart, Aleks Vidmantas, Isaac Goshay
   <tr>
     <th> </th>
     <th> PCB</th>
-    <th> Accelerometer </th> 
+    <th> Accelerometer </th>
     <th> GNSS</th>
     <th> Radio </th>
     <th> SD Card </th>
-   
+
 
 
 </tr>
@@ -152,11 +152,11 @@ Authors: Cyrus Swihart, Aleks Vidmantas, Isaac Goshay
   <tr>
     <th> </th>
     <th> PCB</th>
-    <th> Accelerometer </th> 
+    <th> Accelerometer </th>
     <th> GNSS</th>
     <th> Radio </th>
     <th> SD Card </th>
-   
+
 
 
 </tr>
@@ -189,21 +189,21 @@ Authors: Cyrus Swihart, Aleks Vidmantas, Isaac Goshay
 </body>
 </html>
 <h4> Cyrus Update </h4>
-These past two weeks I worked on some issues with the code. We ran into issues in the past with the rover failing to initialize because of the SD card. I wanted to put guards on all of the SD logging functionality so that if the SD failed to initialize then it wouldn't prevent the system from failing. Now, if the SD fails to initialize, the system will still run properly. At the beginning of each wake cycle, the system determines again whether the SD is initialized. If it is not, it will attempt to reinitialize it before proceeding to the HANDSHAKE state. 
+These past two weeks I worked on some issues with the code. We ran into issues in the past with the rover failing to initialize because of the SD card. I wanted to put guards on all of the SD logging functionality so that if the SD failed to initialize then it wouldn't prevent the system from failing. Now, if the SD fails to initialize, the system will still run properly. At the beginning of each wake cycle, the system determines again whether the SD is initialized. If it is not, it will attempt to reinitialize it before proceeding to the HANDSHAKE state.
 
 <br>Another feature I implemented was a macro called SATCOM_ENABLE. This can be set to TRUE or FALSE and was implemented to make testing easier. If the value is set to FALSE, then none of the code involving the Rockblock+ module will be ran. Previously, if we forgot to comment out Satcomm controller code while testing with an inactive Rockblock+ then the base would fail to initialize.
 
 
 
 <h4> Isaac Update </h4>
-The last week I was able to talk with Cara about the data of our second deployment. We looked at a two week period where the system was gathering RTK fixes consistently. In that two week spread we were able to see the spread of the data, and notice that the furthest points were at three centimeters apart ( plus or minus 1.5 cm from middle). Also in that two week we were able to get about 157 RTK fixes out of the total 170 points collected ( roughly 92 %). Overall we got the impression that the system in that two week span was a good set of data, and this is what we should expecting from now on with out future deployments. 
+The last week I was able to talk with Cara about the data of our second deployment. We looked at a two week period where the system was gathering RTK fixes consistently. In that two week spread we were able to see the spread of the data, and notice that the furthest points were at three centimeters apart ( plus or minus 1.5 cm from middle). Also in that two week we were able to get about 157 RTK fixes out of the total 170 points collected ( roughly 92 %). Overall we got the impression that the system in that two week span was a good set of data, and this is what we should expecting from now on with out future deployments.
 
-<br> Things to improve on with the next deployment would be to make sure that we are able to more consistent. The system was out for more than a month and we were only able to get a good two week stretch. in order to improve we would need to make sure that our battery is fully charged or to get a new battery that can power the base for two or three weeks without being recharged. The calculations for the new battery  has been done and will be verified soon. 
+<br> Things to improve on with the next deployment would be to make sure that we are able to more consistent. The system was out for more than a month and we were only able to get a good two week stretch. in order to improve we would need to make sure that our battery is fully charged or to get a new battery that can power the base for two or three weeks without being recharged. The calculations for the new battery  has been done and will be verified soon.
 
-<br> The write up concerning the deployment and updates for the stakeholders is still being made. I still need to add more information from the meeting with Cara. The idea is to lay out what we have so far in terms of functionality, expectations from the system, and our current set up / specs. Also to add our goals for the next deployment also to ask more about what they are expecting from this project. 
+<br> The write up concerning the deployment and updates for the stakeholders is still being made. I still need to add more information from the meeting with Cara. The idea is to lay out what we have so far in terms of functionality, expectations from the system, and our current set up / specs. Also to add our goals for the next deployment also to ask more about what they are expecting from this project.
 
 <h4> Aleks Update </h4>
-<br> The 2nd Base/Rover set is nearly complete however there is a radio communication issue that prevents the Rover from handshaking with the Base. Both radios work perfectly when in the Dev Kit, and the Rover does send the handshake to the Base radio. The issue lies somewhere along the communication pipeline between Base Radio and the Base Feather. At first, I thought the issue was related to the selection of the Z9-T as the base radio rather than the Z9-C, since the T has never been used as a Base. After updating and configuring a Z9-C, the exact same error appeared: "No ACK from Server". 
+<br> The 2nd Base/Rover set is nearly complete however there is a radio communication issue that prevents the Rover from handshaking with the Base. Both radios work perfectly when in the Dev Kit, and the Rover does send the handshake to the Base radio. The issue lies somewhere along the communication pipeline between Base Radio and the Base Feather. At first, I thought the issue was related to the selection of the Z9-T as the base radio rather than the Z9-C, since the T has never been used as a Base. After updating and configuring a Z9-C, the exact same error appeared: "No ACK from Server".
 
 ![Pipeline detail](https://raw.githubusercontent.com/AleksVidmantas/is-banana/master/Blank%20diagram(1).png)
 
@@ -219,49 +219,49 @@ Author: Kamron Ebrahimi
 
 <details>
 <summary>Show More</summary>
- 
-Last month the team purchased components for 2 new rover's and new base station. As part of this purchase we needed some new GNSS antennas. GNSS antennas can be extremely expensive and easily reach several thousand dollars for triple frequency reception survey grade quality. 
 
-This past Winter at the AGU 2019 Fall Meeting I had the pleasure of speaking with the folks at Tallysman, a high end precision GNSS antenna manufacturer based in Canada. The representatives took great interest in Slide Sentinel and were experts on GNSS. We purchased three of their 33-HC882-28 triple-frequency GNSS antenna for the new units and this past week I finally had time to take them out for a test and compare them against the antenna we've been using, the Tersus AX3702. 
+Last month the team purchased components for 2 new rover's and new base station. As part of this purchase we needed some new GNSS antennas. GNSS antennas can be extremely expensive and easily reach several thousand dollars for triple frequency reception survey grade quality.
 
-Several factors contributed to our purchase of these new antenna. The first is their competitive price for a triple frequency antenna at ~$250 on DigiKey. One of the overarching design goals for the Slide Sentinel rover is to make the unit as small and portable as possible. These antenna have the perfect form factor and weight for our desired design. They weigh a mere 42g compared to the Tersus' 374g. Additionally should a Slide Sentinel be needed for forested environments having triple frequency GNSS support is ideal. 
+This past Winter at the AGU 2019 Fall Meeting I had the pleasure of speaking with the folks at Tallysman, a high end precision GNSS antenna manufacturer based in Canada. The representatives took great interest in Slide Sentinel and were experts on GNSS. We purchased three of their 33-HC882-28 triple-frequency GNSS antenna for the new units and this past week I finally had time to take them out for a test and compare them against the antenna we've been using, the Tersus AX3702.
 
-| Setup | 
+Several factors contributed to our purchase of these new antenna. The first is their competitive price for a triple frequency antenna at ~$250 on DigiKey. One of the overarching design goals for the Slide Sentinel rover is to make the unit as small and portable as possible. These antenna have the perfect form factor and weight for our desired design. They weigh a mere 42g compared to the Tersus' 374g. Additionally should a Slide Sentinel be needed for forested environments having triple frequency GNSS support is ideal.
+
+| Setup |
 | ------------- |
-| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/setup.jpg" width="400px"> | 
+| <img src="https://raw.githubusercontent.com/AleksVidmantas/SlideSentinel/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/setup.jpg" width="400px"> |
 
 
-| Sky Cover During Test | 
+| Sky Cover During Test |
 | ------------- |
-| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/sky.jpg" width="400px"> |
+| <img src="https://raw.githubusercontent.com/AleksVidmantas/SlideSentinel/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/sky.jpg" width="400px"> |
 
-| Tersus | 
+| Tersus |
 | ------------- |
-| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/tersus.jpg" width="400px"> | 
+| <img src="https://raw.githubusercontent.com/AleksVidmantas/SlideSentinel/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/tersus.jpg" width="400px"> |
 
 
-| Tallysman | 
+| Tallysman |
 | ------------- |
-| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/tallysman.jpg" width="400px"> | 
+| <img src="https://raw.githubusercontent.com/AleksVidmantas/SlideSentinel/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/tallysman.jpg" width="400px"> |
 
 
-| Tersus Signal  | 
+| Tersus Signal  |
 | ------------- |
-| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/tersusDB.png" width="800px"> | 
+| <img src="https://raw.githubusercontent.com/AleksVidmantas/SlideSentinel/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/tersusDB.png" width="800px"> |
 
 
-| Tersus Satellites Seen  | 
+| Tersus Satellites Seen  |
 | ------------- |
-| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/TersusSats.png" width="800px"> | 
+| <img src="https://raw.githubusercontent.com/AleksVidmantas/SlideSentinel/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/TersusSats.png" width="800px"> |
 
 
-| Tallysman 33-HC882-28 Signal  | 
+| Tallysman 33-HC882-28 Signal  |
 | ------------- |
-| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/TallysmanDB.png" width="800px"> | 
+| <img src="https://raw.githubusercontent.com/AleksVidmantas/SlideSentinel/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/TallysmanDB.png" width="800px"> |
 
-| Tallysman 33-HC882-28 Satellites Seen  | 
+| Tallysman 33-HC882-28 Satellites Seen  |
 | ------------- |
-| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/satsSeenTallysman.png" width="800px"> | 
+| <img src="https://raw.githubusercontent.com/AleksVidmantas/SlideSentinel/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/satsSeenTallysman.png" width="800px"> |
 
 
 **Kamron Ebrahimi**`
@@ -270,7 +270,7 @@ Several factors contributed to our purchase of these new antenna. The first is t
 ---
 
 
-<img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/screen.png" width="20%">
+<img align="right" src="https://raw.githubusercontent.com/AleksVidmantas/SlideSentinel/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/screen.png" width="20%">
 
  ### April 27th, 2020 - System Diagnostics, Rover Shadows, and the Satcom Link
 Author: Kamron Ebrahimi
@@ -282,7 +282,7 @@ Field testing has proven that good diagnostic information on system behavior is 
 
 In it's current state the base station maintains an array of objects called "shadows" for each rover on the network. This array is indexed using the network id of the rover and contains all pertinent information about the rover. The information falls into one of three categories:
 
-**Properties**:  Props are dynamically mutable pieces of data which control how the rover behaves. This data can be changed from user commands. 
+**Properties**:  Props are dynamically mutable pieces of data which control how the rover behaves. This data can be changed from user commands.
 *  radio channel acknowledgement timeout
 *  radio channel packet retries
 *  maximum wake time
@@ -290,8 +290,8 @@ In it's current state the base station maintains an array of objects called "sha
 *  accelerometer sensitivity
 *  positional data logging frequency
 *  RTK positional mode threshold
- 
-**Diagnostics**:  Diagnostics contain information useful for debugging rover behavior 
+
+**Diagnostics**:  Diagnostics contain information useful for debugging rover behavior
 * a boolean representing if the rover woke from an accelerometer interrupt
 * battery voltage
 * percentage of available SD card space
@@ -301,35 +301,35 @@ In it's current state the base station maintains an array of objects called "sha
 
 **Data**: Most recent positional data collected by the rover
 * double precision latitude
-* double precision longitude 
+* double precision longitude
 * height
 * GPS time (week, day)
 * hdop, pdop, vdop, gdop, tdop values
 * velocity values
-* the number of visible satellites 
+* the number of visible satellites
 * the RTK mode of the position
- 
-| Base Station Shadow | 
+
+| Base Station Shadow |
 | ------------- |
-| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/shadow.png" width="400px"> | 
+| <img src="https://raw.githubusercontent.com/AleksVidmantas/SlideSentinel/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/shadow.png" width="400px"> |
 
 While deployed the base station can be pinged remotely by the user using the Rockblock+ ring alert system for immediate status updates of the system. These status updates condense all of the above information for each rover on the network into a single JSON object, serialize the object and send the string over the satcom link.
 
-| Base Station Shadow Message | 
+| Base Station Shadow Message |
 | ------------- |
-| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/roverShadowMessage.png" width="800px"> | 
+| <img src="https://raw.githubusercontent.com/AleksVidmantas/SlideSentinel/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/roverShadowMessage.png" width="800px"> |
 
-The base station is also capable of producing diagnostic information. The string contains the following data: 
+The base station is also capable of producing diagnostic information. The string contains the following data:
 
 * The number of rover uploads
 * The number of rover request attempts
 * The time in minutes since any rover attempted to communicate with the base
 * The percentage of available space on the base station's SD card
 
-| Base Station Diagnostics | 
+| Base Station Diagnostics |
 | ------------- |
-| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/baseDiag.png" width="400px"> | 
- 
+| <img src="https://raw.githubusercontent.com/AleksVidmantas/SlideSentinel/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/baseDiag.png" width="400px"> |
+
 
 **Kamron Ebrahimi**`
 </details>
@@ -337,63 +337,63 @@ The base station is also capable of producing diagnostic information. The string
 ---
 
 
-<img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/mulitRover1.jpg" width="20%">
+<img align="right" src="https://raw.githubusercontent.com/AleksVidmantas/SlideSentinel/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/mulitRover1.jpg" width="20%">
 
  ### April 20th, 2020 - Multi-Rover Networks
 Author: Kamron Ebrahimi
 
 <details>
 <summary>Show More</summary>
- 
-| Two Rovers and One Base Station | 
+
+| Two Rovers and One Base Station |
 | ------------- |
-| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/multiRover2.jpg" width="800px"> | 
- 
+| <img src="https://raw.githubusercontent.com/AleksVidmantas/SlideSentinel/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/multiRover2.jpg" width="800px"> |
+
 This week, after nearly an entire year of development, field testing and design, a Slide Sentinel system was tested with two rovers on the network. In a controlled environment, the system was tested for resilience of radio packet collisions and simultaneous bi-directional communication. This post serves as a summary of what was learned and how the Slide Sentinel system manages multi-rover networks. Some important notes:
 
-* By utilizing the SN74LVC2G53 analog multiplexer, correctional data sent from the base to a rover is immediately consumed by the rover's GNSS receiver and never consumes rover microcontroller CPU cycles for serial passthrough operation. 
-* The Freewave Z9-T and Z9-C allow for the simultaneous sending and receiving of information over the radio link. 
+* By utilizing the SN74LVC2G53 analog multiplexer, correctional data sent from the base to a rover is immediately consumed by the rover's GNSS receiver and never consumes rover microcontroller CPU cycles for serial passthrough operation.
+* The Freewave Z9-T and Z9-C allow for the simultaneous sending and receiving of information over the radio link.
 
 As a designer we must ensure that the system can recover from two rovers attempting to make a handshake with the base station at the same time. When a rover wakes and attempts a handshake with the base station one of two things can happen:
 
 **A: The base station is already servicing a rover**
 
-In this case the base station will not reply to the handshake request and the rover will go back to sleep after  incrementing its backoff counter. 
+In this case the base station will not reply to the handshake request and the rover will go back to sleep after  incrementing its backoff counter.
 
 **B: The base station is not already servicing a rover**
 
-In this case the base station will respond and complete the handshake by sending the rover the configuration data it has contained in the rover's shadow. This data includes the maximum amount of time the rover is to remain awake polling for an RTK fix. The base starts a timer for this duration of time and flips its mux so the rover can begin receiving RTK correctional data. Any other rover attempting to handshake with the base at this point will be left without a reply and go back to sleep as in case A. The timer set by the base after completing the handshake plays an important role in ensuring system integrity. In the event the rover currently being serviced is unable to re-contact the base station with its positional upload at the end of it's wake cycle, the base can terminate the connection and reset it's state when the timer expires. 
+In this case the base station will respond and complete the handshake by sending the rover the configuration data it has contained in the rover's shadow. This data includes the maximum amount of time the rover is to remain awake polling for an RTK fix. The base starts a timer for this duration of time and flips its mux so the rover can begin receiving RTK correctional data. Any other rover attempting to handshake with the base at this point will be left without a reply and go back to sleep as in case A. The timer set by the base after completing the handshake plays an important role in ensuring system integrity. In the event the rover currently being serviced is unable to re-contact the base station with its positional upload at the end of it's wake cycle, the base can terminate the connection and reset it's state when the timer expires.
 
 **Kamron Ebrahimi**`
 </details>
 
 ---
 
-<img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/assembly.jpg" width="20%">
+<img align="right" src="https://raw.githubusercontent.com/AleksVidmantas/SlideSentinel/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/assembly.jpg" width="20%">
 
  ### November 15th, 2019 - Base Station PCB
 Author: Kamron Ebrahimi
 
 <details>
 <summary>Show More</summary>
- 
-| Assembled Base Station Diagram | 
-| ------------- |
-| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/baseBlocks.png" width="800px"> | 
 
-The Slide Sentinel Base station comes equipped with interfaces for both the Rockblock+ or a cellular modem. If the network is placed in a remote area with no cell service the Rockblock+ can be used to access information about the network. Like the rover the base station uses the MAX3243 for RS232 communication with either the Rockblock+ or Freewave Z9-C. 
-
-| Base Station PCB Functional Blocks | 
+| Assembled Base Station Diagram |
 | ------------- |
-| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/BaseBlog.png" width="800px"> |
- 
+| <img src="https://raw.githubusercontent.com/AleksVidmantas/SlideSentinel/feature/photoHosting/Documentation/Photos/Hardware/baseBlocks.png" width="800px"> |
+
+The Slide Sentinel Base station comes equipped with interfaces for both the Rockblock+ or a cellular modem. If the network is placed in a remote area with no cell service the Rockblock+ can be used to access information about the network. Like the rover the base station uses the MAX3243 for RS232 communication with either the Rockblock+ or Freewave Z9-C.
+
+| Base Station PCB Functional Blocks |
+| ------------- |
+| <img src="https://raw.githubusercontent.com/AleksVidmantas/SlideSentinel/feature/photoHosting/Documentation/Photos/Hardware/BaseBlog.png" width="800px"> |
+
 
 **Kamron Ebrahimi**`
 </details>
 
 ---
 
-<img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/max4820.jpg" width="19%">
+<img align="right" src="https://raw.githubusercontent.com/AleksVidmantas/SlideSentinel/feature/photoHosting/Documentation/Photos/Hardware/max4820.jpg" width="19%">
 
  ### October 20th, 2019 - MAX4820 Relay Driver Block
 Author: Kamron Ebrahimi
@@ -403,7 +403,7 @@ Author: Kamron Ebrahimi
 
 Embedded designers must often think about how to best optimize the use of microcontroller pins. The Adafruit feather boasts 20 GPIO pins, all of which are used on the current PCB design. The Rover PCB is optimized for power efficiency. This means that the device aims to turn off all possible components when possible. The two largest power consuming blocks on the Rover unit are the radio and GNSS receiver.
 
-**Freewave Z9-T/Z9-C Power Specifications** 
+**Freewave Z9-T/Z9-C Power Specifications**
 
 | Voltage  | Transmit | Receive | Idle | Power (RX) |
 | ------------- | ------------- |  ------------- |  ------------- | ------------- |
@@ -413,37 +413,37 @@ Embedded designers must often think about how to best optimize the use of microc
 **Swift Piksi Multi Power Specifications**
 
 | Voltage  | Power |
-| ------------- | ------------- |  
+| ------------- | ------------- |
 | +5 - 15 VDC  | 2.9 W  |
 
-With the above power considerations in mind it is critical that the rover turn both devices off when entering a low power mode. 
+With the above power considerations in mind it is critical that the rover turn both devices off when entering a low power mode.
 
-High power switching is most frequently accomplished using relays in an embedded design. Relays come in two flavors latching and non-latching. A non-latching relay requires constant current through the coil to maintain the state of the switch, when power is turned off the switch will flip to the unpowered state. This constant current consumes large amounts of power and is not ideal for low-power systems. Latching relays (specifically dual-coil) have two coils, when current flows through one coil the switch closes, and when current flows through the second coil the switch opens. The primary benefit of latching relays is that current only needs to flow through the coil for set period of time for the switch to change states. Once the switch changes state, current flow can cease and the switch will remain in its final state and no passive power need be consumed to maintain the state of the switch. 
+High power switching is most frequently accomplished using relays in an embedded design. Relays come in two flavors latching and non-latching. A non-latching relay requires constant current through the coil to maintain the state of the switch, when power is turned off the switch will flip to the unpowered state. This constant current consumes large amounts of power and is not ideal for low-power systems. Latching relays (specifically dual-coil) have two coils, when current flows through one coil the switch closes, and when current flows through the second coil the switch opens. The primary benefit of latching relays is that current only needs to flow through the coil for set period of time for the switch to change states. Once the switch changes state, current flow can cease and the switch will remain in its final state and no passive power need be consumed to maintain the state of the switch.
 
 The downside of latching relays are their excessive use of microcontroller pins. Where a non-latching relay needs only one pin to send an ON/OFF signal to either close or open the switch, the non-latching relay requires two pins. One pin to close the switch and the second to open the switch. The Radio and GNSS receiver both require relays to switch their power supply and non-latching relays are ideal for low-power design and no power need be consumed passively through the relay coil to keep the relay switched. To still use two latching relays and conserve microcontroller pins, the rover PCB utilizes the MAX4820. ([MAX4820 Datasheet](https://datasheets.maximintegrated.com/en/ds/MAX4820-MAX4821.pdf))
 
-The MAX4820 is a low side relay driver and exposes an SPI interface expecting a single 8 bit word on every SPI transfer. On the falling edge of CS the word is clocked into the device. The device has 8 outputs each capable of sinking a minimum of 70 mA. When a bit in the word sent to the devices MOSI pin is asserted, the corresponding output pin begins sinking 70 mA. 
+The MAX4820 is a low side relay driver and exposes an SPI interface expecting a single 8 bit word on every SPI transfer. On the falling edge of CS the word is clocked into the device. The device has 8 outputs each capable of sinking a minimum of 70 mA. When a bit in the word sent to the devices MOSI pin is asserted, the corresponding output pin begins sinking 70 mA.
 
-| MAX4820 Interface | 
+| MAX4820 Interface |
 | ------------- |
-| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Diagrams/MAXdiagram.png" width="500px"> | 
+| <img src="https://raw.githubusercontent.com/AleksVidmantas/SlideSentinel/feature/photoHosting/Documentation/Photos/Diagrams/MAXdiagram.png" width="500px"> |
 
 | MAX4820 SPI Input Map  |
 | ------------- |
-| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Diagrams/MaxWord.png" width="500px"> | 
+| <img src="https://raw.githubusercontent.com/AleksVidmantas/SlideSentinel/feature/photoHosting/Documentation/Photos/Diagrams/MaxWord.png" width="500px"> |
 
-We can use the MAX4820 to drive two latching relays to switch power to both the GNSS receiver and radio using only a single pin (CS on the MAX4820). If we were to attempt this with conventional GPIO pins this task would require 4  pins. 
+We can use the MAX4820 to drive two latching relays to switch power to both the GNSS receiver and radio using only a single pin (CS on the MAX4820). If we were to attempt this with conventional GPIO pins this task would require 4  pins.
 
-| PCB Layout       | 
+| PCB Layout       |
 | ------------- |
-| <img src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/MaxPCB.png"  width="500px"> | 
+| <img src="https://raw.githubusercontent.com/AleksVidmantas/SlideSentinel/feature/photoHosting/Documentation/Photos/Hardware/MaxPCB.png"  width="500px"> |
 
  **Kamron Ebrahimi**`
 </details>
 
 ---
 
-<img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/fusionPCB.png" width="24%">
+<img align="right" src="https://raw.githubusercontent.com/AleksVidmantas/SlideSentinel/feature/photoHosting/Documentation/Photos/Hardware/fusionPCB.png" width="24%">
 
  ### October 10th, 2019 - Rover PCB Freewave Z9-T or Z9-C Interface
 Author: Kamron Ebrahimi
@@ -451,13 +451,13 @@ Author: Kamron Ebrahimi
 <details>
 <summary>Show More</summary>
 
-In order to dispatch large quantities of correctional RTK data (RTCM) for 1Hz centimeter-level positional updates from the rover a high powered radio is required. Last winter the team settled on using Freewave's 900MHz series of OEM radios, specifically the Z9-T and Z9-C. These radios are capable of sending data at link distances as far as 60 miles with clear line of sight with high throughput.  
+In order to dispatch large quantities of correctional RTK data (RTCM) for 1Hz centimeter-level positional updates from the rover a high powered radio is required. Last winter the team settled on using Freewave's 900MHz series of OEM radios, specifically the Z9-T and Z9-C. These radios are capable of sending data at link distances as far as 60 miles with clear line of sight with high throughput.
 
-The only difference between the Freewave Z9-T and Z9-C is the communication interface. The Z9-T communicates over serial at TTL voltage levels and the Z9-C has an RS232 interface. If anyone has ever used DigiKey, they know that available inventory can be an annoying issue, the rover PCB was designed to interface with both the TTL and RS232 versions of the radio. 
+The only difference between the Freewave Z9-T and Z9-C is the communication interface. The Z9-T communicates over serial at TTL voltage levels and the Z9-C has an RS232 interface. If anyone has ever used DigiKey, they know that available inventory can be an annoying issue, the rover PCB was designed to interface with both the TTL and RS232 versions of the radio.
 
 ![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/RS232%20Interface.png)
 
-When the Jumper blocks located at the bottom of the PCB are down, the communication lines from the Freewave radio are piped through an RS232 interface and the board can be used with the Z9-C. When the jumpers are up the RS232 interface is bypassed and disabled. The below routing diagram shows the two state the PCB can be configured in. 
+When the Jumper blocks located at the bottom of the PCB are down, the communication lines from the Freewave radio are piped through an RS232 interface and the board can be used with the Z9-C. When the jumpers are up the RS232 interface is bypassed and disabled. The below routing diagram shows the two state the PCB can be configured in.
 
 ![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Diagrams/routingRS232.png)
 
@@ -466,7 +466,7 @@ When the Jumper blocks located at the bottom of the PCB are down, the communicat
 
 ---
 
-<img align="right" src="https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/piksi.jpg" width="24%">
+<img align="right" src="https://raw.githubusercontent.com/AleksVidmantas/SlideSentinel/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/piksi.jpg" width="24%">
 
 ### October 23rd, 2019 - Rover PCB SPDT Analog Switch, Bi-directional Communication
 Author: Kamron Ebrahimi
@@ -474,16 +474,16 @@ Author: Kamron Ebrahimi
 <details>
 <summary>Show More</summary>
 
-The very first locally tested prototype for this system was had a unidirectional data pathway. For rover units the data output lines from the radios were tied directly to the GNSS receiver. The radios data input line on the base station was tied directly to GNSS receiver, thus the base station was constantly wasting energy dispatching correctional RTK data even when no rover on the network was awake. Figure 1 depicts a block diagram of the old system. 
+The very first locally tested prototype for this system was had a unidirectional data pathway. For rover units the data output lines from the radios were tied directly to the GNSS receiver. The radios data input line on the base station was tied directly to GNSS receiver, thus the base station was constantly wasting energy dispatching correctional RTK data even when no rover on the network was awake. Figure 1 depicts a block diagram of the old system.
 
 ![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Diagrams/OldDiagram.png)
 **Figure 1**
 
-Notice how the radio output (data picked up by the radio) on the rover is directly tied to the GNSS receiver and the radio input (data being sent from the base station) is only tied to the receiver. Both lines only carry RTK correctional data. This configuration makes it impossible to remotely configure rover units on the network, and is extremely power inefficient. Figure 2 displays the new system architecture. 
+Notice how the radio output (data picked up by the radio) on the rover is directly tied to the GNSS receiver and the radio input (data being sent from the base station) is only tied to the receiver. Both lines only carry RTK correctional data. This configuration makes it impossible to remotely configure rover units on the network, and is extremely power inefficient. Figure 2 displays the new system architecture.
 
 ![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Diagrams/NewDiagram.png)
 
-Using a single pole double throw analog switch, we can multiplex data sent to and from the radios to touch the processors which govern the systems state. With this new implementation, the base and rover perform a handshaking protocol, the base receives a request to be serviced by the rover (i.e. radio output on the base station is routed to the feather M0), the base sends any configuration data it may have queued for the particular rover, the rover configures itself, then both devices assert the select bit on the analog switch and RTK correctional data is sent along the lines. 
+Using a single pole double throw analog switch, we can multiplex data sent to and from the radios to touch the processors which govern the systems state. With this new implementation, the base and rover perform a handshaking protocol, the base receives a request to be serviced by the rover (i.e. radio output on the base station is routed to the feather M0), the base sends any configuration data it may have queued for the particular rover, the rover configures itself, then both devices assert the select bit on the analog switch and RTK correctional data is sent along the lines.
 
 ![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/PCB%20parts.png)
 
