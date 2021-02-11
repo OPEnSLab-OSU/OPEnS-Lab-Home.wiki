@@ -55,6 +55,12 @@ _The dark purple points are RTK fixes_
 
 _Here you can see the two groups of RTK fixes. The second, smaller group, represent RTK fixes that occurred at the very end of the deployment, leading to potentially skewed data, so it was not included in the SD statistic._
 
+The second group of RTK fixes is likely from when we realized that the time intervals were sporadic so we interacted with the rover, likely physically moving it a little bit.
+
+This data shows that the RTK fixes are incredibly accurate, with a standard deviation of only 1.1cm. Our main priority for future deployments is to ensure data upload reliability. The main causes are:
+* A programmed back-off timer causes the Rover to sleep for 3 times its set sleep time. Cyrus has done some testing with the first set with a programming fix and the removal of this back-off timer has greatly improved the upload rate of the rover.
+* Unreliable handshakes with the radio. This is likely a programming issue as all testing with radios in their dev kit has shown that the radios rarely if ever fail to communicate.
+
 
 
 
