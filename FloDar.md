@@ -14,7 +14,7 @@ The main objective of this project if to create a water tight, easily to impleme
 
 
 ## Future
-This project will first be introduced in the field for data collection in areas of high erosion potential near roads and interstate highways in Oregon. This application and the analysis of the data acquired is headed by the OSU Forestry Dept. Associated Professor, Dr. Ben Leschinsky, in association with the Oregon Department of Transportation. The areas of study will contain rain collection systems, channelling flow from collection tiles through pipes and into a central station where the Flo Dar system will be located. The information acquired from locations around Oregon will be used to create alert systems for storm events giving ODOT advanced notice of any activity associated with landslides or flooding. This early warning system will allow for safe travel due to early closures in areas of risk as well as expedite response time if such an event occurs.
+This project will first be introduced in the field for data collection in areas of high erosion potential near roads and interstate highways in Oregon. This application and the analysis of the data acquired is headed by the OSU Forestry Dept. Associated Professor, Dr. Ben Leshchinsky, in association with the Oregon Department of Transportation. The areas of study will contain rain collection systems, channeling flow from collection tiles through pipes and into a central station where the Flo Dar system will be located. The information acquired from locations around Oregon will be used to create alert systems for storm events giving ODOT advanced notice of any activity associated with landslides or flooding. This early warning system will allow for safe travel due to early closures in areas of risk as well as expedite response time if such an event occurs.
 
 ## Resource & Specifications List
 
@@ -42,4 +42,4 @@ https://www.youtube.com/watch?v=9Zi2DKarJZI&t=245s
 
 ## Keywords
 
-## Refrences
+## References
