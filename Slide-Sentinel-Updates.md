@@ -14,6 +14,9 @@ Tasks Completed
 
 </details>
 
+***
+
+
 ### Oct-Nov Deployment Data Analysis
 Authors: Aleks Vidmantas
 <a name="data"></a>
@@ -44,7 +47,8 @@ This deployment lasted from October 29th to November 14th, for a total of 16 day
 
 _The dark purple points are RTK fixes_
 
-***
+
+
 
 ![RTK fix graphic](https://raw.githubusercontent.com/AleksVidmantas/is-banana/master/rtkfixes.PNG)
 
@@ -54,15 +58,22 @@ _Here you can see the two groups of RTK fixes. The second, smaller group, repres
 
 
 
+***
 
 
 
 </body>
 </html>
+
+
+***
+
 <img align="right" src="https://raw.githubusercontent.com/AleksVidmantas/SlideSentinel/feature/photoHosting/Documentation/Photos/Hardware/Spring2020/tally.jpg" width="20%">
 
 
 </details>
+
+***
 
 ### January 15th-29th - Slide Sentinel Team Update
 Authors: Cyrus Swihart, Aleks Vidmantas, Isaac Goshay
@@ -228,6 +239,8 @@ This issue has prevented a deployment of the second set so it is crucial that it
 
 
 </details>
+
+***
 
  ### May 1st, 2020 - First Impression, Tallysman 33-HC882-28
 Author: Kamron Ebrahimi
@@ -505,6 +518,11 @@ Using a single pole double throw analog switch, we can multiplex data sent to an
 </details>
 
 
+
+
 ---
+
+
+
 
 
