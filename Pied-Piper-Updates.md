@@ -1,4 +1,9 @@
 ## Pied Piper Updates | [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Pied-Piper) | [Github](https://github.com/OPEnSLab-OSU/PiedPiper)
+### 2/11/2021 - Digital Bandpass Filter Initial Results
+The initial results of the digital filter are very promising towards eliminating noise outside the target spectrum of 100-250 Hz for the system's detection algorithm. The filter was tested on White Gaussian Noise, the male treehopper mating call, and the male treehopper mating call with additive white gaussian noise. The images below show the original time and frequency domain plots of the input signal and the filtered output signal.
+<img src="https://user-images.githubusercontent.com/48225440/107711237-26585600-6c7c-11eb-9388-3661f08f634f.png" width=300>
+
+
 
 ### 2/9/2021 - Digital Bandpass Filter Testing
 A 1st order butterworth bandpass filter is in the process of being tested for its efficacy at removing high frequency and electrical noise from the input to the system. The filter will be tested against a variety of signals including pure white noise, the male treehopper mating call, and the male mating call with added noise. The magnitude and frequency plots will be compared to determine the effectiveness of the filter at removing excess noise from the incoming signal
