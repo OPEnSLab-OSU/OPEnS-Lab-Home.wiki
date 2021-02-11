@@ -1,9 +1,24 @@
 * ## Slide Sentinel Updates
 ---
-### Oct-Nov Deployment Data Analysis
-Authors: Aleks Vidmantas
+ ### Week 6 Work Summary
+Author: Aleks Vidmantas
 
 <details>
+<summary>Show More</summary>
+
+## Aleks's Update
+Tasks Completed
+* Fixed the Wiki so images show
+* Found out that a loose radio tx pin could be the issue, diagnosed with the oscilloscope with the help of Isaac (WIP)
+* Performed rudimentary [data analysis](#data) on the October-November deployment 
+
+</details>
+
+### Oct-Nov Deployment Data Analysis
+Authors: Aleks Vidmantas
+<a name="data"></a>
+<details>
+
 
 
 <!DOCTYPE html>
