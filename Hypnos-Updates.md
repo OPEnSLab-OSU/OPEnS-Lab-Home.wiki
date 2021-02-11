@@ -18,6 +18,8 @@ We are also presenting at the American Geophysical Union (AGU) Conference next w
 
 </details>
 
+---
+
 ### July 29, 2020 - First batch manufactured
 Author: Bao Nguyen
   * At least 50units has passed quality control
