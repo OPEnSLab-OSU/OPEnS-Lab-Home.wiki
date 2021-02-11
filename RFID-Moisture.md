@@ -56,20 +56,9 @@ After the correlation was proven in the lab, the team traveled up to OSU's Hermi
 
 ## Future
 
-### Market Opportunity
-
-Total Available Market (TAM): International capital-intensive agriculture. Regions that use modern agricultural practices are more likely to adopt our sensor system. To realize the full water savings, it is necessary that the OPEnS RFID System work in tandem with high-precision irrigation systems. Places and industry segments which already use applied irrigation are more likely to adopt our system. For example, center pivots can be easily retrofitted with variable rate nozzles and variable rate rotation motors to provide high precision water application.
-TAM.PNG
-
-Serviceable Available Market (SAM): Agriculture in California and the Pacific Northwest. Most US agricultural output occurs between the two aforementioned regions. OPEnS Sensors would be ideal for roughly $14 billion of agricultural output.
-
-Serviceable Obtainable Market (SOM): Our first market will be focused on potato growers in Southeastern Washington and Northeastern Oregon, with a regional agricultural annual output of approximately $650 million. We plan to capture 20% of this market in the first two years of commercial production.
-
-It will be a priority for our company to get endorsed by the Potato Commission of Oregon and Washington which will greatly expedite adoption. After the system is tested using potatoes, an ideal crop, we intend to branch out to other water intensive crops with and without canopies.
-
 ### Additional Projects
 
-The correlation between the SmartTrac Dogbone RFID tags to soil moisture sensor can lead to many different projects for the OPEnS Lab. Currently for RFID Irrigation System, soil moisture data is done locally onto the system via an onboard microSD card, running autonomously. On an Irrigation System with cellular connectivity, a TCP connection can be made on the system, streaming moisture value data onto a Google spreadsheet rather than a local .csv file. This can lead to a more manual control on the irrigation boom as well. With internet connectivity, a GUI can be implemented to adjust different calibration curves of the RFID tags, thus changing the rate of plant watering.
+The correlation between the SmartTrac Dogbone RFID tags to soil moisture sensor can lead to many different projects for the OPEnS Lab. Currently, for RFID Irrigation System, soil moisture data is done locally onto the system via an onboard microSD card, running autonomously. On an Irrigation System with cellular connectivity, a TCP connection can be made on the system, streaming moisture value data onto a Google spreadsheet rather than a local .csv file. This can lead to a more manual control on the irrigation boom as well. With internet connectivity, a GUI can be implemented to adjust different calibration curves of the RFID tags, thus changing the rate of plant watering.
 
 ## Resource List
 
