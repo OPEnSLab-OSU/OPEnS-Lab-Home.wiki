@@ -29,7 +29,7 @@ Authors: Aleks Vidmantas
 <head>
 </head>
 <body>
-This deployment lasted from October 29th to November 14th, for a total of 16 days. The original goal of 2 weeks was not met due to a faulty base battery. Here are some quick over-arching statistics for the deployment:
+This deployment lasted from October 29th to November 14th, for a total of 16 days. The original goal of 2 weeks was not completely met due to a faulty base battery. Here are some quick over-arching statistics for the deployment:
 
 | Statistic      | Value |
 | ----------- | ----------- |
