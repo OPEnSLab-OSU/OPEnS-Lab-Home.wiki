@@ -19,8 +19,16 @@ Author: Aleks Vidmantas
 
 
 This analysis took place over only 2 days, with data coming in much more rapidly. Differences include:
+
+*Cyrus*
+
 * test
 * test
+
+
+*Cyrus* 
+quick overview of how deployment is going
+
 
 I am hesitant to draw any immediate conclusions, but the RTK Fix Rate of all transmissions, while immediately not too important, objectively improves the efficiency of the RockBLOCK Line rental. There isn't enough long-term data to determine standard variation in these statistics. This analysis is temporary and the deployment is ongoing.
 
@@ -52,13 +60,19 @@ Author: Aleks Vidmantas
 ## Aleks's Update
 Tasks Completed
 * Fixed the Wiki so images show due to a mistake on my part of deleting old repositories. The code is backed up and also exists on the main branches. I plan on moving them back to a Slide Sentinel Branch soon.
-* Found out that a loose radio tx pin could be the issue, diagnosed with the oscilloscope with the help of Isaac, not confirmed
+* Found out that a loose radio tx pin could be the issue, diagnosed with the oscilloscope with the help of Isaac, not confirmed. *Isaac recap of time spent on the radio*
 * Performed rudimentary [data analysis](#data) on the October-November deployment 
 * Performed rudimentary data analysis on Cyrus's 2-Day deployment
 * Assembling a replacement PCB for the Thanksgiving Base. Currently missing a multiplexer, searching for it, misplaced in the transfer of parts.
 * Coordinating with Shumway about potentially receiving help regarding radio
 * Made aware by Cyrus of PostProxy issues regarding transferring data from RockBLOCK to Google Sheets. On the backburner as I wrote a regex script that gets everything important.
 
+## Cyrus's Update (Pictures?)
+
+## Progress Analysis
+1. Progress regarding the Thanksgiving set is painfully slow, due to collisions of work time between Isaac and myself (Aleks) and organization. I've started assembling an inventory of all parts required for the PCB and am only missing one part (multiplexer IC). If I can't find it today I'll order one to make sure headway is made. 
+2. There is some fallout from deleting stale branches that I've been cleaning up recently. Images are fixed on Wiki and in the future, I'll ensure repositories are labeled for their designated use. I still need to write a replacement/redeploy PostProxy.
+3. I've been learning QGIS and have made progress analyzing data. Future data analysis should take less than 30 minutes. These statistics can be used to benchmark future deployments. 
 
 </details>
 
