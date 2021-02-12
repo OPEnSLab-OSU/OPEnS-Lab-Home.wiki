@@ -53,7 +53,7 @@ _A closeup of the RTK fixes, SD of 2.26cm_
 
 
  ### Week 6 Work Summary
-Author: Aleks Vidmantas
+Author: Aleks Vidmantas, Cyrus Swihart
 
 <details>
 <summary>Show More</summary>
