@@ -20,10 +20,9 @@ Author: Aleks Vidmantas
 
 This analysis took place over only 2 days, with data coming in much more rapidly. Differences include:
 
-*Cyrus*
-
-* test
-* test
+1. 10 minute wake time, 15 minutes sleep time. Goal being to get more data points in the span of a shorter time.
+2. Removed back-off counter. This means that if a handshake request fails, the rover will fall asleep for its normal time rather than doubling its sleep time.
+3. SD fail guards on the rover. If for whatever reason the SD card does not initialize, then it will not prevent the rover from functioning.
 
 
 *Cyrus* 
