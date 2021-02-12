@@ -66,7 +66,7 @@ Tasks Completed
 * Performed rudimentary data analysis on Cyrus's 2-Day deployment
 * Assembling a replacement PCB for the Thanksgiving Base. Currently missing a multiplexer, searching for it, misplaced in the transfer of parts.
 * Coordinating with Shumway about potentially receiving help regarding radio
-* Made aware by Cyrus of PostProxy issues regarding transferring data from RockBLOCK to Google Sheets. On the backburner as I wrote a regex script that gets everything important.
+* Made aware by Cyrus of PostProxy issues regarding transferring data from RockBLOCK to Google Sheets. On the backburner as I wrote a script that gets everything important.
 
 ## Cyrus's Update 
 1. Deployed the rover and base in my backyard for testing on Tuesday. The system was running with 10 minute wake time, 15 minute sleep times. Due to snow (Currently ~2 inches), I have decided to unplug the system yesterday (Thursday 2/12). I need to go to home depot and buy some putty to close up openings on the casing where wires go through. I do not want to risk water damage. It is my main objective to safely redeploy the system and start collecting data.
