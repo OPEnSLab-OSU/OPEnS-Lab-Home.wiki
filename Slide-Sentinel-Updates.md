@@ -1,7 +1,7 @@
 * ## Slide Sentinel Updates
 ---
  ### Cyrus's Data Analysis
-Author: Aleks Vidmantas
+Author: Aleks Vidmantas, Cyrus Swihart
 
 <details>
 <summary>Show More</summary>
