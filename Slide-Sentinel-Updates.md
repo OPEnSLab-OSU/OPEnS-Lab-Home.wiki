@@ -67,7 +67,11 @@ Tasks Completed
 * Coordinating with Shumway about potentially receiving help regarding radio
 * Made aware by Cyrus of PostProxy issues regarding transferring data from RockBLOCK to Google Sheets. On the backburner as I wrote a regex script that gets everything important.
 
-## Cyrus's Update (Pictures?)
+## Cyrus's Update 
+1. Deployed the rover and base in my backyard for testing on Tuesday. The system was running with 10 minute wake time, 15 minute sleep times. Due to snow (Currently ~2 inches), I have decided to unplug the system yesterday (Thursday 2/12). I need to go to home depot and buy some putty to close up openings on the casing where wires go through. I do not want to risk water damage. It is my main objective to safely redeploy the system and start collecting data.
+2. I am working on a [deployment document](https://docs.google.com/document/d/1a3Yu2YiMz-I8i7asfs6yhI7QWpkl3oOW0JIcCUYTzwk/edit?usp=sharing) detailing the events for the current deployment.
+3. Moving forward, I am going to finish documentation of the code I started a while back. Knowing I am transitioning out of the lab, I want to make the code more understandable for other people. Additionally, I will update Aleks' Uber guide with any information I find necessary.
+4. I have completed SD guards for the rover, but I will add SD guards for the base code this week. This will help Aleks test his system since his SD card holder seems to be faulty. 
 
 ## Progress Analysis
 1. Progress regarding the Thanksgiving set is painfully slow, due to collisions of work time between Isaac and myself (Aleks) and organization. I've started assembling an inventory of all parts required for the PCB and am only missing one part (multiplexer IC). If I can't find it today I'll order one to make sure headway is made. Additionally, a faulty SD card holder has greatly slowed testing.
