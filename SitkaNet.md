@@ -61,7 +61,7 @@ Version 3 will incorporate 4G networking to increase flexibility of hub sites.
 
 *  [Loom GitHub](https://github.com/OPEnSLab-OSU/Loom)
 *  [Teros 11/12 Integrator Guide](http://manuals.decagon.com/Integrator%20Guide/18224%20TEROS%2011-12%20Integrator%20Guide.pdf)
-*  [SHT-31D Temperature/Humidity Sensor](https://learn.adafruit.com/adafruit-sht31-d-temperature-and-humidity-sensor-breakout?view=all)
+*  [SHT-30 Temperature/Humidity Sensor](https://www.adafruit.com/product/4099)
 *  [MS5803-02BA Pressure Sensor](https://www.te.com/commerce/DocumentDelivery/DDEController?Action=showdoc&DocId=Data+Sheet%7FMS5803-02BA%7FB%7Fpdf%7FEnglish%7FENG_DS_MS5803-02BA_B.pdf%7FCAT-BLPS0010)
 
 ### Tutorials
