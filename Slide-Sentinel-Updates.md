@@ -1,5 +1,48 @@
 * ## Slide Sentinel Updates
 ---
+ ### Cyrus's Data Analysis
+Author: Aleks Vidmantas
+
+<details>
+<summary>Show More</summary>
+
+## Data Analysis
+| Statistic      | Value | Delta|
+| ----------- | ----------- | ----------- | 
+| Entries in Datasheet      | 79      | NA |
+| Number with complete GPS   | 68        | NA|
+| Number of complete GPS fixes   | 64       | NA|
+| Number of GPS fragments   | 4       | NA|
+| RTK Fix Rate of complete GPS Logs | 94.1% | +1.5% (Good) |
+| Overall RTK Fix Rate of all transmission | 86.1%|+14.1% (Good)|
+| SD of 64* RTK Fixes |  **2.26 cm** |+1.16cm (194% increase, Bad)|
+
+
+This analysis took place over only 2 days, with data coming in much more rapidly. Differences include:
+* test
+* test
+
+I am hesitant to draw any immediate conclusions, but the RTK Fix Rate of all transmissions, while immediately not too important, objectively improves the efficiency of the RockBLOCK Line rental. There isn't enough long-term data to determine standard variation in these statistics. This analysis is temporary and the deployment is ongoing.
+
+Below are the graphical images of the data points.
+
+![Deployment Image Overview](https://raw.githubusercontent.com/AleksVidmantas/is-banana/master/cyrusoverview.PNG)
+
+
+_The dark purple points are RTK fixes_
+
+![Deployment Image Overview](https://raw.githubusercontent.com/AleksVidmantas/is-banana/master/cyrusrtkcloseup.PNG)
+
+
+_A closeup of the RTK fixes, SD of 2.26cm_
+
+
+
+</details>
+
+***
+
+
  ### Week 6 Work Summary
 Author: Aleks Vidmantas
 
@@ -8,9 +51,14 @@ Author: Aleks Vidmantas
 
 ## Aleks's Update
 Tasks Completed
-* Fixed the Wiki so images show
-* Found out that a loose radio tx pin could be the issue, diagnosed with the oscilloscope with the help of Isaac (WIP)
+* Fixed the Wiki so images show due to a mistake on my part of deleting old repositories. The code is backed up and also exists on the main branches. I plan on moving them back to a Slide Sentinel Branch soon.
+* Found out that a loose radio tx pin could be the issue, diagnosed with the oscilloscope with the help of Isaac, not confirmed
 * Performed rudimentary [data analysis](#data) on the October-November deployment 
+* Performed rudimentary data analysis on Cyrus's 2-Day deployment
+* Assembling a replacement PCB for the Thanksgiving Base. Currently missing a multiplexer, searching for it, misplaced in the transfer of parts.
+* Coordinating with Shumway about potentially receiving help regarding radio
+* Made aware by Cyrus of PostProxy issues regarding transferring data from RockBLOCK to Google Sheets. On the backburner as I wrote a regex script that gets everything important.
+
 
 </details>
 
