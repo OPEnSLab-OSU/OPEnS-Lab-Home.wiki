@@ -70,9 +70,14 @@ Tasks Completed
 ## Cyrus's Update (Pictures?)
 
 ## Progress Analysis
-1. Progress regarding the Thanksgiving set is painfully slow, due to collisions of work time between Isaac and myself (Aleks) and organization. I've started assembling an inventory of all parts required for the PCB and am only missing one part (multiplexer IC). If I can't find it today I'll order one to make sure headway is made. 
+1. Progress regarding the Thanksgiving set is painfully slow, due to collisions of work time between Isaac and myself (Aleks) and organization. I've started assembling an inventory of all parts required for the PCB and am only missing one part (multiplexer IC). If I can't find it today I'll order one to make sure headway is made. Additionally, a faulty SD card holder has greatly slowed testing.
 2. There is some fallout from deleting stale branches that I've been cleaning up recently. Images are fixed on Wiki and in the future, I'll ensure repositories are labeled for their designated use. I still need to write a replacement/redeploy PostProxy.
 3. I've been learning QGIS and have made progress analyzing data. Future data analysis should take less than 30 minutes. These statistics can be used to benchmark future deployments. 
+[Gantt Chart](https://docs.google.com/spreadsheets/d/1xbHLdN2z_FZSx272jOsoyNOXKLUUqMIOJ8SR5AAp9Ps/edit#gid=0)
+## Going Forward
+1. The number one goal has shifted to assembling another Base PCB. Once inventory is complete, manufacturing can begin immediately with Isaac and I (Aleks).
+2. When not working on the PCB, the goal is to further test the broken one after either replacing the SD card holder or Cyrus's new code that error handles the SD Card. Potentially help from Shumway may yield a solution.
+3. Additionally, I (Aleks) need to move all the images in the wiki to a labeled repository, as well as make sure the RockBLOCK -> Sheets pipeline is back at 100%.
 
 </details>
 
