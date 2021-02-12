@@ -35,7 +35,7 @@
 * [Sap Flow Meter](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Sap-Flow-Meter)
 * [SitkaNet](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/SitkaNet)
 * [Slide Sentinel](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Slide-Sentinel)
-* [Smart Rock](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Smart-Rock)
+* [Smart Rock](https://github.com/OPEnSLab-OSU/SmartRock/wiki)
 * [Spool](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Spool)
 * [Weed Warden](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/WeedWarden)
 * [Archived Project Blogs](http://agsci-labs.oregonstate.edu/openslab/)
