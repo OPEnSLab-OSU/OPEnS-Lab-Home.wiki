@@ -25,11 +25,13 @@ This analysis took place over only 2 days, with data coming in much more rapidly
 3. SD fail guards on the rover. If for whatever reason the SD card does not initialize, then it will not prevent the rover from functioning.
 
 
-*Cyrus* 
+
 quick overview of how deployment is going
 
 
 I am hesitant to draw any immediate conclusions, but the RTK Fix Rate of all transmissions, while immediately not too important, objectively improves the efficiency of the RockBLOCK Line rental. There isn't enough long-term data to determine standard variation in these statistics. This analysis is temporary and the deployment is ongoing.
+
+Overall, the deployment has gone well so far. There were a few issues as I was getting the system started, but it seemed to be a problem with a loose connection on a jumper wire powering the GNSS board (We have experienced this issue before). Snowfall has delayed the deployment, but I will get the system running in no time.
 
 Below are the graphical images of the data points.
 
