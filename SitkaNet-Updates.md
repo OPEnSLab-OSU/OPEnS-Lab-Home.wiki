@@ -1,4 +1,7 @@
 ## SitkaNet Updates
+ ### Feb 15, 2021
+ Antennae, wiring, charger, and other materials to be sent to Sitka soon. Trip was made to the GAV4 node and consistent data was retrieved from the site. That data is now being analyzed in addition to other data points. Team is going to look into SIM card and data related issues since data usage is far higher than calculated. Focus over the next week will be on SIM card/data, rain gauge data, building a new node/hub for troubleshooting in Corvallis, and data comparisons with the USGS on the UO side of the project. Hardware X paper was submitted. Current plan is to troubleshoot from Oregon and potentially send someone to Sitka in early summer (COVID restrictions permitting).
+
  ### Feb 8, 2021
  Trip was made to the HAR6 node. Found issues with both data transfer to CSV and the node time clock. Troubleshooting continues for these issues in addition to antennae mounting, internet/ethernet, and other small technical issues. Team is considering sending 1-2 people to Alaska soon if issues cannot be resolved remotely. Currently testing a new antennae and plan to send new antennae as well as battery charging supplies to Sitka.
 
