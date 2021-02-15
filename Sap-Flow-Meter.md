@@ -38,16 +38,16 @@ System Diagram
 
 | Property  | Customer Requirement | Engineering requirement | Met? |
 | ------------- | ------------- | ------------- | ------------- |
-| Accuracy  | The system must have accurate readings | Measurements must be with 0.8 R value of a commercial probe | Yes  |
-| Affordable  | The system must be affordable | The system shall cost less than $200 | No |
-| Documentation  | The system must be well-documented | The documentation conforms to customer-provided style guide | Yes  |
-| Easily Serviceable  | The system must be easily serviceable | The SD card can be removed within 60 seconds | Yes  |
-| Low Power | system must have low power consumption | Average power consumption must be under 500mW | Yes|
-| Protrusion  | The probes should not stick out too far | Probes should not protrude more than 3cm from the tree. | No  |
+| Accuracy  | The system must have accurate readings | Measurements must be with 0.8 R value of a commercial probe | Yes: 0.88 R value  |
+| Affordable  | The system must be affordable | The system shall cost less than $200 | No: ~$310 for all tools and materials |
+| Documentation  | The system must be well-documented | The documentation conforms to customer-provided style guide | Yes: Hardwarex Article  |
+| Easily Serviceable  | The system must be easily serviceable | The SD card can be removed within 60 seconds | Yes: about 10-15 seconds  |
+| Low Power | system must have low power consumption | Average power consumption must be under 500mW | No: over 1W |
+| Protrusion  | The probes should not stick out too far | Probes should not protrude more than 3cm from the tree. | No: Housing is 1 1/2" in diameter  |
 | On a stake  | The enclosure must be high off the ground | mountable at least 50cm from the ground  | Yes  |
-| Standard Batteries  | The system must accept 12V batteries | The system must accept power input of at least 12V  | Yes  |
+| Standard Batteries  | The system must accept 12V batteries | The system must accept power input of at least 12V  | Yes: Accepts 12v  |
 | Transportable  | The system must be compact  | Can fit in a box of 50cm x 50cm x 30cm size  | Yes  |
-| Twitter updates  | The system shall post live updates to Twitter | post updates at intervals of 2 hours or less | No |
+| Twitter updates  | The system shall post live updates to Twitter | post updates at intervals of 2 hours or less | No twitter support|
 | Waterproof enclosure  | The system must be weather resistant | can be submerged under 5cm of water for 1 minute | Yes  |
 
 
