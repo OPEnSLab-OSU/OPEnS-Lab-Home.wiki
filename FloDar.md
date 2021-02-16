@@ -1,5 +1,5 @@
-# FloDar | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/FloDar-updates) | [Github](https://github.com/OPEnSLab-OSU/)
-Project Leads: Andrew Walker and Hadi Al-Agele
+# FloDar | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/FloDar-updates) | [Github](https://github.com/OPEnSLab-OSU/FloDar)
+Project Leads: Andrew Walker, Dexter Carpenter
 
 ![](https://user-images.githubusercontent.com/54047049/67241665-afed7000-f408-11e9-908b-9d27522c13aa.png)
 
@@ -11,10 +11,6 @@ The FloDar project will be using Adafruit and industrial parts in order to accom
 
 ## Objectives
 The main objective of this project if to create a water tight, easily to implement system for field sensing of flow rate, turbidity, and temperature for pipe systems.
-
-
-## Future
-This project will first be introduced in the field for data collection in areas of high erosion potential near roads and interstate highways in Oregon. This application and the analysis of the data acquired is headed by the OSU Forestry Dept. Associated Professor, Dr. Ben Leshchinsky, in association with the Oregon Department of Transportation. The areas of study will contain rain collection systems, channeling flow from collection tiles through pipes and into a central station where the Flo Dar system will be located. The information acquired from locations around Oregon will be used to create alert systems for storm events giving ODOT advanced notice of any activity associated with landslides or flooding. This early warning system will allow for safe travel due to early closures in areas of risk as well as expedite response time if such an event occurs.
 
 ## Resource & Specifications List
 
@@ -40,6 +36,14 @@ https://images-na.ssl-images-amazon.com/images/I/91CvZHsNYBL.pdf
 ### TUF-2000M Clamp-on Transducer Set-up
 https://www.youtube.com/watch?v=9Zi2DKarJZI&t=245s
 
+## Future
+This project will first be introduced in the field for data collection in areas of high erosion potential near roads and interstate highways in Oregon. This application and the analysis of the data acquired is headed by the OSU Forestry Dept. Associated Professor, Dr. Ben Leshchinsky, in association with the Oregon Department of Transportation. The areas of study will contain rain collection systems, channeling flow from collection tiles through pipes and into a central station where the FloDar system will be located. The information acquired from locations around Oregon will be used to create alert systems for storm events giving ODOT advanced notice of any activity associated with landslides or flooding. This early warning system will allow for safe travel due to early closures in areas of risk as well as expedite response time if such an event occurs.
+
+<!--
 ## Keywords
+-->
 
 ## References
+
+Old Project Lead: Hadi Al-Agele
+
