@@ -50,7 +50,7 @@ This block diagram gives an overview of the Weed Warden's hardware and some func
 | Sensor Field of View at 2 Feet | Undefined | 8.88 inch radius circle | NA | 
 | Sensor Field of View at 1 Foot | Undefined | 4.48 inch radius circle | NA |
 | Affordable  | The system must be affordable | The system shall cost less than $500 | Yes |
-| Weatherproof enclosure  | The system must be weather resistant | System is resiliant to dust and water | Yes  |
+| Weatherproof enclosure  | The system must be weather resistant | System is resilient to dust and water | Yes  |
 
 
 ## Resource List
