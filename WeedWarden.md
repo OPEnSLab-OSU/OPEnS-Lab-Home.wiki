@@ -34,11 +34,24 @@ This block diagram gives an overview of the Weed Warden's hardware and some func
 
 ### Objectives
 
-*  Optimize Code for small weeds
+* Relatively low cost (<$500) 
 
 * Add support for 12V power jack 
 
 * Add support for an array of sensors
+
+* High accuracy (>98%) 
+
+| Property  | Customer Requirement | Engineering requirement | Met? |
+| ------------- | ------------- | ------------- | ------------- |
+| Sensor Height | The sensor must go on a tractor boom or a rover | The sensor needs to work at up to 2 feet off the ground | Yes: sensor can be used at 1 or 2 foot heights | 
+| Vegetation Size | The sensor needs to detect weeds larger than a baseball | The sensor needs to detect weeds that are larger than a 3" x 3" square | -- Untested | 
+| Detects Weeds | The system must detect weeds | The sensor must recognize vegetation when under the defined conditions | Yes: detects weeds under the conditions above  |
+| Sensor Field of View at 2 Feet | Undefined | 8.88 inch radius circle | NA | 
+| Sensor Field of View at 1 Foot | Undefined | 4.48 inch radius circle | NA |
+| Affordable  | The system must be affordable | The system shall cost less than $200 | No: ~$310 for all tools and materials |
+| Documentation  | The system must be well-documented | The documentation conforms to customer-provided style guide | Yes: Hardwarex Article  |
+| Waterproof enclosure  | The system must be weather resistant | can be submerged under 5cm of water for 1 minute | Yes  |
 
 
 ## Resource List
