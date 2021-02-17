@@ -36,10 +36,6 @@ This block diagram gives an overview of the Weed Warden's hardware and some func
 
 * Relatively low cost (<$500) 
 
-* Add support for 12V power jack 
-
-* Add support for an array of sensors
-
 * High accuracy (>98%) 
 
 | Property  | Customer Requirement | Engineering requirement | Met? |
@@ -52,7 +48,15 @@ This block diagram gives an overview of the Weed Warden's hardware and some func
 | Sensor Field of View at 2 Feet | Undefined | 8.88 inch radius circle | NA | 
 | Sensor Field of View at 1 Foot | Undefined | 4.48 inch radius circle | NA |
 | Affordable | The system must be affordable | The system shall cost less than $500 | Yes |
-| Weatherproof enclosure | The system must be weather resistant | System is resilient to dust and water | Yes  |
+| Weatherproof enclosure | The system must be weather resistant | System is resilient to dust and water | Yes |
+
+### Future Objectives 
+
+* Be able to support an array of sensors
+
+* A way to check on your sensors remotely 
+
+* Advanced data postprocessing for user 
 
 
 ## Resource List
