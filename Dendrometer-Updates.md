@@ -108,7 +108,33 @@ The [Hypnos Board](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos) w
 #### Spring Plans
 For this upcoming Spring, a mechanical specialist will be on-boarded for this project and will focus on the mechanics of the system. In the meantime, we are trying to get a hold of a viable magnet supplier in order to be able to perform future tests with various magnet shapes and sizes.
 
-** Mark Huynh **
+#### Sensor Validation
+**Temperature Dependency**
+
+The new sensor that this design is integrating is an extremely high-resolution magnetic linear sensor, the [AS5311](https://ams.com/documents/20143/36005/AS5311_DS000200_2-00.pdf). According to its data sheet, along with rough in lab testing, this linear sensor is able to precisely measure linear movement with a resolution of up to ~488nm. Contrast this to the previous design, which utilized a 3048L linear potentiometer and had a precision of ~12.5 microns.
+
+Additionally, tests have indicated that the previous design had a serious temperature dependency that resulted in inaccurate readings that prevent it from being deploy-able. In response to that, lab tests were conducted with the new sensor with temperatures ranging up to 42 degrees Celsius. The results demonstrate that this magnetic sensor has an error of ~.002% within this temperature range. As can be seen in the chart below, with fluctuating temperatures and humidity, the magnetic sensor is able to output a consistent value.
+
+<p align="center">
+ <img  src="https://user-images.githubusercontent.com/63613841/106110218-4a099100-60ff-11eb-9895-611c672e3756.jpg" width="500">   
+</p>
+
+Contrast that to tests performed with the previous potentiometer design, where a slight fluctuation in temperature made a significant impact on the data outputted. Furthermore, the AS5311 magnetic sensor is less than half the price of the previous potentiometer.
+
+<p align="center">
+ <img  src="https://user-images.githubusercontent.com/46464630/78179697-7d638c80-7416-11ea-88e8-e06c0dc70443.png" width="500">   
+</p>
+
+Data from Version 1 Potentiometer Design. Temperature caused the displacement measurements to vary substantially.
+
+
+**Measurement Accuracy**
+
+The AS5311 sensor was tested for accuracy using digital calipers with 10 micron precision to move and track the motion of the magnet. The values produced by the calipers and the linear sensor were compared to ensure that the sensor was accurately recording the changing movements of the magnet. 
+
+<p align="center">
+ <img  src="https://user-images.githubusercontent.com/63613841/84579758-9f1db000-ad85-11ea-9e18-924bd6ce7d2f.png" width="500">   
+</p>
 
 </details>
 
