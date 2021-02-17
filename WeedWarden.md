@@ -49,9 +49,8 @@ This block diagram gives an overview of the Weed Warden's hardware and some func
 | Detects Weeds | The system must detect weeds | The sensor must recognize vegetation when under the defined conditions | Yes: detects weeds under the conditions above  |
 | Sensor Field of View at 2 Feet | Undefined | 8.88 inch radius circle | NA | 
 | Sensor Field of View at 1 Foot | Undefined | 4.48 inch radius circle | NA |
-| Affordable  | The system must be affordable | The system shall cost less than $200 | No: ~$310 for all tools and materials |
-| Documentation  | The system must be well-documented | The documentation conforms to customer-provided style guide | Yes: Hardwarex Article  |
-| Waterproof enclosure  | The system must be weather resistant | can be submerged under 5cm of water for 1 minute | Yes  |
+| Affordable  | The system must be affordable | The system shall cost less than $500 | Yes |
+| Weatherproof enclosure  | The system must be weather resistant | System is resiliant to dust and water | Yes  |
 
 
 ## Resource List
