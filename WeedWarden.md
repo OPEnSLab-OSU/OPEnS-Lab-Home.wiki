@@ -46,11 +46,13 @@ This block diagram gives an overview of the Weed Warden's hardware and some func
 | ------------- | ------------- | ------------- | ------------- |
 | Sensor Height | The sensor must go on a tractor boom or a rover | The sensor needs to work at up to 2 feet off the ground | Yes: sensor can be used at 1 or 2 foot heights | 
 | Vegetation Size | The sensor needs to detect weeds larger than a baseball | The sensor needs to detect weeds that are larger than a 3" x 3" square | -- Untested | 
-| Detects Weeds | The system must detect weeds | The sensor must recognize vegetation when under the defined conditions | Yes: detects weeds under the conditions above  |
+| Detects Weeds | The system must detect weeds | The sensor must recognize vegetation when under the defined height and vegetation size conditions | Yes: detects weeds under the defined conditions |
+| Accuracy | The system must be accurate | System must detect weeds 98% of the time for defined height and vegetation conditions | Untested | 
+| Save Data | Save the sensor data | Save the sensor data to a micro-SD card | Yes: All 18 wavelengths of sensor data are stored to micro-SD | 
 | Sensor Field of View at 2 Feet | Undefined | 8.88 inch radius circle | NA | 
 | Sensor Field of View at 1 Foot | Undefined | 4.48 inch radius circle | NA |
-| Affordable  | The system must be affordable | The system shall cost less than $500 | Yes |
-| Weatherproof enclosure  | The system must be weather resistant | System is resilient to dust and water | Yes  |
+| Affordable | The system must be affordable | The system shall cost less than $500 | Yes |
+| Weatherproof enclosure | The system must be weather resistant | System is resilient to dust and water | Yes  |
 
 
 ## Resource List
