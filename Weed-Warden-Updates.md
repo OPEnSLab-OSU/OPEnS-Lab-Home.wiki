@@ -1,3 +1,60 @@
+### February 17, 2021 - 2 Foot Tests with Different Types of Weeds  
+Author: **Liam Duncan** 
+<details>
+<summary>Update</summary> 
+
+#### Overview <br /> 
+This week we got some Bull Thistle, Sow thistle, and Narrow Leaf Plantain from the Lewis Brown Farm to test the sensor with. As per the requirements from last week, the weeds were cut into roughly 3" x 3" squares so that they would be about the size of a baseball. It has also been decided that the ideal height for the sensor is at 2 feet so that is where we did all our testing today. We have also started to do rolling tests to better simulate a real life scenario. This means that the cart is rolled between an area with no vegetation and an area with vegetation to simulate real life. An example of the testing setup can be found in the image below. 
+
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/Data%202.17.21/2.1%20Testing%20Setup%20Sow%20Thistle.jpg" width="850">
+
+<br />
+
+
+#### Narrow Leaf Plantain Tests  <br /> 
+The tests done with the narrow leaf plantain used the sample below that measured roughly a 3 inch square. 
+
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/Data%202.17.21/1.1%20Narrow%20Leaf%20Plantain.jpg" width="850">
+
+The results from the testing can be found in the graphs below. 
+
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/Data%202.17.21/NarrowLeafPlantainGraph.png" width="1000">
+
+The narrow leaf plantain sample was easily detected at 2 feet as can be seen in the graph above. 
+<br /> 
+
+#### Sow Thistle Tests  <br /> 
+The tests done with the Sow Thistle used the sample below. 
+
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/Data%202.17.21/2.1%20Sow%20Thistle.jpg" width="850">
+
+The results from the testing can be found in the graphs below. 
+
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/Data%202.17.21/Sow%20Thistle%20Graph%20.png" width="1000">
+
+The Sow Thistle sample was easily detected at 2 feet as can be seen in the graph above. 
+<br /> 
+
+#### Bull Thistle Tests  <br /> 
+The tests done with the Bull Thistle used the sample below. 
+
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/Data%202.17.21/3.1%20Bull%20Thistle.jpg" width="850">
+
+The results from the testing can be found in the graphs below. 
+
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/Data%202.17.21/Bull%20Thistle%20Graph%20.png" width="1000">
+
+The Bull Thistle sample was not as easily detected as the other samples at 2 feet. This may be because the sample has a slightly smaller area or it could be because of the type of weed. Further testing will need to be done to determine the exact reason for the difficulty detecting this sample. 
+<br /> 
+
+
+#### Next Steps <br /> 
+Next steps for the project include adding a 12V->5V buck converter to the system, doing some more tests with even smaller weeds, and solidifying the project documentation. 
+<br /> 
+
+
+</details>
+
 ### February 10, 2021 - 1 Foot Tests and Better Requirements 
 Author: **Liam Duncan** 
 <details>
