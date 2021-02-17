@@ -34,11 +34,11 @@ Understanding the water stress that crops are experiencing provides valuable inf
 
 _Figure 1: Shows general pattern of diurnal fluctuations in plant stems. Expected Maximum Daily Shrinkage (MDS) in grapevines is around 200um._
 
-### Board
-A Feather M0 Wifi board and Hypnos board are used to store data collected by linear magnetic sensor. Every 15 minutes, 16 samples are collected by the sensor. The average of these samples are then written to the micro SD card so there is one data point every 15 minutes. 
+### Electronics
+A Feather M0 LoRa board and [Hypnos board](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos) are used to store data collected by a linear magnetic sensor (AS5311). Every 15 minutes, 16 samples are collected by the sensor. The average of these samples are then written to the micro SD card so there is one data point every 15 minutes. Other electronics that are being used are the [SHT30](https://www.adafruit.com/product/4099) (reads temperature and humidity) and a [Neopixel LED](https://www.adafruit.com/product/1938) to warn users about the magnet's position.
 
 <p align="center">
- <img  src="https://user-images.githubusercontent.com/46464630/78180597-dd0e6780-7417-11ea-8ff3-22815db0bc02.jpg" width="600">   
+ <img  src="https://user-images.githubusercontent.com/55998145/108146037-8a11c300-7070-11eb-9dc2-e7b130155b2e.jpg" width="600">   
 </p>
 
 ### Mechanical Structure - Version 2 
@@ -49,8 +49,23 @@ The frame was built using carbon fiber planks and the magnet is held in place wi
 </p>
 
 ## Outcomes
-### Deployment at Woodhall III Vineyards (Alpine, OR)
-Two dendrometers were deployed simultaneously at an OSU research facility for 10 days starting October 3, 2020. One dendrometer was implemented on an 11-year old vine with Merlot grapes. The other was installed nearby on a Pyrex graduated cylinder (known to have no thermal expansion) to evaluate potential temperature dependency present in dendrometer data. 
+### Deployment on Camellia plant (February 3-5, 2021)
+The latest version of the Dendrometer was deployed on a camellia plant for 3 days. Despite being winter time, the dendrometer was deployed to verify the prototype's functionality with the upgraded changes from the October deployment (including pelican box, PCB design, LED indicator, and error bug tracking). 
+
+<p align="center">
+ <img  src="https://user-images.githubusercontent.com/55998145/108143994-d22ee680-706c-11eb-99a0-15fbe2a94318.png" width="700">   
+</p>
+
+_Displacement and temperature logged for each measurement_
+
+Results:
+* Consistent tracking of daily stem diameter between 15-33µm
+* Error tracking reported 0 bugs during the 3 days
+
+Overall, the results were more successful than the last deployment in which there were 0 bugs that were found in this trial compared to the October trial. This means that no measurements were excluded due to system functionality issues and all of the movements were tracked and recorded. The stem fluctuations were smaller compared to the last trial due to the time of year as well as a different plant being tested. Through this trial, more features are being planned to increase the value of the prototype such as VPD calculations as well as LoRa communication. 
+
+### Deployment at Woodhall III Vineyards (Alpine, OR; October 3-12, 2020)
+Two dendrometers were deployed simultaneously at an OSU research facility for 10 days in October 2020. One dendrometer was placed on an 11-year old vine with Merlot grapes. The other was installed nearby on a Pyrex graduated cylinder (known to have no thermal expansion) to evaluate potential temperature dependency present in dendrometer data. 
 
 <p align="center">
  <img  src="https://user-images.githubusercontent.com/63613841/105965604-7c9c8680-6038-11eb-930b-945c9fb7ac8f.png" width="700">   
@@ -64,32 +79,6 @@ Results from Woodhall Vineyard Deployment:
   * Maximum 30µm recorded movement per day on Pyrex cylinder
 
 Note: There are some initial jumps in displacement from the Dendrometer on Pyrex; the source of these jumps has not been identified. However, the measurements seem to stabilize after about 1.5 days. Additionally, gaps in the data exist from removed data values. At times, the Dendrometer recorded a serial position that did not reflect true position, which was evident because the data would jump to the beginning or end of the serial values (either 0 or 4095). To reduce noise in the graph, these values were removed. 
-
-### Sensor Validation
-**Temperature Dependency**
-
-The new sensor that this design is integrating is an extremely high-resolution magnetic linear sensor, the [AS5311](https://ams.com/documents/20143/36005/AS5311_DS000200_2-00.pdf). According to its data sheet, along with rough in lab testing, this linear sensor is able to precisely measure linear movement with a resolution of up to ~488nm. Contrast this to the previous design, which utilized a 3048L linear potentiometer and had a precision of ~12.5 microns.
-
-Additionally, tests have indicated that the previous design had a serious temperature dependency that resulted in inaccurate readings that prevent it from being deploy-able. In response to that, lab tests were conducted with the new sensor with temperatures ranging up to 42 degrees Celsius. The results demonstrate that this magnetic sensor has an error of ~.002% within this temperature range. As can be seen in the chart below, with fluctuating temperatures and humidity, the magnetic sensor is able to output a consistent value.
-
-<p align="center">
- <img  src="https://user-images.githubusercontent.com/63613841/106110218-4a099100-60ff-11eb-9895-611c672e3756.jpg" width="700">   
-</p>
-
-Contrast that to tests performed with the previous potentiometer design, where a slight fluctuation in temperature made a significant impact on the data outputted. Furthermore, the AS5311 magnetic sensor is less than half the price of the previous potentiometer.
-
-<p align="center">
- <img  src="https://user-images.githubusercontent.com/46464630/78179697-7d638c80-7416-11ea-88e8-e06c0dc70443.png" width="700">   
-</p>
-Data from Version 1 Potentiometer Design. Temperature caused the displacement measurements to vary substantially.
-
-**Measurement Accuracy**
-
-The AS5311 sensor was tested for accuracy using digital calipers with 10 micron precision to move and track the motion of the magnet. The values produced by the calipers and the linear sensor were compared to ensure that the sensor was accurately recording the changing movements of the magnet. 
-
-<p align="center">
- <img  src="https://user-images.githubusercontent.com/63613841/84579758-9f1db000-ad85-11ea-9e18-924bd6ce7d2f.png" width="700">   
-</p>
 
 ## Future
 Eventually, LoRa (Long Range Communication) will enable dendrometer data to be transmitted up to 15-20km, allowing farmers and researchers to obtain information regarding the growth of their vines without physically interacting with the system.
