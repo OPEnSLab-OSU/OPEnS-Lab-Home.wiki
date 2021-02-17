@@ -1,4 +1,14 @@
 ## Pied Piper Updates | [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Pied-Piper) | [Github](https://github.com/OPEnSLab-OSU/PiedPiper)
+### 2/16/2021 - Environmental Noise Collection
+To further accelerate development of the detection algorithm without access to live specimens, we have begun collecting samples of ambient environmental noise. These samples will be spliced onto our existing mating call audio, which will allow us to fine-tune the detection algorithm to reduce its false-positive rate.
+
+The noise is being collected from nearby English ivy (which should provide a reasonable analogue for a grapevine) under various weather conditions.
+
+**Collecting ambient environmental noise from 
+![img](https://user-images.githubusercontent.com/73308851/108275973-f69dc800-712b-11eb-81dc-9916670c194b.jpg)
+
+**Vincent Vaughn**
+
 ### 2/11/2021 - Digital Bandpass Filter Initial Results
 The initial results of the digital filter are very promising towards eliminating noise outside the target spectrum of 100-250 Hz for the system's detection algorithm. The filter was tested on White Gaussian Noise, the male treehopper mating call, and the male treehopper mating call with additive white gaussian noise. The images below show the original time and frequency domain plots of the input signal and the filtered output signal.
 
