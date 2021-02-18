@@ -1,6 +1,37 @@
 ## Dendrometer Updates
 
-### January, 2021
+### February, 2021 - Deployment Testing
+
+Author: Bryson Goto
+
+<details>
+<summary>Show More</summary>
+
+The latest version of the Dendrometer was deployed on a camellia plant for 3 days (February 3-5). Despite being winter time, the dendrometer was deployed to verify the prototype's functionality with the upgraded changes from the October deployment (including pelican box, PCB design, LED indicator, and error bug tracking). 
+
+<p align="center">
+ <img  src="https://user-images.githubusercontent.com/55998145/108143994-d22ee680-706c-11eb-99a0-15fbe2a94318.png" width="700">   
+</p>
+
+_Displacement and temperature logged for each measurement_
+
+<p align="center">
+ <img  src="https://user-images.githubusercontent.com/55998145/108287409-d6bbd380-712e-11eb-91e8-fea6476cd692.png" width="700">   
+</p>
+
+_Displacement and Vapor Pressure Deficit (VPD) showing that despite temperature changing, displacement changes with respect to VPD_
+
+Results:
+* Consistent tracking of daily stem diameter between 15-33µm
+* Error tracking reported 0 bugs during the 3 days
+
+Overall, the results were more successful than the last deployment in which there were 0 bugs that were found in this trial compared to the October trial. This means that no measurements were excluded due to system functionality issues and all of the movements were tracked and recorded. The stem fluctuations were smaller compared to the last trial due to the time of year as well as a different plant being tested. Through this trial, more features are being planned to increase the value of the prototype such as VPD calculations as well as LoRa communication. 
+
+</details>
+
+---
+
+### January, 2021 - LED Indication System / HardwareX
 
 Author: Cameron Clonch and Bryson Goto
 
@@ -13,7 +44,7 @@ The addition of an LED indication system is almost complete, save for a couple s
 
 ---
 
-### November, 2020
+### November, 2020 - PCB Design
 
 Author: Cameron Clonch, Mark Huynh, Bryson Goto
 
@@ -32,7 +63,7 @@ To improve the integration of the electronics and mechanical design, as well as 
 
 ---
 
-### August 27, 2020 
+### August 27, 2020 - Mechanical System Testing
 
 Author: Cameron Clonch
 
