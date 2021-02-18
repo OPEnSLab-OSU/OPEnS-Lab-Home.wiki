@@ -58,6 +58,12 @@ The latest version of the Dendrometer was deployed on a camellia plant for 3 day
 
 _Displacement and temperature logged for each measurement_
 
+<p align="center">
+ <img  src="https://user-images.githubusercontent.com/55998145/108287409-d6bbd380-712e-11eb-91e8-fea6476cd692.png" width="700">   
+</p>
+
+_Displacement and Vapor Pressure Deficit (VPD) showing that despite temperature changing, displacement changes with respect to VPD_
+
 Results:
 * Consistent tracking of daily stem diameter between 15-33µm
 * Error tracking reported 0 bugs during the 3 days
