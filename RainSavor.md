@@ -48,6 +48,12 @@ The PCB is small enough to be placed inside of a pelican box alongside a battery
 
 ![image](https://user-images.githubusercontent.com/47796820/104773570-1f483180-572a-11eb-9c4a-9038c75522ab.png)
 
+The following is the power budget based on the parts used on the PCB. The power budget was calculated with the assumption that every part of the system will be running full time, which will not be the case in practice. This power budget will represent the absolute worst case scenario of no deep sleep and all circuits running full time.
+
+![image](https://user-images.githubusercontent.com/47796820/108552691-8071a080-72a6-11eb-9aa1-09702a4e90df.png)
+
+An additional power budget will be ran with the same parameters (full time running) with a power supply measuring how much current is being drawn by the system. 
+
 
 ### Temperature Sensing
 There are a couple options for temperature sensing for a system like this and this can still be updated for future implementations. The main argument lies between using a thermistor or a thermocouple for temperature measurements. This system uses a thermocouple for a couple of reasons. The first is the dimensions of the sensor itself. The thermocouple has a small metal rod at the end of the wire with the tip sensing rather than the whole rod. In comparison the thermistor is a silicon rod that senses with the entire rod. Since the amount of fluid being probed is very small it wouldn’t be feasible to submerge the entire thermistor, the thermocouple makes the physical aspect of sensing much simpler. Each type also has different supporting circuitry. The thermocouple is more complicated with an entire breakout board being connected while the thermistor only requires a resistor in a voltage divider layout. The advantage on size and ease of implementation belongs to the thermistor for the minimal space. Unfortunately, there is an additional downside to the thermistor where the resistor changes value dependent on the temperature as well, which is difficult to fix in software. The thermocouple doesn’t have this challenge as the breakout board handles everything already and uses a cold solder as a temperature control point and varies much less than a thermistor. We decided it was worth the added complexity and space to have the thermocouple and greater temperature accuracy. Below are some temperature tests of the two methods that helped us come to this decision.
