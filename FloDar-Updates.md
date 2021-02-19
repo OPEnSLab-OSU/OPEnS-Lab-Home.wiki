@@ -1,11 +1,41 @@
 # FloDar Updates
 ---
 
+
 ### [Current Gantt Chart](https://docs.google.com/spreadsheets/d/1TNkQBXQy0qusBkv9vE0QN-KX5LpCrWjgkfWWk5THLzs/edit#gid=0)
 
 ### Current Project Phase: Lab/Field Testing
 
 ***
+
+ 
+### February 18 - Timing Fixes and Tests 
+
+Author: Andrew Walker
+ 
+*  Learning from Field Tests
+*  Update Hypnos Timing Software
+*  Running Tests to Understand Sensing Errors
+
+<details>
+<summary>Show More</summary>
+
+### Description
+
+After receiving the data from the field, there appeared to be two problems: 1) The recorded timing was off as well as the timing intervals & 2) The USFM was not reporting the flow correctly. (Figure 1) To replicate the errors shown in the field, an in lab test was run for a few hours. (Figure 2) It appeared that the timing was correct but that inaccurate flow was recorded for odd periods of time. For diagnosis of the first problem, it was found that the software for the Hypnos was not completely up to date. This was a rather simple fix and after working with Martin of the SmartRock Project, the timing was fixed. Another test was run for a full battery cycle to see if the patterns of inaccuracy became more regular over a longer period of time. However, the test showed that it was not until the the very end of the battery's life that the inaccuracies occurred. (Figure 3) It appears that keeping the battery above a certain level is necessary for proper data recording, something we hope the solar system we are planning to implement will remedy.
+
+<img align="center" src="https://user-images.githubusercontent.com/54047049/108457736-07336880-7228-11eb-9d08-b3ffb732062e.JPG">
+Figure 1: First Field Test Data Graph
+
+<img align="center" src="https://user-images.githubusercontent.com/54047049/108457766-0dc1e000-7228-11eb-8320-85789c8b7b41.JPG">
+Figure 2: Replication Test Data Graph
+
+<img align="center" src="https://user-images.githubusercontent.com/54047049/108457742-0a2e5900-7228-11eb-9fd8-3c914220e343.JPG">
+Figure 3: Full Battery Test Data Graph
+</details>
+
+
+---
 
 ### January 13, 2021 - Accuracy Testing
 
