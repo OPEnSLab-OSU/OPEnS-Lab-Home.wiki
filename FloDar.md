@@ -45,5 +45,7 @@ This project will first be introduced in the field for data collection in areas 
 
 ## References
 
+Email us at walkera6@oregonstate.edu (Andrew) or carpende@oregonstate.edu (Dexter)
+
 Old Project Lead: Hadi Al-Agele
 
