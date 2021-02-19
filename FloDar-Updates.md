@@ -1,4 +1,5 @@
-# FloDar Updates
+# FloDar Updates | [GitHub](https://github.com/OPEnSLab-OSU/FloDar) | [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/FloDar)
+
 ---
 
 
