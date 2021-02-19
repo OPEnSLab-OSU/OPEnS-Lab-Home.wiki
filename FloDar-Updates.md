@@ -9,6 +9,37 @@
 
 ***
 
+### February 18 - Transducer Casing CAD
+
+Author: Dexter Carpenter
+
+* Re-did the CAD file for Transducer Casing
+* Casing is for 3/4" PVC Pipe
+* CAD File is Easily Modifiable 
+
+<details>
+<summary>Show More</summary>
+
+### Description
+
+We wanted to increase the flow rate through the pipe, so we decreased the diameter to the smallest feasible. The smallest we found that still worked with the transducers that were are currently using was 3/4". The transducer spec sheet (see our [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/FloDar)) rates the diameter of the pipe to be between 15mm and 200mm (0.590551" to 7.87402"). The Transducer needs to have decent contact with the pipe for at least 13.5mm (0.5314961"). For pipes with small diameters, in order to get closer to the 13.5mm we would have to create a flat surface on the pipe via milling a part of it flat so the transducer could have better contact and get a more accurate reading. It is possible to have the transducer contact the full 13.5mm on a 1/2" pipe, however doing so leaves only a few thousandths of the pipe's wall felt, and so we went with a more comfortable 50 thousandths with a 3/4" pipe.
+
+In design, the casing is much the same as the pervious version as seen below. I re-did the CAD entirely since it was easier for me than modifying the already existing design. Some key differences are obviously the pipe diameter, and the distance between the transducers (currently a work in progress). Most everything else is the same or similar.
+
+### Old:
+
+<img align="center" src="https://user-images.githubusercontent.com/19594085/108473526-fe03c500-7242-11eb-88de-eb253133bdaa.PNG">
+
+<br />
+<br />
+
+### New:
+
+<img align="center" src="https://user-images.githubusercontent.com/19594085/108473622-1c69c080-7243-11eb-9461-fe93d574cf5e.PNG">
+
+</details>
+
+---
  
 ### February 18 - Timing Fixes and Tests 
 
