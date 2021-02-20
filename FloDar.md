@@ -17,7 +17,7 @@ The main objective of this project if to create a water tight, easily to impleme
 | Sensor/Part        | Voltage   | "On" Amperage Use     | "Sleep" Amperage Use | Units of Measurement | Technical Accuracy | Lab Tested Accuracy |
 |--------------------|-----------|-----------------------|----------------------|----------------------|--------------------|---------------------|
 | TUF-2000M          | 12        | 120/85 mA          |          0           |         Flow (LPM)   |          <1%       |Varies from 25%-1.5%*|
-| DF Robot Turbidity | 5         |       N/A                |   N/A                   |          NTU         |  Not Stated        | Qualitative*        |
+| DFRobot SKU SEN0189| 5         |       N/A                |   N/A                   |          NTU         |  Not Stated        | Qualitative*        |
 | Thermocouple       | 3.3       |          N/A             |      N/A                |   °C                 |    ±2°C to ±6°C    |*                    | 
 | Hypnos             | 3.3, 5    | 17 mA         |      3mA    |           N/A        |    N/A             | N/A                 |
 | ADS1115            | 3.3       |N/A|N/A|N/A|N/A|N/A|
