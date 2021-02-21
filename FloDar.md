@@ -26,10 +26,11 @@ The main objective of this project if to create a water tight, easily to impleme
 *Still Testing
 
 ### Circuit
-![](https://user-images.githubusercontent.com/54047049/105549289-a3b02c80-5cb5-11eb-9c44-f3d4a0efc9d8.jpg)
+![FloDarCircuitHalf](https://user-images.githubusercontent.com/19594085/108612363-02dc8c00-739d-11eb-97a5-a256e448357e.png)
 
-### TUF-2000M Technical Manual
-https://images-na.ssl-images-amazon.com/images/I/91CvZHsNYBL.pdf
+[Full Size Image](https://user-images.githubusercontent.com/19594085/108612331-93ff3300-739c-11eb-869c-2202ce819be4.png) (1980x1506)
+
+[Half Size](https://user-images.githubusercontent.com/19594085/108612363-02dc8c00-739d-11eb-97a5-a256e448357e.png) (990x753)
 
 ## Tutorials
 
@@ -45,6 +46,8 @@ This project will first be introduced in the field for data collection in areas 
 -->
 
 ## References
+
+[TUF-2000M Technical Manual](https://images-na.ssl-images-amazon.com/images/I/91CvZHsNYBL.pdf)
 
 Email us at walkera6@oregonstate.edu (Andrew) or carpende@oregonstate.edu (Dexter)
 
