@@ -1,4 +1,8 @@
 ## SitkaNet Updates
+
+ ### Feb 22, 2021
+ Antennae testing went well and new antennae has a much better signal strength than previous. OPEnS team is continuing to work on testing the router connectivity and issues as well as node to hub connections. New hub and node currently being built. Team discussed issues relating to SD card logging from data found at GAV site. 4 hour period of no logging during which there were 100 tips from the tipping bucket. Investigating whether that issue is related to excessive rainfall that occurred on that day. This is a recurring issue, but not one that impacts the overwhelming majority of the data.
+
  ### Feb 15, 2021
  Antennae, wiring, charger, and other materials to be sent to Sitka soon. Trip was made to the GAV4 node and consistent data was retrieved from the site. That data is now being analyzed in addition to other data points. Team is going to look into SIM card and data related issues since data usage is far higher than calculated. Focus over the next week will be on SIM card/data, rain gauge data, building a new node/hub for troubleshooting in Corvallis, and data comparisons with the USGS on the UO side of the project. Hardware X paper was submitted. Current plan is to troubleshoot from Oregon and potentially send someone to Sitka in early summer (COVID restrictions permitting).
 
