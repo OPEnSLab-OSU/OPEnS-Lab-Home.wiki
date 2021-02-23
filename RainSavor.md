@@ -82,22 +82,25 @@ If an even greater resolution is required the larger 100k ohm version of the res
 
 ![image](https://user-images.githubusercontent.com/47796820/104778648-8ff34c00-5732-11eb-839f-43e0ceec7ec0.png)
 
-### Electrical Characeristics
+### Electrical Characteristics
 #### Timing Diagrams
 With the system going in and out of deep sleep mode the timing to get the oscillating circuit up to the correct frequency will be important. If data is taken while the signal isn't ready the data may be inaccurate. This can be fixed by waiting a set amount of time before the data is sampled. In order to find out how long this wait time needs to be an oscilloscope can be used to find out how long the setup time is for the oscillating wave to match the sinusoidal wave. This is scoped out to the waveform below. This is easily by setting a trigger to catch the rising voltages and probing the sensor connection while the microcontroller/hypnos stack supplies power to the EC circuit. 
-
-![image](https://user-images.githubusercontent.com/47796820/106326247-03b44f00-6231-11eb-87d9-d07d639e1400.png)
+<p align="center">
+ <img  src="https://user-images.githubusercontent.com/47796820/106326247-03b44f00-6231-11eb-87d9-d07d639e1400.png" width="250">   
+</p>
 
 The voltage division shown is 500mV per div, with the peak voltage at the start of the wave being 1 volt. The time division is 200 microseconds per div. The start of the signal is obviously not what we want when taking a measurement, the signal must reach a steady oscillation first. This oscillation becomes steady about 500 microseconds after the signal powers on, or about half of a millisecond. This is such a short amount of time that the software may not even need to have a delay introduced. To be safe a minimal delay of 1 millisecond can be incorporated to ensure the signal is ready for measurement. This is good to know for system development and fortunately this timing difference is quite inconsequential. 
 
 ### Interesting Waveforms
 Through this wiki page data will show the sensor reading maximum values for seemingly no reason as no changes in the physical system happen when these outliers occur. The signal of this event will be shown here. First, the nominal waveform for correct operation is shown, which guarantees correct operation of the sensor. 
-
-![image](https://user-images.githubusercontent.com/47796820/106326762-d916c600-6231-11eb-8a0b-193408cdd1e6.png)
+<p align="center">
+ <img  src="https://user-images.githubusercontent.com/47796820/106326762-d916c600-6231-11eb-8a0b-193408cdd1e6.png" width="250">   
+</p>
 
 The wave has a very consistent sinusoidal waveform at consistent voltages and the correct frequency of about 1.6kHz. In comparison, the following is the voltage waveform of the same node (siphon connection) during one of these outlier events. 
-
-![image](https://user-images.githubusercontent.com/47796820/106326967-390d6c80-6232-11eb-8ae3-d17d7e6c9829.png)
+<p align="center">
+ <img  src="https://user-images.githubusercontent.com/47796820/106326967-390d6c80-6232-11eb-8ae3-d17d7e6c9829.png" width="250">   
+</p>
 
 There's a lot happening in this signal and is very different from what is expected of the system. First of all, the peak voltage is quite a bit higher, over 2x the amplitude. Unlike a normal sinusoidal wave, the troughs have a saddle-like shape with two low peak voltages before returning to a traditional sinusoid for the upper half of the amplitude. This effect happens in every period of the signal. The other strange difference is what the signal is showing. It has a very visual sinusoidal like wave as an envelope signal for another much faster signal. This inner signal operates at 144kHz, almost exactly 9 times faster than the wanted oscillation speed. This is all very strange behavior and I am not sure what the cause is. The fast signal oscillation leads me to believe an impedance mismatch is causing reflection in the signal, essentially making copies of the same waveform overlying each other to create this signal. More testing will need to be done to find the cause of this behavior. 
 
