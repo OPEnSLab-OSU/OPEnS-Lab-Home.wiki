@@ -1,4 +1,9 @@
 ## RainSavor Updates
+### January, 2021
+
+![image](https://user-images.githubusercontent.com/47796820/106319146-d44c1500-6225-11eb-8988-4c0927cee715.png)
+
+The weekend of 1/30/2021 begins the day long tests. Rain is forecasted during this time period. Later in the week multi day tests will start. While these tests are operating any gathered data will be analyzed for performance, verification, and debugging purposes. All documentation, including operations guides, will be made or completed while these tests are in progress.
 
 ### January, 2021
 The siphon design has been adapted to fit the Davis Instruments funnel and the electronics are almost complete. We are preparing to conduct field tests in a couple locations around the Oregon State University campus. During these tests, we will also experiment with mounting systems to determine the most effective method for final deployment. 
