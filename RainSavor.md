@@ -3,12 +3,6 @@ Project Leads: Cameron Clonch and Cameron Whitlow
 
 ## Overview
 Working with Dr. Catalina Segura and the OSU Department of Forestry, a rainwater collection system is being developed to test the electrical conductivity of rainwater during storms in Oregon.
-
-### Current Timeline
-
-![image](https://user-images.githubusercontent.com/47796820/106319146-d44c1500-6225-11eb-8988-4c0927cee715.png)
-
-The weekend of 1/30/2021 begins the day long tests. Rain is forecasted during this time period. Later in the week multi day tests will start. While these tests are operating any gathered data will be analyzed for performance, verification, and debugging purposes. All documentation, including operations guides, will be made or completed while these tests are in progress.
 																																	
 ### Description 
 Using a cup and siphon design, 5mL of rain water will be collected and then released every 1mm of rainfall (about once every 15 minutes), with electrical conductivity measurements taken of the rain prior to the water's release. The data will be used to evaluate how conductive storm water is, indicating a presence of various minerals from the ocean and/or other nearby relevant geological sites.
