@@ -21,13 +21,14 @@ Using a cup and siphon design, 5mL of rain water will be collected and then rele
 ### Mechanical Design
 The system of the cup and siphon relies on gravity and potential energy to "push" the water out. Fluid behavior retains pressure throughout the entire volume. Once the maximum fluid height is reached, which is when the height of the fluid in the container and the maximum siphon height match, the fluid is able to flow downward, to a lower pressure (like water flowing down a mountain). The siphon now behaves like a vacuum since there is nothing to break the flow of the fluid until air is able to enter. However, air can't enter the siphon until all of the fluid has been removed and the base of the siphon is exposed. 
 <p align="center">
- <img  src="https://user-images.githubusercontent.com/63613841/87632908-306aa400-c6ef-11ea-8a86-66b931c7a3ef.png" width="300">   
+ <img  src="https://user-images.githubusercontent.com/63613841/87632908-306aa400-c6ef-11ea-8a86-66b931c7a3ef.png" width="250">   
 </p>
 
 ### 3D Printed Reservoir and Siphon
 The current design employs the Form 2 printer with SLA resin to create a see-through mechanism that enables the user to observe water passing through the system. The siphon drains at increments of approximately 5mL of water collection. Water is collected by way of funnel, then stored in a small reservoir, where the electrical conductivity is able to be measured; the water simultaneously fills a small siphon connected to the reservoir. The siphon also houses the interrupt probes, which trigger electrical conductivity readings just before a draining event occurs.
-
-![5mL Ramp Woo Low Flow v8](https://user-images.githubusercontent.com/63613841/104225475-48e81c80-53fb-11eb-861f-d69a3ce509d5.jpg)
+<p align="center">
+ <img  src="https://user-images.githubusercontent.com/63613841/104225475-48e81c80-53fb-11eb-861f-d69a3ce509d5.jpg" width="250">   
+</p>
 
 ### Housing
 The funnel/reservoir/siphon trio will be contained in a frame used in the Davis Instruments Rain Gauge (which includes a mechanism for keeping debris out of the system). This aspect of the technology is currently being designed. All electronics will be kept inside a Pelican box, which is a weatherproof storage system that will protect everything from getting damaged. The mechanical and electrical design will be connected by way of CAT5 cables between the funnel setup (outside the Pelican) and electronics (inside the Pelican). 
