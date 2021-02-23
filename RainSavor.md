@@ -57,14 +57,17 @@ As explained above, JST connectors lead all signals into the board. There are on
 The main job of the electrical system is to measure the EC value of the water and log it on the SD card. The value measured by this circuitry is directly related to the conductivity of the water in the siphon. Some of the circuitry on the PCB is there to better tune the range and measurements of these readings and can be utilized on a project by project basis. The tuning resistor can be set as a ratio of 10k or 100k ohms depending on which circuit is being used.  Calibration will be required for each set PCB as inherent small variations of component values may have an effect on the EC measurement. The calibration will be used to set this resistor value and find the correct equation for translating the results once the data is collected. 
 
 All of the tuning for the EC sensor is done using stock solutions. Each PCB will have slight variations but the same behavior should be observable. The first major test and comparison of the system is verification against the initial calibration data against these stock solutions. The next two graphs show a curve with generic probes and a curve with the RainSavor siphon. These curves are expected and similar data should be seen for this sensor. 
-
-![image](https://user-images.githubusercontent.com/47796820/104777081-f4f97280-572f-11eb-913b-2e04f1674194.png)
-
-![image](https://user-images.githubusercontent.com/47796820/104777128-06427f00-5730-11eb-93db-86e8b16537c0.png)
+<p align="center">
+ <img  src="https://user-images.githubusercontent.com/47796820/104777081-f4f97280-572f-11eb-913b-2e04f1674194.png" width="300">   
+</p>
+<p align="center">
+ <img  src="https://user-images.githubusercontent.com/47796820/104777128-06427f00-5730-11eb-93db-86e8b16537c0.png" width="300">   
+</p>
 
 Looking at siphon measurements, the resolution of the data is a poor fit for the system expectations. Our specifications detail that the range of measured EC is between 0 and 100 uS/cm whish has a very small range of readings from the initial measurements. The highest value shown is an EC value that is very outside the expected range. Better utilizing the tuning variable resistor will help to give a much larger resolution. There are two variable resistors that can be used between the 10k ohm and 100kohm base. The next graph will show the 10k ohm range on 100 uS solution, showing a linear relationship between the increased resistor tuning and the EC measurement. 
-
-![image](https://user-images.githubusercontent.com/47796820/104777817-3b030600-5731-11eb-956c-98eb5a96d22e.png)
+<p align="center">
+ <img  src="https://user-images.githubusercontent.com/47796820/104777817-3b030600-5731-11eb-956c-98eb5a96d22e.png" width="300">   
+</p>
 
 This resistor sets the upper value of our circuit and since our high end if 100 uS it is useful to increase this value as high as possible. Since the maximum reading of the sensor is around 13000 there is still lots of room to use, allowing for good use of the larger tuning resistor value.
 
