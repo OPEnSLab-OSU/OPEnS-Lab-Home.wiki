@@ -27,7 +27,15 @@ The sample is then "Planted" in the square of dirt and the cart with the Weed Wa
 
 
 #### Performing the Tests <br /> 
-Once the setup is finished the tests can be performed. 
+Once the setup is finished the tests can be performed. To perform the tests the steps below must be followed: 
+
+1. Position the Weed Warden above the dirt with no vegetation in view below the sensor. 
+2. Turn on the Weed Warden and wait for roughly 30 seconds while the system calibrates (if the buzzer is hooked up to the system the Weed Warden will beep loudly for 5 seconds when the calibration is done). 
+3. Now that the calibration is done, the cart can be rolled over the grass sample to trigger the 5V/12V relay.
+4. If the cart is rolled back and forth over the sample, and the NDVIB value is plotted it will generate a graph similar to the one seen below. 
+
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures%20and%20Data/Data%202.23.21%20replicable%20test/Screenshot%20of%2012%20Inch%20Test%201%20.png" width="850"> 
+
 <br /> 
 
 
