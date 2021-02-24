@@ -38,7 +38,7 @@ _Figure 1: Shows general pattern of diurnal fluctuations in plant stems. Expecte
 A Feather M0 LoRa board and [Hypnos board](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos) are used to store data collected by a linear magnetic sensor (AS5311). Every 15 minutes, 16 samples are collected by the sensor. The average of these samples are then written to the micro SD card so there is one data point every 15 minutes. Other electronics that are being used are the [SHT30](https://www.adafruit.com/product/4099) (reads temperature and humidity) and a [Neopixel LED](https://www.adafruit.com/product/1938) to warn users about the magnet's position.
 
 <p align="center">
- <img  src="https://user-images.githubusercontent.com/55998145/108146037-8a11c300-7070-11eb-9dc2-e7b130155b2e.jpg" width="600">   
+ <img  src="https://user-images.githubusercontent.com/55998145/108146037-8a11c300-7070-11eb-9dc2-e7b130155b2e.jpg" width="250">   
 </p>
 
 ### Mechanical Structure - Version 2 
