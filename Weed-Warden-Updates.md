@@ -1,3 +1,44 @@
+### February 24, 2021 - Consistent 16" and 12" Tests That Can be Replicated  
+Author: **Liam Duncan** 
+<details>
+<summary>Update</summary> 
+
+#### Overview <br /> 
+This week the goal was to do tests at 12" and 16" that can be easily replicated by someone else who is trying to use the Weed Warden. The method to make the test as replicable as possible was to get a bag of Potting soil and spread it to make a consistent dirt surface that is 4' x 7' and to use a measured grass vegetation sample. 
+<br />
+
+#### Setup <br /> 
+
+The first step is to spread the dirt to make a 4' x 7' square. A picture of this is in the figure below. 
+
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures%20and%20Data/Data%202.23.21%20replicable%20test/Dirt%20Picture%20No%20Cart.jpg" width="850">
+
+Next step is to make a consistent vegetation sample for the user. The type of vegetation chosen for this was common grass because it is available for most people.  The grass was cut and zip tied in the middle to make a sample that is about a 3" diameter when looking at it from above. Some pictures with measurements are found below. 
+
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures%20and%20Data/Data%202.23.21%20replicable%20test/Grass%20Picture%20Horizontal.jpg" width="850">
+
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures%20and%20Data/Data%202.23.21%20replicable%20test/Grass%20Picture%20Vertical.jpg" width="850"> 
+
+The sample is then "Planted" in the square of dirt and the cart with the Weed Warden is set up at the desired height so that the entire setup looks like the picture below. 
+
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures%20and%20Data/Data%202.23.21%20replicable%20test/Full%20setup%20Picture%201.jpg" width="850"> 
+
+<br />
+
+
+#### Performing the Tests <br /> 
+Once the setup is finished the tests can be performed. 
+<br /> 
+
+
+
+#### Next Steps <br /> 
+Next steps for the project include adding a 12V->5V buck converter to the system, doing some more tests with even smaller weeds, and solidifying the project documentation. 
+<br /> 
+
+
+</details>
+
 ### February 17, 2021 - 2 Foot Tests with Different Types of Weeds  
 Author: **Liam Duncan** 
 <details>
@@ -6,7 +47,7 @@ Author: **Liam Duncan**
 #### Overview <br /> 
 This week we got some Bull Thistle, Sow thistle, and Narrow Leaf Plantain from the Lewis Brown Farm to test the sensor with. As per the requirements from last week, the weeds were cut into roughly 3" x 3" squares so that they would be about the size of a baseball. It has also been decided that the ideal height for the sensor is at 2 feet so that is where we did all our testing today. We have also started to do rolling tests to better simulate a real life scenario. This means that the cart is rolled between an area with no vegetation and an area with vegetation to simulate real life. An example of the testing setup can be found in the image below. 
 
-<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/Data%202.17.21/2.1%20Testing%20Setup%20Sow%20Thistle.jpg" width="850">
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures%20and%20Data/Data%202.17.21/2.1%20Testing%20Setup%20Sow%20Thistle.jpg" width="850">
 
 <br />
 
@@ -14,11 +55,11 @@ This week we got some Bull Thistle, Sow thistle, and Narrow Leaf Plantain from t
 #### Narrow Leaf Plantain Tests  <br /> 
 The tests done with the narrow leaf plantain used the sample below that measured roughly a 3 inch square. 
 
-<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/Data%202.17.21/1.1%20Narrow%20Leaf%20Plantain.jpg" width="850">
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures%20and%20Data/Data%202.17.21/1.1%20Narrow%20Leaf%20Plantain.jpg" width="850">
 
 The results from the testing can be found in the graphs below. 
 
-<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/Data%202.17.21/NarrowLeafPlantainGraph.png" width="1000">
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures%20and%20Data/Data%202.17.21/NarrowLeafPlantainGraph.png" width="1000">
 
 The narrow leaf plantain sample was easily detected at 2 feet as can be seen in the graph above. 
 <br /> 
@@ -26,11 +67,11 @@ The narrow leaf plantain sample was easily detected at 2 feet as can be seen in 
 #### Sow Thistle Tests  <br /> 
 The tests done with the Sow Thistle used the sample below. 
 
-<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/Data%202.17.21/2.1%20Sow%20Thistle.jpg" width="850">
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures%20and%20Data/Data%202.17.21/2.1%20Sow%20Thistle.jpg" width="850">
 
 The results from the testing can be found in the graphs below. 
 
-<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/Data%202.17.21/Sow%20Thistle%20Graph%20.png" width="1000">
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures%20and%20Data/Data%202.17.21/Sow%20Thistle%20Graph%20.png" width="1000">
 
 The Sow Thistle sample was easily detected at 2 feet as can be seen in the graph above. 
 <br /> 
@@ -38,11 +79,11 @@ The Sow Thistle sample was easily detected at 2 feet as can be seen in the graph
 #### Bull Thistle Tests  <br /> 
 The tests done with the Bull Thistle used the sample below. 
 
-<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/Data%202.17.21/3.1%20Bull%20Thistle.jpg" width="850">
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures%20and%20Data/Data%202.17.21/3.1%20Bull%20Thistle.jpg" width="850">
 
 The results from the testing can be found in the graphs below. 
 
-<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/Data%202.17.21/Bull%20Thistle%20Graph%20.png" width="1000">
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures%20and%20Data/Data%202.17.21/Bull%20Thistle%20Graph%20.png" width="1000">
 
 The Bull Thistle sample was not as easily detected as the other samples at 2 feet. This may be because the sample has a slightly smaller area or it could be because of the type of weed. Further testing will need to be done to determine the exact reason for the difficulty detecting this sample. 
 <br /> 
@@ -68,13 +109,13 @@ Some Highlights from this week include running some tests at 1 foot off the grou
 #### 1 Foot Tests <br /> 
 
 The picture below shows the sample 5-inch piece of grass that was used to do the 1-foot tests. 
-<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/5inchBundlePic.jpg" width="850">
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures%20and%20Data/5inchBundlePic.jpg" width="850">
 
 This picture shows the testing setup for the Weed Warden at 1 foot off the ground. 
-<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/1FootSetup.jpg" width="850">
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures%20and%20Data/1FootSetup.jpg" width="850">
 
 The Final picture is the graph generated from the 1-foot testing showing that Weed Warden has the capability for detecting small weeds when it is closer to the ground. On the graph, the grey line represents the NDVI indicator line, the green lines represent the presence of vegetation underneath the sensor, and the orange and blue lines represent thresholds for classifying the sample as vegetation. Simply put, if the grey line crosses the blue line or orange line then the Weed Warden will classify it as vegetation. 
-<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/5inch1foot.png" width="1200">
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures%20and%20Data/5inch1foot.png" width="1200">
 <br /> 
 
 #### Requirments Update <br /> 
@@ -111,7 +152,7 @@ Since the last update, the graphs of the data have been revised to better show t
 
 #### Graphs! <br /> 
 
-<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/3ft_LRG.png" width="850">
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures%20and%20Data/3ft_LRG.png" width="850">
 
 The graph above shows testing data with the sensor at 3 feet off the ground using a large bundle of grass. The NDVI value from the spectral sensor is in grey, the threshold value in blue, and the grass indicator in green. This graph represents the information much better than previous graphs by adding the threshold calibration value and the grass indicator so that the accuracy of the model can be observed. 
 <br /> 
@@ -134,11 +175,11 @@ The idea behind this is that the spectral sensor is sensitive to changes in ligh
 
 #### Testing <br /> 
 
-<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/NDVI_Values_2Ft_Large_Graph.png" width="850">
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures%20and%20Data/NDVI_Values_2Ft_Large_Graph.png" width="850">
 
 The graph above shows testing data with the sensor 2 feet above the ground. The high points on the graph are when a bundle of grass was placed under the sensor and the low points are when there was no grass under the sensor. This data is promising for the future of Weed Warden because the difference between grass and no grass are clearly defined. This is an ideal dataset and not all dataset are this well defined. 
 
-<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/3Ft_Small_3.png" width="850">
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures%20and%20Data/3Ft_Small_3.png" width="850">
 
 The System is not perfect. As can be seen in the picture above, the NDVI values are not always clearly high or low. This could be due to a number of factors such as the effective area of the sensor at 3 feet, interference from moving the grass bundle in and out of the field of view of the sensor, or changes in environment because this data was taken while it was raining. A more consistent testing procedure should be developed to eliminate as many external factors as possible. Also the effective area of the sensor should be tested at three feet and at 2 feet. 
 <br /> 
