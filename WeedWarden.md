@@ -32,6 +32,7 @@ This block diagram gives an overview of the Weed Warden's hardware and some func
 <img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures%20and%20Data/Weed%20Warden%20Block%20Diagram.png" align = "center" width="1000">
 
 
+
 ### Objectives
 
 * Relatively low cost (<$500) 
