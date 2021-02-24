@@ -2,7 +2,7 @@
 
 Project Leads: **Kamron Ebrahimi** (ebrahimk@oregonstate.edu) and **Blake Hudson** (hudsonbl@oregonstate.edu)
 
-![AGU Poster](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Diagrams/AGU%20Slide%20Sentinel%202019%20FINAL%20.png)
+![AGU Poster](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/master/Documentation/Photos/Diagrams/AGU%20Slide%20Sentinel%202019%20FINAL%20.png)
 
 ## Overview
 
@@ -52,7 +52,7 @@ Recent investments in satellite infrastructure by the EU (Galileo), China (Beido
 All satellites send data over the L band of the radio spectrum (one to two GHz). This band is further sub-divided into three smaller "slices" each about 2 MHz wide over which same satellite signals are simultaneously transmitted. 
 
 
-![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/feature/photoHosting/Documentation/Photos/Hardware/GNSSfrequency.png)
+![](https://github.com/OPEnSLab-OSU/SlideSentinel/blob/master/Documentation/Photos/Diagrams/GNSSfrequency.png)
 
 #### Receivers Currently Being Tested
 
