@@ -12,7 +12,7 @@ The system uses the normalized difference vegetation index (NDVI) to measure the
 
 **Picture of the Weed Warden:**
 
-<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/Physical_Picture.jpg" align = "center" width="500">
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures%20and%20Data/Physical_Picture.jpg" align = "center" width="500">
 
 
 ### General Description
@@ -21,7 +21,7 @@ Weed Warden consists of a spectroscopy sensor, OPEnS Lab Hypnos Board, 5V batter
 
 A graph of typical Weed Warden operation can be found below. 
 
-<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/3ft_LRG.png" align = "center" width="1000">
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures%20and%20Data/3ft_LRG.png" align = "center" width="1000">
 
 The Graph above shows the NDVI value pulled from the sensor in grey, the threshold value in blue, and the presence of grass in green. When the NDVI value (grey) crosses the threshold value (blue) the 12V relay will be triggered.  
 
@@ -29,7 +29,7 @@ The Graph above shows the NDVI value pulled from the sensor in grey, the thresho
 
 This block diagram gives an overview of the Weed Warden's hardware and some functionality. 
 
-<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures/Weed%20Warden%20Block%20Diagram.png" align = "center" width="1000">
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures%20and%20Data/Weed%20Warden%20Block%20Diagram.png" align = "center" width="1000">
 
 
 ### Objectives
