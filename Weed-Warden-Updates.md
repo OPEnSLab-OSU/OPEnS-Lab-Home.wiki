@@ -34,16 +34,9 @@ Once the setup is finished the tests can be performed. To perform the tests the 
 3. Now that the calibration is done, the cart can be rolled over the grass sample to trigger the 5V/12V relay.
 4. If the cart is rolled back and forth over the sample, and the NDVIB value is plotted it will generate a graph similar to the one seen below. 
 
-<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures%20and%20Data/Data%202.23.21%20replicable%20test/Screenshot%20of%2012%20Inch%20Test%201%20.png" width="850"> 
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures%20and%20Data/Data%202.23.21%20replicable%20test/Screenshot%20of%2012%20Inch%20Test%201%20.png" width="1500"> 
 
 <br /> 
-
-
-
-#### Next Steps <br /> 
-Next steps for the project include adding a 12V->5V buck converter to the system, doing some more tests with even smaller weeds, and solidifying the project documentation. 
-<br /> 
-
 
 </details>
 
