@@ -31,6 +31,36 @@ This block diagram gives an overview of the Weed Warden's hardware and some func
 
 <img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures%20and%20Data/Weed%20Warden%20Block%20Diagram.png" align = "center" width="1000">
 
+### Detection Algorithm
+
+The index or indices that we will use on Weed Warden will be used to identify if
+vegetation is present. Once the minimal value for the lowest levels of vegetation is obtained, the calibration 
+constant will be used to check if vegetation is present. If the value is greater than the constant,
+the robot will mark the area as vegetation. If the value is less than the constant, the robot will not
+mark it as vegetation.
+
+
+Normalized Difference Vegetation Index (NDVI):
+
+NDVI is a spectral band calculation that uses the visible (RGB) and near infrared (NIR) bands of
+the electromagnetic spectrum. The basic concept is that chlorophyll in plants absorb red light
+during photosynthesis and healthy plants reflect very strongly in the NIR band.
+
+
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures%20and%20Data/Data%202.23.21%20replicable%20test/Screenshot%20of%20NDVI%20Algorithm.png" align = "center" width="700">
+
+
+Enhanced Normalized Difference Vegetation Index with Blue Light (NDVIB):
+
+This variant of the NDVI uses blue light instead of red led light. Blue light is absorbed during
+photosynthesis by chlorophyll, and blue light is absorbed by anthocyanins which are protective
+pigments that prevent the vegetation from overheating.
+
+
+<img src="https://github.com/OPEnSLab-OSU/WeedSeeker/blob/loom2/Pictures%20and%20Data/Data%202.23.21%20replicable%20test/Screenshot%20of%20NDVIB%20Algorithm.png" align = "center" width="700">
+
+
+For this project the NDVIB algorithm is used to detect vegetation. 
 
 
 ### Objectives
