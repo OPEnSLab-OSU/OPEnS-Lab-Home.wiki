@@ -3,10 +3,13 @@
 ***Changes are actively being made, check updates for current progress***
 
 ## Overview of Novel Linear Magnetic Sensor Design
-The dendrometer is a low-cost system to measure diurnal changes in diameter of plant stems or vines; the OPEnS dendrometer is tailored for grapevines. Measurements of daily fluctuations in trunk size can be used to determine the amount of water stress a plant is under, as well as predict veraison of the fruit.
+Increasing agricultural demand for freshwater in the face of a changing climate requires improved irrigation management solutions to maximize resource efficiency. Soil water deficits can significantly reduce plant growth and development, which dictates the quantity and quality of the crop. While plant-based measures of water deficits are considered to be the best measures of water stress, current methods for achieving precise stress measurements are time-consuming and inefficient. Dendrometers are one plant-based tool that have shown potential to improve irrigation management in high-value woody perennial crops. High-precision dendrometers continuously measure small fluctuations (± 10 microns) in stem diameter throughout the day, which directly correlates to water stress. However, currently available dendrometers are expensive, have mechanical hysteresis, and are subject to issues such as material expansion; weather and animal disruptions; and bulky, invasive design. 
+
+The Dendrometer created at the OPEnS Lab - tailored for grapevines - alleviates these key failure points using zero-thermal expansion carbon fiber, spring tension, and a linear magnetic encoder. Mass deployment of these automated Dendrometers has the potential to provide a continuous picture of vineyard water stress at the whole-block level, thus providing valuable decision support for vineyard irrigation management. 
+
 
 <p align="center">
- <img  src="https://user-images.githubusercontent.com/63613841/100190255-b4ede000-2ea2-11eb-8083-da8f9961c015.jpg" width="650">   
+ <img  src="https://user-images.githubusercontent.com/63613841/100190255-b4ede000-2ea2-11eb-8083-da8f9961c015.jpg" width="550">   
 </p>
 
 Working with Dr. Alexander Levin, the base modular system is being developed to measure the radial trunk fluctuations for a grapevine with a diameter between 25 and 50 mm. 
