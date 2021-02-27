@@ -56,6 +56,10 @@ The frame was built using carbon fiber planks and the magnet is held in place wi
  <img  src="https://user-images.githubusercontent.com/63613841/105966162-267c1300-6039-11eb-8e5a-597ac4b57150.png" width="700">   
 </p>
 
+As aforementioned, one key aspect of the OPEnS Dendrometer is the usage of a carbon fiber frame. Carbon fiber is lightweight and has a coefficient of thermal expansion approximately equal to zero [Engineering Toolbox].
+
+Another essential advantage of the OPEnS Dendrometer is the frictionless mechanics. By relying on a spring-loaded design, all movement recorded by the magnetic sensor is guided by tension; there is no opposition caused by friction that could impede upon measurement accuracy.
+
 ## Outcomes
 ### Deployment on Camellia plant (February 3-5, 2021)
 The latest version of the Dendrometer was deployed on a camellia plant for 3 days. Despite being winter time, the dendrometer was deployed to verify the prototype's functionality with the upgraded changes from the October deployment (including pelican box, PCB design, LED indicator, and error bug tracking). 
