@@ -1,4 +1,6 @@
 ## SitkaNet Updates
+ ### March 1, 2021
+ Brief meeting to discuss antennae and router updates. Hub should be completed very soon and then Corvallis team will be testing router connection locally. Antennae and mounting supplies are being sent to Sitka within the week. Potential to work with group at UO if LoRa issues continue.
 
  ### Feb 22, 2021
  Antennae testing went well and new antennae has a much better signal strength than previous. OPEnS team is continuing to work on testing the router connectivity and issues as well as node to hub connections. New hub and node currently being built. Team discussed issues relating to SD card logging from data found at GAV site. 4 hour period of no logging during which there were 100 tips from the tipping bucket. Investigating whether that issue is related to excessive rainfall that occurred on that day. This is a recurring issue, but not one that impacts the overwhelming majority of the data.
