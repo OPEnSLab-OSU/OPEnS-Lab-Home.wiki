@@ -1,10 +1,18 @@
 ## Pied Piper Updates | [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Pied-Piper) | [Github](https://github.com/OPEnSLab-OSU/PiedPiper)
+
+### 3/1/2021 - Removal of AudioFX Board
+In order to reduce power consumption and improve battery life of the PiedPiper unit, the Adafruit AudioFX sound board has been removed. It was previously used for storing and playing back mating call audio when an insect is detected, and it has been replaced with the onboard DAC on the M4 Express. This required a minor hardware modification to bypass the AudioFX, as well as various software changes required to interface with the onboard DAC. Audio playback now works by reading a wave file from the SD card on the Addalogger and continuously writing its samples to the analogue output of the M4 Express, which is now wired directly to the amplifier.
+
+**Microcontroller analog output wired directly to amplifier input:**
+![cropped](https://user-images.githubusercontent.com/73308851/109877105-75fcc280-7c27-11eb-9e8e-bba156911ce5.jpg)
+
+**Vincent Vaughn**
+
 ### 2/16/2021 - Environmental Noise Collection
 To further accelerate development of the detection algorithm without access to live specimens, we have begun collecting samples of ambient environmental noise. These samples will be spliced onto our existing mating call audio, which will allow us to fine-tune the detection algorithm to reduce its false-positive rate.
 
 The noise is being collected from nearby English ivy (which should provide a reasonable analogue for a grapevine) under various weather conditions.
 
-**Collecting ambient environmental noise from 
 ![img](https://user-images.githubusercontent.com/73308851/108275973-f69dc800-712b-11eb-81dc-9916670c194b.jpg)
 
 **Vincent Vaughn**
