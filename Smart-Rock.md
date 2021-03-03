@@ -1,3 +1,5 @@
+# This page is depreciated, please refer to the Smart Rock [Github](https://github.com/OPEnSLab-OSU/SmartRock) and [Wiki](https://github.com/OPEnSLab-OSU/SmartRock/wiki) for up to date information.
+
 # Smart Rock | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/smart-rock-updates) | [Github](https://github.com/OPEnSLab-OSU/SmartRock)
 Project Leads: **Alicia Veach**, **Martin Escoto**, and **Colin Hale-Brown**
 
