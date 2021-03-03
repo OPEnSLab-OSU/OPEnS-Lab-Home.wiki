@@ -1,7 +1,7 @@
 ## Pied Piper Updates | [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Pied-Piper) | [Github](https://github.com/OPEnSLab-OSU/PiedPiper)
 
 ### 3/1/2021 - Removal of AudioFX Board
-In order to reduce power consumption and improve battery life of the PiedPiper unit, the Adafruit AudioFX sound board has been removed. It was previously used for storing and playing back mating call audio when an insect is detected, and it has been replaced with the onboard DAC on the M4 Express. This required a minor hardware modification to bypass the AudioFX, as well as various software changes required to interface with the onboard DAC. Audio playback now works by reading a wave file from the SD card on the Addalogger and continuously writing its samples to the analogue output of the M4 Express, which is now wired directly to the amplifier.
+In order to reduce power consumption and improve battery life of the PiedPiper unit, the Adafruit AudioFX sound board is being removed. It is currently used for storing and playing back mating call audio when an insect is detected, and we intend to replace it with the onboard DAC on the M4 Express. This requires a minor hardware modification to bypass the AudioFX, as well as various software changes required to interface with the onboard DAC. Audio playback will then work by reading a wave file from the SD card on the Adalogger and continuously writing its samples to the analog output of the M4 Express, which will be wired directly to the amplifier.
 
 **Microcontroller analog output wired directly to amplifier input:**
 ![cropped](https://user-images.githubusercontent.com/73308851/109877105-75fcc280-7c27-11eb-9e8e-bba156911ce5.jpg)
