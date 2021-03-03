@@ -2,6 +2,8 @@
 
 ***Changes are actively being made, check updates for current progress***
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4482948.svg)](https://doi.org/10.5281/zenodo.4482948)
+
 ## Overview of Novel Linear Magnetic Sensor Design
 
 <p align="center">
