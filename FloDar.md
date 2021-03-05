@@ -25,6 +25,12 @@ The main objective of this project if to create a water tight, easily to impleme
 
 *Still Testing
 
+### System Diagram
+
+![FloDarSystemDiagram](https://github.com/OPEnSLab-OSU/FloDar/blob/main/Resources/FloDarSystemDiagram.png)
+
+[Full Size Image](https://github.com/OPEnSLab-OSU/FloDar/blob/main/Resources/FloDarSystemDiagram.png)
+
 ### Circuit
 ![FloDarCircuitHalf](https://user-images.githubusercontent.com/19594085/108612363-02dc8c00-739d-11eb-97a5-a256e448357e.png)
 
