@@ -52,15 +52,16 @@ A Feather M0 LoRa board and [Hypnos board](https://github.com/OPEnSLab-OSU/OPEnS
 </p>
 
 ### Mechanical Structure - Version 2 
-The frame was built using carbon fiber planks and the magnet is held in place with a tension spring. The mount securing the magnet to the spring is also made of carbon fiber. The magnet moves relative to the side of the vine opposite of where the dendrometer is primarily mounted; this movement corresponds to diurnal fluctuations of the grapevine and is tracked using the magnet/AS5311 sensor.
 
 <p align="center">
- <img  src="https://user-images.githubusercontent.com/63613841/105966162-267c1300-6039-11eb-8e5a-597ac4b57150.png" width="700">   
+ <img  src="https://user-images.githubusercontent.com/63613841/110291036-4d1a5b80-7fa0-11eb-998b-6692a4bfaa56.png" width="700">   
 </p>
 
-As aforementioned, one key aspect of the OPEnS Dendrometer is the usage of a carbon fiber frame. Carbon fiber is lightweight and has a coefficient of thermal expansion approximately equal to zero [Engineering Toolbox].
+As aforementioned, one key aspect of the OPEnS Dendrometer is the usage of a carbon fiber frame. Carbon fiber is lightweight and has a coefficient of thermal expansion approximately equal to zero [Engineering Toolbox]. The use of carbon fiber ensures that stem diameter measurements are not overshadowed by material expansion within the device. As a tool intended for use in the field, where temperatures can be highly variable, this is an important feature for achieving precise and accurate measurements.
 
 Another essential advantage of the OPEnS Dendrometer is the frictionless mechanics. By relying on a spring-loaded design, all movement recorded by the magnetic sensor is guided by tension; there is no opposition caused by friction that could impede upon measurement accuracy.
+
+The Sandwich Grip on the dendrometer is removable and can be adjusted for use on stems 25-50mm in diameter. This part of the dendrometer is held against the vine by tension from the spring; as the stem expands and contracts throughout the day, the spring allows the Sandwich Grip to move with the vine growth. This creates linear motion for the T Magnet Mount, while the frame remains stationary against the vine. Hence the magnet, which lies on the underside of the T Magnet Mount, moves back and forth while the AS5311 sensor is held in place by the frame. The linear movement of the magnet relative to the sensor enables micrometer diurnal fluctuations in stem diameter to be tracked.
 
 ## Outcomes
 ### Deployment on Camellia plant (February 3-5, 2021)
@@ -81,8 +82,9 @@ _Displacement and Vapor Pressure Deficit (VPD) showing that despite temperature 
 Results:
 * Consistent tracking of daily stem diameter between 15-33µm
 * Error tracking reported 0 bugs during the 3 days
+* Stem growth shows correlation with VPD as opposed to temperature, which is expected based on plant physiology and dynamics
 
-Overall, the results were more successful than the last deployment in which there were 0 bugs that were found in this trial compared to the October trial. This means that no measurements were excluded due to system functionality issues and all of the movements were tracked and recorded. The stem fluctuations were smaller compared to the last trial due to the time of year as well as a different plant being tested. Through this trial, more features are being planned to increase the value of the prototype such as VPD calculations as well as LoRa communication. 
+Overall, the results were more successful than the last deployment; there were zero issues found in this trial, whereas the October trial showed some problems with code and overall design. This means that no measurements were excluded due to system functionality issues and all of the movements were tracked and recorded. The stem fluctuations were smaller compared to the last trial due to the time of year, as well as a different plant being tested. Through this trial, more features are being planned to increase the value of the prototype such as VPD calculations as well as LoRa communication. 
 
 ### Deployment at Woodhall III Vineyards (Alpine, OR; October 3-12, 2020)
 Two dendrometers were deployed simultaneously at an OSU research facility for 10 days in October 2020. One dendrometer was placed on an 11-year old vine with Merlot grapes. The other was installed nearby on a Pyrex graduated cylinder (known to have no thermal expansion) to evaluate potential temperature dependency present in dendrometer data. 
