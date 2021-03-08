@@ -52,12 +52,11 @@ A Feather M0 LoRa board and [Hypnos board](https://github.com/OPEnSLab-OSU/OPEnS
 </p>
 
 ### Mechanical Structure - Version 2 
+As aforementioned, one key aspect of the OPEnS Dendrometer is the usage of a carbon fiber frame. Carbon fiber is lightweight and has a coefficient of thermal expansion approximately equal to zero [Engineering Toolbox]. The use of carbon fiber ensures that stem diameter measurements are not overshadowed by material expansion within the device. As a tool intended for use in the field, where temperatures can be highly variable, this is an important feature for achieving precise and accurate measurements.
 
 <p align="center">
  <img  src="https://user-images.githubusercontent.com/63613841/110291036-4d1a5b80-7fa0-11eb-998b-6692a4bfaa56.png" width="700">   
 </p>
-
-As aforementioned, one key aspect of the OPEnS Dendrometer is the usage of a carbon fiber frame. Carbon fiber is lightweight and has a coefficient of thermal expansion approximately equal to zero [Engineering Toolbox]. The use of carbon fiber ensures that stem diameter measurements are not overshadowed by material expansion within the device. As a tool intended for use in the field, where temperatures can be highly variable, this is an important feature for achieving precise and accurate measurements.
 
 Another essential advantage of the OPEnS Dendrometer is the frictionless mechanics. By relying on a spring-loaded design, all movement recorded by the magnetic sensor is guided by tension; there is no opposition caused by friction that could impede upon measurement accuracy.
 
