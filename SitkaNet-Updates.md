@@ -1,6 +1,6 @@
 ## SitkaNet Updates
  ### March 15, 2021
- Two more nodes will be built to replace current nodes in the field alongside one set of sensors to be set at the Sitka Science Center with one of the spare electronics set-ups. Small modifications are likely to be made to electronics sets in order to allow easier swapping of the M0 and programming remotely. 
+ Two more node electronic sets will be built for swapping sets in the field alongside one set of sensors to be set at the Sitka Science Center with one of the spare electronics set-ups. Small modifications are likely to be made to electronics sets in order to allow easier swapping of the M0 and programming remotely. 
 
  ### March 1, 2021
  Brief meeting to discuss antennae and router updates. Hub should be completed very soon and then Corvallis team will be testing router connection locally. Antennae and mounting supplies are being sent to Sitka within the week. Potential to work with group at UO if LoRa issues continue.
