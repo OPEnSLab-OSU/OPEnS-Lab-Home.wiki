@@ -18,6 +18,15 @@ The Slide Sentinel team deployed at CTEMPS on March 19, 2021. So far, we are sti
 
 3. RTK fixes take a remarkably short time (1-2 minutes) in clear weather. There is an automatic 10 minutes allocated for RTK fixing by default since it can take up to that long to secure a fix during cloudy weather.
 
+### Current Issues
+
+* No second upload, still working on this. I (Aleks) plan on going down today to see what it is.
+
+* The GNSS makes a whining noise when the solar panel of the base is plugged in, this may be normal.
+
+* Jumper cables are a less than ideal solution causing many problems, reducing reliability.
+
+
 ### Other Developments
 
 1. There is another Base/Rover set that has been successfully deployed in a home environment. The goal is to get it ready for field testing as soon as possible.
