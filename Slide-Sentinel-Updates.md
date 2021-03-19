@@ -1,12 +1,45 @@
 * ## Slide Sentinel Updates
 ---
- ### Cyrus's Data Analysis
+ ### March 17th Deployment
+Author: Aleks Vidmantas
+
+<details>
+<summary>Show More</summary>
+
+## Deployment
+
+The Slide Sentinel team deployed at CTEMPS on March 19, 2021. So far, we are still ironing out setup issues, but there were some important findings:
+
+1. The radios must be placed at equal height or have their "dome" of influence intersecting by angling the antennas into each other. Below is an image that best illustrates this.
+
+<img src="https://raw.githubusercontent.com/AleksVidmantas/is-banana/master/Left-3-D-radiation-pattern-of-a-dipole-omni-directional-antenna-right-3-D-radiation.png">
+
+2. Jumper cables wear out very quickly after frequent testing. It was discovered that even though a power cable was connected to the GNSS board, the board would enter a continuous reboot phase since the connection wasn't strong enough. This has been an issue before, but when first deployed, everything was working, so the likely theory is that while we were exiting the trailer to leave, the movement alone could have been responsible for the initial failure.
+
+3. RTK fixes take a remarkably short time (1-2 minutes) in clear weather. There is an automatic 10 minutes allocated for RTK fixing by default since it can take up to that long to secure a fix during cloudy weather.
+
+### Other Developments
+
+1. There is another Base/Rover set that has been successfully deployed in a home environment. The goal is to get it ready for field testing as soon as possible.
+
+2. Long-range testing of radios - due to the initial troubles we had with the antennas communicating with each other, it is vital to ensure they can work in a forested environment at a distance.
+
+3. Multi-rover trial run - it is also critical we test a multi-rover constellation, which works on paper but hasn't been tested recently.
+
+4. Elimination of jumper cables - due to the number of issues we've received from jumper cables, the team has decided to try to implement barrel jack connectors for GNSS power, along with a solution for data cables like JST.
+
+</details>
+
+---
+
+### Cyrus's Data Analysis
 Author: Aleks Vidmantas, Cyrus Swihart
 
 <details>
 <summary>Show More</summary>
 
 ## Data Analysis
+
 | Statistic      | Value | Delta|
 | ----------- | ----------- | ----------- | 
 | Entries in Datasheet      | 79      | NA |
@@ -26,7 +59,7 @@ This analysis took place over only 2 days, with data coming in much more rapidly
 
 
 
-quick overview of how deployment is going
+
 
 
 I am hesitant to draw any immediate conclusions, but the RTK Fix Rate of all transmissions, while immediately not too important, objectively improves the efficiency of the RockBLOCK Line rental. There isn't enough long-term data to determine standard variation in these statistics. This analysis is temporary and the deployment is ongoing.
