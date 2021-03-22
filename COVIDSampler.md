@@ -124,3 +124,4 @@ Power Module controls all of the actuators/pumps, Logic Module controls the mach
 * [OPEnSampler Github Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnSampler)
 * [eDNA Sampler Github Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eDNA-Sampler)
 * https://github.com/alageleh/Fusion360/blob/main/pressure%20sensor1.stl
+* [Covid Sampler Poster](https://drive.google.com/drive/u/1/folders/1husI4-CGYoRy851VWcAV5a9G3E2p_UxJ)
