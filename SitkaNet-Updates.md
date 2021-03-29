@@ -1,4 +1,7 @@
 ## SitkaNet Updates
+ ### March 29, 2021
+ Team is going to focus on troubleshooting known issues and continuing to work on V3 updates over the next couple months during OPEnS team transition and transition to a new team member in Sitka (likely starting this summer). Troubleshooting 4G/router issues to continue this week as well as LoRa antennae, batch transmits, and updates to nodes in following weeks. Team looking to test new nodes/hubs in Oregon, then in urban Sitka, then move new parts into the surrounding area in Sitka as a way to test nodes before they are fully deployed in the hills. Potential to build a diagnostic tool to bypass entire system and check individual node sensors. 
+
  ### March 15, 2021
  Two more node electronic sets will be built for swapping sets in the field alongside one set of sensors to be set at the Sitka Science Center with one of the spare electronics set-ups. Small modifications are likely to be made to electronics sets in order to allow easier swapping of the M0 and programming remotely. 
 
