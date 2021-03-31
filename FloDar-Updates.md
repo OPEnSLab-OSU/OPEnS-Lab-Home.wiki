@@ -3,7 +3,7 @@
 ---
 
 
-### [Current Gantt Chart](https://docs.google.com/spreadsheets/d/1TNkQBXQy0qusBkv9vE0QN-KX5LpCrWjgkfWWk5THLzs/edit#gid=0)
+### [Current Gantt Chart](https://docs.google.com/spreadsheets/d/1Ux2S6fqDIWvNlAkNFBCtOvSdAKD7sVPv/edit#gid=1539487630)
 
 ### Current Project Phase: Lab/Field Testing
 
