@@ -23,7 +23,7 @@ Assistant Professor, Director OPEnS Lab, Director ARTEx
 Oregon State University
 Biological & Ecological Engineering
 Open-sensing.org
-"Before everything else, Getting ready is the secret to success" –H. Ford
+
  
 John.Selker@Oregonstate.edu
 Pronouns: he, him, his, or their(s), if you prefer.
