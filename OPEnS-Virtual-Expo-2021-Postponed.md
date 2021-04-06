@@ -15,7 +15,9 @@ We are rebuilding, and you should be able to pop in and preview the cool work so
 With warmest regards, and sincere apologies for any inconvenience this has caused,
  
 Chet and John
+
 :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+
 Dr. Chet Udell
 Assistant Professor, Director OPEnS Lab, Director ARTEx
 Oregon State University
