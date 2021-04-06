@@ -100,7 +100,7 @@ Testing Methodology:
 <img align="center" src="https://user-images.githubusercontent.com/54047049/104539490-8521a580-55d2-11eb-8943-635de4b68933.JPG" width="100%">
 Table 1: Statistical Results of the Accuracy vs. Flow Rate Experiment
 
-<img align="center" src="https://user-images.githubusercontent.com/54047049/104539985-75ef2780-55d3-11eb-988d-8839536569fd.JPG" width="100%">
+<img align="center" src="https://user-images.githubusercontent.com/54047049/113641562-b7bbc700-9632-11eb-8f28-ee24eecb0fa1.JPG" width="100%">
 Graph 1: Display of Percent Error vs. Flow Rate for Each Trial and Each Condition 
 
 
