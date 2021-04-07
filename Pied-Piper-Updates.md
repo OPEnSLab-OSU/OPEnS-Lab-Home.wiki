@@ -1,5 +1,24 @@
 ## Pied Piper Updates | [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Pied-Piper) | [Github](https://github.com/OPEnSLab-OSU/PiedPiper)
 
+### 4/2/2021 - False Positive Rate of Detection Algorithm Reduced
+In order to reduce the false positive rate of the detection algorithm, various measures to reduce environmental noise in the audio feed have been implemented (see previous update). In order to determine whether these measures are effective, a Pied Piper unit was deployed outdoors for two days at a location where there were definitely no treehoppers present. The unit recorded no detections during this deployment; the only detections reported by the unit were from tests performed with simulated mating calls just before it was left for the two days. This indicates that the false positive rate of the detection algorithm has successfully been reduced.
+
+**Pied Piper unit installed on English Ivy during light field testing:**
+![IMG_20210407_121522665](https://user-images.githubusercontent.com/73308851/113940467-59b5ed80-97b2-11eb-8812-a42fee438ee0.jpg)
+
+**Vincent Vaughn**
+
+### 3/17/2021 - Noise Reduction Measures Implemented
+When Pied Piper units were deployed during summer of 2020, it was found that the detection algorithm tended to produce false positives. This was largely the result of environmental noise (mainly from wind) interfering with the audio signal. To reduce this noise, we have implemented a digital filter and fine-tuned the settings of the preamp IC used to condition incoming audio. Testing has revealed that these measures are successful in reducing noise in the audio signal: a Pied Piper unit was set up outdoors during windy conditions, and it was still able to detect simulated treehopper mating calls.
+
+**Spectrogram of Pied Piper audio feed under noisy conditions:**
+
+![spect2](https://user-images.githubusercontent.com/73308851/113940504-68040980-97b2-11eb-9c67-f6530c887ce4.png)
+
+Note that the mating calls (the swept horizontal streaks) are still clearly visible.
+
+**Vincent Vaughn**
+
 ### 3/1/2021 - Removal of AudioFX Board
 In order to reduce power consumption and improve battery life of the PiedPiper unit, the Adafruit AudioFX sound board is being removed. It is currently used for storing and playing back mating call audio when an insect is detected, and we intend to replace it with the onboard DAC on the M4 Express. This requires a minor hardware modification to bypass the AudioFX, as well as various software changes required to interface with the onboard DAC. Audio playback will then work by reading a wave file from the SD card on the Adalogger and continuously writing its samples to the analog output of the M4 Express, which will be wired directly to the amplifier.
 
