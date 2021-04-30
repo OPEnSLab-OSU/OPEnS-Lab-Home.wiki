@@ -1,5 +1,22 @@
 * ## Slide Sentinel Updates
 ---
+ ### Aprile 29th Work Update
+Author: Aleks Vidmantas
+
+<details>
+<summary>Show More</summary>
+
+## Developments
+
+The team has done a deep dive into the ins and outs of our Radio Telemetry system due to a myriad of issues encountered with it recently. This is after a several-week deployment at the CTEMPS field. The main issues we encountered are:
+1. Bad PCB radio connection - The 14-pin female radio terminal on one of the PCB's was torn off after standard removal of the radio. 
+2. Questionable 14-pin connection - The team should look into a more reliable or higher quality terminal block for the Rover and Base PCB, as occasionally some of the radio pins wont make contact with the slots.
+3. RPSMA and SMA confusion - For general information, follow this [link](https://www.gearbest.com/blog/how-to/be-an-rc-god-understanding-fpv-connectors-sma-vs-rp-sma-811). Since November, the team has been using a Male RPSMA antenna hooked up to a cable that is Female SMA. There is not male pin in either of these connections, giving the false impression that the radios were using the antennas when instead, all communication was directly from the MMCX connector on the radio itself. This explains why moving the rover closer to the base greatly improved connection strength, as well as why, during previous radio testing, the team was only able to maintain connection up to 30 feet. To remedy this issue, a Male SMA to Female RPSMA adapter should be used. This should greatly increase system reliability for future deployments.
+4. MMCX mating cycles - The MMCX standard connection has a finite amount of times it can be mated, with estimates between 5-500 depending on the disengagement force. The team has already made it a practice to leave the MMCX connections on the GNSS/Radio due to a damaged component earlier this year, however careful examination should be taken for future deployments to ensure stable connection during deployments.
+
+</details>
+
+---
  ### March 17th Deployment
 Author: Aleks Vidmantas
 
