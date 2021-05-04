@@ -1,7 +1,7 @@
 # FloDar | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/FloDar-updates) | [Github](https://github.com/OPEnSLab-OSU/FloDar)
 Project Leads: Andrew Walker, Dexter Carpenter
 
-![](https://user-images.githubusercontent.com/54047049/67241665-afed7000-f408-11e9-908b-9d27522c13aa.png)
+![](https://github.com/OPEnSLab-OSU/FloDar/blob/main/Resources/Full_Pipe_and_Casing_Render_Banner.png)
 
 ## Overview
 A remote sensing bundle measuring temperature (C/F), turbidity (NTU or Very Low to Very High Scale), and flow rate (L/min) of water passing through a pipe and transmitting data via LoRa. 
@@ -25,18 +25,27 @@ The main objective of this project if to create a water tight, easily to impleme
 
 *Still Testing
 
+## Diagrams
+
 ### System Diagram
 
 ![FloDarSystemDiagram](https://github.com/OPEnSLab-OSU/FloDar/blob/main/Resources/FloDarSystemDiagram.png)
 
 [Full Size Image](https://github.com/OPEnSLab-OSU/FloDar/blob/main/Resources/FloDarSystemDiagram.png)
 
+### Black Box Diagram
+![Black Box Diagram](https://github.com/OPEnSLab-OSU/FloDar/blob/main/Resources/BlackBox.png)
+
+[Image Source](https://github.com/OPEnSLab-OSU/FloDar/blob/main/Resources/BlackBox.png)
+
+<!--
 ### Circuit
 ![FloDarCircuitHalf](https://user-images.githubusercontent.com/19594085/108612363-02dc8c00-739d-11eb-97a5-a256e448357e.png)
 
 [Full Size Image](https://user-images.githubusercontent.com/19594085/108612331-93ff3300-739c-11eb-869c-2202ce819be4.png) (1980x1506)
 
 [Half Size](https://user-images.githubusercontent.com/19594085/108612363-02dc8c00-739d-11eb-97a5-a256e448357e.png) (990x753)
+-->
 
 ## Tutorials
 
