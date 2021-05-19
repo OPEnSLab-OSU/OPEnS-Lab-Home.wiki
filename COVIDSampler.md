@@ -1,4 +1,4 @@
-# Project Name | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/COVIDSampler-Updates) | [Github](https://github.com/OPEnSLab-OSU/)
+# Project Name | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/COVIDSampler-Updates) | [Github](https://github.com/OPEnSLab-OSU/SingleSampler)
 Project Leads: Hadi Al-Agele, Bao Nguyen, Liam Zimmermann, and Gurpreet Singh
 
 ## Overview
