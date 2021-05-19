@@ -1,5 +1,20 @@
 ## Pied Piper Updates | [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Pied-Piper) | [Github](https://github.com/OPEnSLab-OSU/PiedPiper)
 
+### 5/3/2021 - Camera integration
+The insect trap is now being redesigned to include a camera, which will be used to image insects. This change is being made due to concerns regarding the efficacy of the trap, as it has only been tested under laboratory conditions and it may not be able to prevent insects from escaping. Two new designs are being investigated: one involves imaging insects in the open while they're still on the substrate, and the other is more similar to the current system, and involves luring insects into a hanging imaging chamber.
+
+Hanging design:
+
+![trap2](https://user-images.githubusercontent.com/73308851/118895409-f93ec380-b8ba-11eb-8416-6be43394ade2.png)
+
+
+"Open" design:
+
+![trap](https://user-images.githubusercontent.com/73308851/118895313-ca285200-b8ba-11eb-9ee6-0597ec38269e.png)
+
+**Vincent Vaughn**
+
+
 ### 4/2/2021 - False Positive Rate of Detection Algorithm Reduced
 In order to reduce the false positive rate of the detection algorithm, various measures to reduce environmental noise in the audio feed have been implemented (see previous update). In order to determine whether these measures are effective, a Pied Piper unit was deployed outdoors for two days at a location where there were definitely no treehoppers present. The unit recorded no detections during this deployment; the only detections reported by the unit were from tests performed with simulated mating calls just before it was left for the two days. This indicates that the false positive rate of the detection algorithm has successfully been reduced.
 
