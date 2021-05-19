@@ -1,4 +1,4 @@
-# Sap Flow Meter | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/sap-flow-meter-updates) | [Github](https://github.com/OPEnSLab-OSU/)
+# Sap Flow Meter | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/sap-flow-meter-updates) | [Github](https://github.com/OPEnSLab-OSU/SapFlowMeter)
 Current Project Leads: **Ryan Bohl**, **Jackson Miller**, **Stephen Good**
 
 *Past Project Leads:  **Marshal Horn**, **Joshua Barksdale**, **Vladimir Vesely**
@@ -174,7 +174,7 @@ In the project's current state, we have achieved good data that has a 0.88 r val
 https://www.youtube.com/watch?v=Hv_XhXh8ykQ
 ## Keywords
 
-## Refrences
+## References
 
 [1]   *T. Davis et al. “Sap Flow Sensors: Construction, Quality Control and Comparison,“ Sensors (Basel). vol. 12, no. 1, p 954-971, Jan. 2012. [Accessed November 24, 2019]*
 [2]     Burgess, Stephen S. O., Mark A. Adams, Neil C. Turner, Craig R. Beverly, Chin K. Ong, Ahmed A. H. Khan, and Tim M. Bleby. "An Improved Heat Pulse Method to Measure Low and Reverse Rates of Sap Flow in Woody Plants †." Tree Physiology 21.9 (2001): 589-98. Web.
