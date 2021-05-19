@@ -80,7 +80,7 @@ The current update include:
 
 OPEnSampler. Water Sampler. 3D Printing. Customizable Instrument. Arduino. eDNA. Power module. Logic Module
 
-## Refrences
+## References
 
 The studies linked below, conducted by the EPA in the 70's and 80's, form the basis of the decisions behind qualities of many commercial samplers. We also based many of our design criteria on the discussion of ideal water sampler characteristics. The EPA's studies are also great references for how to collect and store samples in the field to achieve the best results.
 
