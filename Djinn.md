@@ -1,4 +1,4 @@
-# Djinn | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Djinn-Updates) | [Github](https://github.com/OPEnSLab-OSU/)
+# Djinn | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Djinn-Updates)
 Project Lead: Jackson Miller
 
 ![Front View SmartCan](https://github.com/milleja5/CowCanister/blob/master/Smart%20Cow%20Canister%20-%20components%20outside%20v11%20Front.png)
