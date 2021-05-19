@@ -1,4 +1,4 @@
-# Evaporometer | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Evaporometer-updates) | [Github](https://github.com/OPEnSLab-OSU/)
+# Evaporometer | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Evaporometer-updates) | [Github](https://github.com/OPEnSLab-OSU/Evaporometer)
 
 # Overview
 
@@ -76,6 +76,6 @@ Continued testing to determine the cause of the oscillations in the measured dat
 
 ## Keywords
 
-## Refrences
+## References
 
 * 
