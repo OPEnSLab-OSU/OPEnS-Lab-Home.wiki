@@ -38,14 +38,10 @@ The main objective of this project if to create a water tight, easily to impleme
 
 [Image Source](https://github.com/OPEnSLab-OSU/FloDar/blob/main/Resources/BlackBox.png)
 
-<!--
-### Circuit
-![FloDarCircuitHalf](https://user-images.githubusercontent.com/19594085/108612363-02dc8c00-739d-11eb-97a5-a256e448357e.png)
+### Detailed Circuit Diagram
+![FloDarCircuit](https://github.com/OPEnSLab-OSU/FloDar/blob/main/Resources/CircuitDiagram.png)
 
-[Full Size Image](https://user-images.githubusercontent.com/19594085/108612331-93ff3300-739c-11eb-869c-2202ce819be4.png) (1980x1506)
-
-[Half Size](https://user-images.githubusercontent.com/19594085/108612363-02dc8c00-739d-11eb-97a5-a256e448357e.png) (990x753)
--->
+[Image Source](https://github.com/OPEnSLab-OSU/FloDar/blob/main/Resources/CircuitDiagram.png)
 
 ## Tutorials
 
