@@ -44,14 +44,19 @@ Many alternate dendrometer devices lack precision and accuracy due to the limita
 The Dendrometer produced at the OPEnS lab seeks to mitigate these effects. By utilizing a frictionless set-up, the impacts of hysteresis are minimized and small fluctuations in both diameter expansion and contraction are measurable. The use of a magnetic encoder as opposed to a potentiometer enables high-precision measurements to 0.5μm. Moreover, the OPEnS Dendrometer employs the use of carbon fiber: a material known for its extremely low coefficient of thermal expansion. This ensures that material expansion/contraction does not confound with plant stem diameter measurements. A more accurate, precise, and accessible Dendrometer can help advance agricultural techniques and plant care methods so they are more responsive to a crop’s immediate needs and small-scale issues can be pinpointed to particular plots within a crop. The refinement of such methods is crucial for advancing agriculture towards a more sustainable future. 
 
 
-### Electronics
-A Feather M0 LoRa board and [Hypnos board](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos) are used to store data collected by a linear magnetic sensor (AS5311). Every 15 minutes, 16 samples are collected by the sensor. The average of these samples are then written to the micro SD card so there is one data point every 15 minutes. Other electronics that are being used are the [SHT30](https://www.adafruit.com/product/4099) (reads temperature and humidity) and a [Neopixel LED](https://www.adafruit.com/product/1938) to warn users about the magnet's position.
+## Electronics
 
-<p align="center">
- <img  src="https://user-images.githubusercontent.com/55998145/108146037-8a11c300-7070-11eb-9dc2-e7b130155b2e.jpg" width="250">   
+<img align="right" src="https://user-images.githubusercontent.com/55998145/108146037-8a11c300-7070-11eb-9dc2-e7b130155b2e.jpg" width="250">   
+
+A Feather M0 LoRa board and [Hypnos board](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos) are used to store data collected by a linear magnetic sensor (AS5311). Every 15 minutes, 16 samples are collected by the sensor. The average of these samples are then written to the micro SD card so there is one data point every 15 minutes. Other electronics that are being used are the [SHT30](https://www.adafruit.com/product/4099) (reads temperature and humidity) and a [Neopixel LED](https://www.adafruit.com/product/1938) to warn users about the magnet's position. An interrupt button had been added so that users can press the button to see the status of the magnet before the 15 minute mark. 
+
+### State Machine Diagram
+
+<p align="left">
+ <img  src="https://user-images.githubusercontent.com/55998145/122484871-775dbb00-cf8a-11eb-8bbc-82a930603cc9.png" width="100%">   
 </p>
 
-### Mechanical Structure - Version 2 
+## Mechanical Structure - Version 2 
 As aforementioned, one key aspect of the OPEnS Dendrometer is the usage of a carbon fiber frame. Carbon fiber is lightweight and has a coefficient of thermal expansion approximately equal to zero [Engineering Toolbox]. The use of carbon fiber ensures that stem diameter measurements are not overshadowed by material expansion within the device. As a tool intended for use in the field, where temperatures can be highly variable, this is an important feature for achieving precise and accurate measurements.
 
 <p align="center">
