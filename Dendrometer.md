@@ -53,7 +53,7 @@ A Feather M0 LoRa board and [Hypnos board](https://github.com/OPEnSLab-OSU/OPEnS
 ### State Machine Diagram
 
 <p align="left">
- <img  src="https://user-images.githubusercontent.com/55998145/122484871-775dbb00-cf8a-11eb-8bbc-82a930603cc9.png" width="100%">   
+ <img  src="https://user-images.githubusercontent.com/55998145/122500969-a2ef9e00-cfa8-11eb-96a9-3beff518f00f.png" width="100%">   
 </p>
 
 ## Mechanical Structure - Version 2 
