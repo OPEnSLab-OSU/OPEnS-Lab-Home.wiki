@@ -5,7 +5,7 @@
 3. If driving on behalf of the University (in personal or rented vehicles), complete the following:
    1. Verify [eligibility to rent a vehicle](https://transportation.oregonstate.edu/motorpool/policies)
    2. To show you possess and maintain a valid driver's license in your state of residence, obtain your official/certified driving history from the issuing state's DMV for the past 36 months. Notify Jennifer Cohen that you are doing the check, she will fill out the [form](https://hr.oregonstate.edu/sites/hr.oregonstate.edu/files/ercc/motor-vehicle-history-check.pdf) for you, and then you need to follow the directions on the form to submit your DMV record and the form.
-     *Oregon license holders will request a Certified Court Print via [paper form](https://www.oregon.gov/odot/Forms/DMV/7266fill.PDF) or [DMV2U Online Service Center](https://dmv2u.oregon.gov/eServices/) - Select "Purchase my Driving Record" under "License, Permit & ID" and log in with your personal information.
+     * Oregon license holders will request a Certified Court Print via [paper form](https://www.oregon.gov/odot/Forms/DMV/7266fill.PDF) or [DMV2U Online Service Center](https://dmv2u.oregon.gov/eServices/) - Select "Purchase my Driving Record" under "License, Permit & ID" and log in with your personal information.
    3. Fill out and submit to Jennifer Cohen the [OSU Motorpool Driver Authorization Form](https://apps.motorpool.oregonstate.edu/apps/motorpool/external/authorization_form.cfm)
       * Department: Biological and Ecological Engineering, 116 Gilmore Hall 
 4. Set date and location
