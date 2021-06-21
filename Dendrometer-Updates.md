@@ -1,6 +1,60 @@
 ## Dendrometer Updates | [Main Page](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Dendrometer)
 
-### February, 2021 - Deployment Testing
+### June 21, 2021 - Deployment Testing: Alexander Levin's Vineyard Pt. 1
+
+Author: Bryson Goto
+
+<details>
+<summary>Show More</summary>
+
+Cameron and I went to the Southern Oregon Research and Extension Center (SOREC) to deploy 10 dendrometers in Dr. Levin's vineyard. These 10 have been tested for at least 2 weeks in the Lewis-Brown Farm for functionality. We will have another deployment in the next coming weeks for the last 10 dendrometers. 
+
+We split up the deployment into 2 parts so that 10 of the dendrometers can capture June data while the remaining 10 can be used to test functionality of new code additions in LB farms. Once the new additions are proven to work, the new code will be uploaded into the first 10 dendrometers so that all 20 will have the same code for the growing season. 
+
+<img align="center" img  src="https://i.ibb.co/8bbhtK4/vineyard.png" width="555">  
+<img align="center" img  src="https://i.ibb.co/q0nPpDR/deployed.png" width="555">  
+<img align="center" img  src="https://i.ibb.co/FYPgXsK/bryson.png" width="400"> 
+<img align="center" img  src="https://i.ibb.co/N3C0NHS/cameron.png" width="710">  
+
+</details>
+
+---
+
+### May 2021 - Deployment Testing: Lewis-Brown Farm
+
+Author: Bryson Goto
+
+<details>
+<summary>Show More</summary>
+
+Cameron and Logan (an OPEnS lab intern) deployed the currently made dendrometer prototypes at the Oregon State's [Lewis-Brown Farm](https://agsci.oregonstate.edu/lewis-brown-farm) for initial testing before being deployed at Dr. Levin's vineyard. Changes were made during this time which include a different type of clamp for mounting the dendrometer as well as a LoRa antenna. However, the LoRa has not yet been configured to transfer at a reasonable range as of yet. All of the prototypes will be tested for functionality and durability for 2 weeks before deemed ready for deployment at Dr. Levin's vineyard. 
+
+The plants we used for testing were blueberries instead of grapevines, but it was still a good indicator whether the prototypes were functioning as expected. 
+
+<img align="center" img  src="https://i.ibb.co/KDb7zvm/logan.png" width="400">  
+<img align="center" img  src="https://i.ibb.co/fvvst6x/clamp.png" width="400">  
+<img align="center" img  src="https://i.ibb.co/2tTt1D4/deployed-LB.png" width="800">  
+
+</details>
+
+---
+
+### March 2021 - Stakeholder Dr. Levin Dendrometer Order
+
+Author: Bryson Goto
+
+<details>
+<summary>Show More</summary>
+
+The Dendrometer stakeholder, [Alec Levin](https://owri.oregonstate.edu/users/alexander-levin), was pleased with the progress that the Dendrometer project was making. After having a meeting with him as well as the lab director, it was decided that an order of 20 dendrometers would be made for the summer and fall growing season. The deadline for these orders would be end of May or mid June to capture the growing period of the crops. Efforts will be geared toward production and testing the system.
+
+After the meeting, it was also discussed that telemetry is also desired via Long Range (LoRa) communication which would then upload to a Google Spreadsheet. In addition to production, progress toward telemetry will also be made aimed with a distance of 3-4 miles between the nodes and hub.
+
+</details>
+
+---
+
+### February 2021 - Deployment Testing: John's House
 
 Author: Bryson Goto
 
@@ -31,7 +85,7 @@ Overall, the results were more successful than the last deployment in which ther
 
 ---
 
-### January, 2021 - LED Indication System / HardwareX
+### January 2021 - LED Indication System / HardwareX
 
 Author: Cameron Clonch and Bryson Goto
 
@@ -44,7 +98,7 @@ The addition of an LED indication system is almost complete, save for a couple s
 
 ---
 
-### November, 2020 - PCB Design
+### November 2020 - PCB Design
 
 Author: Cameron Clonch, Mark Huynh, Bryson Goto
 
@@ -111,7 +165,7 @@ Goals:
 
 ---
 
- ### May, 2020 - Mechanical System Progression
+ ### May 2020 - Mechanical System Progression
 
 Author: Mark Huynh
  
@@ -128,7 +182,7 @@ Having recently obtained new 2mm pole length magnets, our team can start plannin
 
 ---
 
- ### March, 2020 - Loom Integration and Spring Plans
+ ### March 2020 - Loom Integration and Spring Plans
 
 <details>
 <summary>Show More</summary>
@@ -171,7 +225,7 @@ The AS5311 sensor was tested for accuracy using digital calipers with 10 micron 
 
 ---
 
- ### February, 2020 - New Magnetic Sensor Testing and WiFi Integration
+ ### February 2020 - New Magnetic Sensor Testing and WiFi Integration
 
 <details>
 <summary>Show More</summary>
@@ -202,7 +256,7 @@ While a mechanical specialist focuses on incorporating the new sensor onto the s
 
 ---
 
- ### November, 2019 - Sensor Testing and Redesign
+ ### November 2019 - Sensor Testing and Redesign
 
 <details>
 <summary>Show More</summary>
