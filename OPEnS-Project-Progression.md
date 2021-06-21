@@ -188,6 +188,8 @@ During the Field Testing phase, multiple assemblies of the projects are deployed
 Testing Protocol Example:
 * [Smart Rock "Field Test 1"](https://docs.google.com/document/d/1ryHNrvLNrBXHI_bkGR8v5VZPD9ZGjfSrbWuSeLu-UOY/edit?usp=sharing)
 
+[OPEnS Field Work and Travel Checklist](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Field-Work-and-Travel-Checklist)
+
 </details>
 
 <details>
