@@ -70,7 +70,23 @@ Another essential advantage of the OPEnS Dendrometer is the frictionless mechani
 The Sandwich Grip on the dendrometer is removable and can be adjusted for use on stems 25-50mm in diameter. This part of the dendrometer is held against the vine by tension from the spring; as the stem expands and contracts throughout the day, the spring allows the Sandwich Grip to move with the vine growth. This creates linear motion for the T Magnet Mount, while the frame remains stationary against the vine. Hence the magnet, which lies on the underside of the T Magnet Mount, moves back and forth while the AS5311 sensor is held in place by the frame. The linear movement of the magnet relative to the sensor enables micrometer diurnal fluctuations in stem diameter to be tracked.
 
 ## Outcomes
+### Deployment at Lewis-Brown Farms (May-June 2021)
+<details>
+<summary>Show More</summary>
+We got the results from the Lewis-Brown Farm deployment for some of the dendrometers as seen below. While most of the data was what we expected from our prototype, there were some graphs that had data that didn't seem accurate ranging from the displacement to temperature. For temperature, there were some outliers that we deduced was from direct sunlight over the sensor-- heating it up to a temperature not reflecting the environment. The inaccurate displacement data came from user errors such as magnet positioning during deployment to manufacturing errors. These errors are noted and will be marked down for future deployments and can be easily fixed. 
+
+<img align="center" img  src="https://user-images.githubusercontent.com/55998145/122815871-df621900-d28a-11eb-91ae-6c322ea266d3.png" width="100%">  
+Figure 1: Good dataset for Displacement (mm) vs VPD
+
+
+<img align="center" img  src="https://user-images.githubusercontent.com/55998145/122815880-e2f5a000-d28a-11eb-8bf8-4e66e1f578ba.png" width="100%">  
+Figure 2: Bad dataset for Displacement (mm) vs VPD
+
+</details>
+
 ### Deployment on Camellia plant (February 3-5, 2021)
+<details>
+<summary>Show More</summary>
 The latest version of the Dendrometer was deployed on a camellia plant for 3 days. Despite being winter time, the dendrometer was deployed to verify the prototype's functionality with the upgraded changes from the October deployment (including pelican box, PCB design, LED indicator, and error bug tracking). 
 
 <p align="center">
@@ -92,7 +108,11 @@ Results:
 
 Overall, the results were more successful than the last deployment; there were zero issues found in this trial, whereas the October trial showed some problems with code and overall design. This means that no measurements were excluded due to system functionality issues and all of the movements were tracked and recorded. The stem fluctuations were smaller compared to the last trial due to the time of year, as well as a different plant being tested. Through this trial, more features are being planned to increase the value of the prototype such as VPD calculations as well as LoRa communication. 
 
+</details>
+
 ### Deployment at Woodhall III Vineyards (Alpine, OR; October 3-12, 2020)
+<details>
+<summary>Show More</summary>
 Two dendrometers were deployed simultaneously at an OSU research facility for 10 days in October 2020. One dendrometer was placed on an 11-year old vine with Merlot grapes. The other was installed nearby on a Pyrex graduated cylinder (known to have no thermal expansion) to evaluate potential temperature dependency present in dendrometer data. 
 
 <p align="center">
@@ -107,6 +127,8 @@ Results from Woodhall Vineyard Deployment:
   * Maximum 30µm recorded movement per day on Pyrex cylinder
 
 Note: There are some initial jumps in displacement from the Dendrometer on Pyrex; the source of these jumps has not been identified. However, the measurements seem to stabilize after about 1.5 days. Additionally, gaps in the data exist from removed data values. At times, the Dendrometer recorded a serial position that did not reflect true position, which was evident because the data would jump to the beginning or end of the serial values (either 0 or 4095). To reduce noise in the graph, these values were removed. 
+
+</details>
 
 ## Future
 Eventually, LoRa (Long Range Communication) will enable dendrometer data to be transmitted up to 15-20km, allowing farmers and researchers to obtain information regarding the growth of their vines without physically interacting with the system.
