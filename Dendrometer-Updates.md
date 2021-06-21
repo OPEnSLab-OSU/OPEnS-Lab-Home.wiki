@@ -11,10 +11,10 @@ Cameron and I went to the Southern Oregon Research and Extension Center (SOREC) 
 
 We split up the deployment into 2 parts so that 10 of the dendrometers can capture June data while the remaining 10 can be used to test functionality of new code additions in LB farms. Once the new additions are proven to work, the new code will be uploaded into the first 10 dendrometers so that all 20 will have the same code for the growing season. 
 
-<img align="center" img  src="https://i.ibb.co/8bbhtK4/vineyard.png" width="555">  
-<img align="center" img  src="https://i.ibb.co/q0nPpDR/deployed.png" width="555">  
-<img align="center" img  src="https://i.ibb.co/FYPgXsK/bryson.png" width="400"> 
-<img align="center" img  src="https://i.ibb.co/N3C0NHS/cameron.png" width="710">  
+<img align="center" img  src="https://i.ibb.co/8bbhtK4/vineyard.png" width="400">  
+<img align="center" img  src="https://i.ibb.co/q0nPpDR/deployed.png" width="400">  
+<img align="center" img  src="https://i.ibb.co/FYPgXsK/bryson.png" width="288"> 
+<img align="center" img  src="https://i.ibb.co/N3C0NHS/cameron.png" width="512">  
 
 </details>
 
