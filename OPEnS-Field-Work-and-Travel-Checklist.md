@@ -1,4 +1,4 @@
-Prior to any travel and/or field work, please review and submit all pertinent documents (listed below). Upon return, fill out and submit the [Travel Reimbursement Request Form](https://bee.oregonstate.edu/sites/agscid7/files/travel_reimbursement_request_fillable_2019.pdf) to Cat Mullins.
+Prior to any travel and/or field work, please review and submit all pertinent documents (listed below). Upon return, fill out and submit the [Travel Reimbursement Request Form](https://bee.oregonstate.edu/sites/agscid7/files/travel_reimbursement_request_fillable_2019.pdf) to Cat Mullins. After July 5, 2021, this will occur in [Concur](https://login.oregonstate.edu/apps/concursolutions/).
 
 1. Review [CAS Guidelines for Field-based Travel: COVID-19 Pandemic](https://bee.oregonstate.edu/sites/agscid7/files/bee/Safety_Support/guidelines_for_field_travel_3_18_final.pdf)
 2. Review [BEE Resources](https://bee.oregonstate.edu/biological-and-ecological-engineering/receipt-reimbursements-and-travel-reimbursements):
