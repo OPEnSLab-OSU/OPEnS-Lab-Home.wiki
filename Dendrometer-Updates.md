@@ -29,10 +29,11 @@ Author: Bryson Goto
 
 We got the results from the Lewis-Brown Farm deployment for some of the dendrometers as seen below. While most of the data was what we expected from our prototype, there were some graphs that had data that didn't seem accurate ranging from the displacement to temperature. For temperature, there were some outliers that we deduced was from direct sunlight over the sensor-- heating it up to a temperature not reflecting the environment. The inaccurate displacement data came from user errors such as magnet positioning during deployment to manufacturing errors. These errors are noted and will be marked down for future deployments and can be easily fixed. 
 
-<img align="center" img  src="https://user-images.githubusercontent.com/55998145/122815871-df621900-d28a-11eb-91ae-6c322ea266d3.png" width="800">  
+<img align="center" img  src="https://user-images.githubusercontent.com/55998145/122815871-df621900-d28a-11eb-91ae-6c322ea266d3.png" width="100%">  
 Figure 1: Good dataset for Displacement (mm) vs VPD
 
-<img align="center" img  src="https://user-images.githubusercontent.com/55998145/122815880-e2f5a000-d28a-11eb-8bf8-4e66e1f578ba.png" width="800">  
+
+<img align="center" img  src="https://user-images.githubusercontent.com/55998145/122815880-e2f5a000-d28a-11eb-8bf8-4e66e1f578ba.png" width="100%">  
 Figure 2: Bad dataset for Displacement (mm) vs VPD
 
 </details>
