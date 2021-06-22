@@ -1,5 +1,15 @@
 ## Pied Piper Updates | [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Pied-Piper) | [Github](https://github.com/OPEnSLab-OSU/PiedPiper)
 
+### 6/12/2021 - Unit construction, gearing up for deployment
+Two new Pied Piper units are being constructed, and deployment of the system is expected to begin in early Summer. The camera has now been fully integrated into the devices, and only awaits some 3D printed components to be completed.
+
+**Images of the new system. Note that the vibration exciter is now incorporated into the electronics case, which makes the device significantly less cumbersome to set-up.**
+
+![IMG_20210622_135022704](https://user-images.githubusercontent.com/73308851/122998159-916c1480-d361-11eb-84d1-4e634feede0a.jpg)
+![IMG_20210622_135037999](https://user-images.githubusercontent.com/73308851/122998163-93ce6e80-d361-11eb-9d1a-8b07f13ff802.jpg)
+
+**Vincent Vaughn**
+
 ### 5/27/2021 - Camera integration update
 In order to simplify the design of the trap, the camera is now being fully integrated into the waterproof case containing the rest of the system's electronics, rather than placing it into an external module. This will make the system cheaper and slightly easier to build.
 
