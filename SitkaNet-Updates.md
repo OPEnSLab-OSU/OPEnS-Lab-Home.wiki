@@ -1,4 +1,6 @@
 ## SitkaNet Updates
+ ### June 23, 2021
+ Node has been deployed at the CTEMPS field for testing. Work is being done on the hub to ensure reliability in preparation for trip to Sitka next month.
  ### April 15, 2021
  Team put pause on meetings until further notice due to natural pause due to both a new OPEnS student lead and waiting on a new person for on-ground work in Sitka. Current plan is to set up and operate a smaller, modified SitkaNet system in Oregon including 2 nodes and a hub in order to test and confirm any issues with the deployed Sitka nodes. Work on the project continues and team will likely meet again as we get closer to summer. SitkaNet will be presented at the OPEnS Lab House on April 20th and has also been approved for the OSU College of Engineering Expo in June.
 
