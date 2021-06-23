@@ -1,5 +1,7 @@
 # Pied Piper | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Pied-Piper-updates) | [Github](https://github.com/OPEnSLab-OSU/PiedPiper)
-Project Leads: **Elijah Shumway shumwaye@oregonstate.edu**
+Project Leads:
+**Elijah Shumway shumwaye@oregonstate.edu**
+**Vincent Vaughn-Uding vaughnuv@oregonstate.edu**
 
 ## Overview
 ![PiedPiper](https://user-images.githubusercontent.com/48225440/89575163-3a5d5f80-d7e2-11ea-9898-0d2952fc3c49.jpg)
