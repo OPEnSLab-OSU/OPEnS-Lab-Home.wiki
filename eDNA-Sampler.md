@@ -41,7 +41,7 @@ We are currently working on the filter unit assembly and the electronic side of 
 
 | Brand New Browser Application     |
 |:-------------:|
-| <img src="https://user-images.githubusercontent.com/48141945/64079473-c135be00-cc9c-11e9-970d-f40bbd2a448e.png" width="90%" /> |
+| <img src="https://user-images.githubusercontent.com/20134802/123329779-079f8100-d4f2-11eb-9892-1380ae95aba6.png" width="90%" /> |
 
 ## Future
 We are working on reducing cross contamination between filters and also make the parts easier to find since some electronic/mechanical components are out of source.
