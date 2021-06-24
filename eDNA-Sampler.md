@@ -2,13 +2,13 @@
 
 Project team:
 
-Mechanical: **Alissa Bergquist**
+Mechanical: **Torrey Menne**
 
-Manufacturing: **Aaron S Arvidson** + **Nikhil Wandhekar** + **Torrey Menne**
+Manufacturing: **Aaron S Arvidson** + **Nikhil Wandhekar** + **Ethan Pohlschneider** + **Tilford Li** + **Danil Kryuchkov**
 
-Software: **Kawin Pechetratanapanit** **Nathan I Jesudason**
+Software: **Kawin Pechetratanapanit** + **Nathan I Jesudason**
 
-Electrical: **Bao Nguyen**
+Electrical: **Bao Nguyen** + **Kai Roy**
 
 
 ## Overview
@@ -68,7 +68,7 @@ What problem we have encountered in the development of the series and the soluti
 
 Feel free to contact the lab/developer if you have other ideas to solve, improve, or upgrade the eDNA sampler.
 
-Bao Nguyen: nguyenb5@oregonstate.edu
+Nikhil Wandhekar: wandhekn@oregonstate.edu
 
 ## Keywords
 eDNA, genomic, sampling, sampler, sample, environmental DNA
