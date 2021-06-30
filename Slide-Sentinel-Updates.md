@@ -1,6 +1,33 @@
 * ## Slide Sentinel Updates
 ---
- ### Aprile 29th Work Update
+ ### June 30th Work Update
+Author: Aleks Vidmantas
+
+<details>
+
+<summary>Show More</summary>
+
+## First Multi-Rover Deployment Success
+
+Slide Sentinel had its first multi-rover deployment success. The data below is from a two-day deployment.
+![](https://raw.githubusercontent.com/AleksVidmantas/is-banana/master/broaddata.PNG)
+
+## Rover/Base Salvages
+
+A team member was also able to potentially salvage 2 rovers and a base. Both rovers suffered mechanical faults from previous tests and were considered destroyed. After some soldering, the rovers passed initial testing.
+
+## Antenna Housing
+
+The antenna housing is a simple L-bracket like one used to hold up a bookshelf. Two holes in the horizontal piece allow the GNSS and Radio antenna to be mounted via washers over the SMA cable's threading. It is attached to a post via a U-bolt.
+
+## Shipping Hardware
+
+The hardware is in a state to be delivered to share holders and is unlikely to change. Rugged attachments have been designed for the PCBs and loose wires are soldered to improve hardware reliability. The Code is still being improved on in order to save credits but as it stands the system works as originally designed.
+
+</details>
+
+---
+ ### April 29th Work Update
 Author: Aleks Vidmantas
 
 <details>
