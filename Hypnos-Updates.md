@@ -1,5 +1,17 @@
 ## Hypnos updates
 
+### July 3, 2021 - HardwareX article published
+Author: Bryson Goto
+  * HardwareX publication released
+
+<details>
+
+After months of research and writing, the HardwareX article for the Hypnos has finally been released for publication! Special thanks to Bao Nguyen, Chet Udell, and John Selker as coauthors for this publication and opportunity. The link can be found [here](https://www.sciencedirect.com/science/article/pii/S2468067221000420).
+
+</details>
+
+---
+
 ### December 4, 2020 - HardwareX article and AGU conference
 Author: Bryson Goto
   * Publications and Community Sharing
