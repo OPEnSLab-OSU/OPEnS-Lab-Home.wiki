@@ -1,5 +1,5 @@
 # New Staff Startup
-Welcome new OPEnS Lab staff member! We are excited to have you join our team. Follow these four steps to be fully integrated as a lab employee.
+Welcome new OPEnS Lab staff member! We are excited to have you join our team. Follow these steps to be fully integrated as a lab employee.
 
 If you have any questions about the steps below, feel free to contact the lab manager: Cara Walter (cara.walter@oregonstate.edu) 
 
@@ -27,16 +27,16 @@ Only begin this step on or after your start date. Note that time spent on safety
 
 5. Lastly, orient yourself with our specific [Shop Safety Rules](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Shop-Safety-Rules).
 
-There are currently additional considerations for in person work associated with COVID-19. Prior to coming into the lab after your start date, please review the current guidance from the [BEE department](https://drive.google.com/file/d/1K8RsnMvfrN70o7m8CdBdEQvJLHTXb788/view?usp=sharing) and for the [lab](https://drive.google.com/file/d/1BCnvfBmjHC-ssEBqgF6yWw--5C82lyq7/view?usp=sharing) for operations during COVID-19. All in person usage of lab spaces must be scheduled via our [spreadsheet](https://docs.google.com/spreadsheets/d/1YpXMb1FM2_8wZnpSMjJnhw4cOyFBwne7EwDY10-vvjo/edit?usp=sharing), and follow OSU, BEE, and OPEnS guidelines. In addition, you will need to complete the [Pandemic training in Bridge](https://oregonstate.bridgeapp.com/learner/programs/32170db5/enroll) as indicated in the Safety Acknowledgement Form.
+There are currently additional considerations for in person work associated with COVID-19. Prior to coming into the lab after your start date, please review the [current guidance from OSU](https://policy.oregonstate.edu/UPSM/04-042_covid_safety_success).
 
 If you have any questions about the safety acknowledgement form or the safety training, contact Cara at cara.walter@oregonstate.edu
 
 ## Step 3: Get Oriented with OPEnS
-After you are hired and have completed all of your safety training, send Cara a message at cara.walter@oregonstate.edu to get physical access to the lab via your OSU ID. As stated in the OPEnS Research Resumption Plan, current use of lab spaces is restricted to tasks that cannot be effectively completed elsewhere (e.g. soldering, 3D printing, oscilloscope use, laser cutting, machine shop use). Please connect with Chet, Cara, and/or your project lead to determine how and where to do work for your project. 
+After you are hired and have completed all of your safety training, send Cara a message at cara.walter@oregonstate.edu to get physical access to the lab via your OSU ID.
 
 Take a peek at the [project wiki pages](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki) to familiarize yourself with all the projects being worked on at the lab.
 
-Find out when our mandatory lab maintenance (not currently occurring), full lab meetings, and individual project meetings are for the current term. Any of our staff members should be able to tell you when these are, or you can reach out to [Cara](cara.walter@oregonstate.edu). Note that these meetings are mandatory, but exceptions are made for class/schedule conflicts. If you can not make the full lab meeting, you need to contact Chet via a Basecamp ping with 140 characters, prior to the meeting time, outlining what you are working on at that time. If you cannot make the lab maintenance time, make sure to spend time during the week cleaning stations you work at. That being said, you should always clean stations after using them. Make sure to put away anything you have been working on in the lab or expect it to be cleaned up into a undetermined location by someone else.
+Find out when our mandatory lab maintenance (not currently occurring), full lab meetings, team meetings, and individual project meetings are for the current term. Any of our staff members should be able to tell you when these are, or you can reach out to [Cara](cara.walter@oregonstate.edu). Note that these meetings are mandatory, but exceptions are made for class/schedule conflicts. If you can not make the full lab meeting, you need to contact Chet via a Basecamp ping with 140 characters, prior to the meeting time, outlining what you are working on at that time. If you cannot make the lab maintenance time, make sure to spend time during the week cleaning stations you work at. That being said, you should always clean stations after using them. Make sure to put away anything you have been working on in the lab or expect it to be cleaned up into a undetermined location by someone else.
 
 Send Cara a photo of yourself, a quick blurb about yourself, and a [media release form](https://drive.google.com/file/d/1X7ucc7KeTrhVPt_Ihsjt_rkRxow6b4Bh/view?usp=sharing) so we can add you to our [staff page](http://www.open-sensing.org/team).
 
@@ -54,7 +54,3 @@ If you are setting up a new project at the lab as you are joining, you will also
 * Add your project to our [Project Timelines](https://docs.google.com/spreadsheets/d/1EKgtxiW42MJTS9fxKUqQxDqJpVTz6Ej_yHETmcNo5OM/edit#gid=1615895505) document and fill it out.
 * Add a folder for your project in the OPEnS Shared Google Drive [here](https://drive.google.com/drive/u/1/folders/1uw3J3-EnVC9j4Cb0ZzqXxjUASn1yx62O).
 * Refer to our [Project Progression page](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Project-Progression) for a list of deliverables and resources for completing your project.
-
-## Step 4: Work Schedule and Lab Access
-There are just a couple steps left before you can get working!
-* In the current conditions, the number of people in each of our spaces at a time are restricted, and masks must be worn when there is more than one person in a space. For contract tracing and to ensure that we do not overbook our spaces, all expected and actual use of our physical spaces on campus must be logged through our scheduling [Google Sheet](https://docs.google.com/spreadsheets/d/1YpXMb1FM2_8wZnpSMjJnhw4cOyFBwne7EwDY10-vvjo/edit?usp=sharing). There is a QR code posted on the entrance to each of our spaces that goes to this spreadsheet to facilitate logging in person.
