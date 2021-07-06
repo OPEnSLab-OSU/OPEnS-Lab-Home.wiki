@@ -1,5 +1,22 @@
 ## Dendrometer Updates | [Main Page](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Dendrometer)
 
+### July 6, 2021 - Deployment Testing: Alexander Levin's Vineyard Pt. 2
+
+Author: Bryson Goto
+
+<details>
+<summary>Show More</summary>
+
+Cameron and I went to SOREC for the second part of Dr. Alexander Levin's deployment where we deployed 8 more dendrometers into the vineyard, checked up on the previous 10 dendrometers, collected the saved data, and uploaded new code onto the first set of deployed dendrometers. The code was uploaded for minor fixes and enhancements. 
+
+Out of the 10 previously deployed ones, 8 were still functioning as intended. 1 had battery issues and 1 was taken back for repair. Below shows one of the graphs that was collected from the vineyard. It graphs the displacement (vine shrinkage / growth) in relation to the vapor pressure deficit (VPD) at the time. 
+
+<img align="center" img  src="https://user-images.githubusercontent.com/55998145/124673213-4d9f0200-de6d-11eb-91b4-f363336658d1.png" width="100%">   
+
+</details>
+
+---
+
 ### June 21, 2021 - Deployment Testing: Alexander Levin's Vineyard Pt. 1
 
 Author: Bryson Goto
