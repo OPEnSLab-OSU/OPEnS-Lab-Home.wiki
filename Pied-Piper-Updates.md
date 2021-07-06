@@ -1,5 +1,16 @@
 ## Pied Piper Updates | [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Pied-Piper) | [Github](https://github.com/OPEnSLab-OSU/PiedPiper)
 
+### 7/3/2021 - Summer deployment begins
+Beginning on Friday July 2nd, initial deployment of all four existing Pied Piper units began at the Oak Creek Center for Urban Horticulture, located near OSU's campus. By direction of Vaughn Walton, the units were placed at somewhat shaded locations near boundary environments (places where a clear, sunny area abruptly ends and dense foliage begins), as these are the locations that treehoppers are most likely to be found. The units were left for a full 24 hours after they were initially placed, and were subsequently serviced the next day to ensure that no immediate problems arose; they will be left to collect data for approximately two weeks before they are retrieved.
+
+**Images of all four units currently deployed in the field:**
+![IMG_20210702_102447789](https://user-images.githubusercontent.com/73308851/124652398-f428da00-de50-11eb-88f4-3880ef0031a4.jpg)
+![IMG_20210702_104020872](https://user-images.githubusercontent.com/73308851/124652401-f723ca80-de50-11eb-81af-ca24dd1f7809.jpg)
+![IMG_20210702_105909067](https://user-images.githubusercontent.com/73308851/124652409-f8ed8e00-de50-11eb-9468-a94072fe8a91.jpg)
+![IMG_20210702_111355125](https://user-images.githubusercontent.com/73308851/124652428-fd19ab80-de50-11eb-8941-f06c24a77548.jpg)
+
+**Vincent Vaughn**
+
 ### 6/12/2021 - Unit construction, gearing up for deployment
 Two new Pied Piper units are being constructed, and deployment of the system is expected to begin in early Summer. The camera has now been fully integrated into the devices, and only awaits some 3D printed components to be completed.
 
