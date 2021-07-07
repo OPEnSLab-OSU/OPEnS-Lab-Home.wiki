@@ -367,6 +367,7 @@ will adhere to the bed of the printer. An angled face will not work very well.
 ### Overview
 <details>
 <summary>Show More</summary><br>
+
 The T-962A re-flow oven is the cheapest way to obtain a re-flow oven for delicate surface mount soldering jobs. By adding solder paste to the pads, manually or stenciling, it can be very easy to place and solder components like surface mount logic chips. The oven is not perfect, so [modifications](https://github.com/UnifiedEngineering/T-962-improvements/wiki) were made to bring it up to functionally. It also includes a tool for stenciling, which spreads the solder paste over it. The oven's use should be considered for projects where soldering by hand is too tedious or nearly impossible. Prior to use, verify via specification sheet that all your components can safely withstand the temperature curve being utilized - see [manual](https://drive.google.com/file/d/1B3LeGBjcZwVVwfei0WDS7P2XHAJg7KJO/view?usp=sharing) for how to display the soldering temperature and duration for each curve. 
 
 An alternative method of reflowing is by using a toaster oven. It is less accurate than the T962 oven, but it is much cheaper. Depending on the size and heat distribution, a toaster oven may be able to reflow multiple boards at the same time. Documentation for using the oven can be found [here](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Reflow-using-Toaster-Oven).
