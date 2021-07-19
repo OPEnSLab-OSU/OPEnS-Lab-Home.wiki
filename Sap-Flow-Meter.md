@@ -1,5 +1,5 @@
 # Sap Flow Meter | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/sap-flow-meter-updates) | [Github](https://github.com/OPEnSLab-OSU/SapFlowMeter)
-Current Project Leads: **Ryan Bohl**, **Jackson Miller**, **Stephen Good**
+Current Project Leads: **Ryan Bohl**, **Jackson Miller**, **Ryan Christensen**, **Stephen Good** 
 
 *Past Project Leads:  **Marshal Horn**, **Joshua Barksdale**, **Vladimir Vesely**
 
@@ -9,6 +9,7 @@ Current Project Leads: **Ryan Bohl**, **Jackson Miller**, **Stephen Good**
 Measuring the amount of water consumed by a plant is crucial for targeted irrigation and fruit yield calculations.  A very precise method of determining water intake is sap flow measurement.
 
 At the present time, there are few options for measuring tree sap flow that are both cost effective and easy to construct / deploy.  Davis et al [1] showed that custom made probes can approach the accuracy of commercial probes for a fraction of the cost.  However, the standard method for creating DIY probes involves custom wrapping thermocouples.  Previous iterations of the Sap Flow project found that even with an experienced assembler, 30% of thermocouples would be dysfunctional immediately upon creation.  Once a working probe was inserted, it would be nearly impossible to remove without damage.  Sap Flow intends to change this, and provide a durable and affordable device with comparable accuracy to commercial systems.
+
 
 ![](https://github.com/OPEnSLab-OSU/Orphan-Images/blob/master/20200505_130747.jpg)
 
@@ -149,6 +150,10 @@ The temperature log values are used in the formula below to calculate the Sapflo
 
 ## Future
 
+7/2021:
+There's a lot of potential within this project and long term goals include the use of several SmartProbes within one SapFlow Sensing System to help reduce cost when scaling to larger measuring systems. But before those are implemented there are a few fundamental systems need to be put in place first. Namely battery monitoring and brownout protection circuit. Changing I2C differential Drivers to RS485 to increase the maximum signal distance, while still having a large number of potential nodes available. Using better connectors between the FlexProbe to SmartProbe and SapflowWing to FeatherM0.
+
+2/2021:
 In the project's current state, we have achieved good data that has a 0.88 r value when compared to the commercial Dynamax probe. but there is still work to be done in amplifying and increasing the accuracy of our sap flow measurements. Increasing the manufacturability of our overall setup is a major focus for our team, as with so many parts to the design, hardware failures were common and difficult to diagnose. We also hope to improve the LoRa transmission functionality as well as introducing software that can display the received data. Additionally we hope to improve the system's capabilities for attaching multiple probes to a single logger to help reduce the cost/probe setup. With our data from the previous deployment, the door is open to future RD with new team members.
 
 ## Resource List
@@ -176,5 +181,6 @@ https://www.youtube.com/watch?v=Hv_XhXh8ykQ
 
 ## References
 
-[1]   *T. Davis et al. “Sap Flow Sensors: Construction, Quality Control and Comparison,“ Sensors (Basel). vol. 12, no. 1, p 954-971, Jan. 2012. [Accessed November 24, 2019]*
+[1]   T. Davis et al. “Sap Flow Sensors: Construction, Quality Control and Comparison,“ Sensors (Basel). vol. 12, no. 1, p 954-971, Jan. 2012. [Accessed November 24, 2019]
+
 [2]     Burgess, Stephen S. O., Mark A. Adams, Neil C. Turner, Craig R. Beverly, Chin K. Ong, Ahmed A. H. Khan, and Tim M. Bleby. "An Improved Heat Pulse Method to Measure Low and Reverse Rates of Sap Flow in Woody Plants †." Tree Physiology 21.9 (2001): 589-98. Web.
