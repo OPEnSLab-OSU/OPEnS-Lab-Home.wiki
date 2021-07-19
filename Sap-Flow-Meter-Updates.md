@@ -1,4 +1,20 @@
 ## Sap Flow Meter Updates
+### July 19, 2021 - 
+
+Author: Ryan Christensen
+ 
+*  The HardwareX is coming along nicely and we are pushing forward to get it out soon!
+*  There are currently two fully functioning probe systems, with a third on the way. The only
+limit right now is the battery count as we only have one battery in the field.
+*  A problem has been identified with some of the current devices used, specifically 8 of the 13 I2C differential drivers from [SparkFun](https://www.sparkfun.com/products/16988) that we are using were broken, either the SDA or SCL pins shorted to ground, or the chip was overloaded and fried.
+*  We have planned a deployment at Corvallis' Oregon State Oak Creek, this week.
+
+Additionally,
+
+*  The Zenodo and Github will be updated to reflect the current version that is being deployed in the field.
+*  Research and Development is being done into some of the [Future Steps](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Sap-Flow-Meter#future) focusing cost reduction, power efficiency, and ease of use. 
+
+
 
 ---
 ### February 2, 2021 - 
