@@ -58,6 +58,8 @@ Six V2 nodes have been deployed in the field and are collecting [data](https://d
 Work is being done with V2 nodes to add circumstantial batch transmissions to save power during low-risk seasons. 
 Version 3 will incorporate 4G networking to increase flexibility of hub sites.
 
+Currently looking into node/hub redesign to increase the accessibility of components within the nodes and hubs.
+
 ## Resource List
 
 *  [Loom GitHub](https://github.com/OPEnSLab-OSU/Loom)
