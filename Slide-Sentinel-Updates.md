@@ -14,7 +14,7 @@ allowing immediate drop-in replacements for use in the EU. These operate around 
 our PCBs are capable of dealing with. The configuration for these radios is slightly different but still compatible with the 
 Z9-T/C devkits.
 
-![GXM-T14](img link here)
+![GXM-T14](https://raw.githubusercontent.com/SmithJar-rov/stream-ciphers/SmithJar-rov-pictures/IMG_3356.JPG)
 
 </details>
 
