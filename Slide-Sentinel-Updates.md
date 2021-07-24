@@ -1,5 +1,24 @@
 * ## Slide Sentinel Updates
 ---
+ ### July 23 Work Update WIP
+Author: Aleks Vidmantas
+
+<details>
+
+<summary>Show More</summary>
+
+### European Radio Solution
+
+The team has decided on the GXM-T14 Radios by Freewave. These radios have identical pinouts to the Z9-T/C radios, 
+allowing immediate drop-in replacements for use in the EU. These operate around 2.4ghz and feature TTL communication, which
+our PCBs are capable of dealing with. The configuration for these radios is slightly different but still compatible with the 
+Z9-T/C devkits.
+
+![GXM-T14](img link here)
+
+</details>
+
+---
  ### June 30th Work Update
 Author: Aleks Vidmantas
 
