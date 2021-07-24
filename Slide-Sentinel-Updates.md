@@ -16,6 +16,10 @@ Z9-T/C devkits.
 
 ![GXM-T14](https://raw.githubusercontent.com/SmithJar-rov/stream-ciphers/SmithJar-rov-pictures/IMG_3356.JPG)
 
+### Serial Testing
+
+The radios were successfully made to communicate with each other.  The radios must be in point-to-multipoint mode in order to use a network ID.  Otherwise, a call book system needs to be used.
+
 </details>
 
 ---
