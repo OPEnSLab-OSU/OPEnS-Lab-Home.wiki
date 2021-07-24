@@ -1,6 +1,6 @@
 * ## Slide Sentinel Updates
 ---
- ### July 23 Work Update WIP
+ ### July 24 Work Update WIP
 Author: Aleks Vidmantas
 
 <details>
