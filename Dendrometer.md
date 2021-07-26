@@ -2,7 +2,7 @@
 
 ***Changes are actively being made, check updates for current progress***
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4482948.svg)](https://doi.org/10.5281/zenodo.4482948)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5126776.svg)](https://doi.org/10.5281/zenodo.5126776)
 
 Project Leads: **Cameron Clonch** - clonchc@oregonstate.edu | **Bryson Goto** - gotob@oregonstate.edu
 
