@@ -1,5 +1,22 @@
 ## Pied Piper Updates | [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Pied-Piper) | [Github](https://github.com/OPEnSLab-OSU/PiedPiper)
 
+### 7/25/2021 - First field test completed
+All four Pied Piper units deployed on July 2nd have been recovered, and the data they collected has been analyzed. The units detected thirteen total mating call detections, all of which appear to be genuine (which indicates that the problem of a high false positive rate affecting earlier versions of the system has been eliminated). However, the units were not able to provide much conclusive photographic evidence of these detections, because of a combination of issues with the imaging system that occurred:
+* Plant growth over the deployment period caused the vibration exciter wire and contact microphone to become obscured over time.
+* The units tended to shift around, which caused the vibration exciter wire and contact microphone to exit the field of view of the camera in some cases.
+* Insects tended to appear a significant distance away from the camera.
+
+In order to remedy these problems for the next deployment (which will occur in early August), we will operate the traps entirely in the closed configuration, reduce the length of the vibration exciter wire (thus bringing the camera closer to the substrate), and make some minor hardware revisions.
+
+**Spectrogram of audio responsible for one of the positive detections:**
+![newSpect](https://user-images.githubusercontent.com/73308851/127221620-94ddf9c1-c015-4130-805f-339c3f4b0618.png)
+
+**Example of plant growth obscuring the camera towards the end of the deployment:**
+![PICT0036](https://user-images.githubusercontent.com/73308851/127221649-bc183581-2ca1-42b2-a55b-3015e7945026.JPG)
+
+
+**Vincent Vaughn**
+
 ### 7/3/2021 - Summer deployment begins
 Beginning on Friday July 2nd, initial deployment of all four existing Pied Piper units began at the Oak Creek Center for Urban Horticulture, located near OSU's campus. By direction of Vaughn Walton, the units were placed at somewhat shaded locations near boundary environments (places where a clear, sunny area abruptly ends and dense foliage begins), as these are the locations that treehoppers are most likely to be found. The units were left for a full 24 hours after they were initially placed, and were subsequently serviced the next day to ensure that no immediate problems arose; they will be left to collect data for approximately two weeks before they are retrieved.
 
