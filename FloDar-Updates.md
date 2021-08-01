@@ -3,9 +3,7 @@
 ---
 
 
-### [Current Gantt Chart](https://docs.google.com/spreadsheets/d/1Ux2S6fqDIWvNlAkNFBCtOvSdAKD7sVPv/edit#gid=1539487630)
-
-### Current Project Phase: Lab/Field Testing
+### Current Project Phase: Batch 2 Assembly
 
 ***
 
