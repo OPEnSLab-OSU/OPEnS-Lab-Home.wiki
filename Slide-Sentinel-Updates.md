@@ -21,7 +21,7 @@ The team tested out the European 2.4 GHz radios in a full deployment for 1 day. 
 The team also wanted to see if setting the negative exponent to -10 would fix the difference in spacing between x and y seen below, but again due to the absence of the USE_DOUBLE header, this was not possible.
 
 ![Precision graphic](https://raw.githubusercontent.com/AleksVidmantas/is-banana/master/precisionissue.PNG) 
-
+_(Note: this data is from a previous deployment and is meant to represent the spacing issue between x and y)_
 ### Example of Good and Bad Data
 Bad:  {"GNSS":["[4,2162,265057200,44.56641096,-123.2935674,55.67718816,15,193,88,161,107,135]"]}
 
