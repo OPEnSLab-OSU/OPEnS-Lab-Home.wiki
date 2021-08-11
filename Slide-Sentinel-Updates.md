@@ -40,6 +40,9 @@ Good: {"GNSS":["[4,2170,299598200,44.5664,-123.2936,54.24417,15,168,79,146,83,12
 
 <img src="https://raw.githubusercontent.com/AleksVidmantas/is-banana/master/20210810_204522.jpg" alt="deployment" width="800">
 
+# Additionaly Base/Rover Construction
+Parts have been handed out to a teammate and construction is underway.
+
 </details>
 
 
