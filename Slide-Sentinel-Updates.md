@@ -1,6 +1,49 @@
 * ## Slide Sentinel Updates
 ---
- ### July 24 Work Update WIP
+ ### 8/11/20 Work Update
+Author: Aleks Vidmantas
+
+<details>
+
+<summary>Show More</summary>
+
+# Radio Range Testing
+The team tested out the Z9 radios in an attempt to measure the maximum range of our radios with Omni-directional antennas. The Z9's noise floor is -128dB. With the use of adapters and long cables, it could be slightly lower at potentially -122dB, but this is not currently measurable and is a guess. 
+
+![Radio Range](https://raw.githubusercontent.com/AleksVidmantas/is-banana/master/radiorange.PNG)
+We were able to get 100% reliable communication at 2815 feet with a signal of -90dB with LOS. Another site was tested exactly 1 mile but there were a number of obstacles like electrical wires and heavy tree foliage, and communication was unreliable.
+
+# 2.4 GHz Deployment Test
+
+The team tested out the European 2.4 GHz radios in a full deployment for 1 day. We reduced the time delay from 15 minutes to 5 to get as much data as possible in 14 hours. Out of 54 uploads, 53 were RTK fixes, however, the precision is only 4 decimals due to a mistake regarding Platform IO values uploaded. The team originally thought that changing the negative exponential would be enough but setting Platform IO to also use the DOUBLE value is also 100% necessary. 
+
+
+The team also wanted to see if setting the negative exponent to -10 would fix the difference in spacing between x and y seen below, but again due to the absence of the USE_DOUBLE header, this was not possible.
+
+![Precision graphic](https://raw.githubusercontent.com/AleksVidmantas/is-banana/master/precisionissue.PNG) 
+
+### Example of Good and Bad Data
+Bad:  {"GNSS":["[4,2162,265057200,44.56641096,-123.2935674,55.67718816,15,193,88,161,107,135]"]}
+
+Good: {"GNSS":["[4,2170,299598200,44.5664,-123.2936,54.24417,15,168,79,146,83,122]"]}
+
+
+## Results of Deployment
+1. Trial-Proven 2.4GHz radios that can be used for deployment.
+2. First 100% representation of a rover that will be delivered to a client with proper mounting hardware and soldered connections.
+3. 98% RTK Fix Rate, albeit unfortunately with no usable data due to the precision mistake.
+4. The expected 54 RTK fixes that match up with a 5-minute sleep/10-minute wake cycle over 13-14 hours.
+5. Testing of new SD code that has the proper time but unfortunately fails to increment.
+
+### Deployment Image with mounts
+
+<img src="https://raw.githubusercontent.com/AleksVidmantas/is-banana/master/20210810_204522.jpg" alt="deployment" width="800">
+
+</details>
+
+
+---
+ ### July 24 Work Update 
 Author: Aleks Vidmantas
 
 <details>
