@@ -26,6 +26,7 @@
 * [Loom](https://github.com/OPEnSLab-OSU/Loom/wiki)
   * [Getting Started](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Getting-Acquainted-with-Loom)
   * [Loom Deployment Guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom-Deployment-Guide)
+  * [Loom Supported Hardware](https://github.com/OPEnSLab-OSU/Loom/wiki/Hardware-Support)
 * [OPEnSampler](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnSampler)
 * [Pied Piper](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Pied-Piper)
 * [Rain Gauge Calibrator](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Rain-Gauge-Calibrator)
