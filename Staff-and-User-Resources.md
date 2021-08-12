@@ -72,38 +72,61 @@ Circuit Skills: Electronics Enclosures
 
 </details>
 
-## Sensors/Actuators Commonly Used @ OPEnS Lab
+## Sensors/Actuators/Communication Platforms Commonly Used @ OPEnS Lab
+See [Loom Hardware Support](https://github.com/OPEnSLab-OSU/Loom/wiki/Hardware-Support) for more details.
 <details>
 <summary>Sensors</summary><br>
 
-* [K30 CO2 Sensor (SE-0018)](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/K30-CO2-Sensor-(SE-0018))
-*  [14-bit Accelerometer (MMA8451)](https://learn.adafruit.com/adafruit-mma8451-accelerometer-breakout)
-* [24-bit ADC with Amplifier for Weigh Scales (HX711)](https://learn.adafruit.com/thermocouple/arduino-code)
-* [3-Axis "nano" Accelerometer (LIS3DH)](https://www.sparkfun.com/products/13963)
-* [3-Axis Accelerometer/Magentometer (FXOS8700CQ)](https://www.adafruit.com/product/3463)
-* [3-Axis Analog Gyroscope/Accelerometer (MPU6050)](https://www.amazon.com/MPU-6050-MPU6050-Accelerometer-Gyroscope-Converter/dp/B008BOPN40/ref=asc_df_B008BOPN40/?tag=hyprod-20&linkCode=df0&hvadid=309773039951&hvpos=1o2&hvnetw=g&hvrand=3728702383655605371&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1024429&hvtargid=pla-366166873147&psc=1)
-* [3-Axis Gyroscope (FXAS21002)](https://www.adafruit.com/product/3463)
-* [Contact-less Infrared Thermopile Sensor (TMP007)](https://www.adafruit.com/product/2023)
-* [Decagon 5TM (5TM)](http://www.ictinternational.com/products/5tm/decagon-5tm-vwc-temp/)
-* [Decagon GS3 (GS3)](http://www.ictinternational.com/products/gs3/decagon-gs3-vwc-temp-ec/)
-* [DFRobot PH Sensor](https://wiki.dfrobot.com/PH_meter_SKU__SEN0161_)
-* [DFRobot Turbidity Sensor](https://wiki.dfrobot.com/Turbidity_sensor_SKU__SEN0189)
-* [High Dynamic Range Digital Light Sensor (TSL2591)](https://www.adafruit.com/product/1980)
+* Accelerometer, 14-bit (MMA8451): [Buy](https://www.adafruit.com/product/2019), [Learn](https://learn.adafruit.com/adafruit-mma8451-accelerometer-breakout)
+  * OPEnS projects utilizing the sensor: [SitkaNet](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/SitkaNet), [Slide Sentinel](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Slide-Sentinel)
+* [Accelerometer, 3-Axis "nano" (LIS3DH)](https://www.sparkfun.com/products/13963)
+* [Accelerometer/Gyroscope, 3-Axis Analog (MPU6050)](https://www.amazon.com/MPU-6050-MPU6050-Accelerometer-Gyroscope-Converter/dp/B008BOPN40/ref=asc_df_B008BOPN40/?tag=hyprod-20&linkCode=df0&hvadid=309773039951&hvpos=1o2&hvnetw=g&hvrand=3728702383655605371&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1024429&hvtargid=pla-366166873147&psc=1)
+* [Accelerometer/Magnetometer, 3-Axis  (FXOS8700CQ)](https://www.adafruit.com/product/3463)
+* [Accelerometer/Magnetometer/Gyroscope, 3-Axis (FXAS21002)](https://www.adafruit.com/product/3463)
+* [CO2 Sensor, K30 (SE-0018)](https://www.co2meter.com/collections/0-1-co2/products/k-30-co2-sensor-module)
+  * [OPEnS sensor profile](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/K30-CO2-Sensor-(SE-0018))
+  * OPEnS project utilizing the sensor: [eGreenhouse](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eGreenhouse)
+* [Distance and Gesture Sensor, ZX (SEN-13162)](https://www.sparkfun.com/products/13162)
+* [Flow Meter, Liquid ](https://www.adafruit.com/product/828)
+* Flow meter, ultrasonic (TUF-2000M-TS-2): [Buy](https://www.amazon.com/VTSYIQI-TUF-2000M-TS-2-Ultrasonic-Waterproof-DN15-100mm/dp/B07JNR2HGW), [Learn](https://images-na.ssl-images-amazon.com/images/I/91CvZHsNYBL.pdf)
+  * OPEnS project utilizing the sensor: [FloDar](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/FloDar)
+* [GNSS Receiver, Swift Piksi Multi](https://store.swiftnav.com/products/piksi-multi-gnss-module)
+  * OPEnS project utilizing the sensor: [Slide Sentinel](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Slide-Sentinel)
 * [Humidity & Temperature sensor (SHT31-DIS)](https://www.adafruit.com/product/2857)
-* [Industrial Indoor Ultrasonic Sensor Component Module (MB1232)](https://www.maxbotix.com/Ultrasonic_Sensors/MB1232.htm)
-* [Liquid Flow Meter](https://www.adafruit.com/product/828)
+  * OPEnS project utilizing the sensor: [eGreenhouse](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eGreenhouse)
+* Humidity & Temperature Sensor, Mesh-protected Weather-proof  (SHT-30): [Buy](https://www.adafruit.com/product/4099), [Learn](https://learn.adafruit.com/adafruit-sht31-d-temperature-and-humidity-sensor-breakout/downloads)
+  *  OPEnS projects utilizing the sensor: [Dendrometer](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Dendrometer), [RainSavor](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/RainSavor), [SitkaNet](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/SitkaNet)
+* [Magnetic sensor, Linear (AS5311)](https://ams.com/as5311)
+  * OPEnS projects utilizing the sensor: [Dendrometer](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Dendrometer)
 * [Load Cell Amplifier (HX711)](https://www.sparkfun.com/products/13879)
+* Luminosity/Lux/Light Sensor, High Dynamic Range Digital (TSL2591): [Buy](https://www.adafruit.com/product/1980), [Learn](https://learn.adafruit.com/adafruit-tsl2591)
+  * OPEnS project utilizing the sensor: [eGreenhouse](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eGreenhouse)
 * [Luminosity/Lux/Light Sensor (TSL2561)](https://www.adafruit.com/product/439)
 * [NIR Sensor (AS7263)](https://www.sparkfun.com/products/14351)
-* [Pressure Sensor (0.15 PSI ~ 18.85 PSI) (MS5803-01BA)](https://www.digikey.com/product-detail/en/te-connectivity-measurement-specialties/MS580301BA01-00/223-1623-5-ND/5277628)
-* [Pressure Sensor (4.35 PSI ~ 15.95 PSI) (MS5803-02BA)](https://www.digikey.com/product-detail/en/te-connectivity-measurement-specialties/MS580302BA01-00/223-1624-5-ND/5277629)
-* [Pressure Sensor (0 PSI ~ 30 PSI gauged) (Honeywell ABPDANT030PG0D3)](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Inline-Pressure-Sensor)
+* [PH Sensor, DFRobot](https://wiki.dfrobot.com/PH_meter_SKU__SEN0161_)
+* [Pressure Sensor (0.15 PSI ~ 18.85 PSI) (MS5803-01BA)](https://www.te.com/usa-en/product-MS580301BA01-00.html)
+* [Pressure Sensor (4.35 PSI ~ 15.95 PSI) (MS5803-02BA)](https://www.te.com/usa-en/product-MS580302BA01-00.html)
+  * OPEnS projects utilizing the sensor: [eDNA sampler](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eDNA-Sampler), [SitkaNet](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/SitkaNet), [Smart Rock](https://github.com/OPEnSLab-OSU/SmartRock/wiki)
+* Pressure Sensor (0 PSI ~ 30 PSI gauged) [Honeywell ABPDANT030PG0D3](https://sps.honeywell.com/us/en/products/sensing-and-iot/sensors/pressure-sensors/board-mount-pressure-sensors/basic-abp-series)
+  * [OPEnS sensor profile](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Inline-Pressure-Sensor)
+  * OPEnS projects utilizing the sensor: [eDNA sampler](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eDNA-Sampler)
+* [RFID Reader, Simultaneous - M6E Nano (SEN-14066)](https://www.sparkfun.com/products/14066)
+  * OPEnS projects utilizing the sensor: [RFID Soil Moisture](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/RFID-Moisture)
+* [Soil Moisture Sensor, Decagon 5TM (5TM)](http://www.ictinternational.com/products/5tm/decagon-5tm-vwc-temp/)
+* [Soil Moisture Sensor, Decagon GS3 (GS3)](http://www.ictinternational.com/products/gs3/decagon-gs3-vwc-temp-ec/)
+* [Soil Moisture Sensor, METER Group Teros 11](https://www.metergroup.com/environment/products/teros-11/)
+  * OPEnS project utilizing the sensor: [SitkaNet](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/SitkaNet)
 * [Soil Moisture Sensor (SEN-13322)](https://www.sparkfun.com/products/13322)
-* [Thermocouple](https://learn.adafruit.com/thermocouple/arduino-code)
-* [Triad Spectroscopy Sensor (AS7265x)](https://www.sparkfun.com/products/15050)
-* [Universal Thermocouple Amplifier (MAX31856)](https://www.adafruit.com/product/3263)
+* [Spectroscopy Sensor, Triad (AS7265x)](https://www.sparkfun.com/products/15050)
+  * OPEnS projects utilizing the sensor: [Weed Warden](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/WeedWarden)
+* Thermocouple Type-K Glass Braid Insulated Stainless Steel Tip: [Buy](https://www.adafruit.com/product/3245), with MAX31855 amplifier: [Buy](https://www.adafruit.com/product/269), [Learn](https://learn.adafruit.com/thermocouple/)
+  * OPEnS project utilizing the sensor: [FloDar](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/FloDar)
+* [Thermocouple Amplifier, Universal (MAX31856)](https://www.adafruit.com/product/3263)
+* [Thermopile Sensor, Contact-less Infrared (TMP007)](https://www.adafruit.com/product/2023)
+* Turbidity Sensor, DFRobot : [Buy](https://www.dfrobot.com/product-1394.html), [Learn](https://wiki.dfrobot.com/Turbidity_sensor_SKU__SEN0189)
+  * OPEnS projects utilizing the sensor: [FloDar](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/FloDar), [Smart Rock](https://github.com/OPEnSLab-OSU/SmartRock/wiki) 
+* [Ultrasonic Sensor Component Module, Industrial Indoor (MB1232)](https://www.maxbotix.com/Ultrasonic_Sensors/MB1232.htm)
 * [Visible Sensor (AS7262)](https://www.sparkfun.com/products/14347)
-* [ZX Distance and Gesture Sensor (SEN-13162)](https://www.sparkfun.com/products/13162)
 </details>
 
 <details>
@@ -111,6 +134,7 @@ Circuit Skills: Electronics Enclosures
 
 * [8-Channel PWM or Servo FeatherWing (PCA9685)](https://www.adafruit.com/product/2928)
 * [DC Motor + Stepper FeatherWing (TB6612FNG)](https://www.adafruit.com/product/2927)
+* [Hypnos: RTC, Relay, and microSD logging](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos)
 * [Latching Mini Relay FeatherWing (EE2-3TNJUH)](https://www.adafruit.com/product/2923)
 * [N-Channel MOSFET + Diode (RFP30N06LE)](https://www.sparkfun.com/products/10213)
 * [Power Relay FeatherWing (G5LE)](https://www.adafruit.com/product/3191)
@@ -120,12 +144,19 @@ Circuit Skills: Electronics Enclosures
 <details>
 <summary>Communication</summary><br>
 
-* [SparkFun 4G LTE](https://www.sparkfun.com/products/14997?_ga=2.142042741.678886538.1594138664-1799566112.1582912915)
+* [SparkFun 4G LTE](https://www.sparkfun.com/products/14997)
 * [Feather 32u4](https://www.adafruit.com/product/2771): LoRa, 2G FONA, Bluetooth
-* [Feather M0](https://www.adafruit.com/product/2772): WiFi, Bluetooth, LoRa
+* [Feather M0](https://www.adafruit.com/product/2772)
+  * [WiFi](https://www.adafruit.com/product/3010)
+    * OPEnS project utilizing the platform: [eDNA sampler](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eDNA-Sampler)
+  * LoRa: [RFM95 900MHz](https://www.adafruit.com/product/3178)
+    * OPEnS project utilizing the platform: [SitkaNet](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/SitkaNet)
+  * [Bluetooth](https://www.adafruit.com/product/2995)
 * [FeatherWing](https://www.adafruit.com/product/2884): Ethernet
+  * OPEnS project utilizing the platform: [SitkaNet](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/SitkaNet)
 * [FiPy](https://pycom.io/product/fipy/): WiFi, Bluetooth, LoRa, Sigfox and dual LTE-M (CAT M1 and NBIoT)
 * [RockBlock MK2](https://www.rock7.com/products-rockblock): Satellite
+  * OPEnS project utilizing the platform: [Slide Sentinel](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Slide-Sentinel)
 </details>
 
 ## 3D Printing, An Overview
