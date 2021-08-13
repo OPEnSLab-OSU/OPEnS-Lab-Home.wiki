@@ -1,5 +1,5 @@
 # SitkaNet | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/SitkaNet-updates) | [Github](https://github.com/OPEnSLab-OSU/SitkaNet-2)
-Lead/Mechanical: **Emily Pannell**\
+Lead/Mechanical: **Emily Pannell**
 
 ## Overview
 
