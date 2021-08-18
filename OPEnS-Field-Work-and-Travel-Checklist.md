@@ -3,7 +3,7 @@
 1. Review [CAS Guidelines for Field-based Travel: COVID-19 Pandemic](https://bee.oregonstate.edu/sites/agscid7/files/bee/Safety_Support/guidelines_for_field_travel_3_18_final.pdf)
 2. Review [OSU Travel Policies](https://fa.oregonstate.edu/fiscal-policy-program/03-140-401-travel).
 3. Setup your profile in [Concur](https://login.oregonstate.edu/apps/concursolutions/). See profile setup instructions [document](https://fa.oregonstate.edu/sites/fa.oregonstate.edu/files/Baff/Travel/procdoc_userprofilesetup.pdf) and [video](https://media.oregonstate.edu/media/t/1_l948f00e).
-4. Make vehicle, accommodation, and conference reservations through [Concur](https://login.oregonstate.edu/apps/concursolutions/). See [documentation](https://fa.oregonstate.edu/training-videos).
+4. Make vehicle, accommodation, and conference reservations through [Concur](https://login.oregonstate.edu/apps/concursolutions/). See [documentation](https://fa.oregonstate.edu/training-1).
 5. If traveling off-campus to do **field work**:
    1. Review [OSU EH&S Remote Field Work Safety Guide](https://ehs.oregonstate.edu/sites/ehs.oregonstate.edu/files/pdf/remotefieldworksafetyguide.pdf)
    2. Fill out and submit [Remote Fieldwork Safety Plan](https://ehs.oregonstate.edu/sites/ehs.oregonstate.edu/files/pdf/fieldwork_safety_fillable.pdf) to Cara at least 3 business days prior to travel
