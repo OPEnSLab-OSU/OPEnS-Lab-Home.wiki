@@ -1,5 +1,17 @@
 ## Pied Piper Updates | [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Pied-Piper) | [Github](https://github.com/OPEnSLab-OSU/PiedPiper)
 
+### 8/19/2021 - Second field test underway
+All four Pied Piper units are being deployed at Oak Creek again in order to perform field testing and validation. Various software changes have been made since the last deployment in order to maximize the chances of success, which include:
+* Increasing the frequency of control images
+* Increasing the frequency of intermittent playback
+* Increasing the frequency and duration of detection images
+* Better tuning of the detection algorithm
+
+**Image of one of the units currently deployed at Oak Creek**
+![IMG_20210822_160145501](https://user-images.githubusercontent.com/73308851/130688835-5b541563-0167-418c-ae92-e5dd9227664c.jpg)
+
+**Vincent Vaughn**
+
 ### 7/25/2021 - First field test completed
 All four Pied Piper units deployed on July 2nd have been recovered, and the data they collected has been analyzed. The units detected thirteen total mating call detections, all of which appear to be genuine (which indicates that the problem of a high false positive rate affecting earlier versions of the system has been eliminated). However, the units were not able to provide much conclusive photographic evidence of these detections, because of a combination of issues with the imaging system that occurred:
 * Plant growth over the deployment period caused the vibration exciter wire and contact microphone to become obscured over time.
