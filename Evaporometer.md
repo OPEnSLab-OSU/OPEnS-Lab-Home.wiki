@@ -1,5 +1,6 @@
 # Evaporometer | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Evaporometer-updates) | [Github](https://github.com/OPEnSLab-OSU/Evaporometer)
 
+Project Leads: Gurpreet Singh and Emily Pannell
 # Overview
 
 The Evaporometer is an environmental sensing system that collects real-time rainfall, humidity, temperature, and evaporation rate data. The system is built using open-source circuitry elements and custom 3D printed casing. The Evaporometer is controlled using Arduino code and functionality provided by the OPEnS LOOM Project Libraries.![](https://user-images.githubusercontent.com/43661519/63888644-40bd4780-c994-11e9-8a5e-24c6dabd4350.png)<!--- {{ :wiki:evaporometer.png?400|}} -->
