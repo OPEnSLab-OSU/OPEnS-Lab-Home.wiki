@@ -3,18 +3,19 @@
 Project Leads: Gurpreet Singh and Emily Pannell
 # Overview
 
-The Evaporometer is an environmental sensing system that collects real-time rainfall, humidity, temperature, and evaporation rate data. The system is built using open-source circuitry elements and custom 3D printed casing. The Evaporometer is controlled using Arduino code and functionality provided by the OPEnS LOOM Project Libraries.![](https://user-images.githubusercontent.com/43661519/63888644-40bd4780-c994-11e9-8a5e-24c6dabd4350.png)<!--- {{ :wiki:evaporometer.png?400|}} -->
+The Evaporometer is an environmental sensing system that aims to create an open-source, load cell based system for collecting rainfall and evaporation data. ![](https://user-images.githubusercontent.com/43661519/63888644-40bd4780-c994-11e9-8a5e-24c6dabd4350.png)<!--- {{ :wiki:evaporometer.png?400|}} -->
 
 ## Description
 
-The whole system is housed in a custom-made 3D printed case, runs on a 3.7V 2500mAh battery, and transmits over a Long Range (LoRa), low power wireless platform. The evaporometer has been updated with improved weatherproofing using conformal coating for all electronics and a weatherproof coating for the 3D printed case. The evaporometer is only the transmitting part of the system; the other half is the receiving end where all the data is acquired and processed for the google spreadsheet on which the data is displayed. 
+The Evaporometer system is housed in a custom 3D printed case and runs on 3.7V 2500mAh battery. Data collected by the system is logged onto a SD card via 
+a Hypnos circuit board. All electronic circuitry is housed in the bottom part of the container and is protected from the outside elements by a weatherproofed 3D printed case. The evaporometer circuit uses a load cell to measure the weight of water in the upper collecting container which then connects to a series of filters and an amplifier in order increase the accuracy of the data collected. This data is then converted from analog to digital via an ADC circuit which transfers the data to a Feather M0 wifi and the Hypnos board for data logging. Eventually, LoRa radio connectivity will be put back into to the system to allow for remote transfer from the sensing station to a receiving collector hub.
 
-The Evaporometer LITE is a variation of the evaporometer, which measures only rain and evaporation rates. It is designed to connect with another hub. For lab and field testing purposes, a feather M0 and a FeatherWing RTC + SD were used to record results. 
+The Evaporometer LITE is a variation of the Evaporometer, which measures only rain and evaporation rates. It is designed to connect with another hub. For lab and field testing purposes, a feather M0 and a FeatherWing RTC + SD were used to record results. 
 
 ![](https://user-images.githubusercontent.com/43661519/63888721-65b1ba80-c994-11e9-9c5d-37468bfaa1b6.png)<!--- {{:evaporometer_lite_cad.png?200|}} -->
-# Outcomes
+# Outcomes (2019 Version)
 
-Recent test results to determine the robustness and resilience of the Evaporometer LITE have been collected outside of the OPEnS Lab. 
+Test results to determine the robustness and resilience of the Evaporometer LITE have been collected outside of the OPEnS Lab. 
 
 
 <details>
@@ -59,12 +60,11 @@ Looking closer at the INA's value:
 
 ![](https://user-images.githubusercontent.com/43661519/63889214-626afe80-c995-11e9-9fc3-2e86f5ae9099.jpg)<!--- {{ :5-10_5-15_evap_test_data._ina_series_4.jpg |}} -->
 
-A fourth test of the Evap LITE is currently being conducted to gather more data. 
 
 </details>
 
 # Future
-Continued testing to determine the cause of the oscillations in the measured data is required. Our current prediction is that the oscillations are due to a component being dependent on temperature, as the fluctuations are daily and seem to change with the rising and setting of the sun. Recent test 4 points out that the temperature dependency may be happening either at the INA125P or before it. It is essential that the evaporometer can function outside for long periods, and [we aim to fix temperature dependencies as soon as possible.](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Evaporometer-updates) 
+OPEnS is currently working on updating the Evaporometer circuitry and program in order to correct issues related to noise, load cell quality, and other such environmental factors. In the future, the goal is to reinstate LoRa transmission of data and to achieve accuracy goals while maintaining the low-cost nature of the project.
 
 ## Resource List
 
