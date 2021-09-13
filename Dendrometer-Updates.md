@@ -1,5 +1,21 @@
 ## Dendrometer Updates | [Main Page](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Dendrometer)
 
+### September 13, 2021 - Deployment Testing: Lewis-Brown Farm
+
+Author: Bryson Goto
+
+<details>
+<summary>Show More</summary> 
+
+Another stakeholder of ours, [Maria Zamora Re](https://bee.oregonstate.edu/users/maria-zamora-re), requested us for 3 dendrometers to be used for testing in the Lewis-Brown farm on blueberry plants. We deployed last week with 3 dendrometers as well as a LoRa hub connected to Ethernet for telemetry to upload the data to a Google Sheets page. 2/3 dendrometers consistently upload to the Google Sheets page while the last dendrometer hasn't connected thus far. This is the first time we're testing our telemetry in a deployment and we'll be sure to improve the design for better results. 
+
+<img align="left" img  src="https://i.ibb.co/NZx41KL/IMG-5440.png" width="45%">   
+<img align="center" img  src="https://i.ibb.co/DL5Kmdk/IMG-5441.png" width="45%">   
+
+</details>
+
+---
+
 ### July 6, 2021 - Deployment Testing: Alexander Levin's Vineyard Pt. 2
 
 Author: Bryson Goto
