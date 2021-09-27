@@ -1,6 +1,6 @@
 # Hypnos V3.3 | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos-Updates) | [Github](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4015581.svg)](https://doi.org/10.5281/zenodo.4015581)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5532977.svg)](https://doi.org/10.5281/zenodo.5532977)
 
 Project leads: **Bao Nguyen**   -  nguyenb5@oregonstate.edu  |  **Bryson Goto**   -  gotob@oregonstate.edu
  
