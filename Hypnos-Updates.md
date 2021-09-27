@@ -1,5 +1,17 @@
 ## Hypnos updates
 
+### September 27, 2021 - SD's CS pin reassigned
+Author: Bryson Goto
+  * CS pin changed from GPIO 10 to GPIO 11
+
+<details>
+
+The lab has been having pin conflicts when assembling a LoRa Ethernet Hub including the Hypnos board as the [Adafruit Ethernet Featherwing](https://www.adafruit.com/product/3201). Both of these hardware use GPIO10 as their chip select (CS) pin and as a result, it prevents one or the other from functioning. To mitigate this, we've changed the CS pin to GPIO11 to avoid this pin conflict. We chose this pin because to our knowledge, GPIO11 is free from other commonly used hardware. 
+
+</details>
+
+---
+
 ### July 3, 2021 - HardwareX article published
 Author: Bryson Goto
   * HardwareX publication released
