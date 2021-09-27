@@ -1,4 +1,4 @@
-# Hypnos V3.2 | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos-Updates) | [Github](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos)
+# Hypnos V3.3 | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos-Updates) | [Github](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4015581.svg)](https://doi.org/10.5281/zenodo.4015581)
 
@@ -21,16 +21,12 @@ Hypnos has the ability to completely cut off power for peripherals while keeping
 ### Specification
 * Ability to fully control 3.3V rail **(0.4A Continuous)**, 5V rail **(0.5A Continuous)** (if USB powered), extra V+ rail **(2.0 A Continuous)**
 * RTC DS3231 on I2C protocol - CR1220 coin cell backup power 
-* MicroSD card slot (Chip Select GPIO 10)
+* MicroSD card slot (Chip Select GPIO 11)
 * Header row for stacking FeatherWing using controlled power
 * Optional pull-up resistor for I2C line
 ### Pinouts
-![Hypnos Pinout](https://user-images.githubusercontent.com/48141945/81597849-39e83080-937b-11ea-8c21-32288e75d8c6.png)
-[Download Image 3841x2638](https://user-images.githubusercontent.com/48141945/81491672-d8727580-9245-11ea-8523-edc29def0211.png)
+![Hypnos Pinout](https://user-images.githubusercontent.com/55998145/134957594-c0a1fe78-5293-4ce5-90a5-ed4f86fba0ce.png)
 
-[Download Image 2338x1606](https://user-images.githubusercontent.com/48141945/81597845-38b70380-937b-11ea-91e0-177aee1e763c.png)
-
-[Download Image 1024x703](https://user-images.githubusercontent.com/48141945/81597849-39e83080-937b-11ea-8c21-32288e75d8c6.png)
 ### Hardware
 Here is the repo on [GitHub](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos)
 
@@ -66,7 +62,7 @@ Remember to power the 3.3Rail before initializing/communicating with uSD card, R
 
 * **+V rail**: This pin shares control with the 5V rail. Set `PIN 6` to **HIGH** for closed circuit (conduct), the PIN is pulled LOW for open circuit
 
-**SD card:** Chip Select `PIN 10`, **required** 3.3Rail power, normal SPI communication
+**SD card:** Chip Select `PIN 11`, **required** 3.3Rail power, normal SPI communication
 
 **RTC DS3231:** INT-errupt `PIN 12`, **required** 3.3Rail power, I2C pull up attached to 3.3Rail
 
@@ -147,14 +143,14 @@ digitalWrite(5, HIGH); // Disabling all pins before going to sleep.
 digitalWrite(6, LOW);
 pinMode(23, INPUT);    // Disables SPI communication to SD before going to sleep
 pinMode(24, INPUT);
-pinMode(10, INPUT);
+pinMode(11, INPUT);
 ```
 
 **After:**
 ```
 digitalWrite(5, LOW); // Enabling all pins after wake up has completed.
 digitalWrite(6, HIGH);
-pinMode(10, OUTPUT);  // Enables SPI communication to SD after going to sleep
+pinMode(11, OUTPUT);  // Enables SPI communication to SD after going to sleep
 pinMode(23, OUTPUT);
 pinMode(24, OUTPUT);
 ```
