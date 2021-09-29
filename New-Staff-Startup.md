@@ -17,9 +17,9 @@ Here are several resources regarding your employment:
 ## Step 2: Safety information/Training
 Only begin this step on or after your start date. Note that time spent on safety training should be logged as working hours.
 
-1. Download this [Safety Acknowledgement Form](https://drive.google.com/file/d/1vlHQBxkSdgb-OdrYUwBKIt1hFD_zaJMg/view?usp=sharing) and complete the trainings with the initials field highlighted. Be sure to fill out any and all surveys, acknowledgements, or quizzes at the end of trainings. Send Cara (cara.walter@oregonstate.edu) completion certificates for the Lab Safety and Pandemic trainings in Bridge.
+1. Download this [Safety Acknowledgement Form](https://drive.google.com/file/d/1crbDINBnluOLgwqjQS1LSe4vS2qkp2T-/view?usp=sharing) and complete the trainings with the initials field highlighted. Be sure to fill out any and all surveys, acknowledgements, or quizzes at the end of trainings. Cara will also send you the form via DocuSign. Send Cara (cara.walter@oregonstate.edu) completion certificates for the Lab Safety and Pandemic trainings in Bridge.
 
-2. Contact Chet at udellc@oregonstate.edu when you have completed all the training and need to be walked through the "Emergency Preparations" section of the document. Once you have completed all trainings and met with Chet, contact Cara at cara.walter@oregonstate.edu to get the form setup via DocuSign for initialing and signing. 
+2. Contact Chet at udellc@oregonstate.edu when you have completed all the training and need to be walked through the "Emergency Preparations" section of the document. Complete the DocuSign document once all trainings and the walk through is complete. 
 
 3. Please read through the [OPEnS Lab Safety Page](https://open-sensing.org/opens/lab-access/access-safety) and take this [Written Knowledge Survey](https://docs.google.com/forms/d/e/1FAIpQLScoTpm1507ci6YLGxz3pnyrdpBdVuaXsf0t_e6RNtvm7aBTdw/viewform?c=0&w=1) about it. If you do not get 100% on your first try, re-take the survey until you do.
 
