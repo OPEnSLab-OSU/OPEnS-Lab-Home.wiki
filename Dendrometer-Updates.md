@@ -21,6 +21,8 @@ Despite some battery issues, we were able to collect data (displacement, tempera
 
 </details>
 
+---
+
 ### September 13, 2021 - Deployment Testing: Lewis-Brown Farm
 
 Author: Bryson Goto
