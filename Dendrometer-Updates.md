@@ -1,5 +1,23 @@
 ## Dendrometer Updates | [Main Page](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Dendrometer)
 
+### October 3, 2021 - Deployment Results and Updates
+
+Author: Cameron Clonch
+
+<details>
+<summary>Show More</summary> 
+
+SOREC Deployment with Dr. Alexander Levin:
+The bulk of the data from our deployment at the Southern Oregon Research and Extension Center (SOREC) with Dr. Levin has been collected. The SOREC deployment involved plants undergoing two different water treatments. Dendrometers were placed on ten different plots (there are typically 6-8 plants per plot); two dendrometers within each plot (although a couple plots only had one dendrometer due to limited supplies). Five of the plots received one water treatment, while the other five plots were on a different irrigation schedule. It is expected that the data trends from dendrometers within the same plot will be the most similar. 
+
+Despite some battery issues, we were able to collect data (displacement, temperature, humidity) on most devices from July 1st to mid-August. Of the seventeen deployed dendrometers, sixteen successfully tracked daily fluctuations in trunk diameter. However, the data still contains some noise and there are periods of time within the overall deployment range in which some devices were not collecting usable data. It is believed that some of these issues were due to interference from vineyard maintenance as the dendrometers were only able to be checked on once every 1-2 weeks. The results further prove a need for an improved form of shelter for the dendrometer mechanical body and value of telemetry capabilities. Further analysis is currently being conducted by our OPEnS dendrometer team and Dr. Levin.
+
+Lewis-Brown Deployment with Dr. Zamora Re:
+2/3 dendrometers have continued to successfully transmit data using LoRa telemetry. There are some gaps in the data acquired with telemetry, which are theorized to have been caused by weather interference. Despite the dysfunctional telemetry on the third dendrometer; we confirmed that it has been logging data to SD; just the telemetry element is not working. The devices were moved on 9/30 to different plants and the LoRa hub was relocated to a more open location that will hopefully improve data transmission rates / telemetry functionality.
+
+
+</details>
+
 ### September 13, 2021 - Deployment Testing: Lewis-Brown Farm
 
 Author: Bryson Goto
