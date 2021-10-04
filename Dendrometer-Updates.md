@@ -16,7 +16,7 @@ Despite some battery issues, we were able to collect data (displacement, tempera
 
 **Lewis-Brown Deployment with Dr. Maria Zamora Re**
 
-2/3 dendrometers have continued to successfully transmit data using LoRa telemetry. There are some gaps in the data acquired with telemetry, which are theorized to have been caused by weather interference. Despite the dysfunctional telemetry on the third dendrometer; we confirmed that it has been logging data to SD; just the telemetry element is not working. The devices were moved on 9/30 to different plants and the LoRa hub was relocated to a more open location that will hopefully improve data transmission rates / telemetry functionality.
+2/3 dendrometers have continued to successfully transmit data using LoRa telemetry. There are some gaps in the data acquired with telemetry, which are theorized to have been caused by weather interference. Despite the dysfunctional telemetry on the third dendrometer; we confirmed that it has been logging data to SD; just the telemetry element is not working. The devices were moved on 9/30 to different plants and the LoRa hub was relocated to a more open spot that will hopefully improve data transmission rates / telemetry functionality.
 
 
 </details>
