@@ -14,7 +14,7 @@ Project Leads: **Cameron Clonch** - clonchc@oregonstate.edu | **Bryson Goto** - 
 
 Increasing agricultural demand for freshwater in the face of a changing climate requires improved irrigation management solutions to maximize resource efficiency. Soil water deficits can significantly reduce plant growth and development, which dictates the quantity and quality of the crop. While plant-based measures of water deficits are considered to be the best measures of water stress, current methods for achieving precise stress measurements are time-consuming and inefficient. Dendrometers are one plant-based tool that have shown potential to improve irrigation management in high-value woody perennial crops. High-precision dendrometers continuously measure small fluctuations (± 10 microns) in stem diameter throughout the day, which directly correlates to water stress. However, currently available dendrometers are expensive, have mechanical hysteresis, and are subject to issues such as material expansion; weather and animal disruptions; and bulky, invasive design. 
 
-The Dendrometer created at the OPEnS Lab - tailored for grapevines - alleviates these key failure points using zero-thermal expansion carbon fiber, spring tension, and a linear magnetic encoder. Mass deployment of these automated Dendrometers has the potential to provide a continuous picture of vineyard water stress at the whole-block level, thus providing valuable decision support for vineyard irrigation management. 
+The Dendrometer created at the OPEnS Lab - tailored for grapevines and other woody perennials - alleviates these key failure points using zero-thermal expansion carbon fiber, spring tension, and a linear magnetic encoder. Mass deployment of these automated dendrometers has the potential to provide a continuous picture of vineyard water stress at the whole-block level, thus providing valuable decision support for vineyard irrigation management. 
 
 Working with Dr. Alexander Levin, the base modular system is being developed to measure the radial trunk fluctuations for a grapevine with a diameter between 25 and 50 mm. 
 
@@ -31,6 +31,7 @@ Working with Dr. Alexander Levin, the base modular system is being developed to 
 | Logs Data to SD |  |  | Time | date/hour/min |		
 | SD and USB are easily accessible |		
 | Removable for winter time |
+| Data transmits hourly using telemetry |
 
 ## Hardware in Context
 Understanding the water stress that crops are experiencing provides valuable information regarding plant development and gives feedback that can assist in more effective irrigation schedules. Water scarcity in regions common for fruit production, coupled with an increasing world population makes the use of precise irrigation techniques in orchards unavoidable [2]. Past research indicates a tendency to over-irrigate early in the season, when water supplies are plentiful, leading to enhanced drought in later months and sacrificing overall crop health. Continuous measurements of plant water stress can conserve water, leading to healthier crops and sustaining essential ecosystems. This increased robustness can have long-lasting effects on the overall well-being of agricultural areas. 
@@ -59,10 +60,12 @@ A Feather M0 LoRa board and [Hypnos board](https://github.com/OPEnSLab-OSU/OPEnS
 </p>
 
 ## Mechanical Structure - Version 2 
+The methods to construct the mechanical body have been optimized using a waterjet cutter. 
+
 As aforementioned, one key aspect of the OPEnS Dendrometer is the usage of a carbon fiber frame. Carbon fiber is lightweight and has a coefficient of thermal expansion approximately equal to zero [Engineering Toolbox]. The use of carbon fiber ensures that stem diameter measurements are not overshadowed by material expansion within the device. As a tool intended for use in the field, where temperatures can be highly variable, this is an important feature for achieving precise and accurate measurements.
 
 <p align="center">
- <img  src="https://user-images.githubusercontent.com/63613841/110291036-4d1a5b80-7fa0-11eb-998b-6692a4bfaa56.png" width="700">   
+ <img  src="https://user-images.githubusercontent.com/63613841/135794622-f1d89ab4-58f8-493b-82a4-6adbbc045a7f.png" width="700">   
 </p>
 
 Another essential advantage of the OPEnS Dendrometer is the frictionless mechanics. By relying on a spring-loaded design, all movement recorded by the magnetic sensor is guided by tension; there is no opposition caused by friction that could impede upon measurement accuracy.
