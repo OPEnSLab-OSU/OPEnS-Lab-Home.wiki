@@ -70,7 +70,7 @@ As aforementioned, one key aspect of the OPEnS Dendrometer is the usage of a car
 
 Another essential advantage of the OPEnS Dendrometer is the frictionless mechanics. By relying on a spring-loaded design, all movement recorded by the magnetic sensor is guided by tension; there is no opposition caused by friction that could impede upon measurement accuracy.
 
-The Sandwich Grip on the dendrometer is removable and can be adjusted for use on stems 25-50mm in diameter. This part of the dendrometer is held against the vine by tension from the spring; as the stem expands and contracts throughout the day, the spring allows the Sandwich Grip to move with the vine growth. This creates linear motion for the T Magnet Mount, while the frame remains stationary against the vine. Hence the magnet, which lies on the underside of the T Magnet Mount, moves back and forth while the AS5311 sensor is held in place by the frame. The linear movement of the magnet relative to the sensor enables micrometer diurnal fluctuations in stem diameter to be tracked.
+The Slider on the dendrometer is removable and can be adjusted for use on stems 25-50mm in diameter. This part of the dendrometer is held against the vine by tension from the spring; as the stem expands and contracts throughout the day, the spring allows the Slider to move with the vine growth. This creates linear motion for the Wishbone, while the Frame remains stationary against the vine. Hence, the magnet, which lies on the underside of the Wishbone, moves back and forth while the AS5311 sensor is held in place by the Frame. The linear movement of the magnet relative to the sensor enables micrometer diurnal fluctuations in stem diameter to be tracked.
 
 ## Outcomes
 ### Deployment at Lewis-Brown Farms (May-June 2021)
@@ -134,9 +134,9 @@ Note: There are some initial jumps in displacement from the Dendrometer on Pyrex
 </details>
 
 ## Future
-Eventually, LoRa (Long Range Communication) will enable dendrometer data to be transmitted up to 15-20km, allowing farmers and researchers to obtain information regarding the growth of their vines without physically interacting with the system.
+We are currently working to incorporate LoRa (Long Range Communication) to enable dendrometer data to be transmitted up to 15-20km. This addition will allow farmers and researchers to obtain information regarding the growth of their vines without physically interacting with the system.
 
-Additionally, we are in the process of evaluating the use of a waterjet cutter for producing mechanical dendrometer components. If successful, the waterjet cutter could significantly reduce production time and improve accuracy in the machining process.
+Improvements to the protection of the mechanical body and the AS5311 sensor will hopefully be included in the next iteration of the design. Additionally, we are working on a more streamlined production line. 
 
 Furthermore, mechanisms for further reducing any possible interference from weather are being developed to improve the overall robustness of the design and ensure a high level of data accuracy.
 
