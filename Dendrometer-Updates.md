@@ -14,7 +14,7 @@ The bulk of the data from our deployment at the Southern Oregon Research and Ext
 
 Despite some battery issues, we were able to collect data (displacement, temperature, humidity) on most devices from July 1st to mid-August. Of the seventeen deployed dendrometers, sixteen successfully tracked daily fluctuations in trunk diameter. However, the data still contains some noise and there are periods of time within the overall deployment range in which some devices were not collecting usable data. It is believed that some of these issues were due to interference from vineyard maintenance as the dendrometers were only able to be checked on once every 1-2 weeks. The results further prove a need for an improved form of shelter for the dendrometer mechanical body and value of telemetry capabilities. Further analysis is currently being conducted by our OPEnS dendrometer team and Dr. Levin.
 
-**Lewis-Brown Deployment with Dr. Zamora Re**
+**Lewis-Brown Deployment with Dr. Maria Zamora Re**
 
 2/3 dendrometers have continued to successfully transmit data using LoRa telemetry. There are some gaps in the data acquired with telemetry, which are theorized to have been caused by weather interference. Despite the dysfunctional telemetry on the third dendrometer; we confirmed that it has been logging data to SD; just the telemetry element is not working. The devices were moved on 9/30 to different plants and the LoRa hub was relocated to a more open location that will hopefully improve data transmission rates / telemetry functionality.
 
