@@ -1,5 +1,5 @@
 # OPEnSampler | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnSampler-updates) | [Github](https://github.com/OPEnSLab-OSU/OPEnSampler)
-Hardware: **Hadi Al-agele** and **Bao Nquyen**
+Hardware: **Hadi Al-agele** and **Bao Nguyen**
 
 Software: **Kawin Pechetratanapanit**
 
