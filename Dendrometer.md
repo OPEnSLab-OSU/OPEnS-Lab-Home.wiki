@@ -134,7 +134,7 @@ Note: There are some initial jumps in displacement from the Dendrometer on Pyrex
 </details>
 
 ## Future
-We are currently working to incorporate LoRa (Long Range Communication) to enable dendrometer data to be transmitted up to 15-20km. This addition will allow farmers and researchers to obtain information regarding the growth of their vines without physically interacting with the system.
+We are currently working to incorporate LoRa (Long Range Communication) to enable dendrometer data to be transmitted up to 2-3 miles. This addition will allow farmers and researchers to obtain information regarding the growth of their vines without physically interacting with the system.
 
 Improvements to the protection of the mechanical body and the AS5311 sensor will hopefully be included in the next iteration of the design. Additionally, we are working on a more streamlined production line. 
 
