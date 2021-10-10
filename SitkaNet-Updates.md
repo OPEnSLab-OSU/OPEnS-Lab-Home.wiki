@@ -1,4 +1,7 @@
 ## SitkaNet Updates
+ ### October 10, 2021
+ 2 new members joined OPEnS/SitkaNet (Will & Dustin). Redesigned node; batteries are no longer in the lid. This should stop them from falling out when the case is opened. Building node #8 (Science Center Node), whose purpose is to serve as an educational node to teach people how the nodes function. Code refactor is in progress, convert the rushed Loom 2 code to natively supported Loom 3 to avoid as many dirty implementations as possible.
+
  ### July 19, 2021
  OPEnS, UO, and SSSC teams did fieldwork in Sitka from July 8th to July 15th. Hub (and router) at the USFS was replaced and the nodes at GAV4, HAR5, and HAR6 were reprogrammed and batteries were replaced. The original GAV4 node was damaged from rainwater/bear attack and was replaced by a new node currently named GAV7. A mini node (Nib) was built and used for testing in Sitka. Nib was left at the SSSC alongside the old USFS hub and other materials such as two sets of spare batteries, USB cables, and dry packs. An inventory of hardware currently at the SSSC was done and can be viewed from a link on the main SitkaNet wiki page. LoRa issues persist.
 
