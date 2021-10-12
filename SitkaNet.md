@@ -55,11 +55,22 @@ Six V2 nodes have been deployed in the field and are collecting [data](https://d
 </p>
 
 
-## Future
-Work is being done with V2 nodes to add circumstantial batch transmissions to save power during low-risk seasons. 
-Version 3 will incorporate 4G networking to increase flexibility of hub sites.
+## Current Work
+The team is working on building an educational node for the Sitka Sound Science Center as a tool for teaching how the system works to both SSSC employees and locals interested in landslide science. This educational node is the first of V2.5 which has a redesigned node interior, removes the STEMMA sensors, and allows for easier replacement of batteries. V2.5 will also be run on Loom V3 rather than Loom V2 as with previous versions.
 
-Currently looking into node/hub redesign to increase the accessibility of components within the nodes and hubs.
+## Future Goals
+Goals of the SitkaNet project include the following:\
+_Short Term:_
+* Determine cause of LoRa signaling issues in Sitka
+* Update all nodes and hubs in Sitka to Loom V3
+* Complete, send, and install educational V2.5 node at the Sitka Sound Science Center
+
+_Long Term:_
+* Integrate 4G or satellite communications 
+* Establish long term, stable data collection and data sending
+* Integrate the SitkaNet system into a greater SE Alaska landslide warning and monitoring database/system
+* Deploy the SitkaNet system outside of Alaska
+
 
 ## Resource List
 
