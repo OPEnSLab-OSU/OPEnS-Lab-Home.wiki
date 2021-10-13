@@ -38,6 +38,7 @@
 * [Smart Rock](https://github.com/OPEnSLab-OSU/SmartRock/wiki)
 * [Spool](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Spool)
 * [Weed Warden](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/WeedWarden)
+* [WeatherChimes](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/WeatherChimes)
 * [Archived Project Blogs](http://agsci-labs.oregonstate.edu/openslab/)
 
 ### Resources
