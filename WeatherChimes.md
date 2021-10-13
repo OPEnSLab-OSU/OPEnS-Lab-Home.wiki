@@ -1,6 +1,10 @@
 # WeatherChimes | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/update-template) | [Github](https://github.com/OPEnSLab-OSU/WeatherChimes)
 Project Leads: Winnie Woo, Rij Dorfman, Jonah Bidermann and Carter Peene
 
+<p align="center">
+<img src="https://user-images.githubusercontent.com/44516223/134250524-097c0fb9-f07d-41c9-a773-49bbf0047ae9.png" width = "550">
+<p>
+
 ## Abstract
 WeatherChimes is an Internet of Things (IoT) project that uses Loom from the OPEnS lab to send weather data from an Arduino Feather M0 to Max. Much like how a wind chime converts wind information into sound, WeatherChimes strives to use a variety of weather sensors to gather data and then process that information into media like generative music and visual art for users. 
 
@@ -25,6 +29,9 @@ _Describe the hardware, highlighting the customization rather than the steps of 
 * _Clear, informative headings that map where each detail is in the bigger picture_
 
 ## State Machine Diagram
+<p align="center">
+<img src="https://user-images.githubusercontent.com/44516223/134070618-015b09d8-83c5-4a15-a480-e0deb71371de.jpg" width="550"> 
+<p>
 
 ## Validation and Characterization
 
@@ -39,9 +46,9 @@ This section includes the future expectations of this project.
 
 ## Resource List
 
-* Bill of Materials
+* [Bill of Materials](https://docs.google.com/spreadsheets/d/1uX9fioGPlSb6EPLqSNqS9fljZabWL6rv3EGTAPcsChk/edit?usp=sharing)
 
-* Build Guide
+* [Build Guide](https://docs.google.com/document/d/1GEz6TniiCkyVJEQ1pW2CY4VUsa4j7f_cYcETQBzS96c/edit?usp=sharing)
 
 * Operating Instructions
 
