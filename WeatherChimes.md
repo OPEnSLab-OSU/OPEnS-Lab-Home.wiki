@@ -58,10 +58,6 @@ This section includes the future expectations of this project.
 
 * [Build Guide](https://docs.google.com/document/d/1GEz6TniiCkyVJEQ1pW2CY4VUsa4j7f_cYcETQBzS96c/edit?usp=sharing)
 
-* Operating Instructions
-
-*  ex. [Loom GitHub](https://github.com/OPEnSLab-OSU/Loom)
-
 ### Tutorials
 
 *  [MongoDB manual](https://docs.mongodb.com/manual/)
