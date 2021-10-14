@@ -11,6 +11,12 @@ WeatherChimes is an Internet of Things (IoT) project that uses Loom from the OPE
 
 
 ## Hardware In Context
+
+Alternate WeatherChime devices employ the use of additional sensors such as wind speed and direction. As well as an LCD color display that shows UV index, solar radiation, rainfall etc. However, they lack the ability to produce music due to technology limitations. 
+
+
+The WeatherChimes device produced at the OPEnS Lab 
+
 _A short description of the hardware, putting into context of similar open hardware and proprietary equipment in the field._
 * _Why do we need this invention?_
 * _What problem is solved?  Why is it a problem?_
