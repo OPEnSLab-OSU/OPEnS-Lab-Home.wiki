@@ -219,6 +219,15 @@ will adhere to the bed of the printer. An angled face will not work very well.
 </details>
 
 <details>
+<summary>Material selection</summary>
+
+* Filament guide from [MatterHackers](https://www.matterhackers.com/3d-printer-filament-compare)
+* Filament comparison from [Rigid.ink](https://rigid.ink/pages/filament-comparison-guide)
+* Explanation of resin properties from [Liqcreate](https://www.liqcreate.com/supportarticles/explanation-properties-resin-or-3d-printed-part/)
+* Resin library from [Formlabs](https://formlabs.com/materials/)
+</details>
+
+<details>
 <summary>Printing in the OPEnS Lab</summary>
 
 * **Print area and tolerances:** Vary by printer, refer to the specifications on the OPEnS [Equipment Page](http://www.open-sensing.org/resources)
