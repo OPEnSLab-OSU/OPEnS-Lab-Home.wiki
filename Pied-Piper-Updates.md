@@ -1,5 +1,13 @@
 ## Pied Piper Updates | [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Pied-Piper) | [Github](https://github.com/OPEnSLab-OSU/PiedPiper)
 
+### 9/28/2021 - Further field testing underway; Hardware revision completed
+Four Pied Piper units have been deployed at Stag Hollow Vineyards, and will remain in the field for at least two weeks (and possibly left until as late as mid-October). One of these units uses the recently completed hardware revision; this unit will be functionally identical to the others with regards to its ability to detect, lure, and image insects, although it will have a significantly longer battery life (see previous updates regarding the hardware revision for why). This field deployment is particularly important, because it will be used to validate the final hardware revision prior to publication. It is also the first time that the new system has been deployed at a vineyard, which is the intended setting for the system.
+
+**Image of the revised unit currently deployed at Stag Hollow Vineyards:**
+![IMG_20211005_163730605](https://user-images.githubusercontent.com/73308851/137548976-cecf6bac-2ca5-4fd5-8f67-89a208711ed0.jpg)
+
+**Vincent Vaughn**
+
 ### 8/19/2021 - Second field test underway
 All four Pied Piper units are being deployed at Oak Creek again in order to perform field testing and validation. Various software changes have been made since the last deployment in order to maximize the chances of success, which include:
 * Increasing the frequency of control images
