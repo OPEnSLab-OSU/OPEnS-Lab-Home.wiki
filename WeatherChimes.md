@@ -27,7 +27,7 @@ _A short description of the hardware, putting into context of similar open hardw
 
 ## Hardware Description
 
-The Pelican case has two holes drilled on the side to accommodate for the PG7 cable glands and waterproof cable set. This allows for the SHT30 and GS3 sensor to be swapped out easily. 
+The Pelican case has two holes drilled on the side to accommodate for the PG7 cable glands and waterproof cable set. This allows for the SHT30 and GS3 sensor to be swapped out easily. Inside the case, a custom base plate made from 1/8" acrylic sheet holds the Featherwing doubler, TSL2591 and battery securely in place. 
 
 
 _Describe the hardware, highlighting the customization rather than the steps of the procedure. Highlight how it differs/which advantage it offers over pre-existing methods. For example, how could this hardware: be compared to other hardware in terms of cost or ease of use, be used in the development of further designs in a particular area, and so on. Add 3-5 bulleted points to broadly explain to other researchers how the hardware could be potentially useful to them, for either standard or novel laboratory tasks, inside or outside of the original user community._
@@ -40,6 +40,11 @@ _Describe the hardware, highlighting the customization rather than the steps of 
 
 ## Electronics
 A Feather M0 WiFi and [Hypnos](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos) board are used to store data collected by a light sensor (TSL2591), temperature & humidity sensor (SHT30) and soil moisture sensor (Meter GS3). The samples collected by the sensors are written to the micro SD card. 
+
+## Current Draw
+<p align="center">
+<img src="https://user-images.githubusercontent.com/86391366/137554496-33c4bf7b-c897-4be8-bda0-ab3f1d4856bd.png" width="616"> 
+<p>
 
 ## State Machine Diagram
 <p align="center">
