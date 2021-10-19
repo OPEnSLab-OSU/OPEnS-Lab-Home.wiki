@@ -1,4 +1,21 @@
 ## Sap Flow Meter Updates
+### October 19, 2021 - 
+
+Author: Ryan Christensen
+ 
+ Currently we are in a major revision change after the deployments at Oak Creek which showed a lot of issues within
+the design that was used for deployments between July 19 and August 6. This included things such as general user
+debugging, battery monitoring, as well as some adjustments needed for the sensor to function properly within Douglas Firs.
+
+The Version 6 revision focused these key points:
+* Coulomb counter for monitoring battery life, as well as an automatic shut off in case the battery level goes too low
+* RGB LED for visual user debugging, allowing ease of use and quick identification of errors.
+* All board to wire connections now use keyed rectangular connectors to prevent reverse current, or mismatch.
+* Improving the FlexProbe sensor to work better within Douglas Firs with longer probe lengths.
+* Sparkfun I2C Differential Drivers also had a revision, making connections much cleaner with dedicated connections.
+
+We are currently in the assembling and integration stage, hoping to get it online and ready to compare against the Version 4 which was used during the summer testing. As for HardwareX, the document has been complete and submitted, and the team is waiting to hear back from an editor, hopefully soon!
+
 ### July 19, 2021 - 
 
 Author: Ryan Christensen
