@@ -7,12 +7,15 @@ Project leads: **Winnie Woo**   -  woow@oregonstate.edu  |  **Carter Peene** - p
 
 
 ## Abstract
-WeatherChimes is an Internet of Things (IoT) project that uses Loom from the OPEnS lab to send weather data from an Arduino Feather M0 to Max. Much like how a wind chime converts wind information into sound, WeatherChimes strives to use a variety of weather sensors to gather data and then process that information into media like generative music and visual art for users. 
+Wind chimes are an excellent example of something that translates an unseen environmental phenomenon into an audible signal that enables us to become more aware of the natural processes happening outside our own window that is both informative and aesthetically pleasing. One could argue that public policy’s slow response to the climate change crisis is in large part due to a lack of exposure and awareness of unseen and unheard environmental processes that occur over timescales beyond the typical human attention span. COVID social distancing has further driven us generally indoors into confined and climate-controlled spaces, further increasing this disconnect of our perception with the goings on of our neighborhood environment.
+WeatherChimes seeks to make technologies that translate these unseen phenomena into real time aesthetically engaging sensory experiences like ambient light, music, sound, and projections. 
 
 
 ## Hardware In Context
+A Hubbard Brook Ecosystem study titled [WaterViz](https://hubbardbrook.org/waterviz) is a data visualization project involving hydrologic data from a watershed in New Hampshire, and generating a computer model with artistic and musical simulations of the water cycle in real time. The purpose of the project was to provide a tool for students and educators to visualize how the water cycle works in a forest and how it may be affected by human activities. 
 
-Alternate [WeatherChime devices](https://ambientweather.com/amws2902.html) employ the use of additional sensors such as wind speed and direction. As well as an LCD color display that shows UV index, solar radiation, rainfall etc. However, they lack the ability to produce music due to technology limitations. 
+
+
 
 
 The WeatherChimes device produced at the OPEnS Lab 
