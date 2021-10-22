@@ -14,13 +14,12 @@ WeatherChimes seeks to make technologies that translate these unseen phenomena i
 | Specification  | Accuracy Range |  | Full Range |  |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 |  | **Metric** | **Value**| **Metric** | **Value** | 
-| Senses Linear Motion   | µm  | 0.5 | cm | 0-1.5 |
-| Senses Ambient Temperature |	℃ | 0.3 | ℃ | -40-125 |
-| Senses Humidity | % | 3 | %RH | 20-80 |
-| Data Collection Frequency | Seconds | 1 | Minutes | 15 |
-| Fits Grapevines around Stem Diameter |  |  | mm | 25-40 | 
-| Battery life (2000mAh)	|  |  | Months  | 9 |
-| Low Cost |  |  | $ | <300 |
+| Senses Ambient Temperature |	℃ |  | ℃ |  |
+| Senses Humidity | % |  |  |  |
+| Senses Soil Moisture | | | | |
+| Data Collection Frequency | Seconds |  | Minutes |  |
+| Battery life (2000mAh)	|  |  |   |  |
+| Low Cost |  |  | $ |  |
 | Logs Data to SD |  |  | Time | date/hour/min |		
 | SD and USB are easily accessible |		
 | Removable for winter time |
