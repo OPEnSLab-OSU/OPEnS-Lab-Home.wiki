@@ -47,6 +47,8 @@ The Pelican case has two holes drilled on the side to accommodate for the PG7 ca
 <p>
 
 
+
+
 <!--- 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/86391366/137554496-33c4bf7b-c897-4be8-bda0-ab3f1d4856bd.png" width="616"> 
@@ -60,7 +62,11 @@ The Pelican case has two holes drilled on the side to accommodate for the PG7 ca
 
 ## Outcome
 
-MongoDB plots
+<!--- 
+<p align="center">
+<img src="" width="616"> 
+<p>
+-->
 
 ## Resource List
 
