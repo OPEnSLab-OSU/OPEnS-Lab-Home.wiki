@@ -33,7 +33,8 @@ A Hubbard Brook Ecosystem study titled [WaterViz](https://hubbardbrook.org/water
 \
 Another study titled [Weather Works](https://www.icad.org/Proceedings/2004/Polli2004.pdf) by associate professor Andrea Polli is a storm sonification project. It takes meteorological data from storms on the East Coast. A model of the storm was created at different elevations, and variables like atmospheric pressure, temperature, and humidity were also recorded. The data files were then translated to spatialized sound using Max/MSP. The project aimed to create sonification of storm data that could be used in performances and provide an interactive interface for the audience. 
 \
-The WeatherChimes device produced at the OPEnS Lab aims to translate environmental data into an audible signal that gives us insight into natural phenomena in an engaging, and aesthetically pleasing way. 
+The WeatherChimes device produced at the OPEnS Lab aims to translate environmental data into an audible signal that gives us insight into natural phenomena like ambient light, music, sound, and projections in an engaging, and aesthetically pleasing way. Data is streamed in real time via a local server to MongoDB, an online database. Computer applications can subscribe to these data stream feeds and translate into musical, visual, and other artistic representations of the environment. 
+
 
 
 
