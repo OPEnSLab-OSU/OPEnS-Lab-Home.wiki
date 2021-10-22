@@ -23,7 +23,7 @@ WeatherChimes seeks to make technologies that translate these unseen phenomena i
 | Logs Data to SD |  |  | Time | date/hour/min |		
 | SD and USB are easily accessible |		
 | Removable for winter time |
-| Data transmits hourly using telemetry |
+
 
 
 ## Hardware In Context
