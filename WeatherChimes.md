@@ -11,23 +11,32 @@ Wind chimes are an excellent example of something that translates an unseen envi
 WeatherChimes seeks to make technologies that translate these unseen phenomena into real time aesthetically engaging sensory experiences like ambient light, music, sound, and projections. 
 
 
+| Specification  | Accuracy Range |  | Full Range |  |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+|  | **Metric** | **Value**| **Metric** | **Value** | 
+| Senses Linear Motion   | µm  | 0.5 | cm | 0-1.5 |
+| Senses Ambient Temperature |	℃ | 0.3 | ℃ | -40-125 |
+| Senses Humidity | % | 3 | %RH | 20-80 |
+| Data Collection Frequency | Seconds | 1 | Minutes | 15 |
+| Fits Grapevines around Stem Diameter |  |  | mm | 25-40 | 
+| Battery life (2000mAh)	|  |  | Months  | 9 |
+| Low Cost |  |  | $ | <300 |
+| Logs Data to SD |  |  | Time | date/hour/min |		
+| SD and USB are easily accessible |		
+| Removable for winter time |
+| Data transmits hourly using telemetry |
+
+
 ## Hardware In Context
+The sonification of weather data could allow researchers to detect new patterns and structures, particularly those that emerge over time. Using sound to translate environmental data could highlight aspects of the data not readily apparent from visualizations. However, it could also be done for aesthetic purposes, something as complex and unpredictable as weather can produce compelling compositions. 
+\
 A Hubbard Brook Ecosystem study titled [WaterViz](https://hubbardbrook.org/waterviz) is a data visualization project involving hydrologic data from a watershed in New Hampshire, and generating a computer model with artistic and musical simulations of the water cycle in real time. The purpose of the project was to provide a tool for students and educators to visualize how the water cycle works in a forest and how it may be affected by human activities. 
-Another study titled [Atmospherics/Weather Works](https://www.icad.org/Proceedings/2004/Polli2004.pdf) by associate professor Andrea Polli is a storm sonification project. It takes meteorological data from storms on the East Coast. A model of the storm was created at different elevations, and variables like atmospheric pressure, temperature, and humidity were also recorded. The data files were then translated to spatialized sound using Max/MSP. The project aimed to create sonification of storm data that could be used in performances and provide an interactive interface for the audience. 
+\
+Another study titled [Weather Works](https://www.icad.org/Proceedings/2004/Polli2004.pdf) by associate professor Andrea Polli is a storm sonification project. It takes meteorological data from storms on the East Coast. A model of the storm was created at different elevations, and variables like atmospheric pressure, temperature, and humidity were also recorded. The data files were then translated to spatialized sound using Max/MSP. The project aimed to create sonification of storm data that could be used in performances and provide an interactive interface for the audience. 
+\
+The WeatherChimes device produced at the OPEnS Lab aims to translate environmental data into an audible signal that gives us insight into natural phenomena in an engaging, and aesthetically pleasing way. 
 
 
-
-
-
-The WeatherChimes device produced at the OPEnS Lab 
-
-_A short description of the hardware, putting into context of similar open hardware and proprietary equipment in the field._
-* _Why do we need this invention?_
-* _What problem is solved?  Why is it a problem?_
-* _Past solutions?  Why were they inadequate?_
-* _My idea for a solution.  Why it is better._
-* _Why it is worth pursuing._
-* _Specific objectives: How I am going to do it._
 
 ## Hardware Description
 
