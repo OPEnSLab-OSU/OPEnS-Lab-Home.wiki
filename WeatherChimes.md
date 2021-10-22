@@ -58,16 +58,9 @@ The Pelican case has two holes drilled on the side to accommodate for the PG7 ca
 <img src="https://user-images.githubusercontent.com/86391366/137061672-5c477522-a024-4305-9d61-d34f3c7ce8bb.png" width="380"> 
 <p>
 
-## Validation and Characterization
+## Outcome
 
-_Demonstrate the operation of the hardware and characterize its performance over relevant critical metrics:_
-* _Demonstrate the use of the hardware for a relevant use case._
-* _If possible, characterize performance of the hardware over operational parameters._
-* _Create a bulleted list that describes the capabilities (and limitations) of the hardware. For example consider descriptions of load, operation time, spin speed, coefficient of variation, accuracy, precision and etc._
-
-## Future
-
-This section includes the future expectations of this project.
+MongoDB plots
 
 ## Resource List
 
@@ -83,6 +76,5 @@ This section includes the future expectations of this project.
 
 ## References
 
-*  Example
-
-*  *Mariotte, E. (1679). Essais de Physique : ou Mémoires pour servir à la science des choses naturelles, Paris.*
+*  *Hubbard Brook Ecosystem Study. (n.d.). Waterviz. WaterViz | Hubbard Brook.*
+*  *Polli, Andrea. "Atmospherics/Weather Works : A Spatialized Meteorological Data Sonification Project." Leonardo, vol. 38 no. 1, 2005, Project MUSE*
