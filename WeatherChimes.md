@@ -19,7 +19,7 @@ WeatherChimes seeks to make technologies that translate these unseen phenomena i
 | Senses Soil Moisture |% | | | |
 | Data Collection Frequency | Seconds |  | Minutes | 5 |
 | Battery life (10050 mAh)	|  |  | Months | 3 |
-| Low Cost |  |  | $ |<200 |
+| Low Cost |  |  | $ |<300 |
 | Logs Data to SD |  |  | Time | date/hour/min |		
 | SD and USB are easily accessible |		
 | Removable for winter time |
