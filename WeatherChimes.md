@@ -57,8 +57,10 @@ The Pelican case has two holes drilled on the side to accommodate for the PG7 ca
 
 ## State Machine Diagram
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/137061672-5c477522-a024-4305-9d61-d34f3c7ce8bb.png" width="380"> 
+<img src="https://user-images.githubusercontent.com/86391366/138986811-affbc222-fcad-49ea-a76b-affe2589e942.PNG" width="380"> 
 <p>
+
+To sonify the weather data, a local MQTT broker called Mosquitto is used in accordance with a pass through script to subscribe to the MQTT broker. From there, the message is parsed and pushed to the MongoDB database. From there, the MongoDB connection patch can be used with the Loom sensor Max patch to read data.
 
 ## Outcome
 
