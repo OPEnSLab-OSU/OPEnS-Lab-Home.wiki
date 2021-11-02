@@ -5,7 +5,7 @@ Project Leads: Gurpreet Singh and Emily Pannell
 
 The Evaporometer is an environmental sensing system that aims to create an open-source, load cell based system for collecting rainfall and evaporation data. ![](https://user-images.githubusercontent.com/43661519/63888644-40bd4780-c994-11e9-8a5e-24c6dabd4350.png)<!--- {{ :wiki:evaporometer.png?400|}} -->
 
-# Description
+## Description
 
 The Evaporometer system is housed in a custom 3D printed case and runs on 3.7V 2500mAh battery. Data collected by the system is logged onto a SD card via 
 a Hypnos circuit board. All electronic circuitry is housed in the bottom part of the container and is protected from the outside elements by a weatherproofed 3D printed case. The evaporometer circuit uses a load cell to measure the weight of water in the upper collecting container which then connects to a series of filters and an amplifier in order increase the accuracy of the data collected. This data is then converted from analog to digital via an ADC circuit which transfers the data to a Feather M0 wifi and the Hypnos board for data logging. Eventually, LoRa radio connectivity will be put back into to the system to allow for remote transfer from the sensing station to a receiving collector hub.
