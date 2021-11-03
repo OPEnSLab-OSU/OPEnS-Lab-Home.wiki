@@ -4,7 +4,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5126776.svg)](https://doi.org/10.5281/zenodo.5126776)
 
-Project Leads: **Cameron Clonch** - clonchc@oregonstate.edu | **Bryson Goto** - gotob@oregonstate.edu
+Project Leads: **Cameron Clonch** - clonchc@oregonstate.edu | **Bryson Goto** - gotob@oregonstate.edu | **Henry McCreery** - mccreerh@oregonstate.edu
 
 ## Overview of Novel Linear Magnetic Sensor Design
 
