@@ -16,7 +16,7 @@ a Hypnos circuit board. All electronic circuitry is housed in the bottom part of
 The Evaporometer LITE is a variation of the Evaporometer, which measures only rain and evaporation rates. It is designed to connect with another hub. For lab and field testing purposes, a feather M0 and a FeatherWing RTC + SD were used to record results. 
 
 <p align="center">
-<img width = "500" src = "https://github.com/pannelle640/opensimages/blob/main/IMG_3708.jpg"> <img width = "500" src = "https://github.com/pannelle640/opensimages/blob/main/IMG_3709.jpg">
+<img width = "750" src = "https://github.com/pannelle640/opensimages/blob/main/preview-chat-Evaporometer%20ADS1232%20V2.png">
 
 ## Expected Operating Conditions
 The evaporometer is expected to operate under a variety of conditions, but is most likely going to be sent to and operated in the highly variable equatorial climate of Kenya. As such, the evaporometer is going to be tested for temperature dependency and variance and calibrated to maintain accurate values under a variety of temperature and humidity conditions.
