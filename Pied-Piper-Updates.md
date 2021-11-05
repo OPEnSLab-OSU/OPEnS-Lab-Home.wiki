@@ -1,5 +1,8 @@
 ## Pied Piper Updates | [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Pied-Piper) | [Github](https://github.com/OPEnSLab-OSU/PiedPiper)
 
+### 10/26/2021 - Field testing concluded
+All four units have been retrieved from Stag Hollow Vineyards, and their recorded data has been recovered. The data is currently pending analysis by Vaughn Walton. The Pied Piper units appear to have held up well in the field, although Unit #3 seems to have experienced some problems with its camera module, as it only recorded a small number of corrupted images. The causes of Unit #3's apparent camera module failure are being investigated, and the possibility of recovering usable images from the unit is being explored (as it's possible that the files are still present on the unit's uSD card, but are just inaccessible).
+
 ### 9/28/2021 - Further field testing underway; Hardware revision completed
 Four Pied Piper units have been deployed at Stag Hollow Vineyards, and will remain in the field for at least two weeks (and possibly left until as late as mid-October). One of these units uses the recently completed hardware revision; this unit will be functionally identical to the others with regards to its ability to detect, lure, and image insects, although it will have a significantly longer battery life (see previous updates regarding the hardware revision for why). This field deployment is particularly important, because it will be used to validate the final hardware revision prior to publication. It is also the first time that the new system has been deployed at a vineyard, which is the intended setting for the system.
 
