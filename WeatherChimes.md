@@ -17,7 +17,7 @@ WeatherChimes seeks to make technologies that translate these unseen phenomena i
 | Senses Ambient Temperature |	℃ |  | ℃ |  |
 | Senses Humidity | % |  |  |  |
 | Senses Soil Moisture |% | | | |
-| Data Collection Frequency | Seconds |  | Minutes | 5 |
+| Data Collection Frequency | Seconds |5 | Minutes |  |
 | Battery life (10050 mAh)	|  |  | Months | 3 |
 | Low Cost |  |  | $ |<300 |
 | Logs Data to SD |  |  | Time | date/hour/min |		
