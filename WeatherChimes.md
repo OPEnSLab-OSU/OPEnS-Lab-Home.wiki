@@ -14,10 +14,10 @@ WeatherChimes seeks to make technologies that translate these unseen phenomena i
 | Specification  | Accuracy Range |  | Full Range |  |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 |  | **Metric** | **Value**| **Metric** | **Value** | 
-| Senses Ambient Temperature |	℃ |  | ℃ |  |
-| Senses Humidity | % |  |  |  |
+| Senses Ambient Temperature |	℃ | 0.3 | ℃ | -40-125 |
+| Senses Humidity | % | 3 | %RH | 20-80 |
 | Senses Soil Moisture |% | | | |
-| Data Collection Frequency | Seconds |5 | Minutes |  |
+| Data Collection Frequency | Seconds |  | Minutes | 5 |
 | Battery life (10050 mAh)	|  |  | Months | 3 |
 | Low Cost |  |  | $ |<300 |
 | Logs Data to SD |  |  | Time | date/hour/min |		
