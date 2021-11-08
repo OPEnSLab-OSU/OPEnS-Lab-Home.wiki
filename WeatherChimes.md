@@ -16,6 +16,8 @@ WeatherChimes seeks to make technologies that translate these unseen phenomena i
 |  | **Metric** | **Value**| **Metric** | **Value** | 
 | Senses Ambient Temperature |	℃ | 0.3 | ℃ | -40-125 |
 | Senses Humidity | % | 3 | %RH | 20-80 |
+| Senses Volumetric Water Content (VWC) |%|15 | m<sup>3</sup>/m<sup>3</sup> |40-80|
+| Senses Electrical Conductivity |% | ±5 | |0-25 |
 | Senses Soil Moisture |% | | | |
 | Data Collection Frequency | Seconds |  | Minutes | 5 |
 | Battery life (10050 mAh)	|  |  | Months | 3 |
