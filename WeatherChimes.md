@@ -18,7 +18,6 @@ WeatherChimes seeks to make technologies that translate these unseen phenomena i
 | Senses Humidity | % | 3 | %RH | 20-80 |
 | Senses Volumetric Water Content (VWC) |%|15 | m<sup>3</sup>/m<sup>3</sup> |40-80|
 | Senses Electrical Conductivity |% | ±5 | |0-25 |
-| Senses Soil Moisture |% | | | |
 | Data Collection Frequency | Seconds |  | Minutes | 5 |
 | Battery life (10050 mAh)	|  |  | Months | 3 |
 | Low Cost |  |  | $ |<300 |
@@ -48,8 +47,12 @@ The Pelican case has two holes drilled on the side to accommodate for the PG7 ca
 <img src="https://user-images.githubusercontent.com/86391366/138504924-28aeeb80-40d9-42a6-8cab-dbb35a9bca72.PNG" width = "450">
 <p>
 
+## Current Draw Test
+<p align="center">
+<img src="https://user-images.githubusercontent.com/86391366/140852220-bc50f29d-559f-4783-85b1-0cf49ee7e741.png" width="600"> 
+<p>
 
-
+From the graph, with the device sleeping for 5 minutes and drawing 109.3 mA when collecting data. The Chime device can last up to 30 days, with a 10050 mAh battery. 
 
 <!--- 
 <p align="center">
