@@ -49,7 +49,7 @@ The Pelican case has two holes drilled on the side to accommodate for the PG7 ca
 
 ## Current Draw Test
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/140852220-bc50f29d-559f-4783-85b1-0cf49ee7e741.png" width="600"> 
+<img src="https://user-images.githubusercontent.com/86391366/140852220-bc50f29d-559f-4783-85b1-0cf49ee7e741.png" width="500"> 
 <p>
 
 From the graph, with the device sleeping for 5 minutes and drawing 109.3 mA when collecting data. The Chime device can last up to 30 days, with a 10050 mAh battery. 
@@ -62,7 +62,7 @@ From the graph, with the device sleeping for 5 minutes and drawing 109.3 mA when
 
 ## State Machine Diagram
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/138986811-affbc222-fcad-49ea-a76b-affe2589e942.PNG" width="380"> 
+<img src="https://user-images.githubusercontent.com/86391366/138986811-affbc222-fcad-49ea-a76b-affe2589e942.PNG" width="400"> 
 <p>
 
 To sonify the weather data, a local MQTT broker called Mosquitto is used in accordance with a pass through script to subscribe to the MQTT broker. From there, the message is parsed and pushed to the MongoDB database. Then, the MongoDB connection patch can be used with the Loom sensor Max patch to read data.
