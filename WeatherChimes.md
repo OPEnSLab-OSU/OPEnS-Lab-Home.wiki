@@ -65,7 +65,7 @@ From the graph, with the device sleeping for 5 minutes and drawing 109.3 mA when
 <img src="https://user-images.githubusercontent.com/86391366/138986811-affbc222-fcad-49ea-a76b-affe2589e942.PNG" width="380"> 
 <p>
 
-To sonify the weather data, a local MQTT broker called Mosquitto is used in accordance with a pass through script to subscribe to the MQTT broker. From there, the message is parsed and pushed to the MongoDB database. From there, the MongoDB connection patch can be used with the Loom sensor Max patch to read data.
+To sonify the weather data, a local MQTT broker called Mosquitto is used in accordance with a pass through script to subscribe to the MQTT broker. From there, the message is parsed and pushed to the MongoDB database. Then, the MongoDB connection patch can be used with the Loom sensor Max patch to read data.
 
 ## Outcome
 
