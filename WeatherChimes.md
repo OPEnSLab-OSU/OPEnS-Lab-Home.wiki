@@ -81,6 +81,8 @@ To sonify the weather data, a local MQTT broker called Mosquitto is used in acco
 
 * [Build Guide](https://docs.google.com/document/d/1GEz6TniiCkyVJEQ1pW2CY4VUsa4j7f_cYcETQBzS96c/edit?usp=sharing)
 
+* [Power Budget](https://docs.google.com/spreadsheets/d/1JvEoA3bKAHnuwdlADwK3NVbHGGMLVKzisJuQMVjQb0Y/edit?usp=sharing)
+
 ### Tutorials
 
 *  [MongoDB manual](https://docs.mongodb.com/manual/)
