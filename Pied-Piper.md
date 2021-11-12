@@ -26,7 +26,8 @@ The system consists of a feather m4 express, a contact microphone, and a 30mm Da
 
 
 **State Machine Diagram of Pied Piper**
-![PiedPiperFull](https://user-images.githubusercontent.com/48225440/80749449-4945bf00-8adb-11ea-9911-eac400f8da14.jpg)
+![Pied Piper State Machine](https://user-images.githubusercontent.com/73308851/141541046-b66fbed6-6afe-4210-8094-5859b6d31da2.png)
+
 
 ### Objectives
 
