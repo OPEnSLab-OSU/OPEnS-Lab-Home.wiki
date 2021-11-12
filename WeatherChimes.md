@@ -71,7 +71,7 @@ To sonify the weather data, a local MQTT broker called Mosquitto is used in acco
 
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/141524378-daea4114-7197-4e0a-822b-cea943da878c.jpg" width="400"> 
+<img src="https://user-images.githubusercontent.com/86391366/141524942-bf58cf84-aae0-4483-97d7-dea818552dbb.jpg" width="400"> 
 <p>
 
 
