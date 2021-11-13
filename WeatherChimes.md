@@ -14,11 +14,11 @@ WeatherChimes seeks to make technologies that translate these unseen phenomena i
 | Specification | Sensor        | Accuracy Range |  | Full Range |              |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
 |  | | **Value** | **Metric**| **Value** | **Metric**|
-| Senses Ambient Temperature| SHT30| 0.3 | ℃| -40-125 |℃|
-| Senses Humidity |SHT30|  3 |%|  20-80 |%RH|
-| Senses Luminosity | TSL2591||| 188-8.8E10|uLux |
-| Senses Volumetric Water Content (VWC) |GS3| 15 |%| 40-80|m<sup>3</sup>/m<sup>3</sup>|
-| Senses Electrical Conductivity |GS3| ±5 | % |0-25 |dS/m|
+| Senses Ambient Temperature| SHT30| 0.3 | ℃| -40 - 125 |℃|
+| Senses Humidity |SHT30|  3 |%|  20 - 80 |%RH|
+| Senses Luminosity | TSL2591||| 188 - 8.8*10<sup>10</sup>|uLux |
+| Senses Volumetric Water Content (VWC) |GS3| 15 |%| 40 - 80|m<sup>3</sup>/m<sup>3</sup>|
+| Senses Electrical Conductivity |GS3| ±5 | % |0 - 25 |dS/m|
 | Data Collection Frequency | | Seconds | | Minutes| 5|
 | Battery life (10050 mAh)	|  |  || Months | 3|
 | Low Cost |  |  |  |<300 | $|
