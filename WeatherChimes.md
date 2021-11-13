@@ -11,17 +11,17 @@ Wind chimes are an excellent example of something that translates an unseen envi
 WeatherChimes seeks to make technologies that translate these unseen phenomena into real time aesthetically engaging sensory experiences like ambient light, music, sound, and projections. 
 
 
-| Specification  | Accuracy Range |  | Full Range |  |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-|  | **Metric** | **Value**| **Metric** | **Value** | 
-| Senses Ambient Temperature |	℃ | 0.3 | ℃ | -40-125 |
-| Senses Humidity | % | 3 | %RH | 20-80 |
-| Senses Volumetric Water Content (VWC) |%|15 | m<sup>3</sup>/m<sup>3</sup> |40-80|
-| Senses Electrical Conductivity |% | ±5 | |0-25 |
-| Data Collection Frequency | Seconds |  | Minutes | 5 |
-| Battery life (10050 mAh)	|  |  | Months | 3 |
-| Low Cost |  |  | $ |<300 |
-| Logs Data to SD |  |  | Time | date/hour/min |		
+| Specification | Sensor        | Accuracy Range |  | Full Range |              |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
+|  | | **Value** | **Metric**| **Value** | **Metric**|
+| Senses Ambient Temperature| SHT30| 0.3 | ℃| -40-125 |℃|
+| Senses Humidity |SHT30|  3 |%| %RH | 20-80 |
+| Senses Volumetric Water Content (VWC) |GS3| 15 |%| 40-80|m<sup>3</sup>/m<sup>3</sup>|
+| Senses Electrical Conductivity |GS3| ±5 | % |0-25 |
+| Data Collection Frequency | | Seconds | | Minutes| 5|
+| Battery life (10050 mAh)	|  |  || Months | 3|
+| Low Cost |  |  |  |<300 | $|
+| Logs Data to SD |  |  | | Time | date/hour/min |		
 | SD and USB are easily accessible |		
 | Removable for winter time |
 
