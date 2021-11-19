@@ -4,52 +4,30 @@ Projects at the OPEnS Lab that result in the creation of an environmental sensin
 
 ![OPEnS_Flow](https://user-images.githubusercontent.com/55994278/74865506-1080b100-5306-11ea-9094-c807d2d686eb.PNG)
 **Figure 1. Network Diagram**
+
 This figure depicts the flow of an OPEnS project through its 8 phases
 
 ## Phase Descriptions
 
 ### Project Planning
 
-During the project planning phase, projects get defined and described then approved by OPEnS lab administration and any stakeholders of the project. This definition/description of the project includes creation of a problem statement for the project that covers specifications, power budget, estimated cost, expected operating conditions, and timeline creation.
+During the project planning phase, projects get defined and described then approved by OPEnS lab administration and any stakeholders of the project. This definition/description of the project includes creation of a problem statement for the project that covers specifications, estimated cost, expected operating conditions, and timeline creation.
 
 <details>
-<summary>Resources</summary><br>
+<summary>Deliverables and Resources </summary><br>
 
-[Lucidchart](https://www.lucidchart.com/) for making block-and-arrow diagrams to show the evolving concept of the systems / parts, their functions, and how they work together 
+[Combined Template](https://docs.google.com/spreadsheets/d/1namEdbKHHpZ2TI_ZnNukO5F8UAjsk64OlV68tajDfhE/edit?usp=sharing)
 
-[Target Specifications Table](https://docs.google.com/spreadsheets/d/1xD97Wy4YCjwGxrNJc8lsoWKI8OQfUNqpCo4R1dzCMOc/edit?usp=sharing)
-
-[BOM Template](https://docs.google.com/spreadsheets/d/113hReUt-BXg7UnlqQyErIOaTPiGflrWndrnn0BFc2RI/edit#gid=0)
-* [Example of a part ID system](https://docs.google.com/document/d/1KuISUZQZcCdojTq4rFhyZdCvuQWqK5hWayHlgKHigWw/edit?usp=sharing)
-
-[Power Budget Instructions](https://docs.google.com/document/d/1jxpFynkOkrwNhAQKbfd7gO7529ifFAQ9Ym_0g3THln4/edit?usp=sharing)
-
-[Shared Timeline](https://docs.google.com/spreadsheets/d/1EKgtxiW42MJTS9fxKUqQxDqJpVTz6Ej_yHETmcNo5OM/edit?usp=sharing)
-
-[Stakeholder Sign Off Template](https://docs.google.com/document/d/1oQs5440OOkHJCokPfC_XrXQ9TDwOA5QkBi98L1dOmBc/edit?usp=sharing)
-
-[Wiki Contribution Guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Contribute)
-* [Template for Project Wiki Pages](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Project-Template)
-
-
-
-</details>
-
-<details>
-<summary>Deliverables</summary><br>
-
-* Target Specs Table
-* Expected Operating Conditions
-* Napkin Drawing
-* BOM
-* Power Budget Proposal
-* Timeline
-* Negotiate w/ Budget Authority
-* Stakeholder Sign-off
-* Hiring Personnel
-* Create a Wiki page for your project
+* Gantt Chart: [Template](https://docs.google.com/spreadsheets/d/1namEdbKHHpZ2TI_ZnNukO5F8UAjsk64OlV68tajDfhE/edit#gid=1094033078)
+* Project Progression: [Template](https://docs.google.com/spreadsheets/d/1namEdbKHHpZ2TI_ZnNukO5F8UAjsk64OlV68tajDfhE/edit#gid=1873241867)
+* Expected Operating Conditions: [Template](https://docs.google.com/spreadsheets/d/1namEdbKHHpZ2TI_ZnNukO5F8UAjsk64OlV68tajDfhE/edit#gid=992515147)
+* Target Specs Table: [Template](https://docs.google.com/spreadsheets/d/1namEdbKHHpZ2TI_ZnNukO5F8UAjsk64OlV68tajDfhE/edit#gid=0)
+* Napkin Drawing: [Example](https://docs.google.com/spreadsheets/d/1namEdbKHHpZ2TI_ZnNukO5F8UAjsk64OlV68tajDfhE/edit#gid=1533455185)
+  * [Lucidchart](https://www.lucidchart.com/) for making block-and-arrow diagrams to show the evolving concept of the systems / parts, their functions, and how they work together 
+* BOM: [Template](https://docs.google.com/spreadsheets/d/1namEdbKHHpZ2TI_ZnNukO5F8UAjsk64OlV68tajDfhE/edit#gid=413273377)
+* Stakeholder Sign-off: [Template](https://docs.google.com/document/d/1oQs5440OOkHJCokPfC_XrXQ9TDwOA5QkBi98L1dOmBc/edit)
+* Create a Wiki page for your project: [Template](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Project-Template); [Wiki Contribution Guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Contribute)
 * Start posting updates on your Wiki page
-
 
 </details>
 
