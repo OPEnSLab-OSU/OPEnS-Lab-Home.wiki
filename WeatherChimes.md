@@ -72,21 +72,21 @@ To sonify the weather data, a local MQTT broker called Mosquitto is used in acco
 
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/142932188-82bbaade-b0b7-485a-8339-11323f348147.png" width="59%"> 
+<img src="https://user-images.githubusercontent.com/86391366/142932188-82bbaade-b0b7-485a-8339-11323f348147.png" width="65%"> 
 <p>
 <p align="center">
 Chime 2: TSL2591 
 <p>
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/142932010-2f44b6e0-3359-48e0-8a3c-b03bed946758.PNG" width="59%"> 
+<img src="https://user-images.githubusercontent.com/86391366/142932010-2f44b6e0-3359-48e0-8a3c-b03bed946758.PNG" width="65%"> 
 <p>
 <p align="center">
 Chime 2: GS3 
 <p>
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/142932266-40846cc7-1492-4b49-b1b5-ee6b29cd988d.png" width="59%"> 
+<img src="https://user-images.githubusercontent.com/86391366/142932266-40846cc7-1492-4b49-b1b5-ee6b29cd988d.png" width="65%"> 
 <p>
 <p align="center">
 Chime 2: SHT31
