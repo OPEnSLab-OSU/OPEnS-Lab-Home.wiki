@@ -45,25 +45,25 @@ The WeatherChimes device produced at the OPEnS Lab aims to translate environment
 The Pelican case has two holes drilled on the side to accommodate for the PG7 cable glands and waterproof cable set. This allows for the SHT30 and GS3 sensor to be swapped out easily. Inside the case, a custom base plate made from 1/8" acrylic sheet holds the Featherwing doubler, TSL2591 and battery securely in place. A Feather M0 WiFi and [Hypnos](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos) board are used to store data collected by a light sensor (TSL2591), temperature & humidity sensor (SHT30) and soil moisture sensor (Meter GS3). The samples collected by the sensors are written to the micro SD card. 
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/138504924-28aeeb80-40d9-42a6-8cab-dbb35a9bca72.PNG" width = "450">
+<img src="https://user-images.githubusercontent.com/86391366/138504924-28aeeb80-40d9-42a6-8cab-dbb35a9bca72.PNG" width = "500">
 <p>
 
 ## Current Draw Test
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/140852220-bc50f29d-559f-4783-85b1-0cf49ee7e741.png" width="500"> 
+<img src="https://user-images.githubusercontent.com/86391366/140852220-bc50f29d-559f-4783-85b1-0cf49ee7e741.png" width="550"> 
 <p>
 
 From the graph, with the device sleeping for 5 minutes and drawing 109.3 mA when collecting data. The Chime device can last up to 30 days, with a 10050 mAh battery. 
 
 <!--- 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/137554496-33c4bf7b-c897-4be8-bda0-ab3f1d4856bd.png" width="616"> 
+<img src="https://user-images.githubusercontent.com/86391366/137554496-33c4bf7b-c897-4be8-bda0-ab3f1d4856bd.png" width="620"> 
 <p>
 -->
 
 ## State Machine Diagram
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/138986811-affbc222-fcad-49ea-a76b-affe2589e942.PNG" width="400"> 
+<img src="https://user-images.githubusercontent.com/86391366/138986811-affbc222-fcad-49ea-a76b-affe2589e942.PNG" width="500"> 
 <p>
 
 To sonify the weather data, a local MQTT broker called Mosquitto is used in accordance with a pass through script to subscribe to the MQTT broker. From there, the message is parsed and pushed to the MongoDB database. Then, the MongoDB connection patch can be used with the Loom sensor Max patch to read data.
