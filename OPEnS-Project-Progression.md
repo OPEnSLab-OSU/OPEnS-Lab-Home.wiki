@@ -18,12 +18,17 @@ During the project planning phase, projects get defined and described then appro
 
 [Combined Template](https://docs.google.com/spreadsheets/d/1namEdbKHHpZ2TI_ZnNukO5F8UAjsk64OlV68tajDfhE/edit?usp=sharing)
 
+* New Personnel Training
+  * [New Staff Startup](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/New-Staff-Startup)
+  * [Staff Resources Page](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources)
 * Gantt Chart: [Template](https://docs.google.com/spreadsheets/d/1namEdbKHHpZ2TI_ZnNukO5F8UAjsk64OlV68tajDfhE/edit#gid=1094033078)
 * Project Progression: [Template](https://docs.google.com/spreadsheets/d/1namEdbKHHpZ2TI_ZnNukO5F8UAjsk64OlV68tajDfhE/edit#gid=1873241867)
 * Expected Operating Conditions: [Template](https://docs.google.com/spreadsheets/d/1namEdbKHHpZ2TI_ZnNukO5F8UAjsk64OlV68tajDfhE/edit#gid=992515147)
 * Target Specs Table: [Template](https://docs.google.com/spreadsheets/d/1namEdbKHHpZ2TI_ZnNukO5F8UAjsk64OlV68tajDfhE/edit#gid=0)
 * Napkin Drawing: [Example](https://docs.google.com/spreadsheets/d/1namEdbKHHpZ2TI_ZnNukO5F8UAjsk64OlV68tajDfhE/edit#gid=1533455185)
+* System Block Diagram: [Example](https://docs.google.com/spreadsheets/d/1namEdbKHHpZ2TI_ZnNukO5F8UAjsk64OlV68tajDfhE/edit#gid=1565711527)
   * [Lucidchart](https://www.lucidchart.com/) for making block-and-arrow diagrams to show the evolving concept of the systems / parts, their functions, and how they work together 
+* State Machine Diagram: [Example](https://docs.google.com/spreadsheets/d/1namEdbKHHpZ2TI_ZnNukO5F8UAjsk64OlV68tajDfhE/edit#gid=1128175441)
 * BOM: [Template](https://docs.google.com/spreadsheets/d/1namEdbKHHpZ2TI_ZnNukO5F8UAjsk64OlV68tajDfhE/edit#gid=413273377)
 * Stakeholder Sign-off: [Template](https://docs.google.com/document/d/1oQs5440OOkHJCokPfC_XrXQ9TDwOA5QkBi98L1dOmBc/edit)
 * Create a Wiki page for your project: [Template](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Project-Template); [Wiki Contribution Guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Contribute)
@@ -36,49 +41,32 @@ During the project planning phase, projects get defined and described then appro
 During the Prototyping phase, project teams purchase materials to build the project, design any PCBs or mechanical  structures, and write code. 
 
 <details>
-<summary>Resources</summary><br>
+<summary>Deliverables and Resources</summary><br>
 
-[OPEnS Shopping List](https://docs.google.com/spreadsheets/d/1JKoZQMVj0zM7bE1lgtLmlvrHz_k6JAPh9Pu0cDh3WpM/edit?usp=sharing)
-
-* [OPEnS Ordering guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Ordering-Guide)
-
-[New Staff Startup](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/New-Staff-Startup)
-
-[Staff Resources Page](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources)
-
-[PCB Guidance / Resources](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#pcb-design)
-
-[GitHub Repos](https://github.com/OPEnSLab-OSU)
-
-[CAD Resources](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#3d-printing-an-overview)
-
-[Sensor Calibration Guide](https://github.com/OPEnSLab-OSU/SlideSentinel/files/4523962/calibrating-sensors6523083572567142989.pdf)
-
-[Actual Device Specifications Template](https://docs.google.com/a/oregonstate.edu/spreadsheets/d/1OUfoBkhIwFmoZ-jalG5riQUs1JOJ6cXG47YFvm1_Yfk/edit?usp=sharing)
-
-Loom Resources:
-* [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom)
-* [Deployment guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom-Deployment-Guide)
-* [GitHub Repo](https://github.com/OPEnSLab-OSU/Loom)
-* [Issues](https://github.com/OPEnSLab-OSU/Loom/issues)
-
-</details>
-
-<details>
-<summary>Deliverables</summary><br>
-
-* Purchase BOM
-* New Personnel Training
-* State Diagrams of all Modules
+* Purchase BOM for 1 prototype
+  * [OPEnS Ordering guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Ordering-Guide)
+  * [OPEnS Shopping List](https://docs.google.com/spreadsheets/d/1JKoZQMVj0zM7bE1lgtLmlvrHz_k6JAPh9Pu0cDh3WpM/edit?usp=sharing)
+* Build electronics for 1 prototype
+* State Diagrams of all Modules: [Example](https://docs.google.com/spreadsheets/d/1namEdbKHHpZ2TI_ZnNukO5F8UAjsk64OlV68tajDfhE/edit#gid=1128175441)
 * Make Loom Github Branch
-* Procure industry-standard sensors for validation
+  * Loom Resources:
+    * [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom)
+    * [Deployment guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom-Deployment-Guide)
+    * [GitHub Repo](https://github.com/OPEnSLab-OSU/Loom)
+    * [Issues](https://github.com/OPEnSLab-OSU/Loom/issues)
+* Find/create code for each sensor
+* Procure industry-standard sensors/solutions for validation
 * Prototype Module 1 sign-off
 * Prototype Module 2 sign-off
 * Design and order custom PCBs
-* Calibrate sensors against industry sensor
+  * [PCB Guidance / Resources](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#pcb-design)
+* Calibrate sensors against industry sensor or solutions
+  * [Sensor Calibration Guide](https://github.com/OPEnSLab-OSU/SlideSentinel/files/4523962/calibrating-sensors6523083572567142989.pdf)
 * CAD and Mechanical Designs
+  * [CAD Resources](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#3d-printing-an-overview)
 * Reassess Timeline and BOM
 * Target Specs and Actual Specs
+  * [Actual Device Specifications Template](https://docs.google.com/a/oregonstate.edu/spreadsheets/d/1OUfoBkhIwFmoZ-jalG5riQUs1JOJ6cXG47YFvm1_Yfk/edit?usp=sharing)
 * Loom Github Repo Integrations
 * Post updates on your Wiki page
 
@@ -89,24 +77,14 @@ Loom Resources:
 During the synthesis phase, project prototypes are finalized and assembled to a point where they can be tested in the lab for functionality. At least two prototypes are built for testing.
 
 <details>
-<summary>Resources</summary><br>
-
-Loom Resources:
-* [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom)
-* [Deployment guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom-Deployment-Guide)
-* [GitHub Repo](https://github.com/OPEnSLab-OSU/Loom)
-* [Issues](https://github.com/OPEnSLab-OSU/Loom/issues)
-
-[OPEnS Shopping List](https://docs.google.com/spreadsheets/d/1JKoZQMVj0zM7bE1lgtLmlvrHz_k6JAPh9Pu0cDh3WpM/edit?usp=sharing)
-
-* [OPEnS Ordering guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Ordering-Guide)
-
-</details>
-
-<details>
-<summary>Deliverables</summary><br>
+<summary>Deliverables and Resources</summary><br>
 
 * Prove Loom Integrations
+  * Loom Resources:
+    * [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom)
+    * [Deployment guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom-Deployment-Guide)
+    * [GitHub Repo](https://github.com/OPEnSLab-OSU/Loom)
+    * [Issues](https://github.com/OPEnSLab-OSU/Loom/issues)
 * Prove Full System Functionality
 * Finalize PCBs
 * Finalize CAD and Mechanical
@@ -124,24 +102,13 @@ Loom Resources:
 During the Lab testing phase, projects are tested in lab to prove their ability to function as specified in the project planning phase. Conditions the device will be deployed in are simulated for testing so that data can be collected and analyzed for accuracy. This phase is also when documentation such as build guides and operation manuals are created. 
 
 <details>
-<summary>Resources</summary><br>
-
-Testing Plan Example: [Smart Rock Rev 2.5 2019](https://docs.google.com/document/d/1kRlUsFgM6z9fVkyLKge75plO3ukz3CgPsuRcxSvs27k/edit?usp=sharing)
-
-Refer to [Paper/Publication](#Publication) References below for a paper template and guides.
-
-[Failure Modes and Effects Analysis (FMEA) Template](https://docs.google.com/spreadsheets/d/1CbRnimPtVAmP962wSOxPDJYPHFG4w60JbxAXMiMKmLk/edit#gid=2028624375)
-
-Build Guide Example: See **section 5** of this [publication for the HyperRail](https://www.sciencedirect.com/science/article/pii/S2468067219300483#s0025)
-
-Operating Manual Example: See **section 6** of this [publication for the HyperRail](https://www.sciencedirect.com/science/article/pii/S2468067219300483#s0025)
-
-</details>
-
-<details>
-<summary>Deliverables</summary><br>
+<summary>Deliverables and Resources</summary><br>
 
 * Build 2 prototypes
+* Build guide
+  * Build Guide Example: See **section 5** of this [publication for the HyperRail](https://www.sciencedirect.com/science/article/pii/S2468067219300483#s0025)
+* Create testing plan
+  * Testing Plan Example: [Smart Rock Rev 2.5 2019](https://docs.google.com/document/d/1kRlUsFgM6z9fVkyLKge75plO3ukz3CgPsuRcxSvs27k/edit?usp=sharing)
 * Procure industry-standard sensors for validation
 * Prove enclosure in simulated conditions
 * Prove sensors in simulated conditions
@@ -149,9 +116,12 @@ Operating Manual Example: See **section 6** of this [publication for the HyperRa
 * Collect a ton of data and analyze
 * Calibrate sensors to industry sensor
 * Create a FMEA
+  * [Failure Modes and Effects Analysis (FMEA) Template](https://docs.google.com/spreadsheets/d/1CbRnimPtVAmP962wSOxPDJYPHFG4w60JbxAXMiMKmLk/edit#gid=2028624375)
 * Redesign / modify / repeat
-* Paper outline, build guide
 * Operating manual draft
+  * Operating Manual Example: See **section 6** of this [publication for the HyperRail](https://www.sciencedirect.com/science/article/pii/S2468067219300483#s0025)
+* Paper outline
+  *   * Refer to [Paper/Publication](#Publication) References below for a paper template and guides.
 * Post updates on your Wiki page
 
 </details>
@@ -161,22 +131,15 @@ Operating Manual Example: See **section 6** of this [publication for the HyperRa
 During the Field Testing phase, multiple assemblies of the projects are deployed in the field. During this deployment, project teams will determine what is needed in deployment and servicing guides for their project. Documentation such as the operation manual and field guides are also finalized in this step. 
 
 <details>
-<summary>Resources</summary><br>
-
-Testing Protocol Example:
-* [Smart Rock "Field Test 1"](https://docs.google.com/document/d/1ryHNrvLNrBXHI_bkGR8v5VZPD9ZGjfSrbWuSeLu-UOY/edit?usp=sharing)
-
-[OPEnS Field Work and Travel Checklist](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Field-Work-and-Travel-Checklist)
-
-</details>
-
-<details>
-<summary>Deliverables</summary><br>
+<summary>Deliverables and Resources</summary><br>
 
 * Build 2 or 3 field units
 * Post production testing protocol
+  * Testing Protocol Example:
+    * [Smart Rock "Field Test 1"](https://docs.google.com/document/d/1ryHNrvLNrBXHI_bkGR8v5VZPD9ZGjfSrbWuSeLu-UOY/edit?usp=sharing)
 * Deploy on campus for at least 1 week
 * Deploy in field
+  * [OPEnS Field Work and Travel Checklist](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Field-Work-and-Travel-Checklist)
 * Service if broken
 * Stakeholder sign-off / suggestions
 * Build target # of units for PI
@@ -194,21 +157,14 @@ Testing Protocol Example:
 During the Finalization / Production phase, project documentation is polished and posted to GitHub, as well as shared with project stakeholders. Any requested assemblies of this project are put together and sent out with set up, operation and maintenance information. 
 
 <details>
-<summary>Resources</summary><br>
+<summary>Deliverables and Resources</summary><br>
 
-[Build Party Request Form](https://forms.gle/jKZZL4ctd9JwfkjPA)
-
-</details>
-
-<details>
-<summary>Deliverables</summary><br>
-
-* Ensure stakeholders can operate/service 
-* Provide BOM / Github / build guide to Bradley
+* Ensure stakeholders can operate/service
 * Post production testing protocol
 * Produce 3 to 5 sets
 * Fill in gaps in documentation
 * Optimize for scaled-up runs
+  * [Build Party Request Form](https://forms.gle/jKZZL4ctd9JwfkjPA)
 * Updated BOM / build guide for assembly line
 * Post updates on your Wiki page
 
@@ -217,7 +173,6 @@ During the Finalization / Production phase, project documentation is polished an
 ### Poster / Presentation
 
 During the Poster / Presentation phase, a poster is created for the project and the project team presents at a formal research event such as the American Geophysical Union Fall Meeting, other scientific research conferences or an event on the Oregon State University Campus.
-
 
 <details>
 <summary>Resources</summary><br>
