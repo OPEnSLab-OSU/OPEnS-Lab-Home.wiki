@@ -53,7 +53,7 @@ The Pelican case has two holes drilled on the side to accommodate for the PG7 ca
 <img src="https://user-images.githubusercontent.com/86391366/143134657-f255cb7c-50c0-4789-8331-01b78685448e.png" width="600"> 
 <p>
 
-From the graph, with the device sleeping for 5 minutes and drawing 109.3 mA when collecting data. The Chime device can last up to 30 days, with a 10050 mAh battery. 
+The Chime device is running on an 10050 mA battery.
 
 <!--- 
 <p align="center">
