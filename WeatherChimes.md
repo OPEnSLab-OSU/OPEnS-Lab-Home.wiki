@@ -92,6 +92,7 @@ Chime 2: GS3
 Chime 2: SHT31
 <p>
 
+The system was programmed to wake up every 5 minutes and the data set shown below is a result of it being deployed for 16 hours. 
 
 ## Resource List
 
