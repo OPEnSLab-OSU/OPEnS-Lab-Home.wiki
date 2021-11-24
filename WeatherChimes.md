@@ -68,8 +68,11 @@ The Chime device draws 13.6 mA when initializing and 118 mA during data collecti
 
 To sonify the weather data, a local MQTT broker called Mosquitto is used in accordance with a pass through script to subscribe to the MQTT broker. From there, the message is parsed and pushed to the MongoDB database. Then, the MongoDB connection patch can be used with the Loom sensor Max patch to read data.
 
-## MongoDB Charts
-
+## Outcomes
+### Deployment at OPEnS Lab (November 23, 2021)
+<details>
+<summary>Show More</summary>
+The system was programmed to wake up every 5 seconds and the data set shown below is a result of it being deployed for 16 hours. 
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/86391366/143293350-ea5c0881-5e87-417c-b978-1aa2f96c9d41.png" width="65%"> 
@@ -92,7 +95,7 @@ Chime 2: GS3
 Chime 2: SHT31
 <p>
 
-The system was programmed to wake up every 5 minutes and the data set shown below is a result of it being deployed for 16 hours. 
+
 
 ## Resource List
 
