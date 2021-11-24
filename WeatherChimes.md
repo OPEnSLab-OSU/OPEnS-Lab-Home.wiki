@@ -1,8 +1,8 @@
 # WeatherChimes | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/update-template) | [Github](https://github.com/OPEnSLab-OSU/WeatherChimes)
-Project leads: **Winnie Woo**   -  woow@oregonstate.edu  |  **Carter Peene** - peener@oregonstate.edu 
+Project leads: **Winnie Woo**   -  woow@oregonstate.edu 
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/44516223/134250524-097c0fb9-f07d-41c9-a773-49bbf0047ae9.png" width = "550">
+<img src="https://user-images.githubusercontent.com/86391366/143159439-cc65cfd4-8d51-4ed0-8439-64bd989775d4.png" width = "600">
 <p>
 
 
@@ -72,21 +72,21 @@ To sonify the weather data, a local MQTT broker called Mosquitto is used in acco
 
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/142932188-82bbaade-b0b7-485a-8339-11323f348147.png" width="65%"> 
+<img src="https://user-images.githubusercontent.com/86391366/143162037-086c835e-7c00-4350-a00b-2d013a2715e1.png" width="65%"> 
 <p>
 <p align="center">
 Chime 2: TSL2591 
 <p>
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/142932010-2f44b6e0-3359-48e0-8a3c-b03bed946758.PNG" width="65%"> 
+<img src="https://user-images.githubusercontent.com/86391366/143163280-1e71e45e-0ea8-4270-92a0-7aa5280fb239.PNG" width="65%"> 
 <p>
 <p align="center">
 Chime 2: GS3 
 <p>
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/142932266-40846cc7-1492-4b49-b1b5-ee6b29cd988d.png" width="65%"> 
+<img src="https://user-images.githubusercontent.com/86391366/143161686-63f1dbdb-2765-4c5a-9e93-d271c0f5b1cb.png" width="65%"> 
 <p>
 <p align="center">
 Chime 2: SHT31
