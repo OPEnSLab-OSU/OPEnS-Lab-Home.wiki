@@ -50,10 +50,10 @@ The Pelican case has two holes drilled on the side to accommodate for the PG7 ca
 
 ## Current Draw Test
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/143134657-f255cb7c-50c0-4789-8331-01b78685448e.png" width="600"> 
+<img src="https://user-images.githubusercontent.com/86391366/143134657-f255cb7c-50c0-4789-8331-01b78685448e.png" width="700"> 
 <p>
 
-The Chime device is running on an 10050 mA battery.
+The Chime device draws 13.6 mA when initializing and 118 mA during data collection. It sleeps for 5 minutes in-between data cycles and uses 89 mA. When running on an 10050 mA battery, the device will approximately last 5 days.
 
 <!--- 
 <p align="center">
