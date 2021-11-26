@@ -78,18 +78,45 @@ The system was programmed to wake up every 5 seconds and the data set shown belo
 <img src="https://user-images.githubusercontent.com/86391366/143293350-ea5c0881-5e87-417c-b978-1aa2f96c9d41.png" width="65%"> 
 <p>
 <p align="center">
-Chime 2: TSL2591 
+Chime 1: TSL2591 
 <p>
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/86391366/143293446-d44c2623-ca4b-4d8d-9808-2f2e2fedfc20.PNG" width="65%"> 
 <p>
 <p align="center">
-Chime 2: GS3 
+Chime 1: GS3 
 <p>
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/86391366/143293778-f07706e8-39e2-423e-aad1-3a2aff01a154.png" width="65%"> 
+<p>
+<p align="center">
+Chime 1: SHT31
+<p>
+
+</details>
+
+### Deployment outside Gilmore Annex (November 24, 2021)
+<details>
+<summary>Show More</summary>
+The system was programmed to wake up every minute and the data set shown below is a result of it being deployed for 16 hours. 
+<p align="center">
+<img src="https://user-images.githubusercontent.com/86391366/143639136-7976ca2f-2498-45f3-8d13-491d33e6dcf4.jpg" width="65%"> 
+<p>
+<p align="center">
+Chime 2: TSL2591 
+<p>
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/86391366/143636176-b175a3b2-1f48-436d-b52b-052a26ccc9b6.PNG" width="65%"> 
+<p>
+<p align="center">
+Chime 2: GS3
+<p>
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/86391366/143637059-9f811175-1d13-429d-bc21-74fdef5d767c.PNG" width="65%"> 
 <p>
 <p align="center">
 Chime 2: SHT31
@@ -104,6 +131,8 @@ Chime 2: SHT31
 * [Build Guide](https://docs.google.com/document/d/1GEz6TniiCkyVJEQ1pW2CY4VUsa4j7f_cYcETQBzS96c/edit?usp=sharing)
 
 * [Power Budget](https://docs.google.com/spreadsheets/d/1JvEoA3bKAHnuwdlADwK3NVbHGGMLVKzisJuQMVjQb0Y/edit?usp=sharing)
+
+
 
 ### Tutorials
 
