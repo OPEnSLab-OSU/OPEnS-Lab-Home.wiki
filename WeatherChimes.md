@@ -100,7 +100,7 @@ Chime 1: SHT31
 ### Deployment outside Gilmore Annex (November 24, 2021)
 <details>
 <summary>Show More</summary>
-The system was programmed to wake up every minute and the data set shown below is a result of it being deployed for 16 hours. 
+The system was programmed to wake up every minute and the data set shown below is a result of it being deployed for 50 hours. 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/86391366/143639136-7976ca2f-2498-45f3-8d13-491d33e6dcf4.jpg" width="65%"> 
 <p>
