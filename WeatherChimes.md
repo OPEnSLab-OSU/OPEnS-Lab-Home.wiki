@@ -109,7 +109,7 @@ Chime 2: TSL2591
 <p>
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/143636176-b175a3b2-1f48-436d-b52b-052a26ccc9b6.PNG" width="65%"> 
+<img src="https://user-images.githubusercontent.com/86391366/143921165-a2fd59f1-5866-4d63-b0ed-e41fdb823c5a.jpg" width="65%"> 
 <p>
 <p align="center">
 Chime 2: GS3
