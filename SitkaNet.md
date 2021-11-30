@@ -59,7 +59,7 @@ Six V2 nodes have been deployed in the field and are collecting [data](https://d
 The team is working on building an educational node for the Sitka Sound Science Center as a tool for teaching how the system works to both SSSC employees and locals interested in landslide science. This educational node is the first of V2.5 which has a redesigned node interior, removes the STEMMA sensors, and allows for easier replacement of batteries. V2.5 will also be run on Loom V3 rather than Loom V2 as with previous versions.
 
 ## Future Goals
-Goals of the SitkaNet project include the following:\
+Goals of the SitkaNet project include the following:
 
 _Short Term:_
 * Determine cause of LoRa signaling issues in Sitka
