@@ -1,4 +1,8 @@
 ## SitkaNet Updates
+ 
+ ### November 30, 2021
+ The node is nearly completed. The team reconfigured the wiring inside the node to make it better organized and is working on creating the 3D printed inserts for the node and batteries. The code refactor has been completed and works on the node. Testing is scheduled to begin next week and we are planning on continuing testing into January to make sure the kinks are worked out before sending the node north to Sitka.
+
  ### October 10, 2021
  2 new members joined OPEnS/SitkaNet (Will & Dustin). Redesigned node; batteries are no longer in the lid. This should stop them from falling out when the case is opened. Building node #8 (Science Center Node), whose purpose is to serve as an educational node to teach people how the nodes function. Code refactor is in progress, convert the rushed Loom 2 code to natively supported Loom 3 to avoid as many dirty implementations as possible.
 
