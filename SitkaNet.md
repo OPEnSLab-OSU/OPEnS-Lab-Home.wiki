@@ -60,6 +60,7 @@ The team is working on building an educational node for the Sitka Sound Science 
 
 ## Future Goals
 Goals of the SitkaNet project include the following:\
+
 _Short Term:_
 * Determine cause of LoRa signaling issues in Sitka
 * Update all nodes and hubs in Sitka to Loom V3
