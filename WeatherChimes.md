@@ -72,24 +72,24 @@ To sonify the weather data, a local MQTT broker called Mosquitto is used in acco
 ### Deployment at OPEnS Lab (November 23, 2021)
 <details>
 <summary>Show More</summary>
-The system was programmed to wake up every 5 seconds and the data set shown below is a result of it being deployed for 69 hours. 
+The system was programmed to wake up every 5 seconds and the data set shown below is a result of it being deployed for 193 hours. 
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/143675278-4aa020aa-72b5-46ac-a435-8c6fc91f9b50.PNG" width="65%"> 
+<img src="https://user-images.githubusercontent.com/86391366/144148610-8a7c959e-96c6-4d61-a886-8b610ab74b9a.jpg" width="65%"> 
 <p>
 <p align="center">
 Chime 1: TSL2591 
 <p>
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/143675248-f1bab1b8-8d7e-4565-b44d-18e119f3ab9d.PNG" width="65%"> 
+<img src="https://user-images.githubusercontent.com/86391366/144148905-3309e59e-26c1-4f53-b1fd-f34299dcb9a6.jpg" width="65%"> 
 <p>
 <p align="center">
 Chime 1: GS3 
 <p>
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/143675198-6726c90d-305c-467c-a206-46d2dc9f7077.jpg" width="65%"> 
+<img src="https://user-images.githubusercontent.com/86391366/144148825-3df3d794-f81b-4c52-aaee-4fd6849a9728.jpg" width="65%"> 
 <p>
 <p align="center">
 Chime 1: SHT31
