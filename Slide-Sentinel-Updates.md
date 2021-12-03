@@ -26,6 +26,7 @@ The tests consisted of simply turning on the base and rover at different locatio
 The base position is fairly optimal, with a clear line of sight to the landslide. Additionally, GNSS satellite signal strength was phenomenal. The rovers experienced relative success at all locations, however, there was a significant signal loss at antennas placed at 2 feet above the ground compared to 6-7 feet off the ground. Radio signal strength was on average -90dB compared to the radio's minimum signal strength requirement of -122dB. PDOP, or Positional Dilution of Precision was around 1.7-2.8, which is below the generally accepted measurement of 4.0 for RTK-fix capabilities. The Rovers did struggle to meet the required shared 4 shared satellites above 40dB when the antenna was only placed at 4 feet above the ground. At 6-7 feet with the best practical antenna placement regarding canopy cover, the Rover had around 10-15 satellites above the required 40dB measurement, which is more than enough for RTK capabilities.
 
 [Rover Signal at 45% Canopy around 6 feet off the ground](https://drive.google.com/file/d/1YTjcw4FVrrw_o8s2Om4flYNXkwX4lQDZ/view?usp=sharing)
+
 [Base GNSS Signal](https://drive.google.com/file/d/1jFU95QKkxngmZlThtHUoHLTszsu61u63/view?usp=sharing)
 
 ## Conclusion
