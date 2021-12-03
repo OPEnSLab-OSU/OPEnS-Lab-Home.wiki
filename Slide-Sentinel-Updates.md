@@ -17,6 +17,8 @@ The purpose was to ensure our radios were able to communicate at range through o
 ## Base and Rover Conditions
 The tests occurred at approximately 1000-1400 meters from base to rover. The base had a clear view of the sky and almost direct line of sight to the rover with no obstructions on the base. The base was at an altitude of approximately 1300-1400 feet, while the rover test sites varied from 700-1400 feet. The rovers had an acceptable line of sight to the base, however, there were a notable amount of trees in the way. The GNSS antenna experienced an average of 25-65% canopy cover, with two tests being done on both extremes of clear canopy and around 75% canopy cover.
 
+[Base Perspective of Landslide](https://drive.google.com/file/d/1PJU9pZEb1SshSTh5EzZubWLnVxG1fuAt/view)
+
 ## Testing Procedure
 The tests consisted of simply turning on the base and rover at different locations and observing the RTK process and satellite signals. The Rover team moved the antennas in different locations to figure out optimal placements. Two sets of Rover tests were done at two locations: towards the bottom of the landslide, at the top of the landslide.
 
