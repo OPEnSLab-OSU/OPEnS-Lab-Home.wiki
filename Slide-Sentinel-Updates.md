@@ -1,6 +1,40 @@
 * ## Slide Sentinel Updates
+
 ---
- ### 8/11/20 Work Update
+
+### 12/1/21 Field Scouting Report
+Author: Aleks Vidmantas
+
+<details>
+
+<summary>Show More</summary>
+
+# Preview
+
+The Slide Sentinel team was invited to Fall Creek, the location where we will be deploying our equipment at.
+The purpose was to ensure our radios were able to communicate at range through occasional foliage and altitude differences, as well as ensuring our GNSS hardware was capable of generating RTK fixes, a necessity for deployment. 
+
+## Base and Rover Conditions
+The tests occurred at approximately 1000-1400 meters from base to rover. The base had a clear view of the sky and almost direct line of sight to the rover with no obstructions on the base. The base was at an altitude of approximately 1300-1400 feet, while the rover test sites varied from 700-1400 feet. The rovers had an acceptable line of sight to the base, however, there were a notable amount of trees in the way. The GNSS antenna experienced an average of 25-65% canopy cover, with two tests being done on both extremes of clear canopy and around 75% canopy cover.
+
+## Testing Procedure
+The tests consisted of simply turning on the base and rover at different locations and observing the RTK process and satellite signals. The Rover team moved the antennas in different locations to figure out optimal placements. Two sets of Rover tests were done at two locations: towards the bottom of the landslide, at the top of the landslide.
+
+## Main Findings
+The base position is fairly optimal, with a clear line of sight to the landslide. Additionally, GNSS satellite signal strength was phenomenal. The rovers experienced relative success at all locations, however, there was a significant signal loss at antennas placed at 2 feet above the ground compared to 6-7 feet off the ground. Radio signal strength was on average -90dB compared to the radio's minimum signal strength requirement of -122dB. PDOP, or Positional Dilution of Precision was around 1.7-2.8, which is below the generally accepted measurement of 4.0 for RTK-fix capabilities. The Rovers did struggle to meet the required shared 4 shared satellites above 40dB when the antenna was only placed at 4 feet above the ground. At 6-7 feet with the best practical antenna placement regarding canopy cover, the Rover had around 10-15 satellites above the required 40dB measurement, which is more than enough for RTK capabilities.
+
+## Conclusion
+This field scouting trip proved that both the radio and GNSS devices are capable of generating RTK-fixes and meet the minimum requirements so long as some thought is put into antenna placement. Every rover location tested met the minimum requirements, with ones with clearer canopy cover and clearer line of sight to the base faring much better than ones with less. Additionally, all rover tests at the top of the landslide had a much easier time communicating with the base, likely due to a much smaller altitude difference.
+
+It was discussed that a directional radio antenna mounted on the base would greatly increase radio strength. The main benefit would be to accommodate rovers placed at vastly different altitudes. The angle between the highest rover, lowest rover, and the base is well within 35 degrees. The somewhat precarious radio strength may make any tests at distance with 2.4 GHz radios require directional antennas on the base.
+
+
+
+</details>
+
+---
+
+### 8/11/20 Work Update
 Author: Aleks Vidmantas
 
 <details>
