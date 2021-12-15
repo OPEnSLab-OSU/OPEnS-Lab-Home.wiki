@@ -17,7 +17,7 @@ The electronics are being updated to have 4G capabilities and improved LoRa comm
 
 **Publications**
 
-The HardwareX paper for the dendrometer project has officially been published. It can be found [here](https://www.sciencedirect.com/science/article/pii/S246806722100078X)
+The HardwareX paper for the dendrometer project has officially been published. It can be found [here](https://www.sciencedirect.com/science/article/pii/S246806722100078X).
 
 We are also in the process of pursuing several design patents.
 
