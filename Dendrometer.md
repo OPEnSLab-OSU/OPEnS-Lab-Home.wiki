@@ -6,6 +6,9 @@
 
 Project Leads: **Cameron Clonch** - clonchc@oregonstate.edu | **Bryson Goto** - gotob@oregonstate.edu | **Henry McCreery** - mccreerh@oregonstate.edu
 
+The HardwareX paper for the dendrometer project has officially been published. It can be found [here](https://www.sciencedirect.com/science/article/pii/S246806722100078X).
+
+
 ## Overview of Novel Linear Magnetic Sensor Design
 
 <p align="center">
