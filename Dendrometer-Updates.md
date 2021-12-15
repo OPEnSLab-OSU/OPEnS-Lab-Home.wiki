@@ -1,5 +1,29 @@
 ## Dendrometer Updates | [Main Page](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Dendrometer)
 
+### December 14, 2021 
+
+Author: Cameron Clonch
+
+<details>
+<summary>Show More</summary> 
+
+
+**Winter Testing and Design Updates**
+To further test/validate the dendrometer, we are performing several experiments during the off-season using the devices from the summer SOREC deployment. For on-plant tests, we have acquired an orange tree and greenhouse space. We are also continuing to collect data from blueberry plants at Lewis-Brown farm. Some examples of experiments we will carry out are: installing each dendrometer on a Pyrex cylinder (known for its extremely small thermal expansion coefficient) to verify temperature independence and evaluate drift; putting the dendrometer on a pipe and running water (at various temperatures) through the pipe; and installing several dendrometers on the same plant to test redundancy. These are just a few examples of the experiments we hope to conduct. Each experiment will take place for at least two weeks.
+
+On top of validation efforts, the dendrometer design will be updated with additional protection mechanisms to avoid interference from wind, rain, and other weather-related events. Namely, a protective cover is being designed. The cover will be separate from the device itself, but attach to the vine in a similar manner.
+
+The electronics are being updated to have 4G capabilities and improved LoRa communication. The new version of the dendrometer will also have an updated PCB.
+
+**Publications**
+The HardwareX paper for the dendrometer project has officially been published. It can be found [here](https://www.sciencedirect.com/science/article/pii/S246806722100078X)
+
+We are also in the process of pursuing several design patents.
+
+</details>
+
+---
+
 ### October 3, 2021 - Deployment Results and Updates
 
 Author: Cameron Clonch
