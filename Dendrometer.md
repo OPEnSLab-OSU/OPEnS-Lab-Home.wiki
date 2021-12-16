@@ -87,6 +87,7 @@ The Slider on the dendrometer is removable and can be adjusted for use on stems 
 <summary>Show More</summary>
 Seventeen dendrometers were installed on grapevine trunks (Vitis vinifera L.) at Southern Oregon Research and Extension Center (SOREC)  in Central Point, OR during the summer 2021 growing season. The devices were deployed for 6-12 weeks on plots receiving two different water treatments.
 
+
 <img align="center" img  src="https://user-images.githubusercontent.com/63613841/146403093-740071fd-1a33-4b32-bc91-809bd3241057.png" width="700">  
 
 Figure 1: Displacement data from two dendrometers at SOREC for one month of the summer deployment. Dendrometers 5 (blue) and 13 (green) received different irrigation treatments for the duration of the growing season.
