@@ -82,6 +82,21 @@ Another essential advantage of the OPEnS Dendrometer is the frictionless mechani
 The Slider on the dendrometer is removable and can be adjusted for use on stems 25-50mm in diameter. This part of the dendrometer is held against the vine by tension from the spring; as the stem expands and contracts throughout the day, the spring allows the Slider to move with the vine growth. This creates linear motion for the Wishbone, while the Frame remains stationary against the vine. Hence, the magnet, which lies on the underside of the Wishbone, moves back and forth while the AS5311 sensor is held in place by the Frame. The linear movement of the magnet relative to the sensor enables micrometer diurnal fluctuations in stem diameter to be tracked.
 
 ## Outcomes
+### Deployment at Southern Oregon Research and Extension Center (July-September 2021)
+<details>
+<summary>Show More</summary>
+Seventeen dendrometers were installed on grapevine trunks (Vitis vinifera L.) at Southern Oregon Research and Extension Center (SOREC)  in Central Point, OR during the summer 2021 growing season. The devices were deployed for 6-12 weeks on plots receiving two different water treatments.
+
+<img align="center" img  src="https://user-images.githubusercontent.com/63613841/146403093-740071fd-1a33-4b32-bc91-809bd3241057.png" width="100%">  
+Figure 1: Displacement data from two dendrometers at SOREC for one month of the summer deployment. Dendrometers 5 (blue) and 13 (green) received different irrigation treatments for the duration of the growing season.
+
+
+<img align="center" img  src="https://user-images.githubusercontent.com/63613841/146403154-456c1c59-b888-43ed-ab52-3d3a8b1c1e25.jpg" width="100%">  
+Figure 2: Dendrometer deployed on grapevine trunk at SOREC.
+
+</details>
+
+
 ### Deployment at Lewis-Brown Farms (May-June 2021)
 <details>
 <summary>Show More</summary>
