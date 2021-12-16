@@ -54,7 +54,13 @@ The Dendrometer produced at the OPEnS lab seeks to mitigate these effects. By ut
 
 <img align="right" src="https://user-images.githubusercontent.com/55998145/108146037-8a11c300-7070-11eb-9dc2-e7b130155b2e.jpg" width="250">   
 
-A Feather M0 LoRa board and [Hypnos board](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos) are used to store data collected by a linear magnetic sensor (AS5311). Every 15 minutes, 16 samples are collected by the sensor. The average of these samples are then written to the micro SD card so there is one data point every 15 minutes. Other electronics that are being used are the [SHT30](https://www.adafruit.com/product/4099) (reads temperature and humidity) and a [Neopixel LED](https://www.adafruit.com/product/1938) to warn users about the magnet's position. An interrupt button had been added so that users can press the button to see the status of the magnet before the 15 minute mark. 
+The electronics are comprised of a microcontroller, a [Hypnos board](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos), a PCB, and the sensors. The microcontroller that is being used is the [Adafruit Feather M0 LoRa](https://www.adafruit.com/product/3178). The code is uploaded to the Feather and it communicates with the rest of the hardware. The Hypnos board is the component that manages the system's power, timestamps the data measurements, as well as contains the microSD card that the data is stored to. The onboard real-time clock (RTC) keeps track of the time and turns on the system every 15 minutes. In addition to the 15 minutes, an interrupt button is also installed that allows the user to wake the system up at any time to check the status of the magnet and whether it's in a good position (usually when the magnet is parallel and within 0.2-0.4mm of the sensor). The PCB is custom made that allows the Feather and Hypnos to easily connect to the remaining sensors. 
+
+The sensors being used are the [SHT30](https://www.adafruit.com/product/4099) (to measure temperature / humidity), a [Neopixel LED](https://www.adafruit.com/product/1938) (to indicate to the user whether the magnet is in a good position or not), and a [AS5311 magnetic encoder](https://ams.com/as5311adapterboard) (to measure the stem fluctuation throughout the day). Every time the system turns on, the sensors take a measurement and records the values to the SD card. Through the Feather, the data is also transmitted through LoRa communication to a hub that publishes the data to a online Google Spreadsheet. Afterward, the system shuts off to conserve battery life. 
+
+<p align="center">
+ <img  src="https://user-images.githubusercontent.com/55998145/146294352-57915799-8274-4f70-87d1-d5d28ee82d42.jpg" width="100%">   
+</p>
 
 ### State Machine Diagram
 
