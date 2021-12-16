@@ -5,8 +5,8 @@ Promotion will be achievement-driven. Everyone brings very different roles and s
 **Tiers of OPEnS Achievements that unlock merit-based increases (raise amounts are added to the Lab base pay rate):**
 * _Advanced Prototyper, Programmer, or Systems Designer_ - Complete portfolio submitted and successfully reviewed by Lab Director. $1.25/hr pay raise, Title to put on resume
 * _Lead Researcher_ - First Author or (Co-author if load is split equally, closely monitored by Director) publication submitted to peer review journal for review in consultation with Lab Director. $1.00/hr pay raise, Title to put on resume
-* _Co-Researcher_ - Listed as co-author on a published peer reviewed article, significant contribution must be documented. $0.50/hr pay raise, Title to put on resume
-* _Scholar_ - First Author publication officially accepted for release. $0.50/hr pay raise, Title to put on resume
+* _Co-Researcher_ - Listed as co-author on a submitted peer reviewed article, significant contribution must be documented. $0.50/hr pay raise, Title to put on resume
+* _Scholar_ - First Author or co-author (with significant, documented contribution) on publication officially accepted for release. $0.50/hr pay raise, Title to put on resume
 * _Field Tech_ - Lead or assist with OPEnS Field Deployment. Title to put on your resume
 * _Assembly Manager_ - Plan and lead an OPEnS build party. Title to put on resume
 
