@@ -11,8 +11,8 @@ Wind chimes are an excellent example of something that translates an unseen envi
 WeatherChimes seeks to make technologies that translate these unseen phenomena into real time aesthetically engaging sensory experiences like ambient light, music, sound, and projections. 
 
 
-| Specification | Sensor        | Accuracy |  | Full Range |              |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
+| Specification | Sensor        | Accuracy |        |Full Range |              |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 |  | | **Value** | **Metric**| **Value** | **Metric**|
 | Senses Ambient Temperature| SHT30| 0.3 | ℃| -40 - 125 |℃|
 | Senses Humidity |SHT30|  3 |%|  20 - 80 |%RH|
