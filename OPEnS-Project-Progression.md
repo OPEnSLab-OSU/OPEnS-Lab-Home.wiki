@@ -61,7 +61,7 @@ During the Prototyping phase, project teams purchase materials to build the proj
 * Design and order custom PCBs
   * [PCB Guidance / Resources](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#pcb-design)
 * Calibrate sensors against industry sensor or solutions
-  * [Sensor Calibration Guide](https://github.com/OPEnSLab-OSU/SlideSentinel/files/4523962/calibrating-sensors6523083572567142989.pdf)
+  * [Sensor Calibration Guide](https://learn.adafruit.com/calibrating-sensors)
 * CAD and Mechanical Designs
   * [CAD Resources](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#3d-printing-an-overview)
 * Reassess Timeline and BOM
@@ -86,7 +86,11 @@ During the synthesis phase, project prototypes are finalized and assembled to a 
     * [GitHub Repo](https://github.com/OPEnSLab-OSU/Loom)
     * [Issues](https://github.com/OPEnSLab-OSU/Loom/issues)
 * Prove Full System Functionality
+  * Prototype should perform all functions (e.g. collect all types of data (with expected values) at specified interval, save data to SD, sleep) through at least one full cycle of operations (e.g. operate, sleep, operate).
 * Finalize PCBs
+  * All necessary connections and components in optimal locations. Mounting holes for mechanical mounting if less than two parallel headers are present.
+    * [PCB Guidance / Resources](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#pcb-design)
+    * Send .brd file to Chet and designated peer PCB reviewer for approval
 * Finalize CAD and Mechanical
 * Print / Purchase PCBs
 * Print / Purchase Enclosures
@@ -115,13 +119,14 @@ During the Lab testing phase, projects are tested in lab to prove their ability 
 * Prove sensors against industry sensors
 * Collect a ton of data and analyze
 * Calibrate sensors to industry sensor
+  * [Adafruit Sensor Calibration Guide](https://learn.adafruit.com/calibrating-sensors)
 * Create a FMEA
   * [Failure Modes and Effects Analysis (FMEA) Template](https://docs.google.com/spreadsheets/d/1CbRnimPtVAmP962wSOxPDJYPHFG4w60JbxAXMiMKmLk/edit#gid=2028624375)
 * Redesign / modify / repeat
 * Operating manual draft
   * Operating Manual Example: See **section 6** of this [publication for the HyperRail](https://www.sciencedirect.com/science/article/pii/S2468067219300483#s0025)
 * Paper outline
-  *   * Refer to [Paper/Publication](#Publication) References below for a paper template and guides.
+  * Refer to [Paper/Publication](#Publication) Resources below for a paper template and guides.
 * Post updates on your Wiki page
 
 </details>
@@ -147,7 +152,8 @@ During the Field Testing phase, multiple assemblies of the projects are deployed
 * Finalized Wiki / Documentation
 * Finalized build guide
 * Finalized operation manual
-* Paper final draft
+* Paper final draft 
+  * Refer to [Paper/Publication](#Publication) Resources below for a paper template and guides.
 * Post updates on your Wiki page
 
 </details>
@@ -246,7 +252,7 @@ During the Publication phase, project teams write a paper to be published in an 
   * [Elsevier Video: How to submit your scientific hardware article to HardwareX](https://www.journals.elsevier.com/hardwarex/submit-your-hardware/how-to-submit-your-scientific-hardware-article-to-hardwarex?utm_campaign=STMJ_109076_CALLP_OA&utm_medium=email&utm_dgroup=109076_SCO_NOAB_SGL_ALL&utm_acid=21546477&SIS_ID=0&dgcid=STMJ_109076_CALLP_OA&CMX_ID=&utm_in=DM659654&utm_source=AC_30&utm_term=109076_CALLP-OA_SCO_NOAB_SINGLE_ALL)
   * [Website for HardwareX Author Guidelines](https://www.elsevier.com/journals/hardwarex/2468-0672/guide-for-authors)
   * [HardwareX Guide for Authors (.pdf)](https://www.elsevier.com/wps/find/journaldescription.cws_home/739118?generatepdf=true)
-  * [HardwareX Templates](https://zenodo.org/record/3374752#.XrW4gWhKg_4)
+  * [HardwareX Templates](http://doi.org/10.5281/zenodo.3364474)
   * [Github Guide: How to Make a Citable GitHub Archive using Zenodo](https://guides.github.com/activities/citable-code/)
   * [Zenodo.org](https://zenodo.org/)
 
