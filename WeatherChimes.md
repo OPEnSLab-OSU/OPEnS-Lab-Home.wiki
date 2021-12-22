@@ -11,18 +11,19 @@ Wind chimes are an excellent example of something that translates an unseen envi
 WeatherChimes seeks to make technologies that translate these unseen phenomena into real time aesthetically engaging sensory experiences like ambient light, music, sound, and projections. 
 
 
-| Specification | Sensor        | Accuracy |        |Full Range |              |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-|  | | **Value** | **Metric**| **Value** | **Metric**|
-| Senses Ambient Temperature| SHT30| 0.3 | ℃| -40 - 125 |℃|
-| Senses Humidity |SHT30|  3 |%|  20 - 80 |%RH|
-| Senses Luminosity | TSL2591||| 188 - 8.8*10<sup>10</sup>|uLux |
-| Senses Volumetric Water Content (VWC) |GS3| 15 |%| 40 - 80|m<sup>3</sup>/m<sup>3</sup>|
-| Senses Electrical Conductivity |GS3| ±5 | % |0 - 25 |dS/m|
-| Data Collection Frequency | | Seconds | | Minutes| 5|
-| Battery life (10050 mAh)	|  |  || Months | 3|
-| Low Cost |  |  |  |<300 | $|
-| Logs Data to SD |  |  | | Time | date/hour/min |		
+| Specification |  Sensor       | Resolution   | | Accuracy      |               |Full Range     |              |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |------------- |
+|  | | **Value**|**Metric**| **Value** | **Metric**|  **Value** | **Metric**|
+| Senses Ambient Temperature| SHT30| 0.01| %RH| ±0.3 | ℃| -40 - 125 |℃|
+| Senses Humidity |SHT30| 0.015| ℃| ±3|%RH|  0 - 100 |%RH|
+| Senses Luminosity | TSL2591||||| 188 - 8.8*10<sup>10</sup>|uLux |
+| Senses Volumetric Water Content (VWC) |GS3| ±3 |%| ±3|% | 0 - 100|%|
+| Senses Electrical Conductivity |GS3| ±0.03 |%| ±10| % |0 - 23 |dS/m|
+| Data Collection Frequency | |  |Seconds | 5| Minutes|
+| Battery life (10050 mAh)	|  |  |||| 3 | Months|
+| Low Cost |  |  |  |||<400 | $|
+| Logs Data to SD |  |  | | ||Time | date/hour/min |	
+| Data Storage| |||||xxxx|Files|	
 | SD and USB are easily accessible |		
 | Removable for winter time |
 
