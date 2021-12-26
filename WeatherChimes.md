@@ -8,7 +8,7 @@ Project leads: **Winnie Woo**   -  woow@oregonstate.edu
 
 ## Abstract
 Wind chimes are an excellent example of something that translates an unseen environmental phenomenon into an audible signal that enables us to become more aware of the natural processes happening outside our own window that is both informative and aesthetically pleasing. One could argue that public policy’s slow response to the climate change crisis is in large part due to a lack of exposure and awareness of unseen and unheard environmental processes that occur over timescales beyond the typical human attention span. COVID social distancing has further driven us generally indoors into confined and climate-controlled spaces, further increasing this disconnect of our perception with the goings on of our neighborhood environment.
-WeatherChimes seeks to make technologies that translate these unseen phenomena into real time aesthetically engaging sensory experiences like ambient light, music, sound, and projections. 
+WeatherChimes seeks to make technologies that translate these unseen phenomena into real time aesthetically engaging sensory experiences like ambient light, music, sound and projections. 
 
 
 | Specification |  Sensor       | Resolution   | | Accuracy      |               |Full Range     |              |
@@ -67,7 +67,7 @@ The Chime device draws 13.6 mA when initializing and 118 mA during data collecti
 <img src="https://user-images.githubusercontent.com/86391366/138986811-affbc222-fcad-49ea-a76b-affe2589e942.PNG" width="500"> 
 <p>
 
-To sonify the weather data, a local MQTT broker called Mosquitto is used in accordance with a pass through script to subscribe to the MQTT broker. From there, the message is parsed and pushed to the MongoDB database. Then, the MongoDB connection patch can be used with the Loom sensor Max patch to read data.
+To sonify the weather data, a local MQTT broker called Mosquitto is used in accordance with a pass through script to subscribe to the MQTT broker. From there, the message is parsed and pushed to the MongoDB database. Then, the MongoDB connection patch can be used with the Loom sensor Max patch to read data. 
 
 ## Outcomes
 ### Deployment at OPEnS Lab (November 23, 2021)
@@ -121,6 +121,33 @@ Chime 2: GS3
 <p>
 <p align="center">
 Chime 2: SHT31
+<p>
+
+</details>
+
+### Deployment at OPEnS Office (November 30, 2021)
+<details>
+<summary>Show More</summary>
+The system was programmed to wake up every 5 seconds and the data set shown below is a result of it being deployed for 500 hours
+<p align="center">
+<img src="https://user-images.githubusercontent.com/86391366/147396317-2b4a3e1a-2319-4a0c-86d8-2c8cf2ebe05e.jpg" width="65%"> 
+<p>
+<p align="center">
+Chime 1: TSL2591 
+<p>
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/86391366/147396337-9168ab5b-1e14-4785-a42d-3479eec8915f.jpg" width="65%"> 
+<p>
+<p align="center">
+Chime 1: GS3
+<p>
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/86391366/147396344-e05a38dc-4887-461f-af4b-b471c3d3a7ab.jpg" width="65%"> 
+<p>
+<p align="center">
+Chime 1: SHT31
 <p>
 
 
