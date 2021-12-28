@@ -241,6 +241,9 @@ will adhere to the bed of the printer. An angled face will not work very well.
   * Check the printer for loose materials accidentally set on or next to the print bed or any moving part. The print bed should not have plastic adhered to it.
 </details>
 
+### FDM Printing
+
+<!--
 <details>
 <summary>Printing with TAZ LULZBOT</summary><br>
 
@@ -265,6 +268,12 @@ will adhere to the bed of the printer. An angled face will not work very well.
 * Select your file in the interface.
 * Click **Print**.
 * Monitor your print closely for **at least the first 2 layers** before cleaning up and leaving your space.
+</details>
+-->
+
+<details>
+<summary>Printing with Ender Farm</summary>
+
 </details>
 
 <details>
@@ -301,6 +310,8 @@ will adhere to the bed of the printer. An angled face will not work very well.
 * [Fusion3 3D printing tips](https://www.fusion3design.com/3d-printing-tips/)
 </details>
 
+### SLA Printing
+
 <details>
 <summary>Printing with Form 2</summary><br>
 
@@ -311,6 +322,11 @@ will adhere to the bed of the printer. An angled face will not work very well.
 * [formlabs stereolithography](https://formlabs.com/resources/stereolithography-3d-printing/)
 * [formlabs tips and tricks](https://formlabs.com/resources/3d-printing-design-post-processing-tips/)
 * [formlabs tutorials](https://formlabs.com/resources/)
+</details>
+
+<details>
+<summary>Printing with Anycubic</summary>
+
 </details>
 
 ## Laser Cutter
