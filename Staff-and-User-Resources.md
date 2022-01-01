@@ -274,6 +274,26 @@ will adhere to the bed of the printer. An angled face will not work very well.
 <details>
 <summary>Printing with Ender Farm</summary>
 
+* Open **CURA** software on the computer in the farm.
+* Click on the **LOAD MODEL** icon and locate the .stl file you wish to print
+* The design should appear immediately after loading (sometimes it might be very very tiny, but it's there and you'll scale it in following steps).
+* Chose print quality. Go to **File > Open > Profile > Documents > 3DPrinter > PrintProfiles**.
+* In the PrintProfiles folder, you can choose **Fast**, **Standard**, or **High**-quality settings.
+* You will likely need to re-orient or scale your object. Do this by using the **ROTATE**, **SCALE**, and/or **MIRROR** icons at the bottom of the screen. Keep in mind some orientations are better than others, consult with the OPEnS technicians your first time, or if you have questions.
+* Remove the SD card from the Taz Lulzbot and insert it into the computer
+
+![SD card location for Taz Lulzbot](https://drive.google.com/a/oregonstate.edu/file/d/1fbnOSj3WZ-WkxIf8J4qIrrSxXu4yEstA/view?usp=sharing)
+
+* Export your gcode file to the SD card, safely eject, and re-insert into printer slot.
+* Move the print head out of the way. Use either ABS paste or hairspray to evenly coat the print surface. Do not get adhesive on any other part of the printer. If you do, let an OPEnS technician know so they can clean it before the remaining steps.
+* On the printer, click on **CONTROL**. Set the nozzle to appropriate temperature according to the material being used.
+   * ABS settings: Extruder 240⁰C, Bed 110⁰C, Removal 50⁰C
+   * PLA settings: Extruder 205⁰C, Bed 60⁰C, Removal 45⁰C
+   * NYLON 645 settings: Extruder 242⁰C, Bed 30⁰C, Removal 60⁰C
+* Set bed to appropriate temperature according to the material used.
+* Select your file in the interface.
+* Click **Print**.
+* Monitor your print closely for **at least the first 2 layers** before cleaning up and leaving your space.
 </details>
 
 <details>
