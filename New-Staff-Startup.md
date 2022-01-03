@@ -32,13 +32,15 @@ There are currently additional considerations for in person work associated with
 If you have any questions about the safety acknowledgement form or the safety training, contact Cara at cara.walter@oregonstate.edu
 
 ## Step 3: Get Oriented with OPEnS
-After you are hired and have completed all of your safety training, send Cara a message at cara.walter@oregonstate.edu to get physical access to the lab via your OSU ID.
+* After you are hired and have completed all of your safety training, send Cara a message at cara.walter@oregonstate.edu to get physical access to the lab via your OSU ID.
 
-Take a peek at the [project wiki pages](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki) to familiarize yourself with all the projects being worked on at the lab.
+ * Take a peek at the [project wiki pages](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki) to familiarize yourself with all the projects being worked on at the lab.
 
-Find out when our mandatory lab maintenance (not currently occurring), full lab meetings, team meetings, and individual project meetings are for the current term. Any of our staff members should be able to tell you when these are, or you can reach out to [Cara](cara.walter@oregonstate.edu). Note that these meetings are mandatory, but exceptions are made for class/schedule conflicts. If you can not make the full lab meeting, you need to contact Chet via a Basecamp ping with 140 characters, prior to the meeting time, outlining what you are working on at that time. If you cannot make the lab maintenance time, make sure to spend time during the week cleaning stations you work at. That being said, you should always clean stations after using them. Make sure to put away anything you have been working on in the lab or expect it to be cleaned up into a undetermined location by someone else.
+ * Find out when our mandatory lab maintenance (not currently occurring), full lab meetings, team meetings, and individual project meetings are for the current term. Any of our staff members should be able to tell you when these are, or you can reach out to [Cara](cara.walter@oregonstate.edu). Note that these meetings are mandatory, but exceptions are made for class/schedule conflicts. If you can not make the full lab meeting, you need to contact Chet via a Basecamp ping with 140 characters, prior to the meeting time, outlining what you are working on at that time. If you cannot make the lab maintenance time, make sure to spend time during the week cleaning stations you work at. That being said, you should always clean stations after using them. Make sure to put away anything you have been working on in the lab or expect it to be cleaned up into a undetermined location by someone else.
 
-Send Cara a photo of yourself, a quick blurb about yourself, and a [media release form](https://drive.google.com/file/d/1X7ucc7KeTrhVPt_Ihsjt_rkRxow6b4Bh/view?usp=sharing) so we can add you to our [staff page](http://www.open-sensing.org/team).
+ * Accept invitations/sign up for accounts for OPEnS resources: Fusion 360, Github, Basecamp
+
+ * Send Cara a photo of yourself, a quick blurb about yourself, and a [media release form](https://drive.google.com/file/d/1X7ucc7KeTrhVPt_Ihsjt_rkRxow6b4Bh/view?usp=sharing) so we can add you to our [staff page](http://www.open-sensing.org/team).
 
 ### Lab Policies
 
@@ -51,6 +53,5 @@ Please review the following:
 If you are setting up a new project at the lab as you are joining, you will also use this time to kick off your project documentation and set up a work space in the lab. Follow these steps:
 * Work with Chet to find a space in the lab for you to work and store materials for your project. 
 * Set up a Basecamp project and add all your team members and necessary lab admins to it.
-* Add your project to our [Project Timelines](https://docs.google.com/spreadsheets/d/1EKgtxiW42MJTS9fxKUqQxDqJpVTz6Ej_yHETmcNo5OM/edit#gid=1615895505) document and fill it out.
 * Add a folder for your project in the OPEnS Shared Google Drive [here](https://drive.google.com/drive/u/1/folders/1uw3J3-EnVC9j4Cb0ZzqXxjUASn1yx62O).
 * Refer to our [Project Progression page](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Project-Progression) for a list of deliverables and resources for completing your project.
