@@ -4,53 +4,55 @@ Project Leads:
 **Vincent Vaughn-Uding vaughnuv@oregonstate.edu**
 
 ## Overview
-![PiedPiper](https://user-images.githubusercontent.com/48225440/89575163-3a5d5f80-d7e2-11ea-9898-0d2952fc3c49.jpg)
+![PiedPiper](https://user-images.githubusercontent.com/73308851/137548976-cecf6bac-2ca5-4fd5-8f67-89a208711ed0.jpg)
 
-The Pied Piper is a microcontroller based system that analyzes incoming vibration signals for the presence of insects on vines, and then plays back a matching mating call to lure the bugs into a trap.
+The Pied Piper device is a vibrational camera trap for autonomously monitoring the activity patterns of North American Alfalfa Treehoppers, which are agricultural pests. These Treehoppers are able to spread Red Blotch Disease, which is a virus that infects grapevines and can reduce both the yields and quality of the grapes they produce. Information on the activity patterns of Treehoppers is valuable, because it can be used for developing and testing methods of controlling their populations, and for better understanding the effects that they have on their host plants.
 
-### Target Specifications
-|Specification | Range |
-|--------------|-------|
-|Insect Detection Accuracy|95%|
-|Detection Range| 1 m|
-|Insect Attraction|90%|
-|Output Amplitude|1mm/s at 1m|
-|Battery Life|3 Months|
-|Low Cost|<250|
-|Weatherproofing|IP66|
 
 ### Description
-The system consists of a feather m4 express, a contact microphone, and a 30mm Dayton audio exciter. The PiedPiper "listens" to vibrations along the vine upon which the microphone is attached to, and then passes the resulting signal through a detection algorithm. If the algorithm determines that an insect is present, the audio exciter is activated and the matching female mating call is played back at the entrance to a trap. Additionally, at time of detection the incoming signal is sampled and recorded at 37.5kHz. 
+The device is used to measure the spatial and temporal distribution of treehopper activity. It works by detecting the vibrational mating calls of male treehoppers using a contact microphone (and associated electronics, signal processing, and detection algorithm), and then playing back an artificial female mating call using a vibration exciter to lure them closer to the trap, where they can then be imaged using an onboard camera. The device records the exact time and audio responsible for each positive detection, which allows it to produce much higher-resolution temporal data on the times of maximum insect activity versus a traditional mechanical or adhesive trap.
 
-
-
-
-**State Machine Diagram of Pied Piper**
+**State machine diagram of the Pied Piper mating call detection algorithm**
 ![Pied Piper State Machine](https://user-images.githubusercontent.com/73308851/141541046-b66fbed6-6afe-4210-8094-5859b6d31da2.png)
 
 
 ### Objectives
 
+Construct a device that:
 *  Effectively recognize when an insect is present
-*  Successfully attract insect into trap
-*  Determine the time frame of the highest activity for the insects
+*  Successfully attract insects towards the trap
+*  Can determine the times of highest activity of these insects
 
-### Project Specifications
-*  90% accuracy for insect detection within distances of 1 meter
-*  1mm/s peak for audio playback in substrate at a distance of 1 meter 
-*  Successfully attract 90% of insects located on or near substrate
+### Target Specifications
+|Specification | Range |
+|--------------|-------|
+|Insect detection accuracy at 1m along substrate|90%|
+|Insect attraction success rate*|90%|
+|Mating call playback amplitude|1mm/s at 1m|
+|Battery Life|3 Months|
+|Cost|<$250|
+|Weatherproofing|IP66|
 
-## PCB
-The PCB for the Pied Piper consists of a Feather m4 express for controlling the board, an Adafruit Audio FX board for controlling playback of mating calls, an SSM2166S Preamp and compressor for adjusting the incoming signal, and a MAX9744 20W amplifier for amplifying the output for the vibration motor. The SSM2166S is controlled by 4 potentiometers that adjust the values of gain, compression, noise floor, and rotation point. Tweaking these resistor values allows the user to adjust these levels, conditioning the incoming audio signal into an optimal form for the detection algorithm. The current resistor values are as follows:
-* Gain: 618 Ohms
-* Compression: 10.44 kOhms
-* Rotation Point: 28 kOhms
-* Noise Floor: 948 kOhms
 
-This set up limits the incoming signal to a max Vrms of .1 volt, and a minimum of <250 uVrms. The signal is compressed at a 2:1 ratio at unity gain. These levels allow for sensitive readings of the vibrations of the insects while filtering out other sounds present on the substrate.
+### Current Specifications
+|Specification | Range |
+|--------------|-------|
+|Insect detection accuracy at 1m along substrate|90%|
+|Insect attraction success rate*|90%|
+|Mating call playback amplitude|1mm/s at 1m|
+|Battery Life|1 Month|
+|Cost|$238|
+|Weatherproofing|IP67|
+
+*This is defined as the chance that a detected Treehopper is lured towards the trap and enters the range that it can be identified by the camera.
+
+## Hardware Breakdown
+
+**PCB**
+The device uses a custom PCB to integrate all of its electronic components. Except for the microphone preamplifier, all of the major electronic components of the system are discrete modules that are attached to the PCB using connectors that can be easily removed without soldering. 
 
 **Pied Piper PCB**
-<img src="https://user-images.githubusercontent.com/48225440/98746771-f8a4fd80-236a-11eb-9e55-7d20e077f207.png">
+<img src="https://raw.githubusercontent.com/OPEnSLab-OSU/PiedPiper/camera/PCB/Preview%20Materials/PiedPiper_Camera_PCB_Top.png">
 <img src="https://user-images.githubusercontent.com/48225440/85332125-340e6080-b48c-11ea-921e-70479f06c348.png">
 
 **Pied Piper Schematic**
