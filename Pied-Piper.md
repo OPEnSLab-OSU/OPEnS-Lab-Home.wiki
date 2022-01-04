@@ -48,24 +48,17 @@ Construct a device that:
 
 ## Hardware Breakdown
 
-**PCB**
 The device uses a custom PCB to integrate all of its electronic components. Except for the microphone preamplifier, all of the major electronic components of the system are discrete modules that are attached to the PCB using connectors that can be easily removed without soldering. 
 
-**Pied Piper PCB**
-<img src="https://raw.githubusercontent.com/OPEnSLab-OSU/PiedPiper/camera/PCB/Preview%20Materials/PiedPiper_Camera_PCB_Top.png">
-<img src="https://user-images.githubusercontent.com/48225440/85332125-340e6080-b48c-11ea-921e-70479f06c348.png">
+**Preview Image of the Pied Piper PCB**
 
-**Pied Piper Schematic**
-![piedPiper3.0.sch](https://user-images.githubusercontent.com/48225440/85332302-90718000-b48c-11ea-8b88-0ef97e35767c.png)
+![smallPCBImg](https://user-images.githubusercontent.com/73308851/148136692-d3c5b15e-00d9-4cbb-910e-a2767d70cb16.png)
 
-**Pied Piper Board**
+The device uses a piezoelectric contact microphone to sense substrate-borne vibrations, and a conditioning preamplifier is used to amplify the voltage output by this microphone is amplified to levels that can be measured by the microcontroller's onboard ADC. The preamplifier is also used to provide compression to the audio signal, which maximizes its dynamic range.
 
-<img src="https://user-images.githubusercontent.com/48225440/85334031-72f1e580-b48f-11ea-8611-ae2e9f548997.jpg" width=300>
-<img src="https://user-images.githubusercontent.com/48225440/85334136-9a48b280-b48f-11ea-9ee5-36bbc0a93faf.jpg" width=300>
-<br />
-<img src="https://user-images.githubusercontent.com/48225440/85334084-87ce7900-b48f-11ea-8eb9-a11ad2623538.jpg" width=300 height=265>
-<img src="https://user-images.githubusercontent.com/48225440/85334202-af254600-b48f-11ea-9825-9f2631edcd79.jpg" width=300>
+A vibration exciter driven by a sound board is used to play artificial mating calls to lure treehoppers closer to the trap. The sound board communicates with the microcontroller through a TTL serial interface, and it contains all of the recorded mating call audio on its own internal storage; the microcontroller does not send any audio data over the serial link, it only tells the sound board which sound to play.
 
+A camera module is used to image insects on the substrate, and it is accompanied by an array of LEDs that provide illumination. The camera has onboard storage for the image data it collects, and it is controlled through a single-wire interface with the microcontroller.
 
 ## Trap
 **Pied Piper Trap**
