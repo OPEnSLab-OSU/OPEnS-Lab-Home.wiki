@@ -29,12 +29,12 @@ Working with Dr. Alexander Levin, the base modular system is being developed to 
 | Senses Humidity |SHT30| 3 | % | 20-80 | %RH |
 | Data Collection Frequency | |1 | Seconds | 15 | Minutes |
 | Fits Grapevines around Stem Diameter |  | | | 25-40 | mm | 
-| Battery life (2000mAh)	|  |  || 9  | Months |
+| Battery life (6600mAh)	|  |  || 3  | Months |
 | Low Cost |  |  | |<300 | $ |
 | Logs Data to SD |  |  | |Time | date/hour/min |		
 | SD and USB are easily accessible |		
 | Removable for winter time |
-| Data transmits hourly using telemetry |
+| Data transmits using telemetry |
 
 ## Hardware in Context
 Understanding the water stress that crops are experiencing provides valuable information regarding plant development and gives feedback that can assist in more effective irrigation schedules. Water scarcity in regions common for fruit production, coupled with an increasing world population makes the use of precise irrigation techniques in orchards unavoidable [2]. Past research indicates a tendency to over-irrigate early in the season, when water supplies are plentiful, leading to enhanced drought in later months and sacrificing overall crop health. Continuous measurements of plant water stress can conserve water, leading to healthier crops and sustaining essential ecosystems. This increased robustness can have long-lasting effects on the overall well-being of agricultural areas. 
