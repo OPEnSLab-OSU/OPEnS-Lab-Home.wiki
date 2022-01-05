@@ -30,7 +30,7 @@ Working with Dr. Alexander Levin, the base modular system is being developed to 
 | Data Collection Frequency | |1 | Seconds | 15 | Minutes |
 | Fits Grapevines around Stem Diameter |  | | | 25-40 | mm | 
 | Battery life (2000mAh)	|  |  || 9  | Months |
-| Low Cost |  |  | |$ | <300 |
+| Low Cost |  |  | |<300 | $ |
 | Logs Data to SD |  |  | |Time | date/hour/min |		
 | SD and USB are easily accessible |		
 | Removable for winter time |
