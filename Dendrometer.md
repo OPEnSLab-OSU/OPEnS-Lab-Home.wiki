@@ -21,17 +21,17 @@ The Dendrometer created at the OPEnS Lab - tailored for grapevines and other woo
 
 Working with Dr. Alexander Levin, the base modular system is being developed to measure the radial trunk fluctuations for a grapevine with a diameter between 25 and 50 mm. 
 
-| Specification  | Accuracy Range |  | Full Range |  |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-|  | **Metric** | **Value**| **Metric** | **Value** | 
-| Senses Linear Motion   | µm  | 0.5 | cm | 0-1.5 |
-| Senses Ambient Temperature |	℃ | 0.3 | ℃ | -40-125 |
-| Senses Humidity | % | 3 | %RH | 20-80 |
-| Data Collection Frequency | Seconds | 1 | Minutes | 15 |
-| Fits Grapevines around Stem Diameter |  |  | mm | 25-40 | 
-| Battery life (2000mAh)	|  |  | Months  | 9 |
-| Low Cost |  |  | $ | <300 |
-| Logs Data to SD |  |  | Time | date/hour/min |		
+| Specification  | Sensor| Accuracy Range |  | Full Range |  |
+| ------------- | ------------- | ------------- | ------------- | ------------- |------------- |
+|  || **Value** | **Metric**| **Value** | **Metric** | 
+| Senses Linear Motion   |AS5311| 0.5  | µm | 0-1.5 | cm |
+| Senses Ambient Temperature |SHT30|	0.3 | ℃ | -40-125| ℃ |
+| Senses Humidity |SHT30| 3 | % | 20-80 | %RH |
+| Data Collection Frequency | |1 | Seconds | 15 | Minutes |
+| Fits Grapevines around Stem Diameter |  | | | 25-40 | mm | 
+| Battery life (2000mAh)	|  |  || 9  | Months |
+| Low Cost |  |  | |$ | <300 |
+| Logs Data to SD |  |  | |Time | date/hour/min |		
 | SD and USB are easily accessible |		
 | Removable for winter time |
 | Data transmits hourly using telemetry |
