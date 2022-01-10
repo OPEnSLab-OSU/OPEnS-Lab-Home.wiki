@@ -21,17 +21,17 @@ During the project planning phase, projects get defined and described then appro
 * New Personnel Training
   * [New Staff Startup](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/New-Staff-Startup)
   * [Staff Resources Page](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources)
-* Gantt Chart: [Template](https://docs.google.com/spreadsheets/d/1namEdbKHHpZ2TI_ZnNukO5F8UAjsk64OlV68tajDfhE/edit#gid=1094033078)
-* Project Progression: [Template](https://docs.google.com/spreadsheets/d/1namEdbKHHpZ2TI_ZnNukO5F8UAjsk64OlV68tajDfhE/edit#gid=1873241867)
 * Expected Operating Conditions: [Template](https://docs.google.com/spreadsheets/d/1namEdbKHHpZ2TI_ZnNukO5F8UAjsk64OlV68tajDfhE/edit#gid=992515147)
-* Target Specs Table: [Template](https://docs.google.com/spreadsheets/d/1namEdbKHHpZ2TI_ZnNukO5F8UAjsk64OlV68tajDfhE/edit#gid=0)
+* Target Specifications Table: [Template](https://docs.google.com/spreadsheets/d/1namEdbKHHpZ2TI_ZnNukO5F8UAjsk64OlV68tajDfhE/edit#gid=0)
 * Napkin Drawing: [Example](https://docs.google.com/spreadsheets/d/1namEdbKHHpZ2TI_ZnNukO5F8UAjsk64OlV68tajDfhE/edit#gid=1533455185)
 * System Block Diagram: [Example](https://docs.google.com/spreadsheets/d/1namEdbKHHpZ2TI_ZnNukO5F8UAjsk64OlV68tajDfhE/edit#gid=1565711527)
   * [Lucidchart](https://www.lucidchart.com/) for making block-and-arrow diagrams to show the evolving concept of the systems / parts, their functions, and how they work together 
-* State Machine Diagram: [Example](https://docs.google.com/spreadsheets/d/1namEdbKHHpZ2TI_ZnNukO5F8UAjsk64OlV68tajDfhE/edit#gid=1128175441)
+  * [Wikipedia](https://en.wikipedia.org/wiki/Block_diagram)
+* State Machine Diagram: [Example](https://docs.google.com/spreadsheets/d/1namEdbKHHpZ2TI_ZnNukO5F8UAjsk64OlV68tajDfhE/edit#gid=1128175441), [Wikipedia](https://en.wikipedia.org/wiki/UML_state_machine)
 * BOM: [Template](https://docs.google.com/spreadsheets/d/1namEdbKHHpZ2TI_ZnNukO5F8UAjsk64OlV68tajDfhE/edit#gid=413273377)
 * Stakeholder Sign-off: [Template](https://docs.google.com/document/d/1oQs5440OOkHJCokPfC_XrXQ9TDwOA5QkBi98L1dOmBc/edit)
 * Create a Wiki page for your project: [Template](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Project-Template); [Wiki Contribution Guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Contribute)
+* Gantt Chart: [Template](https://docs.google.com/spreadsheets/d/1namEdbKHHpZ2TI_ZnNukO5F8UAjsk64OlV68tajDfhE/edit#gid=1094033078)
 * Start posting updates on your Wiki page
 
 </details>
@@ -43,32 +43,32 @@ During the Prototyping phase, project teams purchase materials to build the proj
 <details>
 <summary>Deliverables and Resources</summary><br>
 
+* State Diagrams of all Modules: [Example](https://docs.google.com/spreadsheets/d/1namEdbKHHpZ2TI_ZnNukO5F8UAjsk64OlV68tajDfhE/edit#gid=1128175441)
+* Sign-off for each prototype module
+* Design and order custom PCBs
+  * [PCB Guidance / Resources](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#pcb-design)
 * Purchase BOM for 1 prototype
   * [OPEnS Ordering guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Ordering-Guide)
   * [OPEnS Shopping List](https://docs.google.com/spreadsheets/d/1JKoZQMVj0zM7bE1lgtLmlvrHz_k6JAPh9Pu0cDh3WpM/edit?usp=sharing)
 * Build electronics for 1 prototype
-* State Diagrams of all Modules: [Example](https://docs.google.com/spreadsheets/d/1namEdbKHHpZ2TI_ZnNukO5F8UAjsk64OlV68tajDfhE/edit#gid=1128175441)
-* Make Loom Github Branch
+  * [Electronics overview](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#electronics-an-overview)
+  * [OPEnS reflow oven](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#reflow-oven)
+  * [Sensor potting guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#sensor-potting-guide)
+* Create Github code repository within the [OSU OPEnS organization](https://github.com/OPEnSLab-OSU)
+* Find/create code for each sensor
   * Loom Resources:
     * [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom)
     * [Deployment guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom-Deployment-Guide)
     * [GitHub Repo](https://github.com/OPEnSLab-OSU/Loom)
     * [Issues](https://github.com/OPEnSLab-OSU/Loom/issues)
-* Find/create code for each sensor
 * Procure industry-standard sensors/solutions for validation
-* Prototype Module 1 sign-off
-* Prototype Module 2 sign-off
-* Design and order custom PCBs
-  * [PCB Guidance / Resources](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#pcb-design)
 * Calibrate sensors against industry sensor or solutions
-  * [Sensor Calibration Guide](https://learn.adafruit.com/calibrating-sensors)
+  * [Adafruit Sensor Calibration Guide](https://learn.adafruit.com/calibrating-sensors)
 * CAD and Mechanical Designs
   * [CAD Resources](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#3d-printing-an-overview)
 * Reassess Timeline and BOM
-* Target Specs and Actual Specs
+* Develop actual specifications based upon module validation/calibration
   * [Actual Device Specifications Template](https://docs.google.com/a/oregonstate.edu/spreadsheets/d/1OUfoBkhIwFmoZ-jalG5riQUs1JOJ6cXG47YFvm1_Yfk/edit?usp=sharing)
-* Loom Github Repo Integrations
-* Post updates on your Wiki page
 
 </details>
 
@@ -94,10 +94,16 @@ During the synthesis phase, project prototypes are finalized and assembled to a 
 * Finalize CAD and Mechanical
 * Print / Purchase PCBs
 * Print / Purchase Enclosures
+  * Examples of brands previously used:
+    * [Polycase](https://www.polycase.com/)
+    * [Bud Industries](https://www.digikey.com/en/products/filter/boxes/594?s=N4IgjCBcoLQdIDGUBmBDANgZwKYBoQB7KAbRAGYB2SkAXQF9Gg)
+    * Pelican [1040](https://www.pelican.com/us/en/product/cases/micro/1040), [1120](https://www.pelican.com/us/en/product/cases/protector/1120), [1150](https://www.pelican.com/us/en/product/cases/protector/1150)
+    * [Serpac Electronic Enclosures](https://www.arrow.com/en/categories/fasteners-and-hardware/hardware/boxes-enclosures-and-racks?page=1&promoGroupLevel=pl&perPage=25&filters=Manufacturer_name:Serpac%20Electronic%20Enclosures;)
 * Assemble
+* Start build guide
+  * Build Guide Example: See section 5 of this [publication for the HyperRail](https://www.sciencedirect.com/science/article/pii/S2468067219300483#s0025)
 * Stakeholder Demo sign-off
 * Update BOM / Timeline / Documentation
-* Post updates on your Wiki page
 
 </details>
 
@@ -108,26 +114,24 @@ During the Lab testing phase, projects are tested in lab to prove their ability 
 <details>
 <summary>Deliverables and Resources</summary><br>
 
-* Build 2 prototypes
-* Build guide
-  * Build Guide Example: See **section 5** of this [publication for the HyperRail](https://www.sciencedirect.com/science/article/pii/S2468067219300483#s0025)
 * Create testing plan
   * Testing Plan Example: [Smart Rock Rev 2.5 2019](https://docs.google.com/document/d/1kRlUsFgM6z9fVkyLKge75plO3ukz3CgPsuRcxSvs27k/edit?usp=sharing)
-* Procure industry-standard sensors for validation
+* Create software release for version being lab tested
+* Purchase and Build 2 prototypes
+* Collect a ton of data and analyze
 * Prove enclosure in simulated conditions
 * Prove sensors in simulated conditions
+* Procure industry-standard sensors for validation
 * Prove sensors against industry sensors
-* Collect a ton of data and analyze
 * Calibrate sensors to industry sensor
   * [Adafruit Sensor Calibration Guide](https://learn.adafruit.com/calibrating-sensors)
 * Create a FMEA
   * [Failure Modes and Effects Analysis (FMEA) Template](https://docs.google.com/spreadsheets/d/1CbRnimPtVAmP962wSOxPDJYPHFG4w60JbxAXMiMKmLk/edit#gid=2028624375)
 * Redesign / modify / repeat
-* Operating manual draft
+* Create operating manual
   * Operating Manual Example: See **section 6** of this [publication for the HyperRail](https://www.sciencedirect.com/science/article/pii/S2468067219300483#s0025)
 * Paper outline
   * Refer to [Paper/Publication](#Publication) Resources below for a paper template and guides.
-* Post updates on your Wiki page
 
 </details>
 
@@ -139,22 +143,18 @@ During the Field Testing phase, multiple assemblies of the projects are deployed
 <summary>Deliverables and Resources</summary><br>
 
 * Build 2 or 3 field units
-* Post production testing protocol
+* Create and utilize post production testing protocol for each component
   * Testing Protocol Example:
     * [Smart Rock "Field Test 1"](https://docs.google.com/document/d/1ryHNrvLNrBXHI_bkGR8v5VZPD9ZGjfSrbWuSeLu-UOY/edit?usp=sharing)
+* Create software release for version being field tested
 * Deploy on campus for at least 1 week
-* Deploy in field
+* Analyze data and performance - campus deployment
+* Update/fix any hardware or software issues discovered during campus deployment
+* Test deployment at site with Stakeholder
   * [OPEnS Field Work and Travel Checklist](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Field-Work-and-Travel-Checklist)
-* Service if broken
-* Stakeholder sign-off / suggestions
-* Build target # of units for PI
-* Full Deployment
-* Finalized Wiki / Documentation
-* Finalized build guide
-* Finalized operation manual
-* Paper final draft 
-  * Refer to [Paper/Publication](#Publication) Resources below for a paper template and guides.
-* Post updates on your Wiki page
+* Analyze data and performance - Stakeholder deployment 
+* Update/fix any hardware or software issues discovered during field deployment
+* Solicit and incorporate Stakeholder sign-off / suggestions
 
 </details>
 
@@ -166,13 +166,20 @@ During the Finalization / Production phase, project documentation is polished an
 <summary>Deliverables and Resources</summary><br>
 
 * Ensure stakeholders can operate/service
-* Post production testing protocol
-* Produce 3 to 5 sets
-* Fill in gaps in documentation
+* Finalized operation manual
+* Finalized post production testing protocol
+* Finalized build guide
 * Optimize for scaled-up runs
   * [Build Party Request Form](https://forms.gle/jKZZL4ctd9JwfkjPA)
 * Updated BOM / build guide for assembly line
-* Post updates on your Wiki page
+* Build target # of units for PI
+* Test all produced units meet specifications
+* Create software release for version being deployed
+* Full Deployment with Stakeholder
+* Finalized Wiki / Documentation
+* Write draft Validation section of HardwareX paper
+* Paper final draft 
+  * Refer to [Paper/Publication](#Publication) Resources below for a paper template and guides.
 
 </details>
 
