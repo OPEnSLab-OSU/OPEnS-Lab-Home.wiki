@@ -1,6 +1,20 @@
 ## Dendrometer Updates | [Main Page](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Dendrometer)
 
-### December 14, 2021 
+### January 11, 2022 - Stakeholder Meeting with Dr. Levin
+
+Author: Bryson Goto
+
+<details>
+<summary>Show More</summary> 
+After meeting with our stakeholder Dr. Levin, we have decided to continue with the dendrometer deployment in the summer of 2022 in the SOREC vineyard. We have learned a lot from this previous deployment from the data as well as the dendrometer making and deploying process that will help us with a better deployment. This summer we'll be deploying 32 dendrometer nodes with 1 central LoRa hub that will be installed to upload each node's data through a 4G network. This node will be charged with a solar panel throughout the day to ensure it will last in the field when connecting to the internet. 
+
+We look forward to continue working with Dr. Levin in the SOREC deployment and hope we both gain a lot from this experience. 
+
+</details>
+
+---
+
+### December 14, 2021 - Winter Testing, Design Updates, and Publications
 
 Author: Cameron Clonch
 
