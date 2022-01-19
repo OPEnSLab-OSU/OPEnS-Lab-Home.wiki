@@ -13,7 +13,7 @@ The Pied Piper device is a vibrational camera trap for autonomously monitoring t
 The device is used to measure the spatial and temporal distribution of treehopper activity. It works by detecting the vibrational mating calls of male treehoppers using a contact microphone (and associated electronics, signal processing, and detection algorithm), and then playing back an artificial female mating call using a vibration exciter to lure them closer to the trap, where they can then be imaged using an onboard camera. The device records the exact time and audio responsible for each positive detection, which allows it to produce much higher-resolution temporal data on the times of maximum insect activity versus a traditional mechanical or adhesive trap.
 
 **State machine diagram of the Pied Piper mating call detection algorithm**
-![Pied Piper State Machine](https://user-images.githubusercontent.com/73308851/141541046-b66fbed6-6afe-4210-8094-5859b6d31da2.png)
+![detectionAlgoSMD](https://user-images.githubusercontent.com/73308851/150038729-03185dbe-b162-4421-bf43-089eb542da44.jpg)
 
 
 ### Objectives
@@ -59,15 +59,6 @@ The device uses a piezoelectric contact microphone to sense substrate-borne vibr
 A vibration exciter driven by a sound board is used to play artificial mating calls to lure treehoppers closer to the trap. The sound board communicates with the microcontroller through a TTL serial interface, and it contains all of the recorded mating call audio on its own internal storage; the microcontroller does not send any audio data over the serial link, it only tells the sound board which sound to play.
 
 A camera module is used to image insects on the substrate, and it is accompanied by an array of LEDs that provide illumination. The camera has onboard storage for the image data it collects, and it is controlled through a single-wire interface with the microcontroller.
-
-## Trap
-**Pied Piper Trap**
-<br />
-<img src="https://user-images.githubusercontent.com/48225440/80526371-7cefe000-8947-11ea-9abe-d859c85a8aae.jpg" width=500>
- 
-**Interior of Trap**
-<br />
-<img src="https://user-images.githubusercontent.com/48225440/80526210-431ed980-8947-11ea-9b6d-3b45231a6660.jpg" width=500>
 
 ## Outcomes
 
