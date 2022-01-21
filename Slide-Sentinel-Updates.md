@@ -1,4 +1,20 @@
 * ## Slide Sentinel Updates
+---
+
+### 1/21/22 Main Documentation File
+Author: Aleks Vidmantas
+
+<details>
+
+<summary>Show More</summary>
+
+
+## [Slide Sentinel Uber Guide](https://docs.google.com/document/d/1BDUXsQLlijaViNzdSTk2la4A2lmvehqSZ0SThqv3tQI/edit#heading=h.o87m3h6zeac0)
+
+The above documentation is where the bulk of our day-to-day updates get posted at. The guide includes references to all sorts of parts on the PCBs, configuration guides, deployment guides, PCB building instructions, and more.
+
+
+</details>
 
 ---
 
