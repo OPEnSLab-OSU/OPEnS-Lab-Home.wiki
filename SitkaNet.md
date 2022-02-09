@@ -1,6 +1,6 @@
 # SitkaNet | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/SitkaNet-updates) | [Github](https://github.com/OPEnSLab-OSU/SitkaNet-2)
 Mechanical, Mentor: **Emily Pannell**\
-Computer Science: **Will Richards**
+Computer Science: **Will Richards**\
 _Currently on Hiatus_
 
 ## Overview
