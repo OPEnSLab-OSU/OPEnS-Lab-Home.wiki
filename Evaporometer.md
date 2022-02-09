@@ -27,6 +27,9 @@ A previous version of the Evaporometer, the Evaporometer LITE is a variation of 
 ## Expected Operating Conditions
 The Evaporometer is expected to operate under a variety of conditions, but is most likely going to be sent to and operated in the highly variable equatorial climate of Kenya. As such, the Evaporometer is going to be tested for temperature dependency and variance and calibrated to maintain accurate values under a variety of temperature and humidity conditions.
 
+<p align = "center">
+<img width = "700" src = "https://github.com/pannelle640/opensimages/blob/main/Screenshot%202022-02-09%20110915.png">
+
 ## Target Specs Table
 
 <p align = "center">
@@ -39,7 +42,7 @@ The current timeline, which is subject to change, is the following:
 * Fall 2022: Building
 
 ## Additional Logistics
-* Bill of Materials (Work in Progress)
+* [Bill of Materials (as of Feb 9 2022)](https://drive.google.com/file/d/1qqxeediT1JQ7vCGW1PmmkrOZFrVzvSZM/view?usp=sharing)
 * Inventory (Work in Progress)
 * Power Budget (Work in Progress)
 
