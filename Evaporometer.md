@@ -39,9 +39,9 @@ The current timeline, which is subject to change, is the following:
 * Fall 2022: Building
 
 ## Additional Logistics
-_Bill of Materials (Work in Progress)_
-_Inventory (Work in Progress)_
-_Power Budget (Work in Progress)_
+* Bill of Materials (Work in Progress)
+* Inventory (Work in Progress)
+* Power Budget (Work in Progress)
 
 ## Current Work
 The Evaporometer team is currently working on testing preliminary prototypes, performing temperature dependency and siphon tests, and building additional prototypes for field testing.
