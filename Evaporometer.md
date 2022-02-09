@@ -4,27 +4,39 @@
 **Mechanical**: Emily Pannell
 # Overview
 
-The Evaporometer is an environmental sensing system that aims to create an open-source, load cell based system for collecting rainfall and evaporation data. 
+The Evaporometer is a load-cell based open source system for measuring rainfall and evaporation rates. The goal of this project is to produce a low cost, high quality, and high accuracy rain gauge system that is easy maintained and able to be used effectively in both urban and rural environments.
+
 <p align = "center">
-<img width = "750" src = "https://user-images.githubusercontent.com/43661519/63888644-40bd4780-c994-11e9-8a5e-24c6dabd4350.png">
+<img width = "750" src = "https://github.com/pannelle640/opensimages/blob/main/IMG_4134.jpg">
 
 ## Description
 
-The Evaporometer system is housed in a custom 3D printed case and runs on 3.7V 2500mAh battery. Data collected by the system is logged onto a SD card via 
-a Hypnos circuit board. All electronic circuitry is housed in the bottom part of the container and is protected from the outside elements by a weatherproofed 3D printed case. The evaporometer circuit uses a load cell to measure the weight of water in the upper collecting container which then connects to a series of filters and an amplifier in order increase the accuracy of the data collected. This data is then converted from analog to digital via an ADC circuit which transfers the data to a Feather M0 wifi and the Hypnos board for data logging. Eventually, LoRa radio connectivity will be put back into to the system to allow for remote transfer from the sensing station to a receiving collector hub.
+### Mechanical Hardware
 
-The Evaporometer LITE is a variation of the Evaporometer, which measures only rain and evaporation rates. It is designed to connect with another hub. For lab and field testing purposes, a feather M0 and a FeatherWing RTC + SD were used to record results. 
+The Evaporometer's mechanical hardware includes a SLA 3D printed rain collection container, a cut-to-size fiberglass rope "wick" that is housed within the rain collection container, a siphon that is included in the aforementioned container, a aluminum disc and spacers for mounting, and an electronics box for housing the circuitry components. The top container collects rain water, and the weight of that container is monitored by the load cell, which records the weight data over time. The siphon and wick help maintain the accuracy of the system by preventing overflows and debris collection respectively. The top container is mounted onto the load cell with is itself mounted to the electronics box (see above image). The whole system is deployed using a bracket mounting system that connects the electronics box to a 1 1/4" PVC pipe.
+
+### Electronics
+
+The Evaporometer circuit includes a 2 kg load cell, an ADS1232 filter, a Hypnos board, a custom PCB, a solar power manager, and a Adafruit Feather M0. The load cell measures the weight of the rain collection container and the ADS1232 filters for noise. The remaining components maintain the power of the system and store the data from the load cell on a microSD card.
+
+A previous version of the Evaporometer, the Evaporometer LITE is a variation of the original Evaporometer and measures only rain and evaporation rates. It is designed to connect with communication hub. For lab and field testing purposes, a feather M0 and a FeatherWing RTC + SD were used to record results. The current version of the Evaporometer is an off-shoot of the Evaporometer LITE.
 
 <p align="center">
 <img width = "750" src = "https://github.com/pannelle640/opensimages/blob/main/preview-chat-Evaporometer%20ADS1232%20V2.png">
 
 ## Expected Operating Conditions
-The evaporometer is expected to operate under a variety of conditions, but is most likely going to be sent to and operated in the highly variable equatorial climate of Kenya. As such, the evaporometer is going to be tested for temperature dependency and variance and calibrated to maintain accurate values under a variety of temperature and humidity conditions.
+The Evaporometer is expected to operate under a variety of conditions, but is most likely going to be sent to and operated in the highly variable equatorial climate of Kenya. As such, the Evaporometer is going to be tested for temperature dependency and variance and calibrated to maintain accurate values under a variety of temperature and humidity conditions.
 
-## Target Specs Table (in progress)
+## Target Specs Table
+
+<p align = "center">
+<img width = "1000" src = "https://github.com/pannelle640/opensimages/blob/main/Screenshot%202022-02-09%20104503.png">
 
 ## Timeline
-TBD
+The current timeline, which is subject to change, is the following:
+* Winter + Spring 2022: Preliminary Prototype Testing + Troubleshooting
+* Summer 2022: Continued Prototype Testing + Adjustment, Increased Building
+* Fall 2022: Building
 
 ## Additional Logistics
 _Bill of Materials (Work in Progress)_
@@ -32,9 +44,9 @@ _Inventory (Work in Progress)_
 _Power Budget (Work in Progress)_
 
 ## Current Work
-The Evaporometer team is currently working on updating the mechanical design of the evaporometer (new materials, etc.) and integrating solar power into the system.
+The Evaporometer team is currently working on testing preliminary prototypes, performing temperature dependency and siphon tests, and building additional prototypes for field testing.
 
-# Outcomes (2019 Version)
+# Outcomes (2019 Evaporometer LITE)
 
 ### May 8th - May 10th, 2019
 
