@@ -33,7 +33,7 @@ The Evaporometer is expected to operate under a variety of conditions, but is mo
 ## Target Specs Table
 
 <p align = "center">
-<img width = "1000" src = "https://github.com/pannelle640/opensimages/blob/main/Screenshot%202022-02-09%20104503.png">
+<img width = "1000" src = "https://github.com/pannelle640/opensimages/blob/main/updatedspecs.png">
 
 ## Timeline
 The current timeline, which is subject to change, is the following:
