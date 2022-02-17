@@ -1,5 +1,17 @@
 ## Dendrometer Updates | [Main Page](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Dendrometer)
 
+### February 16, 2022 - Assembly, Refurbishment, & Optimization
+
+Author: Henry McCreery
+
+<details>
+<summary>Show More</summary> 
+In the past months, we have manufactured parts for the 12 new dendrometers and refurbished the electronics of the 20 original dendrometers. The maximum diameter the dendrometers need to accommodate has been increased from 40 to 55mm, so new slider parts are being manufactured to meet that requirement. 3d printed case inserts have been designed and manufactured in order to hold the node electronics when the case is in an upright position. We will be doing two deployments, one near May 1 and one near June 1, and the May deployment dendrometers will need to survive the more intense sprays and rains during that time. As such, a weatherproofing system has been designed and prototypes manufactured. In order to extend the life of the batteries in the field, the code has been altered so that live updates are transmitted much less frequently (data is still stored locally at the original ~15 minute interval).
+
+</details>
+
+---
+
 ### January 11, 2022 - Stakeholder Meeting with Dr. Levin
 
 Author: Bryson Goto
