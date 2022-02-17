@@ -24,7 +24,7 @@ A previous version of the Evaporometer, the Evaporometer LITE is a variation of 
 <p align="center">
 <img width = "750" src = "https://github.com/pannelle640/opensimages/blob/main/preview-chat-Evaporometer%20ADS1232%20V2.png">
 
-## Expected Operating Conditions
+## Expected Operating Conditions + System Operation
 The Evaporometer is expected to operate under a variety of conditions, but is most likely going to be sent to and operated in the highly variable equatorial climate of Kenya. As such, the Evaporometer is going to be tested for temperature dependency and variance and calibrated to maintain accurate values under a variety of temperature and humidity conditions.
 
 <p align = "center">
