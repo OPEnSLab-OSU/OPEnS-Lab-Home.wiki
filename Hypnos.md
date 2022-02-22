@@ -125,7 +125,7 @@ digitalWrite(6, HIGH); // Sets pin 6, the pin with the 5V rail, to output and en
 ```
 {\
 'name':'SD',\
-'params':'default'\
+'params':[true,1000,11,'data',true]\
 },\
 {\
 'name':'DS3231',\
