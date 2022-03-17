@@ -1,6 +1,6 @@
 The OPEnS lab wants to reward employees for gaining new skills, learning, and remaining with the lab. However, we are a grant funded, educational institution – _not a company_ – so we hope to do our very best to add value to your resume as well as your pay as possible. To do this we offer varying methods for promotion.
 
-_All raises will be applied on top of the base pay for the lab. The rate range per hour for OPEnS Lab positions follow the [University pay rate guidelines](https://hr.oregonstate.edu/main/documents/student-pay-rate-guidelines) for the Undergraduate Student Technical Assistant job category which starts at minimum wage and is capped at $18/hr as of July 1, 2021._
+_All raises will be applied on top of the base pay for the lab and maintain that elevation with base pay increases. The rate range per hour for OPEnS Lab positions follows the [University pay rate guidelines](https://hr.oregonstate.edu/main/documents/student-pay-rate-guidelines) for the Undergraduate Student Technical Assistant job category which starts at minimum wage and is capped at $18/hr as of July 1, 2021._
 
 **Time Based Raises**
 
