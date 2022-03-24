@@ -170,7 +170,18 @@ The plants we used for testing were blueberries instead of grapevines, but it wa
 </details>
 
 ---
+### April 2021 
 
+Author: Cameron Clonch
+
+<details>
+<summary>Show More</summary>
+
+We are officially transitioning to a waterjet cutter for dendrometer manufacturing. The design of the device has been modified such that the wishbone is one piece and the slider can move within slots on the wishbone.
+
+</details>
+
+---
 ### March 2021 - Stakeholder Dr. Levin Dendrometer Order
 
 Author: Bryson Goto
