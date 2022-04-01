@@ -1,5 +1,22 @@
 ## Dendrometer Updates | [Main Page](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Dendrometer)
 
+### March 31, 2022 - Lewis Brown Deployment Test
+
+Author: Bryson Goto
+
+<details>
+<summary>Show More</summary> 
+Collaborating with both the Lewis-Brown farm and the Southern Oregon Research and Extension Center (SOREC), the Dendrometer team have deployed 21 dendrometer units to measure diurnal fluctuations for blueberry plants as a validation test for our later deployment on grapevines. This field test will reveal any remaining bugs in the code to fix before our summer SOREC deployment as well as provide data for the Lewis-Brown farm about the status of their blueberry plants. 
+
+<a href="https://ibb.co/NsL7mbz"><img src="https://i.ibb.co/FKBn0Ct/group.png" alt="group" border="0"></a>
+<a href="https://ibb.co/71GfsSd"><img src="https://i.ibb.co/wzKk5dF/install.png" alt="install" border="0"></a>
+<a href="https://ibb.co/d4wh51Z"><img src="https://i.ibb.co/4RnQV9k/dendro.png" alt="dendro" border="0"></a>
+<a href="https://ibb.co/zn84FKT"><img src="https://i.ibb.co/LkQZr4X/cam-ricky.png" alt="cam-ricky" border="0"></a>
+
+</details>
+
+---
+
 ### February 16, 2022 - Assembly, Refurbishment, & Optimization
 
 Author: Henry McCreery
