@@ -11,7 +11,7 @@
    2. Fill out and submit to Jennifer Cohen the [OSU Motorpool Driver Authorization Form](https://apps.motorpool.oregonstate.edu/apps/motorpool/external/authorization_form.cfm)
       * Department: Biological and Ecological Engineering, 116 Gilmore Hall 
 6. If traveling **outside of Oregon**, fill out the Pre-Trip Travel Request in [Concur](https://login.oregonstate.edu/apps/concursolutions/). See pre-trip process [document](https://fa.oregonstate.edu/process-documents) and [video](https://fa.oregonstate.edu/training-videos).
-7. Make vehicle, accommodation, and conference reservations through [Concur](https://login.oregonstate.edu/apps/concursolutions/). See [documentation](https://fa.oregonstate.edu/training-1). Or, if driving inside Oregon, make vehicle reservation through [Motor Pool](https://apps.motorpool.oregonstate.edu/apps/motorpool/external/reservations.cfm) after.
+7. Make vehicle, accommodation, and conference reservations through [Concur](https://login.oregonstate.edu/apps/concursolutions/). See [documentation](https://fa.oregonstate.edu/training-1). Or, if driving inside Oregon, make vehicle reservation through [Motor Pool](https://apps.motorpool.oregonstate.edu/apps/motorpool/external/reservations.cfm).
 
 ## During your trip:
 * Keep track of receipts.
