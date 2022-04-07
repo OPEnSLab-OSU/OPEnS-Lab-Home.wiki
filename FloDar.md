@@ -1,5 +1,5 @@
 # FloDar | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/FloDar-updates) | [Github](https://github.com/OPEnSLab-OSU/FloDar)
-Project Lead: Dexter Carpenter
+Project Leads: Dexter Carpenter, Duane Knapp
 
 ![](https://github.com/OPEnSLab-OSU/FloDar/blob/main/Resources/Full_Pipe_and_Casing_Render_Banner.png)
 
@@ -64,6 +64,8 @@ This project will first be introduced in the field for data collection in areas 
 ## References
 
 [TUF-2000M Technical Manual](https://images-na.ssl-images-amazon.com/images/I/91CvZHsNYBL.pdf)
+
+[TUF-2000M User Manual](https://images-na.ssl-images-amazon.com/images/I/91CvZHsNYBL.pdf)
 
 Email us at carpende@oregonstate.edu (Dexter)
 
