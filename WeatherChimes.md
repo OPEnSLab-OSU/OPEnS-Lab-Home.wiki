@@ -21,7 +21,7 @@ WeatherChimes seeks to make technologies that translate these unseen phenomena i
 | Senses Luminosity | TSL2591||||| 188 - 8.8*10<sup>10</sup>|uLux |
 | Data Collection Frequency | |  | | ||5| Minutes|
 | Battery life (10050 mAh)	|  |  |||| 3 | Months|
-| Low Cost |  |  |  |||<400 | $|
+| Low Cost |  |  |  |||<600 | $|
 | Logs Data to SD |  |  | | ||Time | date/hour/min |	
 | Data Storage| |||||512|MB|	
 | SD and USB are easily accessible |		
