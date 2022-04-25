@@ -13,7 +13,7 @@ This Wiki page will describe an in lab developed circuit to measure the Electric
 
 
 ## Purpose
-The original EC sensor utilized in our projects was a 2 pin method that proved to be dependent in only specific situations and was not dependable as a broad application. 
+The original EC sensor utilized in our projects was a 2 pin method that proved to be dependent in only specific situations and was not dependable as a broad application. The Wenner styled 4 pin EC sensor was designed to eliminate the issues plaguing the 2 pin solution and serve as a generic sensor that can be used on any project requiring aquatic electrical conductivity measurements. 
 
 
 ## Keywords
