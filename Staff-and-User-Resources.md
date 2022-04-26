@@ -166,6 +166,20 @@ You will need to either 1) Create your own 3D model and export to a .stl file (s
 See [here](https://business.oregonstate.edu/DAMlab/guides/3d-printing-guide) for another guide.
 
 <details>
+
+<summary>Videos on 3D printing</summary><br>
+
+Introduction to Stereolithography from FormLabs
+
+[![Introduction to Stereolithography from FormLabs](https://img.youtube.com/vi/yW4EbCWaJHE/0.jpg)](https://youtu.be/yW4EbCWaJHE)
+
+What if 3D printing was 100x faster? TED Talk by Joseph DeSimone
+
+[![What if 3D printing was 100x faster? TED Talk by Joseph DeSimone](https://img.youtube.com/vi/ihR9SX7dgRo/0.jpg)](https://youtu.be/ihR9SX7dgRo)
+
+</details>
+
+<details>
 <summary>Software</summary><br>
 
 **Autodesk Fusion 360**
@@ -333,6 +347,7 @@ will adhere to the bed of the printer. An angled face will not work very well.
 ### SLA Printing
 
 <details>
+
 <summary>Printing with Form 2</summary><br>
 
 * [About the formlabs Form 2](https://formlabs.com/3d-printers/form-2/)
