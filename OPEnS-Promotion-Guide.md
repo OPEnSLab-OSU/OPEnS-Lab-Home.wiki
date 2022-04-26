@@ -1,10 +1,10 @@
 The OPEnS lab wants to reward employees for gaining new skills, learning, and remaining with the lab. However, we are a grant funded, educational institution – _not a company_ – so we hope to do our very best to add value to your resume as well as your pay as possible. To do this we offer varying methods for promotion.
 
-_All raises will be applied on top of the base pay for the lab and maintain that elevation with base pay increases. The rate range per hour for OPEnS Lab positions follows the [University pay rate guidelines](https://hr.oregonstate.edu/main/documents/student-pay-rate-guidelines) for the Undergraduate Student Technical Assistant job category which starts at minimum wage and is capped at $18/hr as of July 1, 2021._
+_All raises will be applied on top of the base pay for the lab and maintain that elevation with base pay increases. The rate range per hour for OPEnS Lab positions follows the [University pay rate guidelines](https://hr.oregonstate.edu/main/documents/student-pay-rate-guidelines) for the Undergraduate Student Technical Assistant job category which starts at minimum wage and is capped at $18/hr as of July 1, 2021. All raises will be applied the first day of the next pay period after eligibility is met._
 
 **Time Based Raises**
 
-The first method is guaranteed raises for a continued stay with the lab. For every 6 months spent with the lab, a $0.50 raise will be given to acknowledge the progress and expertise acquired over this time. These raises will be applied at the end of Winter and Spring academic terms and could take a few weeks to take effect.
+The first method is guaranteed raises for a continued stay with the lab. For every 6 months spent with the lab, a $0.50 raise will be given to acknowledge the progress and expertise acquired over this time.
 
 **Project Lead**
 
