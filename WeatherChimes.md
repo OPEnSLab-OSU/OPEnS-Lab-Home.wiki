@@ -64,7 +64,7 @@ The Chime device draws 107.5 mA when initializing and 108.9 mA during WiFi. It s
 
 ## State Machine Diagram
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/138986811-affbc222-fcad-49ea-a76b-affe2589e942.PNG" width="500"> 
+<img src="https://user-images.githubusercontent.com/86391366/167509769-d89eea00-7610-4322-928a-e0a09c9e1f23.png" width="700"> 
 <p>
 
 To sonify the weather data, a local MQTT broker called Mosquitto is used in accordance with a pass through script to subscribe to the MQTT broker. From there, the message is parsed and pushed to the MongoDB database. Then, the MongoDB connection patch can be used with the Loom sensor Max patch to read data. 
