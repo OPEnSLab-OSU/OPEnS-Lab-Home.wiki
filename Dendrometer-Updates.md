@@ -10,7 +10,9 @@ On April 30th, 2022, we visited the Southern Oregon Research and Extension Cente
 
 ![SOREC_4-30-22 (1)](https://user-images.githubusercontent.com/63613841/167350404-44bcfb3d-e9f7-400f-9434-516eec774673.jpg)
 
-<a href="https://ibb.co/NsL7mbz"><img src="https://user-images.githubusercontent.com/63613841/167350404-44bcfb3d-e9f7-400f-9434-516eec774673.jpg" alt="group" border="0"></a>
+
+<img align="center" img  src="https://user-images.githubusercontent.com/63613841/167350404-44bcfb3d-e9f7-400f-9434-516eec774673.jpg" width="100%">   
+
 
 
 </details>
