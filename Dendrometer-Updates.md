@@ -1,5 +1,18 @@
 ## Dendrometer Updates | [Main Page](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Dendrometer)
 
+### May 8, 2022 - DANCIN Vineyards / SOREC Summer Deployment
+
+Author: Cameron Clonch
+
+<details>
+<summary>Show More</summary> 
+On April 30th, 2022, we visited the Southern Oregon Research and Extension Center (SOREC) for our first deployment. We installed 12 devices at DANCIN Vineyards in collaboration with out stakeholder, Dr. Alexander Levin. Each plant has two dendrometers; we installed on plots receiving two different water treatments. Each device is operatig with 4G telementry capabilities; 5 - 6 times daily, a data packet from each node is sent to a central hub (deployed in the vineyard and being powered via a solar panel) and is then transmitted to the research station a few miles away. The devices will be running for the duration of the growing season (May - September). We intend to do a second deployment consisting of 20 dendrometers (for a total of 32) in the beginning of June - and will use the same installation strategy of 2 devices per plant. 
+
+
+</details>
+
+---
+
 ### March 31, 2022 - Lewis Brown Deployment Test
 
 Author: Bryson Goto
