@@ -1,5 +1,5 @@
 # WeatherChimes | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/update-template) | [Github](https://github.com/OPEnSLab-OSU/WeatherChimes)
-Project leads: **Winnie Woo**   -  woow@oregonstate.edu 
+Project leads: **Winnie Woo**   -  woow@oregonstate.edu | **Will Richards** - richawil@oregonstate.edu
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/86391366/143159439-cc65cfd4-8d51-4ed0-8439-64bd989775d4.png" width = "600">
