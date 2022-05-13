@@ -152,7 +152,8 @@ Chime 1: SHT31
 
 </details>
 
-### Resource List
+
+## Resource List
 
 * [Bill of Materials](https://docs.google.com/spreadsheets/d/1MVfcaWf-ngQtx6M30O72baVwdPBAdmcui0FpqLowZek/edit#gid=1699936377)
 
@@ -162,7 +163,7 @@ Chime 1: SHT31
 
 
 
-### Tutorials
+## Tutorials
 
 *  [MongoDB manual](https://docs.mongodb.com/manual/)
 
