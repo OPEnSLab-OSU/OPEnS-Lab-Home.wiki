@@ -150,9 +150,9 @@ Chime 1: GS3
 Chime 1: SHT31
 <p>
 
+</details>
 
-
-## Resource List
+### Resource List
 
 * [Bill of Materials](https://docs.google.com/spreadsheets/d/1MVfcaWf-ngQtx6M30O72baVwdPBAdmcui0FpqLowZek/edit#gid=1699936377)
 
@@ -172,3 +172,4 @@ Chime 1: SHT31
 
 *  *Hubbard Brook Ecosystem Study. (n.d.). Waterviz. WaterViz | Hubbard Brook.*
 *  *Polli, Andrea. "Atmospherics/Weather Works : A Spatialized Meteorological Data Sonification Project." Leonardo, vol. 38 no. 1, 2005, Project MUSE*
+
