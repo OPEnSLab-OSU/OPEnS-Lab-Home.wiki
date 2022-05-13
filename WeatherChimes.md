@@ -154,7 +154,7 @@ Chime 1: SHT31
 
 ## Resource List
 
-* [Bill of Materials](https://docs.google.com/spreadsheets/d/1uX9fioGPlSb6EPLqSNqS9fljZabWL6rv3EGTAPcsChk/edit?usp=sharing)
+* [Bill of Materials](https://docs.google.com/spreadsheets/d/1MVfcaWf-ngQtx6M30O72baVwdPBAdmcui0FpqLowZek/edit#gid=1699936377)
 
 * [Build Guide](https://docs.google.com/document/d/1GEz6TniiCkyVJEQ1pW2CY4VUsa4j7f_cYcETQBzS96c/edit?usp=sharing)
 
