@@ -50,7 +50,7 @@ The Pelican case has two holes drilled on the side to accommodate for the PG7 ca
 
 V2
 \
-With the next iteration of WeatherChimes
+With the next iteration of WeatherChimes, the use of new components such as the SARA-R4 4G board , solar charger and power booster is implemented. 
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/86391366/138504924-28aeeb80-40d9-42a6-8cab-dbb35a9bca72.PNG" width = "500">
