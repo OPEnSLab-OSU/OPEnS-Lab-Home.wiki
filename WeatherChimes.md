@@ -26,7 +26,6 @@ WeatherChimes seeks to make technologies that translate these unseen phenomena i
 | Battery life (10050 mAh)	|  |  |||| 27.32 | Days|
 | Low Cost |  |  |  |||<600 | $|
 | Logs Data to SD |  |  | | ||Time | date/hour/min |	
-| Data Storage| |||||512|MB|	
 | SD and USB are easily accessible |		
 
 
