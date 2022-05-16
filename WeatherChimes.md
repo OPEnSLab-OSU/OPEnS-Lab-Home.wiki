@@ -1,4 +1,7 @@
 # WeatherChimes | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/update-template) | [Github](https://github.com/OPEnSLab-OSU/WeatherChimes)
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.6555198.svg)](https://doi.org/10.5281/zenodo.6555198)
+
 Project leads: **Winnie Woo**   -  woow@oregonstate.edu | **Will Richards** - richawil@oregonstate.edu
 
 <p align="center">
