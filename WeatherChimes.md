@@ -46,19 +46,39 @@ The WeatherChimes device produced at the OPEnS Lab aims to translate environment
 ## Hardware Description
 Version 1
 \
-The Pelican case has two holes drilled on the side to accommodate for the PG7 cable glands and waterproof cable set. This allows for the SHT30 and GS3 sensor to be swapped out easily. Inside the case, a custom base plate made from 1/8" acrylic sheet holds the Featherwing doubler, TSL2591 and battery securely in place. A Feather M0 WiFi and [Hypnos](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos) v3.2 board are used to store data collected by a light sensor (TSL2591), temperature & humidity sensor (SHT30) and soil moisture sensor (Meter GS3). A v3.2 Hypnos must be used because the pin 10 for SD functionality does not interfere with the SDI pin 11. The samples collected by the sensors are written to the micro SD card.  
+The Pelican case has two holes drilled on the side to accommodate for the PG7 cable glands and waterproof cable set. This allows for the [SHT30](https://www.adafruit.com/product/4099) and [GS3](http://library.metergroup.com/Manuals/20429_GS3_Web.pdf) sensor to be swapped out easily. Inside the case, a custom base plate made from 1/8" acrylic sheet holds the Featherwing doubler, TSL2591 and battery securely in place. A Feather M0 WiFi and [Hypnos](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos) v3.2 board are used to store data collected by a light sensor (TSL2591), temperature & humidity sensor (SHT30) and soil moisture sensor (Meter GS3). A v3.2 Hypnos must be used because the pin 10 for SD functionality does not interfere with the SDI pin 11. The samples collected by the sensors are written to the micro SD card.  
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/86391366/138504924-28aeeb80-40d9-42a6-8cab-dbb35a9bca72.PNG" width = "500">
 <p>
 
+<p align = "center">
+Figure 1: WeatherChimes system block diagram
+</p>
+
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/86391366/168912400-d5cba36d-2503-4fcb-b135-b2932a9f886b.png" width = "500">
+<p>
+
+<p align = "center">
+Figure 2: WeatherChimes version 1 PCB with footprints for analog, digital, I2C, SDI-12, and other serial sensors
+</p>
+
+
 Version 2
 \
-With the next iteration of WeatherChimes, the use of new components such as the SARA-R4 4G board , solar charger and power booster is implemented.
+With the next iteration of WeatherChimes, the use of new components such as the [SARA-R4 4G board](https://www.sparkfun.com/products/14997) , solar charger and power booster is implemented.
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/86391366/168716172-91563993-e2e9-4416-b8ee-76736e7cd5d3.PNG" width = "500">
 <p>
+
+<p align = "center">
+Figure 3: WeatherChimes version 2 PCB with footprints for solar charger, power booster and LTE board
+</p>
+
+
 
 ## Current Draw Test
 <p align="center">
@@ -77,6 +97,10 @@ The Chime device draws 107.5 mA when initializing and 108.9 mA during WiFi. It s
 <p align="center">
 <img src="https://user-images.githubusercontent.com/86391366/167509769-d89eea00-7610-4322-928a-e0a09c9e1f23.png" width="700"> 
 <p>
+
+<p align = "center">
+Figure 4: Data-flow handling chart
+</p>
 
 To sonify the weather data, a local MQTT broker called Mosquitto is used in accordance with a pass through script to subscribe to the MQTT broker. From there, the message is parsed and pushed to the MongoDB database. Then, the MongoDB connection patch can be used with the Loom sensor Max patch to read data. 
 
