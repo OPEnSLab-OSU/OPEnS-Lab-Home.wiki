@@ -34,9 +34,9 @@ WeatherChimes seeks to make technologies that translate these unseen phenomena i
 ## Hardware In Context
 The sonification of weather data could allow researchers to detect new patterns and structures, particularly those that emerge over time. Using sound to translate environmental data could highlight aspects of the data not readily apparent from visualizations. However, it could also be done for aesthetic purposes, something as complex and unpredictable as weather can produce compelling compositions. 
 \
-A Hubbard Brook Ecosystem study titled [WaterViz](https://hubbardbrook.org/waterviz) is a data visualization project involving hydrologic data from a watershed in New Hampshire, and generating a computer model with artistic and musical simulations of the water cycle in real time. The purpose of the project was to provide a tool for students and educators to visualize how the water cycle works in a forest and how it may be affected by human activities. 
+A Hubbard Brook Ecosystem study titled [WaterViz](https://hubbardbrook.org/waterviz) [1] is a data visualization project involving hydrologic data from a watershed in New Hampshire, and generating a computer model with artistic and musical simulations of the water cycle in real time. The purpose of the project was to provide a tool for students and educators to visualize how the water cycle works in a forest and how it may be affected by human activities. 
 \
-Another study titled [Weather Works](https://www.icad.org/Proceedings/2004/Polli2004.pdf) by associate professor Andrea Polli is a storm sonification project. It takes meteorological data from storms on the East Coast. A model of the storm was created at different elevations, and variables like atmospheric pressure, temperature, and humidity were also recorded. The data files were then translated to spatialized sound using Max/MSP. The project aimed to create sonification of storm data that could be used in performances and provide an interactive interface for the audience. 
+Another study titled [Weather Works](https://www.icad.org/Proceedings/2004/Polli2004.pdf) [2] by associate professor Andrea Polli is a storm sonification project. It takes meteorological data from storms on the East Coast. A model of the storm was created at different elevations, and variables like atmospheric pressure, temperature, and humidity were also recorded. The data files were then translated to spatialized sound using Max/MSP. The project aimed to create sonification of storm data that could be used in performances and provide an interactive interface for the audience. 
 \
 The WeatherChimes device produced at the OPEnS Lab aims to translate environmental data into an audible signal that gives us insight into natural phenomena like ambient light, music, sound, and projections in an engaging, and aesthetically pleasing way. Data is streamed in real time via a local server to MongoDB, an online database. Computer applications can subscribe to these data stream feeds and translate into musical, visual, and other artistic representations of the environment. 
 
@@ -54,7 +54,7 @@ The Pelican case has two holes drilled on the side to accommodate for the PG7 ca
 
 Version 2
 \
-With the next iteration of WeatherChimes, the use of new components such as the SARA-R4 4G board , solar charger and power booster is implemented. 
+With the next iteration of WeatherChimes, the use of new components such as the SARA-R4 4G board , solar charger and power booster is implemented.
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/86391366/168716172-91563993-e2e9-4416-b8ee-76736e7cd5d3.PNG" width = "500">
@@ -182,6 +182,7 @@ Chime 1: SHT31
 
 ## References
 
-*  *Hubbard Brook Ecosystem Study. (n.d.). Waterviz. WaterViz | Hubbard Brook.*
-*  *Polli, Andrea. "Atmospherics/Weather Works : A Spatialized Meteorological Data Sonification Project." Leonardo, vol. 38 no. 1, 2005, Project MUSE*
+[1] Hubbard Brook Ecosystem Study. (n.d.). Waterviz. WaterViz | Hubbard Brook.
+
+[2]  Polli, Andrea. "Atmospherics/Weather Works : A Spatialized Meteorological Data Sonification Project." Leonardo, vol. 38 no. 1, 2005, Project MUSE
 
