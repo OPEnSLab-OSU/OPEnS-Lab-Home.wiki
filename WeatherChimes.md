@@ -49,7 +49,7 @@ Version 1
 The Pelican case has two holes drilled on the side to accommodate for the PG7 cable glands and waterproof cable set. This allows for the [SHT30](https://www.adafruit.com/product/4099) and [GS3](http://library.metergroup.com/Manuals/20429_GS3_Web.pdf) sensor to be swapped out easily. Inside the case, a custom base plate made from 1/8" acrylic sheet holds the Featherwing doubler, TSL2591 and battery securely in place. A Feather M0 WiFi and [Hypnos](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos) v3.2 board are used to store data collected by a light sensor (TSL2591), temperature & humidity sensor (SHT30) and soil moisture sensor (Meter GS3). A v3.2 Hypnos must be used because the pin 10 for SD functionality does not interfere with the SDI pin 11, as well as turn peripherals on and off to preserve power, wake up at intervals using the embedded DS3231 RTC, transmit data via WiFi and store data onboard a microSD card.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/138504924-28aeeb80-40d9-42a6-8cab-dbb35a9bca72.PNG" width = "500">
+<img src="https://user-images.githubusercontent.com/86391366/138504924-28aeeb80-40d9-42a6-8cab-dbb35a9bca72.PNG" width = "450">
 <p>
 
 <p align = "center">
@@ -58,7 +58,7 @@ Figure 1: WeatherChimes system block diagram
 
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/168912400-d5cba36d-2503-4fcb-b135-b2932a9f886b.png" width = "500">
+<img src="https://user-images.githubusercontent.com/86391366/168912400-d5cba36d-2503-4fcb-b135-b2932a9f886b.png" width = "450">
 <p>
 
 <p align = "center">
@@ -71,7 +71,7 @@ Version 2
 With the next iteration of WeatherChimes, the use of new components such as the [SARA-R4 4G board](https://www.sparkfun.com/products/14997) , solar charger and power booster is implemented.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/168716172-91563993-e2e9-4416-b8ee-76736e7cd5d3.PNG" width = "500">
+<img src="https://user-images.githubusercontent.com/86391366/168716172-91563993-e2e9-4416-b8ee-76736e7cd5d3.PNG" width = "450">
 <p>
 
 <p align = "center">
