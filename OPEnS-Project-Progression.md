@@ -256,9 +256,7 @@ During the Publication phase, project teams write a paper to be published in an 
 
 * External
   * [Elsevier: Understanding the Publishing Process](https://www.elsevier.com/understand-publishing)
-  * [Elsevier Video: How to submit your scientific hardware article to HardwareX](https://www.journals.elsevier.com/hardwarex/submit-your-hardware/how-to-submit-your-scientific-hardware-article-to-hardwarex?utm_campaign=STMJ_109076_CALLP_OA&utm_medium=email&utm_dgroup=109076_SCO_NOAB_SGL_ALL&utm_acid=21546477&SIS_ID=0&dgcid=STMJ_109076_CALLP_OA&CMX_ID=&utm_in=DM659654&utm_source=AC_30&utm_term=109076_CALLP-OA_SCO_NOAB_SINGLE_ALL)
-  * [Website for HardwareX Author Guidelines](https://www.elsevier.com/journals/hardwarex/2468-0672/guide-for-authors)
-  * [HardwareX Guide for Authors (.pdf)](https://www.elsevier.com/wps/find/journaldescription.cws_home/739118?generatepdf=true)
+  * [Website for HardwareX Author Guidelines](https://www.hardware-x.com/content/authorinfo)
   * [HardwareX Templates](http://doi.org/10.5281/zenodo.3364474)
   * [Github Guide: How to Make a Citable GitHub Archive using Zenodo](https://guides.github.com/activities/citable-code/)
   * [Zenodo.org](https://zenodo.org/)
