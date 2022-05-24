@@ -8,12 +8,12 @@ Author: Cameron Clonch
 <summary>Show More</summary> 
 On April 30th, 2022, we visited the Southern Oregon Research and Extension Center (SOREC) for our first deployment. We installed 12 devices at DANCIN Vineyards in collaboration with out stakeholder, Dr. Alexander Levin. Each plant has two dendrometers; we installed on plots receiving two different water treatments. Each device is operating with 4G telemetry capabilities; 5 - 6 times daily, a data packet from each node is sent to a central hub (deployed in the vineyard and being powered via a solar panel) and is then transmitted to the research station a few miles away. The devices will be running for the duration of the growing season (May - September). We intend to do a second deployment consisting of 20 dendrometers (for a total of 32) in the beginning of June - and will use the same installation strategy of 2 devices per plant. 
 
-<img align="center" img  src="https://user-images.githubusercontent.com/63613841/170112207-cb0e5bc3-0997-448b-a4b3-9aaf0efae9ba.jpg" width="100%">  
-Figure: Two dendrometers installed on grapevine. 
 
-<a href="https://ibb.co/NsL7mbz"><img src="https://user-images.githubusercontent.com/63613841/170112207-cb0e5bc3-0997-448b-a4b3-9aaf0efae9ba.jpg" alt="group" border="0"></a>
-Figure
+<img align="center" img  src="https://user-images.githubusercontent.com/63613841/170112207-cb0e5bc3-0997-448b-a4b3-9aaf0efae9ba.jpg" width="60%">  
 
+<img align="center" img  src="https://user-images.githubusercontent.com/63613841/170112796-1f6959c9-12de-4e65-b1a2-a5f86059329d.jpg" width="60%">
+
+<img align="center" img  src="https://user-images.githubusercontent.com/63613841/170112820-54c0a7ad-6a82-4d97-9061-6d9812e80468.jpg" width="60%">
 
 </details>
 
