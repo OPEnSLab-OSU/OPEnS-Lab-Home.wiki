@@ -11,9 +11,9 @@ On April 30th, 2022, we visited the Southern Oregon Research and Extension Cente
 
 <img align="center" img  src="https://user-images.githubusercontent.com/63613841/170112207-cb0e5bc3-0997-448b-a4b3-9aaf0efae9ba.jpg" width="60%" height="60%">  
 
-<img align="center" img  src="https://user-images.githubusercontent.com/63613841/170112796-1f6959c9-12de-4e65-b1a2-a5f86059329d.jpg" width="60%">
+<img align="center" img  src="https://user-images.githubusercontent.com/63613841/170112796-1f6959c9-12de-4e65-b1a2-a5f86059329d.jpg" width="60%" height="60%">
 
-<img align="center" img  src="https://user-images.githubusercontent.com/63613841/170112820-54c0a7ad-6a82-4d97-9061-6d9812e80468.jpg" width="60%">
+<img align="center" img  src="https://user-images.githubusercontent.com/63613841/170112820-54c0a7ad-6a82-4d97-9061-6d9812e80468.jpg" width="60%" height="60%">
 
 </details>
 
