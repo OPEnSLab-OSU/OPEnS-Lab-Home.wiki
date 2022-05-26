@@ -25,4 +25,8 @@ The initial prototype circuit
 
 ## Circuit Schematic and PCB
 
+The following figure shows the schematic designed in LTSpice for simulations prototyping. 
+![image](https://user-images.githubusercontent.com/47796820/170562367-4da14372-a8b8-4181-9fa0-4d9bc6894175.png)
+
+
 ## Circuit Design and Reasonings
