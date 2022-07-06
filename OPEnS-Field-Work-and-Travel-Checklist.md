@@ -15,10 +15,12 @@
 
 ## During your trip:
 * Keep track of receipts.
+* If doing field work, follow all procedures specified in field safety plan include daily checking in and out
 
 ## After your trip:
 * Fill out and submit a travel expense report via [Concur portal](https://login.oregonstate.edu/apps/concursolutions/). 
    * See [process document](https://fa.oregonstate.edu/process-documents) and [video](https://media.oregonstate.edu/media/t/1_1mp0pbg6).
+* Report any safety concerns, unexpected events, or complications to Cara
 
 ## Examples
 * On-campus: no documentation needed
