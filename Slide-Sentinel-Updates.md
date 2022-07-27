@@ -1,6 +1,52 @@
 * ## Slide Sentinel Updates
 ---
 
+### 7/27/22 RTK vs Rover Antenna
+Author: Aleks Vidmantas
+
+<details>
+
+<summary>Show More</summary>
+
+This is a brief but interesting look at how base antenna position and accuracy has cascading effects on the determined rover accuracy. At some point during this July 2022 test deployment, the antenna fell over on the base, causing RTK fixes on the rover to be *worse* than just the rover antenna determined location. Below is a graphic demonstrating this, with green being RTK fixes and white being just the antenna-determined location without corrections from the base.
+
+![RTK vs Antenna](https://github.com/AleksVidmantas/is-banana/blob/master/julyanalysis.PNG?raw=true)
+
+</details>
+
+
+---
+
+### 7/27/22 Spring 2022 Deployment Analysis
+Author: Aleks Vidmantas
+
+<details>
+
+<summary>Show More</summary>
+The team wanted to examine how the Slide Sentinel system performed in a field environment with two rovers collecting data. Additionally, another primary goal was to examine a rovers performance in detecting 1cm increments, which is below the hardware’s 3cm hardware rating. The original document outlining goals for the experiment can be found [here](https://docs.google.com/document/d/1OrRRWbBjfaKc4W1jUN1STj2B3kDFD4FKV3C5IjADxEk/) . The start of official data collection took place on 4/28 and ended on 6/5. The team used 80/20 extrusion to carefully move the antenna in a linear fashion. 
+
+
+This is the most extensive test deployment Slide Sentinel has done, with nearly 1200 data entries. The most important result from this test Slide Sentinel is able to detect 1 cm increments of movement. Additionally, some flaws were uncovered over continuous sampling. One is find the cause to rovers uploading a “null” gps value. This was due to the Piksi Swift not being fully powered and being unable to send coordinates to the feather. Additionally, if there are a lot of uploads were the gnss mode isn’t an RTK Fix, it’s likely due to either the Piksi Swift power cycling or not receiving corrections from the base. This will be shown later down below.
+
+From 4/28 to 5/8, a stationary position was used to ensure healthy functioning of the slide System. On 5/9, a rover was moved to a rail system allowing the team to precisely move the antenna 1 cm at a time.
+
+![Overall Image](https://github.com/AleksVidmantas/is-banana/blob/master/overall.PNG?raw=true)
+
+
+This shows the 3 clumps of data. The top two clusters represent a single rover, the right clump being sampled from 4/28 to 5/8. From 5/9 to 6/5, the rover is on the rail (top left). All RTK fix clusters were no more than 3 cm in diameter, matching hardware specifications.
+
+Each grouping showed a standard deviation of around 0.616 to 0.702 cm. This figure is a good benchmark for healthy system performance. Below is a closeup of several groupings. Each different symbol represents a different true position for the antenna.
+
+![Incremental Image](https://github.com/AleksVidmantas/is-banana/blob/master/incrementrover.PNG?raw=true)
+
+One important highlight with the sliding rover is that a number of data points are required before a system is able to determine 1 cm movements due to the standard spread of data points.
+
+
+</details>
+
+
+---
+
 ### 1/21/22 Main Documentation File
 Author: Aleks Vidmantas
 
