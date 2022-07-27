@@ -23,7 +23,7 @@ Author: Aleks Vidmantas
 <details>
 
 <summary>Show More</summary>
-The team wanted to examine how the Slide Sentinel system performed in a field environment with two rovers collecting data. Additionally, another primary goal was to examine a rovers performance in detecting 1cm increments, which is below the hardware’s 3cm hardware rating. The original document outlining goals for the experiment can be found [here](https://docs.google.com/document/d/1OrRRWbBjfaKc4W1jUN1STj2B3kDFD4FKV3C5IjADxEk/) . The start of official data collection took place on 4/28 and ended on 6/5. The team used 80/20 extrusion to carefully move the antenna in a linear fashion. 
+The team wanted to examine how the Slide Sentinel system performed in a field environment with two rovers collecting data. Additionally, another primary goal was to examine a rovers performance in detecting 1cm increments, which is below the hardware’s 3cm hardware rating. The original document outlining goals for the experiment can be found [here](https://docs.google.com/document/d/1OrRRWbBjfaKc4W1jUN1STj2B3kDFD4FKV3C5IjADxEk/edit) . The start of official data collection took place on 4/28 and ended on 6/5. The team used 80/20 extrusion to carefully move the antenna in a linear fashion. 
 
 
 This is the most extensive test deployment Slide Sentinel has done, with nearly 1200 data entries. The most important result from this test Slide Sentinel is able to detect 1 cm increments of movement. Additionally, some flaws were uncovered over continuous sampling. One is find the cause to rovers uploading a “null” gps value. This was due to the Piksi Swift not being fully powered and being unable to send coordinates to the feather. Additionally, if there are a lot of uploads were the gnss mode isn’t an RTK Fix, it’s likely due to either the Piksi Swift power cycling or not receiving corrections from the base. This will be shown later down below.
@@ -35,7 +35,7 @@ From 4/28 to 5/8, a stationary position was used to ensure healthy functioning o
 
 This shows the 3 clumps of data. The top two clusters represent a single rover, the right clump being sampled from 4/28 to 5/8. From 5/9 to 6/5, the rover is on the rail (top left). All RTK fix clusters were no more than 3 cm in diameter, matching hardware specifications.
 
-Each grouping showed a standard deviation of around 0.616 to 0.702 cm. This figure is a good benchmark for healthy system performance. Below is a closeup of several groupings. Each different symbol represents a different true position for the antenna.
+Each grouping showed a standard deviation of around **0.616** to **0.702 cm**. This figure is a good benchmark for healthy system performance. Below is a closeup of several groupings. Each different symbol represents a different true position for the antenna.
 
 ![Incremental Image](https://github.com/AleksVidmantas/is-banana/blob/master/incrementrover.PNG?raw=true)
 
