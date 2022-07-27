@@ -6,9 +6,6 @@
 
 Project Leads: **Cameron Clonch** - clonchc@oregonstate.edu | **Bryson Goto** - gotob@oregonstate.edu | **Henry McCreery** - mccreerh@oregonstate.edu
 
-The HardwareX paper for the dendrometer project has officially been published. It can be found [here](https://www.sciencedirect.com/science/article/pii/S246806722100078X).
-
-
 ## Overview of Novel Linear Magnetic Sensor Design
 
 <p align="center">
@@ -167,6 +164,14 @@ We are currently working to incorporate LoRa (Long Range Communication) to enabl
 Improvements to the protection of the mechanical body and the AS5311 sensor will hopefully be included in the next iteration of the design. Additionally, we are working on a more streamlined production line. 
 
 Furthermore, mechanisms for further reducing any possible interference from weather are being developed to improve the overall robustness of the design and ensure a high level of data accuracy.
+
+## Documentation
+* [HardwareX Paper](https://www.sciencedirect.com/science/article/pii/S246806722100078X)
+* [Installation Guide](https://docs.google.com/document/d/1GR2qeMWASApCwk-RbZwvsvWmB1qEz0QU8RcxwjgoDQY/edit?usp=sharing)
+* [Troubleshooting Guide](https://docs.google.com/document/d/1QDNaB-4S5bd0xeSMEKG0BypeyKP9h2yMQe_7OiwiJes/edit?usp=sharing)
+* [Mechanical Assembly Guide](https://docs.google.com/document/d/1YlevHGO7d5ySQHnNMFijba-vw0f6-hEibkuX44mTpCs/edit?usp=sharing)
+* [Electronics Assembly Guide](https://docs.google.com/document/d/1UgnCFajMevp0Vaihs5oVVA03wMTq4PARM_in11W46gY/edit?usp=sharing)
+* [MongoDB Dashboard Guide](https://docs.google.com/document/d/1PlT9hrC62OXXhL8AD17e3FiPCwlHFJaZIvXCRnmihIE/edit?usp=sharing)
 
 ## Keywords
 Vineyard, Woody Plants, Arduino, Carbon Fiber, Irrigation, Water-stress indicator, Maximum daily shrinkage, Trunk growth rate
