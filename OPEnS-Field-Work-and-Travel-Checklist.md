@@ -21,6 +21,7 @@
 * Fill out and submit a travel expense report via [Concur portal](https://login.oregonstate.edu/apps/concursolutions/). 
    * See [process document](https://fa.oregonstate.edu/process-documents) and [video](https://media.oregonstate.edu/media/t/1_1mp0pbg6).
 * Report any safety concerns, unexpected events, or complications to Cara
+* Failure to report accidents, safety-related events, or unexpected incidents that caused harm to persons, damage to property, or had potential to cause harm or damage, could result in termination from the lab.
 
 ## Examples
 * On-campus: no documentation needed
