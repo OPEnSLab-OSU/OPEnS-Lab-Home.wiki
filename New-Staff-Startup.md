@@ -17,30 +17,28 @@ Here are several resources regarding your employment:
 ## Step 2: Safety information/Training
 Only begin this step on or after your start date. Note that time spent on safety training should be logged as working hours.
 
-1. Download this [Safety Acknowledgement Form](https://drive.google.com/file/d/1crbDINBnluOLgwqjQS1LSe4vS2qkp2T-/view?usp=sharing) and complete the trainings with the initials field highlighted. Be sure to fill out any and all surveys, acknowledgements, or quizzes at the end of trainings. Cara will also send you the form via DocuSign. Send Cara (cara.walter@oregonstate.edu) completion certificates for the Lab Safety and Pandemic trainings in Bridge.
+1. Sign in to [BioRaft](https://oregonstate.bioraft.com) and complete the trainings listed for you.
 
-2. Contact Chet at udellc@oregonstate.edu when you have completed all the training and need to be walked through the "Emergency Preparations" section of the document. Complete the DocuSign document once all trainings and the walk through is complete. 
+2. Please read through the [OPEnS Lab Safety Page](https://open-sensing.org/opens/lab-access/access-safety) and take this [Written Knowledge Survey](https://docs.google.com/forms/d/e/1FAIpQLScoTpm1507ci6YLGxz3pnyrdpBdVuaXsf0t_e6RNtvm7aBTdw/viewform?c=0&w=1) about it. If you do not get 100% on your first try, re-take the survey until you do.
 
-3. Please read through the [OPEnS Lab Safety Page](https://open-sensing.org/opens/lab-access/access-safety) and take this [Written Knowledge Survey](https://docs.google.com/forms/d/e/1FAIpQLScoTpm1507ci6YLGxz3pnyrdpBdVuaXsf0t_e6RNtvm7aBTdw/viewform?c=0&w=1) about it. If you do not get 100% on your first try, re-take the survey until you do.
+3. Contact Chet at udellc@oregonstate.edu when you have completed all the trainings and need to be walked through the emergency procedures specific to the OPEnS Lab.
 
 4. Note that all 3D printing and laser cutting must be scheduled and usage reported through our [website](https://open-sensing.org/opens/lab-access/schedule-lab-time). Please schedule an orientation with Gurpreet Singh prior to 3D printing in the lab. A laser practical with senior staff is required prior to laser cutting.
 
 5. Lastly, orient yourself with our specific [Shop Safety Rules](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Shop-Safety-Rules).
 
-There are currently additional considerations for in person work associated with COVID-19. Prior to coming into the lab after your start date, please review the [current guidance from OSU](https://policy.oregonstate.edu/UPSM/04-042_covid_safety_success).
-
-If you have any questions about the safety acknowledgement form or the safety training, contact Cara at cara.walter@oregonstate.edu
+If you have any questions about the safety training, contact Cara at cara.walter@oregonstate.edu
 
 ## Step 3: Get Oriented with OPEnS
 * After you are hired and have completed all of your safety training, send Cara a message at cara.walter@oregonstate.edu to get physical access to the lab via your OSU ID.
 
  * Take a peek at the [project wiki pages](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki) to familiarize yourself with all the projects being worked on at the lab.
 
- * Find out when our mandatory lab maintenance (not currently occurring), full lab meetings, team meetings, and individual project meetings are for the current term. Any of our staff members should be able to tell you when these are, or you can reach out to [Cara](cara.walter@oregonstate.edu). Note that these meetings are mandatory, but exceptions are made for class/schedule conflicts. If you can not make the full lab meeting, you need to contact Chet via a Basecamp ping with 140 characters, prior to the meeting time, outlining what you are working on at that time. If you cannot make the lab maintenance time, make sure to spend time during the week cleaning stations you work at. That being said, you should always clean stations after using them. Make sure to put away anything you have been working on in the lab or expect it to be cleaned up into a undetermined location by someone else.
+ * Put full lab meetings, team meetings, and individual project meetings on your calendar. Note that these meetings are mandatory, but exceptions are made for class/schedule conflicts.
 
  * Accept invitations/sign up for accounts for OPEnS resources: Fusion 360, Github, Basecamp
 
- * Send Cara a photo of yourself, a quick blurb about yourself, and a [media release form](https://drive.google.com/file/d/1X7ucc7KeTrhVPt_Ihsjt_rkRxow6b4Bh/view?usp=sharing) so we can add you to our [staff page](http://www.open-sensing.org/team).
+ * Send Cara a photo of yourself, a quick blurb about yourself, and a [media release form](https://drive.google.com/file/d/1X7ucc7KeTrhVPt_Ihsjt_rkRxow6b4Bh/view?usp=sharing) so we can add you to our [staff page](http://www.open-sensing.org/team). Alternatively, let Cara know that you would prefer a photo related to your project, and/or just your major for the blurb.
 
 ### Lab Policies
 
