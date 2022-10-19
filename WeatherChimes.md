@@ -71,7 +71,7 @@ Version 2
 With the next iteration of WeatherChimes, the use of new components such as the [SARA-R4 4G board](https://www.sparkfun.com/products/14997) , solar charger and power booster is implemented.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/168716172-91563993-e2e9-4416-b8ee-76736e7cd5d3.PNG" width = "450">
+<img src="https://user-images.githubusercontent.com/86391366/196625672-6c7ed04e-7ff4-471f-8af0-bc1a44e4979c.png" width = "450">
 <p>
 
 <p align = "center">
@@ -190,7 +190,7 @@ Chime 1: SHT31
 
 ## Resource List
 
-* [Bill of Materials](https://docs.google.com/spreadsheets/d/1MVfcaWf-ngQtx6M30O72baVwdPBAdmcui0FpqLowZek/edit#gid=1699936377)
+* [Bill of Materials v2.6](https://docs.google.com/spreadsheets/d/1MVfcaWf-ngQtx6M30O72baVwdPBAdmcui0FpqLowZek/edit#gid=700197844)
 
 * [Build Guide](https://docs.google.com/document/d/1GEz6TniiCkyVJEQ1pW2CY4VUsa4j7f_cYcETQBzS96c/edit?usp=sharing)
 
