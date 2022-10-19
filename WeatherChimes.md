@@ -14,7 +14,7 @@ Wind chimes are an excellent example of something that translates an unseen envi
 WeatherChimes seeks to make technologies that translate these unseen phenomena into real time aesthetically engaging sensory experiences like ambient light, music, sound and projections. 
 
 
-| Specification |  Sensor       | Resolution   | | Accuracy      |               |Full Range     |              |
+| Specification |  Sensor       | Resolution   | | Accuracy      |               |Full Range     |   |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |------------- |
 |  | | **Value**|**Metric**| **Value** | **Metric**|  **Value** | **Metric**|
 | Senses Ambient Temperature| SHT30| 0.01| ℃| ±0.3 | ℃| -40 - 125 |℃|
@@ -22,9 +22,11 @@ WeatherChimes seeks to make technologies that translate these unseen phenomena i
 | Senses Volumetric Water Content (VWC) |GS3| ±3 |%| ±3|% | 0 - 100|%|
 | Senses Electrical Conductivity |GS3| ±0.03 |%| ±10| % |0 - 23 |dS/m|
 | Senses Luminosity | TSL2591||||| 188 - 8.8*10<sup>10</sup>|uLux |
+| Senses Pressure   |MS580302|30 ~ 110|kPa|±0.15|kPa
+| 6 Watt Solar Panel|        |||||||
 | Data Collection Frequency | |  | | ||10| Minutes|
 | Battery life (10050 mAh)	|  |  |||| 27.32 | Days|
-| Low Cost |  |  |  |||<600 | $|
+| Project Cost |  |  |  |||<800 | $|
 | Logs Data to SD |  |  | | ||Time | date/hour/min |	
 | SD and USB are easily accessible |		
 
@@ -68,14 +70,14 @@ Figure 2: WeatherChimes version 1 PCB with footprints for analog, digital, I2C, 
 
 Version 2
 \
-With the next iteration of WeatherChimes, the use of new components such as the [SARA-R4 4G board](https://www.sparkfun.com/products/14997) , solar charger and power booster is implemented.
+With the next iteration of WeatherChimes, the use of new components such as the [SARA-R4 4G board](https://www.sparkfun.com/products/14997) , solar charger is implemented.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/196625672-6c7ed04e-7ff4-471f-8af0-bc1a44e4979c.png" width = "450">
+<img src="https://user-images.githubusercontent.com/86391366/196625978-f7cbb29c-f2bd-4e19-8e61-509722150c8b.png" width = "450">
 <p>
 
 <p align = "center">
-Figure 3: WeatherChimes version 2 PCB with footprints for solar charger, power booster and LTE board
+Figure 3: WeatherChimes version 2 PCB with footprints for solar charger, pressure sensor and LTE board
 </p>
 
 
@@ -195,6 +197,8 @@ Chime 1: SHT31
 * [Build Guide](https://docs.google.com/document/d/1GEz6TniiCkyVJEQ1pW2CY4VUsa4j7f_cYcETQBzS96c/edit?usp=sharing)
 
 * [Power Budget](https://docs.google.com/spreadsheets/d/1JvEoA3bKAHnuwdlADwK3NVbHGGMLVKzisJuQMVjQb0Y/edit?usp=sharing)
+
+* [PCB v2.6 Files](https://drive.google.com/drive/u/1/folders/1z8xhNTEyYCRwclVFDMOIhYSsXmt_TG_Y)
 
 
 
