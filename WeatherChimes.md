@@ -55,7 +55,7 @@ The Pelican case has two holes drilled on the side to accommodate for the PG7 ca
 <p>
 
 <p align = "center">
-Figure 1: WeatherChimes system block diagram
+Figure 1: WeatherChimes v1 system block diagram
 </p>
 
 
@@ -80,6 +80,16 @@ With the next iteration of WeatherChimes, the use of new components such as the 
 Figure 3: WeatherChimes version 2 PCB with footprints for solar charger, pressure sensor and LTE board
 </p>
 
+<p align="center">
+<img src="https://user-images.githubusercontent.com/86391366/196842799-3aeaa9b8-f0f1-409d-9717-922774ac002a.png" width = "450">
+<p>
+
+<p align = "center">
+Figure 4: WeatherChimes version 2.6
+</p>
+
+
+
 
 
 ## Current Draw Test
@@ -101,7 +111,7 @@ The Chime device draws 107.5 mA when initializing and 108.9 mA during WiFi. It s
 <p>
 
 <p align = "center">
-Figure 4: Data-flow handling chart
+Figure 5: Data-flow handling chart
 </p>
 
 To sonify the weather data, a local MQTT broker called Mosquitto is used in accordance with a pass through script to subscribe to the MQTT broker. From there, the message is parsed and pushed to the MongoDB database. Then, the MongoDB connection patch can be used with the Loom sensor Max patch to read data. 
