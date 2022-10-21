@@ -1,5 +1,48 @@
 ## Pied Piper Updates | [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Pied-Piper) | [Github](https://github.com/OPEnSLab-OSU/PiedPiper)
 
+## 10/14/2022 - Technical developments since previous deployment
+
+Since the last deployment in Fall of 2021, the Pied Piper traps have received several major design changes aimed at making the traps easier to deploy, easier to construct, and more capable. This update provides an overview of all of the most significant hardware and software improvements that have been made.
+
+### 1. Significant improvement to battery life
+
+The battery life of the traps has been extended to 3 months, and this was primarily achieved through the implementation of solar power. The traps now use an external 6V 1A solar panel (and an associated solar charge controller) to recharge their batteries while deployed, which can be attached to the imaging box at one of two locations, depending on the mounting configuration. The image below shows a trap deployed at Stag Hollow Vineyards (during a deployment that is ongoing at the time of this update) with the solar panel visible:
+
+![IMG_8810](https://user-images.githubusercontent.com/73308851/195915904-56fd21db-6a60-4769-8536-67f943bcdddb.jpeg)
+
+The solar panel produces enough power to allow the traps to operate indefinitely even under occasional sub-optimal weather conditions. The addition of the solar panel has also allowed the battery capacity of the traps to be reduced, which has allowed the traps to become smaller, lighter, and less expensive.
+
+An additional hardware change that has improved the battery life of the traps is the elimination of the AudioFX soundboard for playing back recorded mating calls. This was primarily done to reduce cost, but it has the added benefit of reducing the average current consumption of the trap by ~6 mA, which allows the aforementioned smaller batteries to continue to provide reliable power. The soundboard has been replaced by a small, lower-power amplifier for driving the vibration exciter, and the audio signal is now produced by the microcontroller's onboard DAC.
+
+### 2. Simplified construction
+The mechanical design of the traps has been simplified to allow them to be cheaper and easier to fabricate. The traps no longer have the complicated gasket system used in the previous version to isolate the vibration exciter from the rest of the case. The previous system (shown below) required a significant amount of time and effort to construct, and also required the use of multiple specialized hand tools.
+
+![IMG_20211203_124747073](https://user-images.githubusercontent.com/73308851/195923519-e80f247a-fce7-49fa-9633-ed2e59d1fc96.jpg)
+
+The new design has the vibration exciter installed directly on the inside surface of the case, without any mechanical isolation. This new method is still effective at transferring vibrations from the trap to the attached substrate because the mass of the traps themselves has been reduced. The mass of the traps was reduced primarily by using smaller batteries (as mentioned in the previous section) and by using a smaller, lighter waterproof case.
+
+The reduced mass of the traps now allows them to support a wider range of mounting configurations; most notably, they can be mounted directly on vineyard trellis systems without any external support, as shown below:
+
+![IMG_8805](https://user-images.githubusercontent.com/73308851/195921887-322593fa-853b-4db1-a8e4-a52e033d29e8.jpeg)
+
+Additional design simplifications that have been made are:
+* Heavier use of 3D-printing and laser-cutting to reduce manual labor: The traps can now be built with minimal need for careful measuring, cutting, and drilling, which reduces both the time required to build the traps and the likelihood of human error. Examples of this include the inclusion of a new laser-cut backplate for mounting all of the internal electronics, and a laser-cut imaging box.
+* No need to install an acrylic window: The previous design used an opaque plastic case which needed to have a window cut out and installed to allow the camera module to see the substrate. The new design uses a case that has a transparent lid, which eliminates this step during construction.
+
+### 3. New hardware self-test routine during startup
+The traps are now configured to automatically test every major hardware subsystem (including the camera module, camera flash, SD card, audio output amplifier, and vibration exciter) every time they are powered on, and provide immediate indication of any problems using the microcontroller’s NeoPixel LED. This eliminates the need to use an external device to configure and test the traps through the serial console during deployment, and thus significantly reduces the amount of time required to deploy each trap.
+
+Another new capability enabled by the the hardware self-test routine is the ability to gracefully recovery from battery depletion: if the traps ever lose power due to an extended period of overcast weather, they are able to power on and resume data collection as soon as weather improves and the batteries begin to recharge.
+
+### 4. Improved audio quality and mating call detection algorithm efficacy
+The quality of the substrate-borne audio recording has been improved substantially. This was done to improve the accuracy of the mating call detection algorithm and reduce the amount of digital post-processing required to convert the audio into a human-listenable format. The quality improvement is achieved primarily through a doubling of the sampling frequency (from 2048 Hz to 4096 Hz) and the inclusion of a more aggressive low-pass filter at the input of the microphone preamplifier. These changes allow the recorded audio to have a much higher bandwidth (and thus allow higher-frequency features of treehopper mating calls to be present) and have less blind time resulting from clipping. The clipping was primarily caused by occasional, sudden changes in signal level from environmental noise that would briefly overload the preamplifier, and the low-pass filter (along with better tuning of the preamplifier’s automatic gain control settings) are now able to eliminate most of this noise.
+
+### 5. Improved image quality
+The traps now use a newer, higher-resolution camera module to take images. The new cameras are configured to have a much shorted focal length than the previous version, which allows more of the substrate closer to the electronics box to be in-focus. The new cameras also perform better in low-light conditions, which allows for power savings from not needing to provide large amounts of light for illuminating the substrate.
+
+The new camera modules are able to communicate directly with the microcontroller to save image data to the microSD card connected to the Hypnos board. This means that there is now only one microSD card that must be removed and erased when re-deploying the traps, rather than two (the previous camera module had a separate SD card that needed to be serviced when collecting data and re-deploying).
+
+
 ### 10/26/2021 - Field testing concluded
 All four units have been retrieved from Stag Hollow Vineyards, and their recorded data has been recovered. The data is currently pending analysis by Vaughn Walton. The Pied Piper units appear to have held up well in the field, although Unit #3 seems to have experienced some problems with its camera module, as it only recorded a small number of corrupted images. The causes of Unit #3's apparent camera module failure are being investigated, and the possibility of recovering usable images from the unit is being explored (as it's possible that the files are still present on the unit's uSD card, but are just inaccessible).
 
