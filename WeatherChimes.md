@@ -107,7 +107,7 @@ The Chime device draws 107.5 mA when initializing and 108.9 mA during WiFi. It s
 
 ## State Machine Diagram
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/167509769-d89eea00-7610-4322-928a-e0a09c9e1f23.png" width="700"> 
+<img src="https://user-images.githubusercontent.com/86391366/197929365-be600fcc-4041-4b7c-9415-00b3615b0d02.png" width="700"> 
 <p>
 
 <p align = "center">
