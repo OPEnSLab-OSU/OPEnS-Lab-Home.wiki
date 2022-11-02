@@ -122,6 +122,7 @@ To sonify the weather data, a local MQTT broker called Mosquitto is used in acco
 <summary>Show More</summary>
 The system was programmed to wake up every 5 seconds and the data set shown below is a result of it being deployed for 193 hours. 
 
+<p>&nbsp;</p>
 <p align="center">
 <img src="https://user-images.githubusercontent.com/86391366/144148610-8a7c959e-96c6-4d61-a886-8b610ab74b9a.jpg" width="65%"> 
 <p>
@@ -149,6 +150,8 @@ Chime 1: SHT31
 <details>
 <summary>Show More</summary>
 The system was programmed to wake up every minute and the data set shown below is a result of it being deployed for 50 hours. 
+
+<p>&nbsp;</p>
 <p align="center">
 <img src="https://user-images.githubusercontent.com/86391366/143639136-7976ca2f-2498-45f3-8d13-491d33e6dcf4.jpg" width="65%"> 
 <p>
@@ -176,6 +179,8 @@ Chime 2: SHT31
 <details>
 <summary>Show More</summary>
 The system was programmed to wake up every 5 seconds and the data set shown below is a result of it being deployed for 500 hours
+
+<p>&nbsp;</p>
 <p align="center">
 <img src="https://user-images.githubusercontent.com/86391366/147396317-2b4a3e1a-2319-4a0c-86d8-2c8cf2ebe05e.jpg" width="65%"> 
 <p>
@@ -198,6 +203,28 @@ Chime 1: SHT31
 <p>
 
 </details>
+
+
+### Deployment at Sitka Sound Science Center (November 2 - November 7, 2022)
+<details>
+<summary>Show More</summary>
+
+13 units of the WeatherChimes v2.6 was shipped to Sitka Sound Science Center where a workshop was held for Whalefest. 
+
+<p>&nbsp;</p>
+<p float="center">
+  <img src="https://user-images.githubusercontent.com/86391366/199594809-f9a463c5-d705-4c47-8c60-69b75e4adbbe.png" width="650" >
+  <img src="https://user-images.githubusercontent.com/86391366/199596119-78886e22-dd6c-442e-8550-49dfbf9b4ea2.jpg" width="200" > 
+  <img src="https://user-images.githubusercontent.com/86391366/199596462-c6fe1bdb-1510-4f32-b1b6-c4fbed60b789.jpg" width="200" >
+</p>
+<p align="center">
+Build team (left to right): Aiden Olsen, Will Richards, Winnie Woo, Luca Rianda, Isaac Goshay and Chet Udell
+<p>
+
+
+</details>
+
+
 
 
 ## Resource List
