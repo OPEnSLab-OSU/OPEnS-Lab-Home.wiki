@@ -228,7 +228,7 @@ Build team (left to right): Aiden Olsen, Will Richards, Winnie Woo, Luca Rianda,
 Chime 0 installed at Sitka, Alaska
 <p>
 
-This is a [video](https://youtu.be/4aNmncfCwWk) showing the interface reading reading temperature and humidity data over a period of 2 days from Chime 0, the video clip is from the touching tanks at the Sitka Sound Science Center. 
+This is a [video](https://youtu.be/4aNmncfCwWk) showing the interface reading temperature and humidity data over a period of 2 days from Chime 0, the video clip is from the touching tanks at the Sitka Sound Science Center. 
 
 
 
