@@ -225,11 +225,10 @@ Build team (left to right): Aiden Olsen, Will Richards, Winnie Woo, Luca Rianda,
 <img src="https://user-images.githubusercontent.com/86391366/200969906-1f914246-270f-4ed5-b064-8a940d49e187.jpg" width="25%"> 
 <p>
 <p align="center">
-Chime 0 installed at Sitka, Alaska
+Chime 0 installed on the south side of the Sitka Science Center
 <p>
 
-This is a [video](https://youtu.be/4aNmncfCwWk) showing the interface reading temperature and humidity data over a period of 2 days from Chime 0, the video clip is from the touching tanks at the Sitka Sound Science Center. 
-
+Chet Udell, a professor at Oregon State University, demonstrated WeatherChimes at the Whalefest 2022 Workshops hosted at the Sitka Sound Science Center in Sitka, Alaska on November 2nd - November 7th 2022. WeatherChimes hardware was installed on the south side of the Sitka Sound Science Center building days in advance of the workshop. [Video](https://youtu.be/4aNmncfCwWk) of exhibits inside of the science center were collected, including the touch tanks containing star fish, anemones, and urchins was also recorded in advance
 
 
 
