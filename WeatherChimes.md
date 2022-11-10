@@ -209,17 +209,25 @@ Chime 1: SHT31
 <details>
 <summary>Show More</summary>
 
-13 units of the WeatherChimes v2.6 was shipped to Sitka Sound Science Center where a workshop was held for Whalefest. 
-
+13 units of the WeatherChimes v2.6 was shipped to Sitka Sound Science Center for the Sitka Whalefest workshop. 
 <p>&nbsp;</p>
 <p float="center">
-  <img src="https://user-images.githubusercontent.com/86391366/199594809-f9a463c5-d705-4c47-8c60-69b75e4adbbe.png" width="600" >
+  <img src="https://user-images.githubusercontent.com/86391366/199594809-f9a463c5-d705-4c47-8c60-69b75e4adbbe.png" width="550" >
   <img src="https://user-images.githubusercontent.com/86391366/199596119-78886e22-dd6c-442e-8550-49dfbf9b4ea2.jpg" width="150" > 
   <img src="https://user-images.githubusercontent.com/86391366/199596462-c6fe1bdb-1510-4f32-b1b6-c4fbed60b789.jpg" width="150" >
 </p>
 <p align="center">
 Build team (left to right): Aiden Olsen, Will Richards, Winnie Woo, Luca Rianda, Isaac Goshay and Chet Udell
 <p>
+
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/86391366/200969906-1f914246-270f-4ed5-b064-8a940d49e187.jpg" width="65%"> 
+<p>
+<p align="center">
+Chime 1 installed at Sitka, Alaska
+<p>
+
 
 
 </details>
