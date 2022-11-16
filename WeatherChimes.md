@@ -34,6 +34,8 @@ WeatherChimes seeks to make technologies that translate these unseen phenomena i
 
 
 ## Hardware In Context
+Compared to commercial IoT weather stations, WeatherChimes is up to 70% cheaper than the competitor products. It is also lightweight (weighs 1.71 lbs compared to commercial systems weighing 16 lbs) and smaller than other devices, making it much more portable and easier to set up. 
+\
 The sonification of weather data could allow researchers to detect new patterns and structures, particularly those that emerge over time. Using sound to translate environmental data could highlight aspects of the data not readily apparent from visualizations. However, it could also be done for aesthetic purposes, something as complex and unpredictable as weather can produce compelling compositions. 
 \
 A Hubbard Brook Ecosystem study titled [WaterViz](https://hubbardbrook.org/waterviz) [1] is a data visualization project involving hydrologic data from a watershed in New Hampshire, and generating a computer model with artistic and musical simulations of the water cycle in real time. The purpose of the project was to provide a tool for students and educators to visualize how the water cycle works in a forest and how it may be affected by human activities. 
@@ -48,7 +50,8 @@ The WeatherChimes device produced at the OPEnS Lab aims to translate environment
 ## Hardware Description
 Version 1
 \
-The Pelican case has two holes drilled on the side to accommodate for the PG7 cable glands and waterproof cable set. This allows for the [SHT30](https://www.adafruit.com/product/4099) and [GS3](http://library.metergroup.com/Manuals/20429_GS3_Web.pdf) sensor to be swapped out easily. Inside the case, a custom base plate made from 1/8" acrylic sheet holds the Featherwing doubler, TSL2591 and battery securely in place. A Feather M0 WiFi and [Hypnos](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos) v3.2 board are used to store data collected by a light sensor (TSL2591), temperature & humidity sensor (SHT30) and soil moisture sensor (Meter GS3). A v3.2 Hypnos must be used because the pin 10 for SD functionality does not interfere with the SDI pin 11, as well as turn peripherals on and off to preserve power, wake up at intervals using the embedded DS3231 RTC, transmit data via WiFi and store data onboard a microSD card.
+The Pelican case has two holes drilled on the side to accommodate for the PG7 cable glands and waterproof cable set. This allows for the [SHT30](https://www.adafruit.com/product/4099) and [GS3](http://library.metergroup.com/Manuals/20429_GS3_Web.pdf) sensor to be swapped out easily. Inside the case, a custom base plate made from 1/8" acrylic sheet holds the Featherwing doubler, TSL2591 and battery securely in place. A Feather M0 WiFi and [Hypnos](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos) v3.2 board are used to store data collected by a light sensor (TSL2591), temperature & humidity sensor (SHT30) and soil moisture sensor (Meter GS3). A v3.2 Hypnos must be used because the pin 10 for SD functionality does not interfere with the SDI pin 11, as well as turn peripherals on and off to preserve power, wake up at intervals using the embedded DS3231 RTC, transmit data via WiFi and store data onboard a microSD card.\
+Each Chime can measure soil moisture, soil electrical conductivity, and soil temperature (Meter GS3); air temperature and humidity (SHT31/SHT30); and solar luminosity (TSL2591), and log data at user defined intervals to the cloud database: MongoDB. Beyond the sensors used in this paper, the Chime is capable of using a variety of analog, digital, I2C, SDI-12, and other serial sensors via footprints on the Printed Circuit Board (PCB) 
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/86391366/138504924-28aeeb80-40d9-42a6-8cab-dbb35a9bca72.PNG" width = "450">
@@ -66,6 +69,8 @@ Figure 1: WeatherChimes v1 system block diagram
 <p align = "center">
 Figure 2: WeatherChimes version 1 PCB with footprints for analog, digital, I2C, SDI-12, and other serial sensors
 </p>
+
+There are footprints for other components included on the PCB for future utility including a push button, audio jack, and 3-pin JST receptacles for analog signals. These are not used in this version of the project.
 
 
 Version 2
@@ -228,7 +233,7 @@ Build team (left to right): Aiden Olsen, Will Richards, Winnie Woo, Luca Rianda,
 Chime 0 installed on the south side of the Sitka Science Center
 <p>
 
-Chet Udell, a professor at Oregon State University, demonstrated WeatherChimes at the Whalefest 2022 Workshops hosted at the Sitka Sound Science Center in Sitka, Alaska on November 2nd - November 7th 2022. WeatherChimes hardware was installed on the south side of the Sitka Sound Science Center building days in advance of the workshop. [Video](https://youtu.be/4aNmncfCwWk) of exhibits inside of the science center were collected, including the touch tanks containing star fish, anemones, and urchins was also recorded in advance
+Chet Udell, a professor at Oregon State University, demonstrated WeatherChimes at the Whalefest 2022 Workshops hosted at the Sitka Sound Science Center in Sitka, Alaska on November 2nd - November 7th 2022. WeatherChimes hardware was installed on the south side of the Sitka Sound Science Center building days in advance of the workshop. [Video](https://youtu.be/4aNmncfCwWk) of exhibits inside of the science center were collected, including the touch tanks containing star fish, anemones, and urchins was also recorded in advance. In this example, higher-value data will play a higher pitch on the scale, and lower-value data will play lower pitches. The red balance of the touch tank video (top-right) is determined by the data in the plot on the right; higher-value data increases red balance, and vice versa for lower-value data. This is one of many possible configurations for relating environmental sensor data to music and visual elements.
 
 
 
