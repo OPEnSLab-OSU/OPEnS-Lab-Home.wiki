@@ -74,11 +74,11 @@ Nikhil Wandhekar: wandhekn@oregonstate.edu
 eDNA, genomic, sampling, sampler, sample, environmental DNA
 
 ## Former Team Members:
-Electrical: **Bao Nguyen** + **Sean Booth**
+Electrical: **Bao Nguyen**, **Sean Booth**
 
-Programming: **Kawin Pechetratanapanit** + **Emannuel Moncada** 
+Programming: **Kawin Pechetratanapanit**, **Emannuel Moncada** 
 
-Mechanical: **Torrey Menne** + **Aaron S Arvidson** + **Nikhil Wandhekar** + **Ethan Pohlschneider** + **Tilford Li** + **Danil Kryuchkov**
+Mechanical: **Torrey Menne**, **Aaron S Arvidson**, **Nikhil Wandhekar**, **Ethan Pohlschneider**, **Tilford Li**, **Danil Kryuchkov**
 
 
 ## Reference
