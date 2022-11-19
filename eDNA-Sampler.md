@@ -4,9 +4,9 @@ Current Project team:
 
 Lead: **Kai Roy** 
 
-Mechanical: **Dylan Heisey** + **Joshua Iler**
+Mechanical: **Dylan Heisey**, **Joshua Iler**
 
-Software: **Nathan I Jesudason** + **Joshua Iler** 
+Software: **Nathan I Jesudason**, **Joshua Iler** 
 
 Electrical: **Kai Roy**
 
