@@ -27,7 +27,7 @@ The eDNA Sampler can run up to 24 inline filter units with support for different
 
 *  Depth Sensor
 
-*  [Inline Pressure Sensor](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Inline-Pressure-Sensor)
+*  [Inline Pressure Sensor](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Inline-Pressure-Sensor) (Outdated)
 
 *  [Inline Flow Sensor](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/IDT-Inline-Flow-Sensor) (Outdated)
 
