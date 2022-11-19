@@ -2,9 +2,11 @@
 
 Current Project team:
 
+Lead: **Kai Roy** 
+
 Mechanical: **Dylan Heisey** + **Joshua Iler**
 
-Software: **Nathan I Jesudason**
+Software: **Nathan I Jesudason** + **Joshua Iler** 
 
 Electrical: **Kai Roy**
 
@@ -72,7 +74,7 @@ Nikhil Wandhekar: wandhekn@oregonstate.edu
 eDNA, genomic, sampling, sampler, sample, environmental DNA
 
 ## Former Team Members:
-Electrical: **Bao Nguyen**
+Electrical: **Bao Nguyen** + **Sean Booth**
 
 Programming: **Kawin Pechetratanapanit** + **Emannuel Moncada** 
 
