@@ -49,6 +49,7 @@ We are working on reducing cross contamination between filters and also make the
 ## Resource List
 
 *  [How to assemble Power Module V2](https://www.youtube.com/watch?v=SoiEVVDi04w)
+*  [How to update an assembly in Fusion360](https://www.youtube.com/watch?v=EKoYnxrryUQ)
 
 <!---*  [eDNA GitHub](https://github.com/OPEnSLab-OSU/eDNA)
 
