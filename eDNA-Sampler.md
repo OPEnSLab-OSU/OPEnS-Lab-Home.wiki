@@ -1,19 +1,17 @@
 # eDNA Sampler | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eDNA-updates) | [Senior Design Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eDNA-Senior-Design-Updates) | [Github](https://github.com/OPEnSLab-OSU/eDNA) | [ednaUI](https://github.com/OPEnSLab-OSU/ednaUI) | [ednaServer](https://github.com/OPEnSLab-OSU/ednaServer)
 
-Project team:
+Current Project team:
 
-Mechanical: **Torrey Menne**
+Mechanical: **Dylan Heisey** + **Joshua Iler**
 
-Manufacturing: **Aaron S Arvidson** + **Nikhil Wandhekar** + **Ethan Pohlschneider** + **Tilford Li** + **Danil Kryuchkov**
+Software: **Nathan I Jesudason**
 
-Software: **Kawin Pechetratanapanit** + **Nathan I Jesudason**
-
-Electrical: **Bao Nguyen** + **Kai Roy**
+Electrical: **Kai Roy**
 
 
 ## Overview
 
-Organisms leave traces of DNA as they move through their environments. The extraction of these DNA traces is known as environmental DNA (eDNA). eDNA provides scientists and researchers a non-invasive and sensitive way to detect and quantify species. However, traditional eDNA sampling consists of manually filtering water, which is labor and cost-intensive for remote locations. Furthermore, commercialized solutions are expensive and require a field operator. This eDNA sampler project aims to provide an affordable, open-sourced, remotely deployable, fully automated, and customizable alternative. 
+Organisms leave traces of DNA as they move through their environments. The extraction of these DNA traces is known as environmental DNA (eDNA). eDNA provides scientists and researchers with a non-invasive and sensitive way to detect and quantify species. However, traditional eDNA sampling consists of manually filtering water, which is labor and cost-intensive for remote locations. Furthermore, commercialized solutions are expensive and require a field operator. This eDNA sampler project aims to provide an affordable, open-sourced, remotely deployable, fully automated, and customizable alternative. 
 
 ## Description
 
@@ -72,6 +70,12 @@ Nikhil Wandhekar: wandhekn@oregonstate.edu
 
 ## Keywords
 eDNA, genomic, sampling, sampler, sample, environmental DNA
+
+## Former Team Members:
+Electrical: **Bao Nguyen**
+Programming: **Kawin Pechetratanapanit** + **Emannuel Moncada** 
+Mechanical: **Torrey Menne** + **Aaron S Arvidson** + **Nikhil Wandhekar** + **Ethan Pohlschneider** + **Tilford Li** + **Danil Kryuchkov**
+
 
 ## Reference
 * [Types of Hydraulic Pumps](https://www.youtube.com/watch?v=Qy1iV6EzNHg)
