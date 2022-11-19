@@ -73,7 +73,9 @@ eDNA, genomic, sampling, sampler, sample, environmental DNA
 
 ## Former Team Members:
 Electrical: **Bao Nguyen**
+
 Programming: **Kawin Pechetratanapanit** + **Emannuel Moncada** 
+
 Mechanical: **Torrey Menne** + **Aaron S Arvidson** + **Nikhil Wandhekar** + **Ethan Pohlschneider** + **Tilford Li** + **Danil Kryuchkov**
 
 
