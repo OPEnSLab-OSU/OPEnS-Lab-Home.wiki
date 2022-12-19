@@ -38,7 +38,7 @@ If you have any questions about the safety training, contact Cara at cara.walter
 
  * Accept invitations/sign up for accounts for OPEnS resources: Fusion 360, Github, Basecamp
 
- * Send Cara a photo of yourself, a quick blurb about yourself, and a [media release form](https://drive.google.com/file/d/1X7ucc7KeTrhVPt_Ihsjt_rkRxow6b4Bh/view?usp=sharing) so we can add you to our [staff page](http://www.open-sensing.org/team). Alternatively, let Cara know that you would prefer a photo related to your project, and/or just your major for the blurb.
+ * Send Cara a photo of yourself, a quick blurb about yourself, and a [media release form](https://drive.google.com/file/d/1X7ucc7KeTrhVPt_Ihsjt_rkRxow6b4Bh/view?usp=sharing) so we can add you to our [staff page](https://open-sensing.org/opens/about/your-team). Alternatively, let Cara know that you would prefer a photo related to your project, and/or just your major for the blurb.
 
 ### Lab Policies
 
