@@ -21,11 +21,13 @@ Only begin this step on or after your start date. Note that time spent on safety
 
 2. Please read through the [OPEnS Lab Safety Page](https://open-sensing.org/opens/lab-access/access-safety) and take this [Written Knowledge Survey](https://docs.google.com/forms/d/e/1FAIpQLScoTpm1507ci6YLGxz3pnyrdpBdVuaXsf0t_e6RNtvm7aBTdw/viewform?c=0&w=1) about it. If you do not get 100% on your first try, re-take the survey until you do.
 
-3. Contact Chet at udellc@oregonstate.edu when you have completed all the trainings and need to be walked through the emergency procedures specific to the OPEnS Lab.
+3. Complete the trainings in the [safety acknowledgement form](https://drive.google.com/file/d/1m7md3QaFcrqeevPSEwG2ElA3zFkeNf5_/view?usp=sharing). Cara will send you this form via DocuSign for initials and signatures.
 
-4. Note that all 3D printing and laser cutting must be scheduled and usage reported through our [website](https://open-sensing.org/opens/lab-access/schedule-lab-time). Please schedule an orientation with Gurpreet Singh prior to 3D printing in the lab. A laser practical with senior staff is required prior to laser cutting.
+4. Contact Chet at udellc@oregonstate.edu when you have completed all the trainings and need to be walked through the emergency procedures specific to the OPEnS Lab to finish the safety acknowledgement form.
 
-5. Lastly, orient yourself with our specific [Shop Safety Rules](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Shop-Safety-Rules).
+5. Note that all 3D printing and laser cutting must be scheduled and usage reported through our [website](https://open-sensing.org/opens/lab-access/schedule-lab-time). Please schedule an orientation with Gurpreet Singh prior to 3D printing in the lab. A laser practical with senior staff is required prior to laser cutting.
+
+6. Lastly, orient yourself with our specific [Shop Safety Rules](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Shop-Safety-Rules).
 
 If you have any questions about the safety training, contact Cara at cara.walter@oregonstate.edu
 
