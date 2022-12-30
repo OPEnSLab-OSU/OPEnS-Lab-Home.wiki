@@ -24,7 +24,7 @@ WeatherChimes seeks to make technologies that translate these unseen phenomena i
 | Senses Luminosity | TSL2591||||| 188 - 8.8*10<sup>10</sup>|uLux |
 | Senses Pressure   |MS580302|30 - 110|kPa|±0.15|kPa
 | 6 Watt Solar Panel|        |||||||
-| Data Collection Frequency | |  | | ||10| Minutes|
+| Data Collection Frequency | |  | | ||15| Minutes|
 | Battery life (10050 mAh)	|  |  |||| 27.32 | Days|
 | Project Cost |  |  |  |||<800 | $|
 | Logs Data to SD |  |  | | ||Time | date/hour/min |	
