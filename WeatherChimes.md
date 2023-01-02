@@ -54,15 +54,6 @@ The Pelican case has two holes drilled on the side to accommodate for the PG7 ca
 Each Chime can measure soil moisture, soil electrical conductivity, and soil temperature (Meter GS3); air temperature and humidity (SHT31/SHT30); and solar luminosity (TSL2591), and log data at user defined intervals to the cloud database: MongoDB. Beyond the sensors used in this paper, the Chime is capable of using a variety of analog, digital, I2C, SDI-12, and other serial sensors via footprints on the Printed Circuit Board (PCB) 
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/138504924-28aeeb80-40d9-42a6-8cab-dbb35a9bca72.PNG" width = "450">
-<p>
-
-<p align = "center">
-Figure 1: WeatherChimes v1 system block diagram
-</p>
-
-
-<p align="center">
 <img src="https://user-images.githubusercontent.com/86391366/168912400-d5cba36d-2503-4fcb-b135-b2932a9f886b.png" width = "450">
 <p>
 
@@ -94,7 +85,23 @@ Figure 4: WeatherChimes version 2.6
 </p>
 
 
+## Electronics
 
+<p align="center">
+<img src="https://user-images.githubusercontent.com/86391366/210273450-46d1da98-d1b9-467a-98f1-c0fd3ebece9b.PNG" width = "450">
+<p>
+
+<p align = "center">
+Figure 4: Block diagram of WeatherChimes Electronics
+</p>
+
+The most relevant features of the electronics system are the following:
+* Measures soil dielectric (volumetric water content), electrical conductivity, temperature
+* Measures air temperature and humidity
+* Measures infrared, full spectrum, and visible light
+* Saves data to SD
+* Onboard RTC and power switching relays for power savings
+* WiFi access to upload data to MongoDB server
 
 
 ## Current Draw Test
@@ -120,6 +127,12 @@ Figure 5: Data-flow handling chart
 </p>
 
 To sonify the weather data, a local MQTT broker called Mosquitto is used in accordance with a pass through script to subscribe to the MQTT broker. From there, the message is parsed and pushed to the MongoDB database. Then, the MongoDB connection patch can be used with the Loom sensor Max patch to read data. 
+
+
+
+
+
+
 
 ## Outcomes
 ### Deployment at OPEnS Lab (November 23, 2021)
