@@ -34,13 +34,14 @@ WeatherChimes seeks to make technologies that translate these unseen phenomena i
 
 
 ## Hardware In Context
-Compared to commercial IoT weather stations, WeatherChimes is up to 70% cheaper than the competitor products. It is also lightweight (weighs 1.71 lbs compared to commercial systems weighing 16 lbs) and smaller than other devices, making it much more portable and easier to set up. 
+Each *Chime* can measure soil moisture, soil electrical conductivity, and soil temperature (Meter GS3); air temperature and humidity (SHT31/SHT30); and solar luminosity (TSL2591), and log data at user defined intervals to the cloud database: MongoDB. Beyond the sensors used in this paper, the *Chime* is capable of using a variety of analog, digital, I2C, SDI-12, and other serial sensors via footprints on the Printed Circuit Board (PCB) detailed in the sections below. While many other sensors like rainfall, air quality, and wind direction could have been chosen, we selected the current combination of sensors to cover a proof of concept with broad applications using only a few sensors to start. The Chime can operate for up to 27 days on a battery capacity of 10050 mAh with a logging period of every ten minutes. The logging period is arbitrary and can be adjusted to accommodate any power requirements. The total operation duration of the system can be lengthened significantly with the addition of a solar panel and better power management, which we hope to achieve in the next iteration. In this proof of concept, we present the IoT hardware and software system as well as examples of data sonification and visualization tools, like the software platform Max8 by Cycling74. 
 \
 The sonification of weather data could allow researchers to detect new patterns and structures, particularly those that emerge over time. Using sound to translate environmental data could highlight aspects of the data not readily apparent from visualizations. However, it could also be done for aesthetic purposes, something as complex and unpredictable as weather can produce compelling compositions. 
 \
 A Hubbard Brook Ecosystem study titled [WaterViz](https://hubbardbrook.org/waterviz) [1] is a data visualization project involving hydrologic data from a watershed in New Hampshire, and generating a computer model with artistic and musical simulations of the water cycle in real time. The purpose of the project was to provide a tool for students and educators to visualize how the water cycle works in a forest and how it may be affected by human activities. 
 \
-Another study titled [Weather Works](https://www.icad.org/Proceedings/2004/Polli2004.pdf) [2] by associate professor Andrea Polli is a storm sonification project. It takes meteorological data from storms on the East Coast. A model of the storm was created at different elevations, and variables like atmospheric pressure, temperature, and humidity were also recorded. The data files were then translated to spatialized sound using Max/MSP. The project aimed to create sonification of storm data that could be used in performances and provide an interactive interface for the audience. 
+[Weather Works](https://www.icad.org/Proceedings/2004/Polli2004.pdf) [2], by environmental artist and writer Andrea Polli, was a storm sonification project, and is a great example of sonification in action. The 2004 study took meteorological data, such as atmospheric pressure, temperature, and humidity, from storms on the East Coast and created a model of the conditions at various elevations. The framework of this project in regards to its sonification of meteorological data is similar to WeatherChimes, but the technology that was used to acquire the sonified data set was not something that could be feasibly replicated by the average user. WeatherChimes strives to bridge the gap between high-level scientific data collection and user-friendly, creative platforms. Providing intentionally designed tools for seamless functionality with the WeatherChimes project, via the use of MongoDB and Max8 applications, allows individuals to jump into the creative process for which this device was designed.
+
 \
 The WeatherChimes device produced at the OPEnS Lab aims to translate environmental data into an audible signal that gives us insight into natural phenomena like ambient light, music, sound, and projections in an engaging, and aesthetically pleasing way. Data is streamed in real time via a local server to MongoDB, an online database. Computer applications can subscribe to these data stream feeds and translate into musical, visual, and other artistic representations of the environment. 
 
@@ -50,8 +51,7 @@ The WeatherChimes device produced at the OPEnS Lab aims to translate environment
 ## Hardware Description
 **Version 1**
 \
-The Pelican case has two holes drilled on the side to accommodate for the PG7 cable glands and waterproof cable set. This allows for the [SHT30](https://www.adafruit.com/product/4099) and [GS3](http://library.metergroup.com/Manuals/20429_GS3_Web.pdf) sensor to be swapped out easily. Inside the case, a custom base plate made from 1/8" acrylic sheet holds the Featherwing doubler, TSL2591 and battery securely in place. A Feather M0 WiFi and [Hypnos](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos) v3.2 board are used to store data collected by a light sensor (TSL2591), temperature & humidity sensor (SHT30) and soil moisture sensor (Meter GS3). A v3.2 Hypnos must be used because the pin 10 for SD functionality does not interfere with the SDI pin 11, as well as turn peripherals on and off to preserve power, wake up at intervals using the embedded DS3231 RTC, transmit data via WiFi and store data onboard a microSD card.\
-Each Chime can measure soil moisture, soil electrical conductivity, and soil temperature (Meter GS3); air temperature and humidity (SHT31/SHT30); and solar luminosity (TSL2591), and log data at user defined intervals to the cloud database: MongoDB. Beyond the sensors used in this paper, the Chime is capable of using a variety of analog, digital, I2C, SDI-12, and other serial sensors via footprints on the Printed Circuit Board (PCB) 
+The Pelican case has two holes drilled on the side to accommodate for the PG7 cable glands and waterproof cable set. This allows for the [SHT30](https://www.adafruit.com/product/4099) and [GS3](http://library.metergroup.com/Manuals/20429_GS3_Web.pdf) sensor to be swapped out easily. Inside the case, a custom base plate made from 1/8" acrylic sheet holds the Featherwing doubler, TSL2591 and battery securely in place. A Feather M0 WiFi and [Hypnos](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos) v3.2 board are used to store data collected by a light sensor (TSL2591), temperature & humidity sensor (SHT30) and soil moisture sensor (Meter GS3). A v3.2 Hypnos must be used because the pin 10 for SD functionality does not interfere with the SDI pin 11, as well as turn peripherals on and off to preserve power, wake up at intervals using the embedded DS3231 RTC, transmit data via WiFi and store data onboard a microSD card.
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/86391366/168912400-d5cba36d-2503-4fcb-b135-b2932a9f886b.png" width = "450">
@@ -61,7 +61,8 @@ Each Chime can measure soil moisture, soil electrical conductivity, and soil tem
 Figure 2: WeatherChimes version 1 PCB with footprints for analog, digital, I2C, SDI-12, and other serial sensors
 </p>
 
-There are footprints for other components included on the PCB for future utility including a push button, audio jack, and 3-pin JST receptacles for analog signals, however these are not used in this version of the project.
+ Other I2C and SDI12 sensors may also be connected as long as there is relevant code to handle requesting data on the Feather M0. There are footprints for other components included on the PCB for future utility including a push button, audio jack, and 3-pin JST receptacles for analog signals. These are not used in this version of the project.
+
 
 
 **Version 2**
@@ -104,13 +105,10 @@ The most relevant features of the electronics system are the following:
 
 The Chime device draws 107.5 mA when initializing and 108.9 mA during WiFi. It sleeps for 10 minutes in-between data cycles and uses 14.8 mA. When running on an 10050 mA battery, the device will approximately last 27.32 days.
 
-<!--- 
-<p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/137554496-33c4bf7b-c897-4be8-bda0-ab3f1d4856bd.png" width="620"> 
-<p>
--->
-
 ## State Machine Diagram
+
+Each sample cycle is triggered by RTC alarm to wake from a low-power sleep mode, the Feather M0 requests data from each of the sensors with the Loom Measure code and formats the data according to each logging platform: comma separated for local storage on microSD and JSON for telemetry. After all sensor information has been collected and formatted, the Feather will initiate a message over WiFi to a remote MQTT (Message Queueing Telemetry Transport) broker which is being run on an OSU server. 
+
 <p align="center">
 <img src="https://user-images.githubusercontent.com/86391366/197929365-be600fcc-4041-4b7c-9415-00b3615b0d02.png" width="800"> 
 <p>
@@ -119,7 +117,7 @@ The Chime device draws 107.5 mA when initializing and 108.9 mA during WiFi. It s
 Figure 5: Data-flow handling chart
 </p>
 
-To sonify the weather data, a local MQTT broker called Mosquitto is used in accordance with a pass through script to subscribe to the MQTT broker. From there, the message is parsed and pushed to the MongoDB database. Then, the MongoDB connection patch can be used with the Loom sensor Max patch to read data. 
+MQTT brokers work by utilizing a publish/subscribe paradigm, this paradigm works on the basis that there are “topics” that are public to everyone viewing the broker. Users can subscribe to topics which allows them to receive a callback when new data is published to the topic. For WeatherChimes, all data messages are sent over a topic, the topic is formatted with the “Site Name”/”Device Name” + “Device Number”  to distinguish between the devices and their locations and determine the destination, i.e. collection, in the MongoDB database. Assigning a two part topic to each message allows multiple devices, even with the same name, to publish to different collections of data. 
 
 
 
