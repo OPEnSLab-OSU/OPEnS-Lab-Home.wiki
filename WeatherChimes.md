@@ -38,9 +38,7 @@ Each *Chime* can measure soil moisture, soil electrical conductivity, and soil t
 \
 The sonification of weather data could allow researchers to detect new patterns and structures, particularly those that emerge over time. Using sound to translate environmental data could highlight aspects of the data not readily apparent from visualizations. However, it could also be done for aesthetic purposes, something as complex and unpredictable as weather can produce compelling compositions. 
 \
-A Hubbard Brook Ecosystem study titled [WaterViz](https://hubbardbrook.org/waterviz) [1] is a data visualization project involving hydrologic data from a watershed in New Hampshire, and generating a computer model with artistic and musical simulations of the water cycle in real time. The purpose of the project was to provide a tool for students and educators to visualize how the water cycle works in a forest and how it may be affected by human activities. 
-\
-[Weather Works](https://www.icad.org/Proceedings/2004/Polli2004.pdf) [2], by environmental artist and writer Andrea Polli, was a storm sonification project, and is a great example of sonification in action. The 2004 study took meteorological data, such as atmospheric pressure, temperature, and humidity, from storms on the East Coast and created a model of the conditions at various elevations. The framework of this project in regards to its sonification of meteorological data is similar to WeatherChimes, but the technology that was used to acquire the sonified data set was not something that could be feasibly replicated by the average user. WeatherChimes strives to bridge the gap between high-level scientific data collection and user-friendly, creative platforms. Providing intentionally designed tools for seamless functionality with the WeatherChimes project, via the use of MongoDB and Max8 applications, allows individuals to jump into the creative process for which this device was designed.
+[Weather Works](https://www.icad.org/Proceedings/2004/Polli2004.pdf) [1], by environmental artist and writer Andrea Polli, was a storm sonification project, and is a great example of sonification in action. The 2004 study took meteorological data, such as atmospheric pressure, temperature, and humidity, from storms on the East Coast and created a model of the conditions at various elevations. The framework of this project in regards to its sonification of meteorological data is similar to WeatherChimes, but the technology that was used to acquire the sonified data set was not something that could be feasibly replicated by the average user. WeatherChimes strives to bridge the gap between high-level scientific data collection and user-friendly, creative platforms. Providing intentionally designed tools for seamless functionality with the WeatherChimes project, via the use of MongoDB and Max8 applications, allows individuals to jump into the creative process for which this device was designed.
 
 \
 The WeatherChimes device produced at the OPEnS Lab aims to translate environmental data into an audible signal that gives us insight into natural phenomena like ambient light, music, sound, and projections in an engaging, and aesthetically pleasing way. Data is streamed in real time via a local server to MongoDB, an online database. Computer applications can subscribe to these data stream feeds and translate into musical, visual, and other artistic representations of the environment. 
@@ -268,8 +266,5 @@ Chet Udell, a professor at Oregon State University, demonstrated WeatherChimes a
 *  [Max](https://cycling74.com/products/max)
 
 ## References
-
-[1] Hubbard Brook Ecosystem Study. (n.d.). Waterviz. WaterViz | Hubbard Brook.
-
-[2]  Polli, Andrea. "Atmospherics/Weather Works : A Spatialized Meteorological Data Sonification Project." Leonardo, vol. 38 no. 1, 2005, Project MUSE
+[1]  Polli, Andrea. "Atmospherics/Weather Works : A Spatialized Meteorological Data Sonification Project." Leonardo, vol. 38 no. 1, 2005, Project MUSE
 
