@@ -92,7 +92,7 @@ Figure 4: WeatherChimes version 2.6
 <p>
 
 <p align = "center">
-Figure 4: Block diagram of WeatherChimes Electronics
+Figure 5: Block diagram of WeatherChimes Electronics
 </p>
 
 The most relevant features of the electronics system are the following:
