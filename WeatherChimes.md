@@ -48,7 +48,7 @@ The WeatherChimes device produced at the OPEnS Lab aims to translate environment
 
 
 ## Hardware Description
-Version 1
+**Version 1**
 \
 The Pelican case has two holes drilled on the side to accommodate for the PG7 cable glands and waterproof cable set. This allows for the [SHT30](https://www.adafruit.com/product/4099) and [GS3](http://library.metergroup.com/Manuals/20429_GS3_Web.pdf) sensor to be swapped out easily. Inside the case, a custom base plate made from 1/8" acrylic sheet holds the Featherwing doubler, TSL2591 and battery securely in place. A Feather M0 WiFi and [Hypnos](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos) v3.2 board are used to store data collected by a light sensor (TSL2591), temperature & humidity sensor (SHT30) and soil moisture sensor (Meter GS3). A v3.2 Hypnos must be used because the pin 10 for SD functionality does not interfere with the SDI pin 11, as well as turn peripherals on and off to preserve power, wake up at intervals using the embedded DS3231 RTC, transmit data via WiFi and store data onboard a microSD card.\
 Each Chime can measure soil moisture, soil electrical conductivity, and soil temperature (Meter GS3); air temperature and humidity (SHT31/SHT30); and solar luminosity (TSL2591), and log data at user defined intervals to the cloud database: MongoDB. Beyond the sensors used in this paper, the Chime is capable of using a variety of analog, digital, I2C, SDI-12, and other serial sensors via footprints on the Printed Circuit Board (PCB) 
@@ -61,28 +61,21 @@ Each Chime can measure soil moisture, soil electrical conductivity, and soil tem
 Figure 2: WeatherChimes version 1 PCB with footprints for analog, digital, I2C, SDI-12, and other serial sensors
 </p>
 
-There are footprints for other components included on the PCB for future utility including a push button, audio jack, and 3-pin JST receptacles for analog signals. These are not used in this version of the project.
+There are footprints for other components included on the PCB for future utility including a push button, audio jack, and 3-pin JST receptacles for analog signals, however these are not used in this version of the project.
 
 
-Version 2
+**Version 2**
 \
-With the next iteration of WeatherChimes, the use of new components such as the [SARA-R4 4G board](https://www.sparkfun.com/products/14997) , solar charger is implemented.
+With the next iteration of WeatherChimes, the use of components such as the [SARA-R4 4G board](https://www.sparkfun.com/products/14997) for 4G cellular connectivity, solar charger and 6 Watt solar panel is implemented.
 
+<p>&nbsp;</p>
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/196625978-f7cbb29c-f2bd-4e19-8e61-509722150c8b.png" width = "450">
-<p>
-
-<p align = "center">
-Figure 3: WeatherChimes version 2 PCB with footprints for solar charger, pressure sensor and LTE board
+  <img src="https://user-images.githubusercontent.com/86391366/211128052-06c3cc1f-2016-45e7-a550-5e60b2416697.png" width="400" >
+  <img src="https://user-images.githubusercontent.com/86391366/196842799-3aeaa9b8-f0f1-409d-9717-922774ac002a.png" width="400" > 
 </p>
-
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/196842799-3aeaa9b8-f0f1-409d-9717-922774ac002a.png" width = "450">
+Figure 3 : WeatherChimes PCB with footprints for solar charger, pressure sensor and LTE board / Fully built WeatherChimes device 
 <p>
-
-<p align = "center">
-Figure 4: WeatherChimes version 2.6
-</p>
 
 
 ## Electronics
@@ -229,13 +222,14 @@ Chime 1: SHT31
 
 13 units of the WeatherChimes v2.6 was shipped to Sitka Sound Science Center for the Sitka Whalefest workshop. 
 <p>&nbsp;</p>
-<p float="center">
-  <img src="https://user-images.githubusercontent.com/86391366/199594809-f9a463c5-d705-4c47-8c60-69b75e4adbbe.png" width="550" >
-  <img src="https://user-images.githubusercontent.com/86391366/199596119-78886e22-dd6c-442e-8550-49dfbf9b4ea2.jpg" width="150" > 
-  <img src="https://user-images.githubusercontent.com/86391366/199596462-c6fe1bdb-1510-4f32-b1b6-c4fbed60b789.jpg" width="150" >
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/86391366/199594809-f9a463c5-d705-4c47-8c60-69b75e4adbbe.png" width="450" height="300" >
+  <!--- <img src="https://user-images.githubusercontent.com/86391366/199596119-78886e22-dd6c-442e-8550-49dfbf9b4ea2.jpg" width="150" height="200" > --->
+  <!---<img src="https://user-images.githubusercontent.com/86391366/199596462-c6fe1bdb-1510-4f32-b1b6-c4fbed60b789.jpg" width="150" height="200"> --->
 </p>
 <p align="center">
-Build team (left to right): Aiden Olsen, Will Richards, Winnie Woo, Luca Rianda, Isaac Goshay and Chet Udell
+Build team (left to right): Aiden Olsen, Will Richards, Winnie Woo, Luca Rianda
+*Not included: Isaac Goshay and Chet Udell
 <p>
 
 
