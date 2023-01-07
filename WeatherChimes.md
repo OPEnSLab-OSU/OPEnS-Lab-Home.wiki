@@ -52,11 +52,11 @@ The WeatherChimes device produced at the OPEnS Lab aims to translate environment
 The Pelican case has two holes drilled on the side to accommodate for the PG7 cable glands and waterproof cable set. This allows for the [SHT30](https://www.adafruit.com/product/4099) and [GS3](http://library.metergroup.com/Manuals/20429_GS3_Web.pdf) sensor to be swapped out easily. Inside the case, a custom base plate made from 1/8" acrylic sheet holds the Featherwing doubler, TSL2591 and battery securely in place. A Feather M0 WiFi and [Hypnos](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos) v3.2 board are used to store data collected by a light sensor (TSL2591), temperature & humidity sensor (SHT30) and soil moisture sensor (Meter GS3). A v3.2 Hypnos must be used because the pin 10 for SD functionality does not interfere with the SDI pin 11, as well as turn peripherals on and off to preserve power, wake up at intervals using the embedded DS3231 RTC, transmit data via WiFi and store data onboard a microSD card.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/168912400-d5cba36d-2503-4fcb-b135-b2932a9f886b.png" width = "450">
+<img src="https://user-images.githubusercontent.com/86391366/168912400-d5cba36d-2503-4fcb-b135-b2932a9f886b.png" width = "400">
 <p>
 
 <p align = "center">
-Figure 2: WeatherChimes version 1 PCB with footprints for analog, digital, I2C, SDI-12, and other serial sensors
+Figure 1: WeatherChimes v1 PCB with footprints for analog, digital, I2C, SDI-12, and other serial sensors
 </p>
 
  Other I2C and SDI12 sensors may also be connected as long as there is relevant code to handle requesting data on the Feather M0. There are footprints for other components included on the PCB for future utility including a push button, audio jack, and 3-pin JST receptacles for analog signals. These are not used in this version of the project.
@@ -73,18 +73,18 @@ With the next iteration of WeatherChimes, the use of components such as the [SAR
   <img src="https://user-images.githubusercontent.com/86391366/196842799-3aeaa9b8-f0f1-409d-9717-922774ac002a.png" width="400" > 
 </p>
 <p align="center">
-Figure 3 : WeatherChimes PCB with footprints for solar charger, pressure sensor and LTE board / Fully built WeatherChimes device 
+Figure 2: WeatherChimes PCB with footprints for solar charger, pressure sensor and LTE board / Fully built WeatherChimes device 
 <p>
 
 
 ## Electronics
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/210273450-46d1da98-d1b9-467a-98f1-c0fd3ebece9b.PNG" width = "450">
+<img src="https://user-images.githubusercontent.com/86391366/210273450-46d1da98-d1b9-467a-98f1-c0fd3ebece9b.PNG" width = "400">
 <p>
 
 <p align = "center">
-Figure 5: Block diagram of WeatherChimes Electronics
+Figure 3: Block diagram of WeatherChimes Electronics
 </p>
 
 The most relevant features of the electronics system are the following:
@@ -98,7 +98,7 @@ The most relevant features of the electronics system are the following:
 
 ## Current Draw Test
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/167509252-332a4d7e-60e6-4997-b2ec-00b88ba90b25.png" width="700"> 
+<img src="https://user-images.githubusercontent.com/86391366/167509252-332a4d7e-60e6-4997-b2ec-00b88ba90b25.png" width="600"> 
 <p>
 
 The Chime device draws 107.5 mA when initializing and 108.9 mA during WiFi. It sleeps for 10 minutes in-between data cycles and uses 14.8 mA. When running on an 10050 mA battery, the device will approximately last 27.32 days.
@@ -112,7 +112,7 @@ Each sample cycle is triggered by RTC alarm to wake from a low-power sleep mode,
 <p>
 
 <p align = "center">
-Figure 5: Data-flow handling chart
+Figure 4: Data-flow handling chart
 </p>
 
 MQTT brokers work by utilizing a publish/subscribe paradigm, this paradigm works on the basis that there are “topics” that are public to everyone viewing the broker. Users can subscribe to topics which allows them to receive a callback when new data is published to the topic. For WeatherChimes, all data messages are sent over a topic, the topic is formatted with the “Site Name”/”Device Name” + “Device Number”  to distinguish between the devices and their locations and determine the destination, i.e. collection, in the MongoDB database. Assigning a two part topic to each message allows multiple devices, even with the same name, to publish to different collections of data. 
