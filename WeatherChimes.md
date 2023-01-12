@@ -82,7 +82,7 @@ Figure 2: WeatherChimes PCB with footprints for solar charger, pressure sensor a
 <p>
 
 <p align = "center">
-Figure 3: Block diagram of WeatherChimes Electronics
+Figure 3: Block diagram of WeatherChimes electronics
 </p>
 
 The most relevant features of the electronics system are the following:
