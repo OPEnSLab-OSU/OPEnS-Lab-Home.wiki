@@ -8,7 +8,7 @@ Rain gauges are centuries old tools, with relatively few changes offered in the 
 
 
 <p align = "center">
-<img width = "750" src = "https://github.com/pannelle640/opensimages/blob/main/IMG_4134.jpg">
+<img width = "750" src = "https://github.com/garysekhon09/Images/blob/main/Evaporometer.jpg?raw=true">
 
 ## Description
 
