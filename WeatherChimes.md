@@ -254,7 +254,7 @@ Chet Udell, a professor at Oregon State University, demonstrated WeatherChimes a
 ## Resource List
 * [HardwareX Article](https://www.sciencedirect.com/science/article/pii/S2468067223000093)
 
-* [Bill of Materials v2.6](https://docs.google.com/spreadsheets/d/1MVfcaWf-ngQtx6M30O72baVwdPBAdmcui0FpqLowZek/edit#gid=700197844)
+* [Bill of Materials](https://docs.google.com/spreadsheets/d/1MVfcaWf-ngQtx6M30O72baVwdPBAdmcui0FpqLowZek/edit#gid=700197844)
 
 * [Build Guide](https://docs.google.com/document/d/1GEz6TniiCkyVJEQ1pW2CY4VUsa4j7f_cYcETQBzS96c/edit?usp=sharing)
 
