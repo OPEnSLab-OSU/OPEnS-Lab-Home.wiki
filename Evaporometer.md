@@ -15,10 +15,16 @@ Rain gauges are centuries old tools, with relatively few changes offered in the 
 <p align = "center">
 <img width = "650" src = "https://github.com/garysekhon09/Images/blob/main/Evaporometer-1.jpg">
 <p align = "center"> 
-Picture: Evaporometer installed at Hyslop Farms for field testing  
-
-
+Picture: Evaporometer installed at Hyslop Farms for field testing    
+    
+Measuring precipitation accurately is an important way:      
+* To help farmers grow crops and sustain extremer weather events
  
+* To monitor droughts in areas reliant on agriculture
+ 
+* To prepare for weather-related natural disasters  
+    
+
 ## Description
 
 ### Mechanical Hardware
