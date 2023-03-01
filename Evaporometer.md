@@ -8,9 +8,9 @@ Rain gauges are centuries old tools, with relatively few changes offered in the 
 
 
 <p align = "center">
-<img width = "650" src = "https://github.com/garysekhon09/Images/blob/main/Evaporometer-1.jpg">
+<img width = "750" src = "https://github.com/garysekhon09/Images/blob/main/Evaporometer-1.jpg">
 
-Picture: Evaporometer Units installed at Hyslop Farm for field testing
+              Picture: Evaporometer Units installed at Hyslop Farm for field testing
  
 ## Description
 
