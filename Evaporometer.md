@@ -5,9 +5,6 @@
 # Overview
 
 Rain gauges are centuries old tools, with relatively few changes offered in the past 50 years, despite problems seen in most gauges during period of high rainfall, and high maintenance effort needed to keep them functional. Yet, the data is invaluable to the researchers who study weather patterns and compare today's climate to that of the past. At the OPEnS lab, we developed a modern low-cost, open-source load cell based rain gauge system called the Evaporometer for collecting rainfall and evaporation data. There are no moving parts and the Evaporometer is designed to operate with minimal maintenance. As a rain gauge, it will collect the water falling on it and record the change in mass of water collected over time. To measure evaporation, it will record water leaving as the change in mass decreases over time until dry in the similar way as Atmometer (E-T Gauge) measures the Evapotranspiration. [Atmometer(E-T Gauge)](http://cocorahs.blogspot.com/2018/05/evapotranspiration-and-water-balance.html)  
-![image](https://user-images.githubusercontent.com/61250065/222258706-80678371-23d3-4225-91ae-4ddf15cda81c.png)
-
-
 
 <p align = "center">
 <img width = "650" src = "https://github.com/garysekhon09/Images/blob/main/Evaporometer-1.jpg">
