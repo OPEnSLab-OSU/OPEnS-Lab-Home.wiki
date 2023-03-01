@@ -31,7 +31,10 @@ Picture: Evaporometer installed at Hyslop Farms for field testing
 **Temperature Sensor:** -40°C - 125°C ± 0.2°C (resolution: 0.001°C)  
 **Battery Life**: 2 months at 5-minutes intervals (1 year with solar)  
 **Operating Temperature**: -0.1°C to 60°C  
-**Allowable Environment Temperature**: -40°C to 60°C 
+**Allowable Environment Temperature**: -40°C to 60°C   
+ 
+The evaporometer resolves 0.1 mm of rainfall with stores water sufficient to supply 100 mm of evaporation.  
+Using the siphon, we can measure unlimited depth with less than 5% error measuring rainfall rates to 40 mm/hr. 
 
 ### Mechanical Hardware
 
