@@ -39,9 +39,8 @@ _Using the siphon, we can measure unlimited depth with less than 5% error measur
 
 ### Mechanical Components
 
-The Evaporometer's mechanical hardware includes a SLA 3D printed rain collection container, a cut-to-size fiberglass rope "wick" that is housed within the rain collection container, a siphon that is included in the aforementioned container, a aluminum disc and spacers for mounting, and an electronics box for housing the circuitry components. The top container collects rain water, and the weight of that container is monitored by the load cell, which records the weight data over time. The siphon and wick help maintain the accuracy of the system by preventing overflows and debris collection respectively. The top container is mounted onto the load cell with is itself mounted to the electronics box (see above image). The whole system is deployed using a bracket mounting system that connects the electronics box to a 1 1/4" PVC pipe.
+The Evaporometer's mechanical hardware includes a SLA 3D printed rain collection container, a cut-to-size fiberglass rope "wick" that is housed within the rain collection container, a siphon that is included in the aforementioned container, spacers for mounting, and an electronics box for housing the circuitry components. The top container collects rain water, and the weight of that container is monitored by the load cell, which records the weight data over time. The siphon and wick help maintain the accuracy of the system by preventing overflows and debris collection respectively. The top container is mounted onto the load cell with is itself mounted to the electronics box. The whole system is deployed using a bracket mounting system that connects the electronics box to a 1 1/4" pipe.
 
-Below: Siphon internals
 <p align = "center">
 <img width = "500" src = "https://github.com/pannelle640/opensimages/blob/main/Screenshot%202022-02-17%20124710.png">
 
