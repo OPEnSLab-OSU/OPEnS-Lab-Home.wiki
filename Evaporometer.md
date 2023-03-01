@@ -4,7 +4,7 @@
 **Mechanical**: Emily Pannell
 # Overview
 
-Rain gauges are centuries old tools, with relatively few changes offered in the past 50 years, despite problems seen in most gauges during period of high rainfall, and high maintenance effort needed to keep them functional. Yet, the data is invaluable to the researchers who study weather patterns and compare today's climate to that of the past. Measuring precipitation accurately is an important way: 
+Rain gauges are centuries old tools, with relatively few changes offered in the past 50 years, despite problems seen in most gauges during period of high rainfall, and high maintenance effort needed to keep them functional. Yet, the data is invaluable to the researchers who study weather patterns and measuring precipitation accurately is an important way: 
 * To help farmers grow crops and sustain extremer weather events
  
 * To monitor droughts in areas reliant on agriculture
