@@ -8,7 +8,7 @@ Rain gauges are centuries old tools, with relatively few changes offered in the 
   
 **The Evaporometer: a rain gauge that is** 
 * **Affordable (<$500 with labor)**
-* **Open-sourced ([Open-Sensing.org](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Evaporometer))**
+* **Open-sourced**
 * **Fully automated**
 * **Maintenance free**
 
