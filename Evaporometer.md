@@ -2,7 +2,12 @@
 
 **Electrical**: Gurpreet Singh\
 **Mechanical**: Emily Pannell
-# Overview
+# Overview  
+**The Evaporometer: a rain gauge that is** 
+* **Affordable (<$500 with labor)**
+* **Open-sourced**
+* **Fully automated**
+* **Maintenance free**
 
 Rain gauges are centuries old tools, with relatively few changes offered in the past 50 years, despite problems seen in most gauges during period of high rainfall, and high maintenance effort needed to keep them functional. Yet, the data is invaluable to the researchers who study weather patterns and measuring precipitation accurately is an important way:  
  
@@ -14,11 +19,7 @@ Rain gauges are centuries old tools, with relatively few changes offered in the 
      
 At the OPEnS lab, we developed a modern low-cost, open-source load cell based rain gauge system called the Evaporometer for collecting rainfall and evaporation data. There are no moving parts and the Evaporometer is designed to operate with minimal maintenance. As a rain gauge, it will collect the water falling on it and record the change in mass of water collected over time. To measure evaporation, it will record water leaving as the change in mass decreases over time until dry in the similar way as Atmometer (E-T Gauge) measures the Evapotranspiration. [Atmometer(E-T Gauge)](http://cocorahs.blogspot.com/2018/05/evapotranspiration-and-water-balance.html)  
   
-**The Evaporometer: a rain gauge that is** 
-* **Affordable (<$500 with labor)**
-* **Open-sourced**
-* **Fully automated**
-* **Maintenance free**
+
 
 <p align = "center">
 <img width = "650" src = "https://github.com/garysekhon09/Images/blob/main/Evaporometer-1.jpg">
