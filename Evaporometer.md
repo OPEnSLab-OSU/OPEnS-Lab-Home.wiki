@@ -4,12 +4,13 @@
 **Mechanical**: Emily Pannell
 # Overview
 
-Rain gauges are centuries old tools, with relatively few changes offered in the past 50 years, despite problems seen in most gauges during period of high rainfall, and high maintenance effort needed to keep them functional. Yet, the data is invaluable to the researchers who study weather patterns and measuring precipitation accurately is an important way: 
-* To help farmers grow crops and sustain extremer weather events
+Rain gauges are centuries old tools, with relatively few changes offered in the past 50 years, despite problems seen in most gauges during period of high rainfall, and high maintenance effort needed to keep them functional. Yet, the data is invaluable to the researchers who study weather patterns and measuring precipitation accurately is an important way:  
  
-* To monitor droughts in areas reliant on agriculture
+* _To help farmers grow crops and sustain extremer weather events_
  
-* To prepare for weather-related natural disasters 
+* _To monitor droughts in areas reliant on agriculture_
+ 
+* _To prepare for weather-related natural disasters_
      
 At the OPEnS lab, we developed a modern low-cost, open-source load cell based rain gauge system called the Evaporometer for collecting rainfall and evaporation data. There are no moving parts and the Evaporometer is designed to operate with minimal maintenance. As a rain gauge, it will collect the water falling on it and record the change in mass of water collected over time. To measure evaporation, it will record water leaving as the change in mass decreases over time until dry in the similar way as Atmometer (E-T Gauge) measures the Evapotranspiration. [Atmometer(E-T Gauge)](http://cocorahs.blogspot.com/2018/05/evapotranspiration-and-water-balance.html)  
   
@@ -24,11 +25,13 @@ At the OPEnS lab, we developed a modern low-cost, open-source load cell based ra
 <p align = "center"> 
 Picture: Evaporometer installed at Hyslop Farms for field testing    
     
-      
-  
-    
-
-## Description
+## Description  
+### Specifications  
+**Load Cell:** 0-2 Kg ± 0.03% (resolution: 0.001g)      
+**Temperature Sensor:** -40°C - 125°C ± 0.2°C (resolution: 0.001°C)  
+**Battery Life**: 2 months at 5-minutes intervals (1 year with solar)  
+**Operating Temperature**: -0.1°C to 60°C  
+**Allowable Environment Temperature**: -40°C to 60°C 
 
 ### Mechanical Hardware
 
