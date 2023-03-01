@@ -1,5 +1,5 @@
 # FloDar | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/FloDar-updates) | [Github](https://github.com/OPEnSLab-OSU/FloDar)
-Project Leads: Dexter Carpenter, Duane Knapp
+Project Leads: Cara Walter, Evan Hockert
 
 ![](https://github.com/OPEnSLab-OSU/FloDar/blob/main/Resources/Full_Pipe_and_Casing_Render_Banner.png)
 
@@ -7,15 +7,15 @@ Project Leads: Dexter Carpenter, Duane Knapp
 A remote data logger measuring flow rate (L/min) of water passing through a pipe for prolonged periods of time.
 
 ## Abstract
-Infiltration of heavy precipitation can cause elevated groundwater levels and potential slope instability. While this may result in rapid ground movements, more often for larger landslides, elevated groundwater levels result in slow creep. These movements may compromise the integrity of infrastructure; for these slope failures, the most common and economical mitigation technique is the installation of embedded pipe networks, which removes groundwater through gravity-driven seepage. However, the performance of these systems and their influence on groundwater removal is only inferred through qualitative field observations. The optimal operation and maintenance of these systems is currently unknown. In collaboration with the Oregon Department of Transportation and the Oregon State College of Forestry, a low-cost sensing system – FloDar – was developed by OPEnS Lab to quantify groundwater discharge and its properties. Installed at three landslide sites, and planned for three more, FloDar is capable of collecting flow rate, turbidity, and temperature data at specified time intervals. FloDar is capable of measuring upwards of 700L/min bidirectionally with an uncertainty of ±7L/min using a 1.5” schedule 80 pipe. The flow sensors used are rated for DN15 to DN200 pipe sizes. FloDar is reliant on solar power to allow for prolonged deployment without need for intervention by a researcher. The only intervention necessary is to obtain recorded data from a local SD card, which may become unnecessary given future plans to remotely transmit data. This system presents a low-cost means of monitoring groundwater discharge and its properties, which is of relevance to landslide mitigation drains, irrigation, and other groundwater management systems.
+Infiltration of heavy precipitation can cause elevated groundwater levels and potential slope instability. While this may result in rapid ground movements, more often for larger landslides, elevated groundwater levels result in slow creep. These movements may compromise the integrity of infrastructure; for these slope failures, the most common and economical mitigation technique is the installation of embedded pipe networks, which removes groundwater through gravity-driven seepage. However, the performance of these systems and their influence on groundwater removal is only inferred through qualitative field observations. The optimal operation and maintenance of these systems is currently unknown. In collaboration with the Oregon Department of Transportation and the Oregon State College of Forestry, a low-cost sensing system – FloDar – was developed by OPEnS Lab to quantify groundwater discharge and its properties. Installed at three hillsides, and planned for three more, FloDar is capable of collecting flow rate, turbidity, and temperature data at specified time intervals. FloDar is capable of measuring upwards of 700L/min bidirectionally with an uncertainty of ±7L/min using a 1.5” schedule 40 pipe. The flow sensors used are rated for DN15 to DN200 pipe sizes. This system presents a low-cost means of monitoring groundwater discharge and its properties, which is of relevance to landslide mitigation drains, irrigation, and other groundwater management systems.
 
 <!--
 ## Description
-The FloDar project uses industrial parts such as Adafruit products in order to accomplish the task of remotely monitoring a water reclamation site. The primary objective of this project is to gather general data to observe water flow trends over prolonged periods of time. Researchers want to observe how water flows change during wet seasons. In addition to observing flow rate, the FloDar is capable of monitoring termperature and turbidity as a module to the system. In total, there are three variables of interest that will be measured by the sensor: temperature, turbidity, and flow rate of water. Temperature will be measured using a thermocouple acquired via Adafruit (MAX31856); turbidity measured using a "Gravity" analog turbidity sensor (SKU: SEN0189); and the flow of water will be measured using an ultrasonic flowmeter device (TUF-2000M). The data collected by the sensors will be stored on SD card - located on the OPEnS Hypnos project board - and transmitted via the Adafruit Feather M0 LoRa board, allowing for more remote transmission than that of WiFi.
+The FloDar project uses a combination of commercial and OPEnS parts to accomplish the task of remotely monitoring hillside drainage through pipes. The primary objective of this project is to observe water velocity trends over prolonged periods of time. In addition to observing flow, the FloDar is capable of monitoring temperature and turbidity as a module to the system. Temperature will be measured using a thermocouple acquired via Adafruit (MAX31856); turbidity measured using a "Gravity" analog turbidity sensor (DF Robot SEN0189); and the flow of water will be measured using an ultrasonic flowmeter device (TUF-2000M). The data collected by the sensors will be stored on microSD card - located on the OPEnS Hypnos project board - and, in future versions, transmitted via the Adafruit Feather M0 LoRa board, allowing for more remote transmission than that of WiFi.
 -->
 
 ## Objectives
-The main objective of this project if to create a water tight, easily to implement system for field sensing of flow rate, turbidity, and temperature for pipe systems.
+The main objective of this project if to create a water tight, easily to implement system for field sensing of water velocity, turbidity, and temperature for pipe systems.
 
 ## Resource & Specifications List
 
@@ -34,9 +34,9 @@ The main objective of this project if to create a water tight, easily to impleme
 
 ### System Diagram
 
-![FloDarSystemDiagram](https://github.com/OPEnSLab-OSU/FloDar/blob/main/Resources/FloDarSystemDiagram.png)
+![FloDarSystemDiagram](https://github.com/OPEnSLab-OSU/FloDar/raw/main/Resources/FloDarSystemDiagram.drawio.png)
 
-[Full Size Image](https://github.com/OPEnSLab-OSU/FloDar/blob/main/Resources/FloDarSystemDiagram.png)
+[Full Size Image](https://github.com/OPEnSLab-OSU/FloDar/raw/main/Resources/FloDarSystemDiagram.drawio.png)
 
 ### Black Box Diagram
 ![Black Box Diagram](https://github.com/OPEnSLab-OSU/FloDar/blob/main/Resources/BlackBox.png)
@@ -44,9 +44,9 @@ The main objective of this project if to create a water tight, easily to impleme
 [Image Source](https://github.com/OPEnSLab-OSU/FloDar/blob/main/Resources/BlackBox.png)
 
 ### Detailed Circuit Diagram
-![FloDarCircuit](https://github.com/OPEnSLab-OSU/FloDar/blob/main/Resources/CircuitDiagram.png)
+![FloDarCircuit](https://github.com/OPEnSLab-OSU/FloDar/raw/main/Resources/CircuitDiagramv4.png)
 
-[Image Source](https://github.com/OPEnSLab-OSU/FloDar/blob/main/Resources/CircuitDiagram.png)
+[Image Source](https://github.com/OPEnSLab-OSU/FloDar/raw/main/Resources/CircuitDiagramv4.png)
 
 ## Tutorials
 
@@ -67,7 +67,5 @@ This project will first be introduced in the field for data collection in areas 
 
 [TUF-2000M User Manual](https://images-na.ssl-images-amazon.com/images/I/91CvZHsNYBL.pdf)
 
-Email us at carpende@oregonstate.edu (Dexter)
-
-Old Project Lead: Hadi Al-Agele, Andrew Walker
+Old Project Leads: Hadi Al-Agele, Andrew Walker, Dexter Carpenter, Duane Knapp
 
