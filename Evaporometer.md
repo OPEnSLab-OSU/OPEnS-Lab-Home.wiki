@@ -56,6 +56,8 @@ The Evaporometer circuit consists of a 2 kg load cell, a custom PCB, analog to d
 
 <p align="center">
 <img width = "750" src = "https://github.com/garysekhon09/Images/blob/main/Evaporometer-Schematic-2.png">
+<p align = "left">
+Photo: Schematic of Evaporometer Circuit
 
 ## Expected Operating Conditions + System Operation
 The Evaporometer is expected to operate under a variety of conditions, but is most likely going to be sent to and operated in the highly variable equatorial climate of Kenya. As such, the Evaporometer is going to be tested for temperature dependency and variance and calibrated to maintain accurate values under a variety of temperature and humidity conditions.
