@@ -41,15 +41,16 @@ _Using the siphon, we can measure unlimited depth with less than 5% error measur
 ### Mechanical Components
 
 The Evaporometer's mechanical hardware includes a SLA 3D printed rain collection container, a cut-to-size fiberglass rope "wick" that is housed within the rain collection container, a siphon that is included in the aforementioned container, spacers for mounting, and an electronics box for housing the circuitry components. The top container collects rain water, and the weight of that container is monitored by the load cell, which records the weight data over time. The siphon and wick help maintain the accuracy of the system by preventing overflows and debris collection respectively. The top container is mounted onto the load cell with is itself mounted to the electronics box. The whole system is deployed using a bracket mounting system that connects the electronics box to a 1 1/4" pipe.
-<p align = "center"><img width = "1200" src = "https://github.com/garysekhon09/Images/blob/main/Rainfall_Collector.drawio.png">
-<p align = "center">Photo: The siphon draws water from 20 mm above the floor of the container and initiates draining when the free water surface is 30 mm from the top of the container  
+<p align = "center">
+<img width = "1200" src = "https://github.com/garysekhon09/Images/blob/main/Rainfall_Collector.drawio.png">
+Photo: The siphon draws water from 20 mm above the floor of the container and initiates draining when the free water surface is 30 mm from the top of the container  
+  
+
 
     
 ### Electronics
 
-The Evaporometer circuit includes a 2 kg load cell, an ADS1232 filter, a Hypnos board, a custom PCB, a solar power manager, and a Adafruit Feather M0. The load cell measures the weight of the rain collection container and the ADS1232 filters for noise. The remaining components maintain the power of the system and store the data from the load cell on a microSD card.
-
-A previous version of the Evaporometer, the Evaporometer LITE is a variation of the original Evaporometer and measures only rain and evaporation rates. It is designed to connect with communication hub. For lab and field testing purposes, a feather M0 and a FeatherWing RTC + SD were used to record results. The current version of the Evaporometer is an off-shoot of the Evaporometer LITE.
+The evaporometer circuit consists of a 2 kg load cell, a custom PCB, analog to digital converter - ADS1232, feather MO microcontroller, Hypnos board for logging data to SD and sleep function, solar panel, 5V solar manager, and the battery to power the circuit. The load cell measures the weight of the rain collection container at 5 minute interval to measure rainfall and evaporation, and store the data into SD.  
 
 <p align="center">
 <img width = "750" src = "https://github.com/pannelle640/opensimages/blob/main/preview-chat-Evaporometer%20ADS1232%20V2.png">
