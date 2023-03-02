@@ -22,9 +22,9 @@ At the OPEnS lab, we developed a modern low-cost, open-source load cell based ra
 
 
 <p align = "center">
-<img width = "650" src = "https://github.com/garysekhon09/Images/blob/main/Evaporometer-1.jpg">
-<p align = "center"> 
-Picture: Evaporometer installed at Hyslop Farms for field testing    
+<img width = "650" src = "https://github.com/garysekhon09/Images/blob/main/Evaporometer-1.jpg">  
+<p align = "center">Picture: Evaporometer installed at Hyslop Farms for field testing
+   
     
 ## Description  
 ### Specifications  
