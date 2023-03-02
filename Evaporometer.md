@@ -65,45 +65,10 @@ The Evaporometer is expected to operate under a variety of conditions, but is mo
 <p align = "center">
 <img width = "650" src = "https://github.com/pannelle640/opensimages/blob/main/Screenshot%202022-02-17%20125519.png">
 
-## Target Specs Table
-
-<p align = "center">
-<img width = "1000" src = "https://github.com/pannelle640/opensimages/blob/main/Screenshot%202022-02-17%20125423.png">
-
-## Timeline
-The current timeline, which is subject to change, is the following:
-* Winter + Spring 2022: Preliminary Prototype Testing + Troubleshooting
-* Summer 2022: Continued Prototype Testing + Adjustment, Increased Building
-* Fall 2022: Building
-
 ## Additional Logistics
 * [Bill of Materials (as of Feb 9 2022)](https://drive.google.com/file/d/1qqxeediT1JQ7vCGW1PmmkrOZFrVzvSZM/view?usp=sharing)
 * Inventory (Work in Progress)
 * Power Budget (Work in Progress)
-
-## Current Work
-The Evaporometer team is currently working on testing preliminary prototypes, performing temperature dependency and siphon tests, and building additional prototypes for field testing.
-
-# Outcomes (2019 Evaporometer LITE)
-
-### May 8th - May 10th, 2019
-
-Evaporometer LITEs #3, #7, #10, and #11 were set up outside the south-facing wall of the OPEnS Lab. The Evap LITES were sitting outside of a south-facing wall, with two trees southwest of the location of set up. Around 300 grams of water were added to evaporometer LITE #3 for 20 minutes. Around 450 grams of water was added to #11 also for 20 minutes, one day into the test. No water was added to evaporometer #10 and #7. The evaporometer LITEs were allowed to sit for two days, from May 8th at 11 am to May 10th, at 2:30 pm. 
-
-![](https://github.com/pannelle640/opensimages/blob/main/63888875-aa3d5600-c994-11e9-92e2-d531641f615a.png) ![](https://github.com/pannelle640/opensimages/blob/main/63888947-d35de680-c994-11e9-9e6e-d78fc0bcae28.png)
-![](https://github.com/pannelle640/opensimages/blob/main/63888989-eb356a80-c994-11e9-8a4f-0b3be5032965.png)![](https://github.com/pannelle640/opensimages/blob/main/63889040-0902cf80-c995-11e9-9231-8ae34a2d43b9.png)
-
-As seen in the graphs, there is significant oscillation appearing in the data even for #10, an empty evaporometer. The oscillation is more visible in #10 because of the smaller scale for the graph.
-
-### May 15th - June 7th, 2019
-A more extended test was conducted in order to determine how the Evaporometer LITEs would hold up under the weather conditions. The Evaporometer LITEs in trial two were sitting west of a wall and had trees providing shade on all sides. No water was artificially added to the evaporometer LITEs. The trends in the data are all from naturally occurring rain and evaporation. Evaporometer LITE #5 and Evaporometer LITE #7 were set up outside the OPEnS Lab on the west-facing side.
-
-![](https://github.com/pannelle640/opensimages/blob/main/63889083-22a41700-c995-11e9-84a3-ad49fa1459b9.png)
-
-### July 10th - July 15th, 2019
-In addition to recording the raw ADC value, this test was set up to record specific voltages at different points in the circuit so that the trends could be compared. The goal of the test was to narrow down the point(s) at which temperature dependencies were affecting the output. Values were taken over the course of 5 days and processed in excel to produce the following graphs.
-
-![](https://github.com/pannelle640/opensimages/blob/main/63889214-626afe80-c995-11e9-9fc3-2e86f5ae9099.jpg)
 
 # Future
 OPEnS is currently working on updating the Evaporometer circuitry and program in order to correct issues related to noise, load cell quality, and other such environmental factors. In the future, the goal is to reinstate LoRa transmission of data and to achieve accuracy goals while maintaining the low-cost nature of the project.
