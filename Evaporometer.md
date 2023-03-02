@@ -35,7 +35,7 @@ At the OPEnS lab, we developed a modern low-cost, open-source load cell based ra
 **Operating Temperature**: -0.1°C to 60°C  
 **Allowable Environment Temperature**: -40°C to 60°C   
  
-_The evaporometer resolves 0.1 mm of rainfall with stores water sufficient to supply 100 mm of evaporation._  
+_The Evaporometer resolves 0.1 mm of rainfall with stores water sufficient to supply 100 mm of evaporation._  
 _Using the siphon, we can measure unlimited depth with less than 5% error measuring rainfall rates to 40 mm/hr._ 
 
 ### Mechanical Components
@@ -52,7 +52,7 @@ Photo: Rain Collector: The siphon draws water from 20 mm above the floor of the 
     
 ### Electronics
 
-The evaporometer circuit consists of a 2 kg load cell, a custom PCB, analog to digital converter - ADS1232, feather MO microcontroller, Hypnos board for logging data to SD and sleep function, solar panel, 5V solar manager, and the battery to power the circuit. The load cell measures the weight of the rain collection container at 5 minute interval to measure rainfall and evaporation, and store the data into SD.  
+The Evaporometer circuit consists of a 2 kg load cell, a custom PCB, analog to digital converter - ADS1232, feather MO microcontroller, Hypnos board for logging data to SD and sleep function, solar panel, 5V solar manager, and the battery to power the circuit. The load cell measures the weight of the rain collection container at 5 minute interval to measure rainfall and evaporation, and store the data into SD.  
 
 <p align="center">
 <img width = "750" src = "https://github.com/pannelle640/opensimages/blob/main/preview-chat-Evaporometer%20ADS1232%20V2.png">
