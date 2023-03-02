@@ -42,7 +42,8 @@ _Using the siphon, we can measure unlimited depth with less than 5% error measur
 The Evaporometer's mechanical hardware includes a SLA 3D printed rain collection container, a cut-to-size fiberglass rope "wick" that is housed within the rain collection container, a siphon that is included in the aforementioned container, spacers for mounting, and an electronics box for housing the circuitry components. The top container collects rain water, and the weight of that container is monitored by the load cell, which records the weight data over time. The siphon and wick help maintain the accuracy of the system by preventing overflows and debris collection respectively. The top container is mounted onto the load cell with is itself mounted to the electronics box. The whole system is deployed using a bracket mounting system that connects the electronics box to a 1 1/4" pipe.
 
 <p align = "center">
-<img width = "500" src = "https://github.com/pannelle640/opensimages/blob/main/Screenshot%202022-02-17%20124710.png">
+<img width = "500" src = "[(https://github.com/garysekhon09/Images/blob/main/Rainfall_Collector.png)"]>  
+
 
 ### Electronics
 
@@ -57,7 +58,7 @@ A previous version of the Evaporometer, the Evaporometer LITE is a variation of 
 The Evaporometer is expected to operate under a variety of conditions, but is most likely going to be sent to and operated in the highly variable equatorial climate of Kenya. As such, the Evaporometer is going to be tested for temperature dependency and variance and calibrated to maintain accurate values under a variety of temperature and humidity conditions.
 
 <p align = "center">
-<img width = "700" src = "https://github.com/pannelle640/opensimages/blob/main/Screenshot%202022-02-17%20125519.png">
+<img width = "650" src = "https://github.com/pannelle640/opensimages/blob/main/Screenshot%202022-02-17%20125519.png">
 
 ## Target Specs Table
 
