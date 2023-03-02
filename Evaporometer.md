@@ -65,7 +65,10 @@ Photo: Schematic of Evaporometer Circuit
 <img width = "750" src = "https://github.com/garysekhon09/Images/blob/main/Evaporometer%20rainfall%20and%20evapo%20measurement.png">    
  
 <p align="center">
-<img width = "1000" src = "https://github.com/garysekhon09/Images/blob/main/Rainfall%20and%20Siphon-new.drawio.png">
+<img width = "1000" src = "https://github.com/garysekhon09/Images/blob/main/Rainfall%20and%20Siphon-new.drawio.png">   
+
+<p align="center">
+<img width = "1000" src = "https://github.com/garysekhon09/Images/blob/main/Evaporation_Recording.png">
 
 ## Additional Logistics
 * [Bill of Materials (as of Feb 9 2022)](https://drive.google.com/file/d/1qqxeediT1JQ7vCGW1PmmkrOZFrVzvSZM/view?usp=sharing)
