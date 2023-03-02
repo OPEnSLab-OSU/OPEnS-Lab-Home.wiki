@@ -76,4 +76,4 @@ Photo: Schematic of Evaporometer Circuit
 * Power Budget (Work in Progress)
 
 # Future
-OPEnS is currently working on updating the Evaporometer circuitry and program in order to correct issues related to noise, load cell quality, and other such environmental factors. In the future, the goal is to reinstate LoRa transmission of data and to achieve accuracy goals while maintaining the low-cost nature of the project.
+OPEnS is currently working on updating the Evaporometer circuitry to make it compact. In the future, the goal is to reinstate LoRa transmission of data and to achieve accuracy goals while maintaining the low-cost nature of the project.
