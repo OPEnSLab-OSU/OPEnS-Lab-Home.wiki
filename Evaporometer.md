@@ -55,7 +55,7 @@ Photo: Rain Collector: The siphon draws water from 20 mm above the floor of the 
 The Evaporometer circuit consists of a 2 kg load cell, a custom PCB, analog to digital converter - ADS1232, feather MO microcontroller, Hypnos board for logging data to SD and sleep function, solar panel, 5V solar manager, and the battery to power the circuit. The load cell measures the weight of the rain collection container at 5 minute interval to measure rainfall and evaporation, and store the data into SD.  
 
 <p align="center">
-<img width = "750" src = "https://github.com/pannelle640/opensimages/blob/main/preview-chat-Evaporometer%20ADS1232%20V2.png">
+<img width = "750" src = "https://github.com/garysekhon09/Images/blob/main/Evaporometer-Schematic-2.png">
 
 ## Expected Operating Conditions + System Operation
 The Evaporometer is expected to operate under a variety of conditions, but is most likely going to be sent to and operated in the highly variable equatorial climate of Kenya. As such, the Evaporometer is going to be tested for temperature dependency and variance and calibrated to maintain accurate values under a variety of temperature and humidity conditions.
