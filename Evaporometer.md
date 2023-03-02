@@ -60,9 +60,12 @@ The Evaporometer circuit consists of a 2 kg load cell, a custom PCB, analog to d
 Photo: Schematic of Evaporometer Circuit  
 
 ## Field Test Measurements  
-**_The Evaporometer circuit measures the weight increases due to rainfall and weight loss due to evaporation with respect to time as shown below:_**  
+**_The Evaporometer circuit measures the weight increases due to rainfall and weight loss due to evaporation with respect to time as shown in figures below:_**  
 <p align="center">
-<img width = "750" src = "https://github.com/garysekhon09/Images/blob/main/Evaporometer%20rainfall%20and%20evapo%20measurement.png">
+<img width = "750" src = "https://github.com/garysekhon09/Images/blob/main/Evaporometer%20rainfall%20and%20evapo%20measurement.png">    
+ 
+<p align="center">
+<img width = "1000" src = "https://github.com/garysekhon09/Images/blob/main/Rainfall%20and%20Siphon-new.drawio.png">
 
 ## Additional Logistics
 * [Bill of Materials (as of Feb 9 2022)](https://drive.google.com/file/d/1qqxeediT1JQ7vCGW1PmmkrOZFrVzvSZM/view?usp=sharing)
