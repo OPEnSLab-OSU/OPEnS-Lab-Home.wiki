@@ -45,7 +45,7 @@ The Evaporometer's mechanical hardware includes a SLA 3D printed rain collection
 <p align = "center">
 <img width = "1200" src = "https://github.com/garysekhon09/Images/blob/main/Rainfall_Collector.drawio.png">
 <p align = "left">
-Photo: The siphon draws water from 20 mm above the floor of the container and initiates draining when the free water surface is 30 mm from the top of the container  
+Photo: Rain Collector: The siphon draws water from 20 mm above the floor of the container and initiates draining when the free water surface is 30 mm from the top of the container  
   
 
 
