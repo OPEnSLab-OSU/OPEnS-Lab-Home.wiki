@@ -63,9 +63,9 @@ This project will first be introduced in the field for data collection in areas 
 
 ## References
 
-[TUF-2000M Technical Manual](https://images-na.ssl-images-amazon.com/images/I/91CvZHsNYBL.pdf)
+[TUF-2000M Technical Manual](https://github.com/OPEnSLab-OSU/FloDar/blob/main/Resources/TUF-2000m%20manual.pdf)
 
-[TUF-2000M User Manual](https://images-na.ssl-images-amazon.com/images/I/91CvZHsNYBL.pdf)
+[TUF-2000M User Manual](https://github.com/OPEnSLab-OSU/FloDar/blob/main/Resources/TUF-2000-Series-User-Manual.pdf)
 
 Old Project Leads: Hadi Al-Agele, Andrew Walker, Dexter Carpenter, Duane Knapp
 
