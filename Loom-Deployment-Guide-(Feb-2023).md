@@ -42,6 +42,10 @@ When your code calls **manager.initialize()** this should initialize your sensor
 
 - Use hot glue to secure wires into male JSTs. Sometimes people pull on the wires instead of the JST housing resulting in a broken connection.
 
+<img src="https://raw.githubusercontent.com/OPEnSLab-OSU/OPEnS-Lab-Home/master/Deployment%20Images/JSTw%3AHotGlue.jpg" alt="alt text" title="image title"/>
+
+<em>JSt w/ hot glue</em>
+
 # If Using Hypnos:
 ## Real Time Clock
 If your project uses Hypnos’ real time clock (RTC):
