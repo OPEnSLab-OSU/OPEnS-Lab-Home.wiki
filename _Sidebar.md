@@ -13,7 +13,6 @@
 * [Publication](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Project-Progression#publication)
 
 ### Projects
-* [COVIDSampler](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/COVIDSampler)
 * [CRES](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/CRES)
 * [Dendrometer](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Dendrometer)
 * [Djinn](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Djinn)
@@ -24,6 +23,7 @@
 * [HyperRail](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/HyperRail)
 * [Hypnos](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos)
 * [Loom](https://github.com/OPEnSLab-OSU/Loom-V4)
+* [Micro-Aggregating Water Sampler](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Micro-Aggregating-Water-Sampler)
 * [OPEnSampler](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnSampler)
 * [Pied Piper](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Pied-Piper)
 * [Rain Gauge Calibrator](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Rain-Gauge-Calibrator)
