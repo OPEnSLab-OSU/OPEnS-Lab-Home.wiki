@@ -102,4 +102,3 @@ The Power Module controls all of the actuators/pumps and the Logic Module contro
 * [Sampler Poster](https://docs.google.com/presentation/d/1Nxs6B00JuMXZiBvoh3wwsb6eZzXz6xes/edit?usp=sharing&ouid=102280332976770694174&rtpof=true&sd=true)
 * [OPEnSampler Github Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnSampler)
 * [eDNA Sampler Github Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eDNA-Sampler)
-* https://github.com/alageleh/Fusion360/blob/main/pressure%20sensor1.stl
