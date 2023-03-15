@@ -1,4 +1,4 @@
-# Micro-Aggregating Water Sampler | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/COVIDSampler-Updates) | [Github](https://github.com/OPEnSLab-OSU/Aggregating_autosampler)
+# Micro-Aggregating Water Sampler | [Github](https://github.com/OPEnSLab-OSU/Aggregating_autosampler)
 Project Leads: Cara Walter, Hadi Al-Agele, Bao Nguyen, Liam Zimmermann, and Gurpreet Singh
 
 ## Overview
