@@ -1,4 +1,4 @@
-# WeatherChimes | [Github](https://github.com/OPEnSLab-OSU/WeatherChimes)
+# WeatherChimes | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Dendrometer-Updates)| [Github](https://github.com/OPEnSLab-OSU/WeatherChimes)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.7328528.svg)](https://doi.org/10.5281/zenodo.7328528)
 
