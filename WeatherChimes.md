@@ -264,7 +264,7 @@ Chet Udell, a professor at Oregon State University, demonstrated WeatherChimes a
 
 * [Audio Files](https://drive.google.com/drive/folders/1hzXO7Sh4tXNVu2spRAyJIuAItRm4qF3K?usp=share_link)
 
-* [Loom4Max Repository](https://github.com/udellc/Loom4Max/wiki/Installation#quick-install)
+* [Loom4Max Repository](https://github.com/udellc/Loom4Max)
 
 
 
