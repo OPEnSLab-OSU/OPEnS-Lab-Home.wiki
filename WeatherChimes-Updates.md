@@ -25,6 +25,20 @@ Chime 0 installed on the south side of the Sitka Science Center
 <p>
 
 Chet Udell, a professor at Oregon State University, demonstrated WeatherChimes at the Whalefest 2022 Workshops hosted at the Sitka Sound Science Center in Sitka, Alaska on November 2nd - November 7th 2022. WeatherChimes hardware was installed on the south side of the Sitka Sound Science Center building days in advance of the workshop. [Video](https://youtu.be/Pn_51CSp9FU) of exhibits inside of the science center were collected, including the touch tanks containing star fish, anemones, and urchins was also recorded in advance. In this example, higher-value data will play a higher pitch on the scale, and lower-value data will play lower pitches. The red balance of the touch tank video (top-right) is determined by the data in the plot on the right; higher-value data increases red balance, and vice versa for lower-value data. This is one of many possible configurations for relating environmental sensor data to music and visual elements.
+</details>
+
+### Deployment at Precision Agriculture Building (March 22, 2023)
+<details>
+<summary>Show More</summary>
+
+Chime 1 was programmed to log at intervals of 1 minute.
+<p align="center">
+<img src="https://user-images.githubusercontent.com/86391366/200969906-1f914246-270f-4ed5-b064-8a940d49e187.jpg" width="25%"> 
+<p>
+<p align="center">
+Chime 0 installed on the south side of the Sitka Science Center
+<p>
+
 
 
 
