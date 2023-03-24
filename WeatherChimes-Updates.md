@@ -33,13 +33,23 @@ Chet Udell, a professor at Oregon State University, demonstrated WeatherChimes a
 
 Chime 1 was programmed to log at intervals of 1 minute.
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/200969906-1f914246-270f-4ed5-b064-8a940d49e187.jpg" width="25%"> 
+<img src="https://user-images.githubusercontent.com/86391366/227422269-94531d4c-0266-48af-a79e-e8bd043f0fea.png" width="80%"> 
 <p>
 <p align="center">
-Chime 0 installed on the south side of the Sitka Science Center
+Light Levels Over Time
 <p>
 
+<p align="center">
+<img src="https://user-images.githubusercontent.com/86391366/227422157-a0c6091c-3554-4215-8859-fa0c67eb99a8.png" width="80%"> 
+<p>
+<p align="center">
+Temperature Over Time
+<p>
 
-
-
+<p align="center">
+<img src="https://user-images.githubusercontent.com/86391366/227422396-f85bc60e-9824-45c7-9bf3-cbdf4fad9221.png" width="80%"> 
+<p>
+<p align="center">
+Soil Moisture Readings
+<p>
 </details>
