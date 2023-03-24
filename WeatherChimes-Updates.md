@@ -32,6 +32,13 @@ Chet Udell, a professor at Oregon State University, demonstrated WeatherChimes a
 <summary>Show More</summary>
 
 Chime 1 was programmed to log at intervals of 1 minute.
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/86391366/227422831-8c996b4e-253e-4ed5-b4d9-edc8a81d21a2.png" width="25%"> 
+<p>
+<p align="center">
+<p>
+
 <p align="center">
 <img src="https://user-images.githubusercontent.com/86391366/227422269-94531d4c-0266-48af-a79e-e8bd043f0fea.png" width="80%"> 
 <p>
