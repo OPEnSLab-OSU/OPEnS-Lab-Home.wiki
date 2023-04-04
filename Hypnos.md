@@ -102,6 +102,8 @@ The last thing to check is the microSD card slot. This is a picture of a **passe
 * [Build Guide](https://www.youtube.com/watch?v=zoqtSttL0x4)
   * Note: We only place components and reflow one side of the board. The back components are hand-soldered after the board comes out.
 
+* [Bill of Materials](https://docs.google.com/spreadsheets/d/1qeg7Pkt-czZzba5wXvPrsGYhXTKV_fLEfRcbjC118jM/edit?usp=sharing)
+
 * [How to calculate max current on PCB](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos/files/4605212/Temperature.Calculation.pdf)
 
 * [Testing / Troubleshooting](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Testing-and-Troubleshooting-Hypnos)
