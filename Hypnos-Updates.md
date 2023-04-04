@@ -1,4 +1,4 @@
-## Hypnos updates
+## Hypnos Updates | [Main Page](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos)
 
 ### September 27, 2021 - SD's CS pin reassigned
 Author: Bryson Goto
