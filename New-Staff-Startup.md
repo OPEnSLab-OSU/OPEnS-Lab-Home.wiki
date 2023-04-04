@@ -44,10 +44,19 @@ If you have any questions about the safety training, contact Cara at cara.walter
 
 ### Lab Policies
 
-Please review the following:
+Please review the following guides:
 * [OPEnS Staff Expectations](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Staff-Expectations). This document outlines how we expect you to work in and with the lab. 
 * [Ordering Guide](https://docs.google.com/document/d/1Z1Q1gteIotG0Ul7ixT4jTEZXGhDZROnQgfxBPnUYz-o/edit?usp=sharing). This document outlines how to get materials for your project.
 * [OPEnS Promotion Guide](https://docs.google.com/document/d/1tpdgMz_eZvNKPUxLcHLdDpBroH3KhekemQE-MRYhD7U/edit?usp=sharing). This document outlines different titles and pay increases you can achieve as an employee at the OPEnS Lab and gives an outline for creating a portfolio that will be reviewed to determine if you qualify for different titles.
+
+### Tutorials
+
+Please review the following videos:
+* [Collin's Lab: Ohm's Law](https://youtu.be/-mHLvtGjum4)
+* [Collin's Lab: Soldering](https://youtu.be/QKbJxytERvg)
+* [Collin's Lab: Breadboards & Perfboards](https://youtu.be/w0c3t0fJhXU)
+* [Collin's Lab: Multimeters](https://youtu.be/rPGoMbVSUu8)
+* [Collin's Lab: Hand Tools](https://youtu.be/J-1phA_vKDg)
 
 ### Setting Up a New Project
 If you are setting up a new project at the lab as you are joining, you will also use this time to kick off your project documentation and set up a work space in the lab. Follow these steps:
