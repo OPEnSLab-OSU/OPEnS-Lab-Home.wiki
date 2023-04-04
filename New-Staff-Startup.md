@@ -57,6 +57,7 @@ Please review the following videos:
 * [Collin's Lab: Breadboards & Perfboards](https://youtu.be/w0c3t0fJhXU)
 * [Collin's Lab: Multimeters](https://youtu.be/rPGoMbVSUu8)
 * [Collin's Lab: Hand Tools](https://youtu.be/J-1phA_vKDg)
+* [Loom Getting Started Resources](https://github.com/OPEnSLab-OSU/Loom-V4#getting-started-resources)
 
 ### Setting Up a New Project
 If you are setting up a new project at the lab as you are joining, you will also use this time to kick off your project documentation and set up a work space in the lab. Follow these steps:
