@@ -1,7 +1,8 @@
 # Evaporometer | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Evaporometer-updates) | [Github](https://github.com/OPEnSLab-OSU/Evaporometer)
 
-**Electrical**: Gurpreet Singh\
-**Mechanical**: Emily Pannell
+**Electrical**: Gurpreet Singh
+**Mechanical**: Colin Hale-Brown, Emily Pannell
+
 # Overview  
 **The Evaporometer: a rain gauge that is** 
 * **Affordable (<$500 with labor)**
