@@ -367,7 +367,6 @@ will adhere to the bed of the printer. An angled face will not work very well.
 ## Laser Cutter
 
 ### Safety
-*  [OSU Safety Training](https://ehs.oregonstate.edu/laser/training/introduction)
 *  [Fact Sheet](https://ehs.oregonstate.edu/sites/ehs.oregonstate.edu/files/pdf/si/lasercuttersi.pdf)
 
 ### Design in Fusion 360
