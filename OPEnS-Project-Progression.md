@@ -57,10 +57,7 @@ During the Prototyping phase, project teams purchase materials to build the proj
 * Create Github code repository within the [OSU OPEnS organization](https://github.com/OPEnSLab-OSU)
 * Find/create code for each sensor
   * Loom Resources:
-    * [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom)
-    * [Deployment guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom-Deployment-Guide)
-    * [GitHub Repo](https://github.com/OPEnSLab-OSU/Loom)
-    * [Issues](https://github.com/OPEnSLab-OSU/Loom/issues)
+    * [GitHub Repo](https://github.com/OPEnSLab-OSU/Loom-V4)
 * Procure industry-standard sensors/solutions for validation
 * Calibrate sensors against industry sensor or solutions
   * [Adafruit Sensor Calibration Guide](https://learn.adafruit.com/calibrating-sensors)
@@ -81,10 +78,7 @@ During the synthesis phase, project prototypes are finalized and assembled to a 
 
 * Prove Loom Integrations
   * Loom Resources:
-    * [Wiki](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom)
-    * [Deployment guide](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Loom-Deployment-Guide)
-    * [GitHub Repo](https://github.com/OPEnSLab-OSU/Loom)
-    * [Issues](https://github.com/OPEnSLab-OSU/Loom/issues)
+    * [GitHub Repo](https://github.com/OPEnSLab-OSU/Loom-V4)
 * Prove Full System Functionality
   * Prototype should perform all functions (e.g. collect all types of data (with expected values) at specified interval, save data to SD, sleep) through at least one full cycle of operations (e.g. operate, sleep, operate).
 * Finalize PCBs
@@ -258,6 +252,7 @@ During the Publication phase, project teams write a paper to be published in an 
   * [Elsevier: Understanding the Publishing Process](https://www.elsevier.com/understand-publishing)
   * [Website for HardwareX Author Guidelines](https://www.hardware-x.com/content/authorinfo)
   * [HardwareX Templates](http://doi.org/10.5281/zenodo.3364474)
+  * [Sensors Journal Instructions for Authors](https://www.mdpi.com/journal/sensors/instructions)
   * [Github Guide: How to Make a Citable GitHub Archive using Zenodo](https://guides.github.com/activities/citable-code/)
   * [Zenodo.org](https://zenodo.org/)
 
