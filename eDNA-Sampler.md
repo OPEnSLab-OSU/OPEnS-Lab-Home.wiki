@@ -2,11 +2,11 @@
 
 Current Project team:
 
-Lead: **Kai Roy** 
+Lead: **Riley Prince** 
 
-Mechanical: **Dylan Heisey**, **Joshua Iler**
+Mechanical: **Joshua Iler**
 
-Software: **Nathan I Jesudason**, **Joshua Iler** 
+Software: **Nathan Jesudason**, **Marc Belinga** 
 
 Electrical: **Kai Roy**
 
@@ -69,7 +69,7 @@ What problem we have encountered in the development of the series and the soluti
 
 Feel free to contact the lab/developer if you have other ideas to solve, improve, or upgrade the eDNA sampler.
 
-Kai Roy: royka@oregonstate.edu
+Riley Prince: princeri@oregonstate.edu
 
 ## Keywords
 eDNA, genomic, sampling, sampler, sample, environmental DNA
@@ -79,7 +79,7 @@ Electrical: **Bao Nguyen**, **Sean Booth**
 
 Programming: **Kawin Pechetratanapanit**, **Emannuel Moncada** 
 
-Mechanical: **Torrey Menne**, **Aaron S Arvidson**, **Nikhil Wandhekar**, **Ethan Pohlschneider**, **Tilford Li**, **Danil Kryuchkov**
+Mechanical: **Torrey Menne**, **Aaron S Arvidson**, **Nikhil Wandhekar**, **Ethan Pohlschneider**, **Tilford Li**, **Danil Kryuchkov**, **Dylan Heisey**
 
 
 ## Reference
