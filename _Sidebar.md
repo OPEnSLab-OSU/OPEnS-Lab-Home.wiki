@@ -24,7 +24,7 @@
 * [Hypnos](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos)
 * [Lilypad](https://github.com/OPEnSLab-OSU/Lilypad/wiki)
 * [Loom](https://github.com/OPEnSLab-OSU/Loom-V4)
-* [Micro-Aggregating Water Sampler](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Micro-Aggregating-Water-Sampler)
+* [Micro-Aggregating Sewer Sampler](https://github.com/OPEnSLab-OSU/Micro-aggregating_sewer_sampler)
 * [OPEnSampler](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnSampler)
 * [Pied Piper](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Pied-Piper)
 * [Rag Guard](https://github.com/OPEnSLab-OSU/RagGuard)
