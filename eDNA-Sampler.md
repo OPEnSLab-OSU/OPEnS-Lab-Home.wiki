@@ -8,7 +8,7 @@ Mechanical: **Joshua Iler**
 
 Software: **Nathan Jesudason**, **Marc Belinga** 
 
-Electrical: **Kai Roy**
+Electrical: **Kai Roy**, **Jacob Field**
 
 
 ## Overview
@@ -33,7 +33,7 @@ The eDNA Sampler can run up to 24 inline filter units with support for different
 
 ## Outcomes
 
-We are currently working on the filter unit assembly and the electronic side of the project. More test will be performed on the system as a whole to determine the level of cross-contamination between different filter.
+We are currently working on the electronic hardware and software side of the project. More test will be performed on the system as a whole to determine the level of cross-contamination between different filter.
 
 | Power Module       | Logic Module           | Sensor Module     |
 | ------------- |:-------------:| -----|
@@ -44,11 +44,20 @@ We are currently working on the filter unit assembly and the electronic side of 
 | <img src="https://user-images.githubusercontent.com/20134802/123329779-079f8100-d4f2-11eb-9892-1380ae95aba6.png" width="90%" /> |
 
 ## Future
-We are working on reducing cross contamination between filters and also make the parts easier to find since some electronic/mechanical components are out of source.
+The main things that we are currently working on are: 
+ - Determining the cross contamination between filters (samples).
+   - Brainstorming ways to increase cross contamination if it falls below desired margins.
+ - Implementing a better way of monitoring the amount of volume sampled.
+
+In addition to the previously mentioned tasks, we are planning to work on the following in the near future:
+ - Redesign of the main control board/electronics hardware.
+ - Making the User Interface more friendly to less technical users.
+ - Decreasing the amount of cross contamination between samples (depends on the testing currently happening).
+
 
 ## Resource List
 
-*  [How to assemble Power Module V2](https://www.youtube.com/watch?v=SoiEVVDi04w) (Outdated)
+*  [A Build Guide for the current version (V4) of the eDNA Sampler](https://www.overleaf.com/read/rsvcsjwgfrgj) (Work in Progress)
 *  [How to update an assembly in Fusion360](https://www.youtube.com/watch?v=EKoYnxrryUQ)
 
 <!---*  [eDNA GitHub](https://github.com/OPEnSLab-OSU/eDNA)
