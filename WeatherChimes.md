@@ -79,7 +79,7 @@ Figure 2: WeatherChimes PCB with footprints for solar charger, pressure sensor a
 The size of the PCB was changed, with the solar charger footprint integrated directly on the PCB as well as moving the standoffs for the TSL2591 from the base plate to the PCB. By consolidating the size of our PCB, the Pelican 1050 can be used instead of the Pelican 1060. Screw terminals replaced the JST connectors for better mechanical reliability. 
 <p>&nbsp;</p>
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/86391366/221718868-eac888cc-2eb4-45fa-b0db-c01b8a32234e.png" width="400" >
+<img src="https://github.com/OPEnSLab-OSU/Loom-V4/assets/86391366/5beb038d-7474-45c2-969a-5cfec3323bfb.png" width = "400">
 </p>
 
 
