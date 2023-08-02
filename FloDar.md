@@ -39,7 +39,20 @@ The main objective of this project if to create a water tight, easily to impleme
 | [TalentCell Battery](https://talentcell.com/lithium-ion-battery/12v/yb1206000-usb.html) | 5, 12     |12V 6000mAh/5V 12000mAh|          N/A            | 
 
 ## Current Draw Test
-[Here](https://docs.google.com/document/d/1jOvM7h2_3mz4s3akT9Bxnj0A13wVeIiL/edit?usp=sharing&ouid=108919880292934781308&rtpof=true&sd=true)
+FloDar uses a battery with two outputs:
+1. 5V USB slot used to power the Feather
+2. 12V 2.1mm jack power adapter used to power the USFM by way of the Hypnos power control rails.
+
+* Power to Feather: (~5v)
+    * Sleep: No current
+    * Wakeup: 10mA (10 seconds)
+* Power to USFM: (~10v)
+    * Sleep: No current
+    * Wakeup: 0.120 mA (10 seconds)
+* Total:
+    * Sleep: No current
+    * Wakeup: 10.120mA
+
 
 ## Diagrams
 
