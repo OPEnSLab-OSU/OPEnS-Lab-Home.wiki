@@ -38,6 +38,9 @@ The main objective of this project if to create a water tight, easily to impleme
 | [ADS1115](https://www.adafruit.com/product/1085)            | 3.3       |N/A|N/A|N/A|N/A|N/A|
 | [TalentCell Battery](https://talentcell.com/lithium-ion-battery/12v/yb1206000-usb.html) | 5, 12     |12V 6000mAh/5V 12000mAh|          N/A            | 
 
+## Current Draw Test
+[Here](https://docs.google.com/document/d/1jOvM7h2_3mz4s3akT9Bxnj0A13wVeIiL/edit?usp=sharing&ouid=108919880292934781308&rtpof=true&sd=true)
+
 ## Diagrams
 
 ### System Diagram
