@@ -53,6 +53,7 @@
   * [PCB Design](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#pcb-design)
   * [Reflow Oven](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#reflow-oven)
   * [Sensor Potting](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Staff-and-User-Resources#sensor-potting-guide)
+  * [microSD Memory Card Considerations](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/microSD-Memory-Card-Considerations)
 * [Staff Resources](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Staff-Resources)
   * [New Staff Startup](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/New-Staff-Startup)
   * [Staff Expectations](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnS-Staff-Expectations)
