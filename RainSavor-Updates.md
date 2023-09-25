@@ -1,7 +1,6 @@
 ## RainSavor Updates | [Main Page](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/RainSavor)
 
 ### March, 2023
-
 Final design and results presented via a [poster](https://drive.google.com/file/d/1zmp154AUN0BHq9hp9ebiU97uRKTE3dbN/view?usp=sharing) at OPEnS House 2023.
 
 ### February, 2021
