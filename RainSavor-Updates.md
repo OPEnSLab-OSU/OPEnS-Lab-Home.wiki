@@ -1,10 +1,11 @@
 ## RainSavor Updates | [Main Page](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/RainSavor)
-### February, 2021
-Electrical adjustments are being made to reduce noise in the data. More field tests are being conducted in the OSU Solar Array. Mounting designs and the incorporation of the thermistor in the mechanical design are actively being worked on. 
 
 ### March, 2023
 
 Final design and results presented via a [poster](https://drive.google.com/file/d/1zmp154AUN0BHq9hp9ebiU97uRKTE3dbN/view?usp=sharing) at OPEnS House 2023.
+
+### February, 2021
+Electrical adjustments are being made to reduce noise in the data. More field tests are being conducted in the OSU Solar Array. Mounting designs and the incorporation of the thermistor in the mechanical design are actively being worked on. 
 
 ### January, 2021
 
