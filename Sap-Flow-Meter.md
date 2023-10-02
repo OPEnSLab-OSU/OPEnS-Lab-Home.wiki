@@ -3,6 +3,9 @@ Current Project Leads: **Ryan Bohl**, **Jackson Miller**, **Ryan Christensen**, 
 
 *Past Project Leads:  **Marshal Horn**, **Joshua Barksdale**, **Vladimir Vesely**
 
+## NOTICE:
+This project has been officially wound up. Conclusions drawn here is yes, we can make probes significantly cheaper than commercial price points. However, these require a great deal of craftsmanship, time, and technique to produce by hand, with additional rigorous testing of each probe. After calculating time to train, assemble, and test, we posit this is not a significantly stronger approach compared to commercial devices.
+
 ## Overview
 
 
