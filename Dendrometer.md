@@ -4,7 +4,9 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5126776.svg)](https://doi.org/10.5281/zenodo.5126776)
 
-Project Leads: **Cameron Clonch** - clonchc@oregonstate.edu | **Bryson Goto** - gotob@oregonstate.edu | **Henry McCreery** - mccreerh@oregonstate.edu
+Project Lead: **Jordan Porter** - porterj2@oregonstate.edu 
+
+Project Members: **Nicholas Le** - leni@oregonstate.edu | **Lars Rasmussen** - rasmusla@oregonstate.edu
 
 ## Overview of Novel Linear Magnetic Sensor Design
 
@@ -24,9 +26,11 @@ Working with Dr. Alexander Levin, the base modular system is being developed to 
 | Senses Linear Motion   |AS5311| 0.5  | µm | 0-1.5 | cm |
 | Senses Ambient Temperature |SHT30|	0.3 | ℃ | -40-125| ℃ |
 | Senses Humidity |SHT30| 3 | % | 20-80 | %RH |
+| Senses Soil Moisture (Optional) |TEROS10| 0.03 | m<sup>3</sup>/m<sup>3</sup> | 0.00-0.64 | m<sup>3</sup>/m<sup>3</sup> VWC |
 | Data Collection Frequency | |1 | Seconds | 15 | Minutes |
 | Fits Grapevines around Stem Diameter |  | | | 25-40 | mm | 
-| Battery life (6600mAh)	|  |  || 2  | Months |
+| Battery life LoRa (6600mAh)	|  |  || 4  | Months |
+| Battery life LoRa (10050mAh)	|  |  || 6  | Months |
 | Low Cost |  |  | |<300 | $ |
 | Logs Data to SD |  |  | |Time | date/hour/min |		
 | SD and USB are easily accessible |  |  | | |  |		
@@ -169,8 +173,8 @@ Furthermore, mechanisms for further reducing any possible interference from weat
 * [HardwareX Paper](https://www.sciencedirect.com/science/article/pii/S246806722100078X)
 * [Installation Guide](https://docs.google.com/document/d/1GR2qeMWASApCwk-RbZwvsvWmB1qEz0QU8RcxwjgoDQY/edit?usp=sharing)
 * [Troubleshooting Guide](https://docs.google.com/document/d/1QDNaB-4S5bd0xeSMEKG0BypeyKP9h2yMQe_7OiwiJes/edit?usp=sharing)
-* [Mechanical Assembly Guide](https://docs.google.com/document/d/1YlevHGO7d5ySQHnNMFijba-vw0f6-hEibkuX44mTpCs/edit?usp=sharing)
-* [Electronics Assembly Guide](https://docs.google.com/document/d/1UgnCFajMevp0Vaihs5oVVA03wMTq4PARM_in11W46gY/edit?usp=sharing)
+* [Mechanical Assembly Guide](https://docs.google.com/document/d/1LzM_XnqVP9GkIqY2_pnTvdrFFe5u78ZPXJizvT70y4o/edit?usp=sharing)
+* [Electronics Assembly Guide](https://docs.google.com/document/d/1BaNuNSJrL86lxKixB8chgZGySgj0bhYSMtVzJu6EDW4/edit?usp=sharing)
 * [MongoDB Dashboard Guide](https://docs.google.com/document/d/1PlT9hrC62OXXhL8AD17e3FiPCwlHFJaZIvXCRnmihIE/edit?usp=sharing)
 
 ## Keywords
