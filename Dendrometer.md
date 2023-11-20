@@ -1,5 +1,7 @@
 # Dendrometer | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Dendrometer-Updates) | [Github](https://github.com/OPEnSLab-OSU/Dendrometer)
 
+Recommended Due Date for 2024 Season orders: **February 14 2024**
+
 ***Changes are actively being made, check updates for current progress***
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5126776.svg)](https://doi.org/10.5281/zenodo.5126776)
