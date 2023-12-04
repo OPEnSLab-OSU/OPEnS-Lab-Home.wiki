@@ -1,5 +1,23 @@
 ## Dendrometer Updates | [Main Page](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Dendrometer)
 
+### Summer 2023 Deployments
+
+Author: Nicholas Le
+
+<details>
+<summary>Show More</summary> 
+During the Summer 2023 growing season from approximately May to October, we deployed dendrometer devices on multiple different types of plants at different locations. 
+* 32 dendrometers were installed on grape plants at Southern Oregon Research and Extension Center (SOREC).
+* 15 dendrometers were installed on blueberry plants at Lewis-Brown Farm.
+* 6 dendrometers were installed on hazelnut plants at North Willamette Research and Extension Center (NWREC)
+
+Teros 10 Soil moisture probes were used with the dendrometer for the first time at LB and NWREC.
+
+
+</details>
+
+---
+
 ### May 8, 2022 - DANCIN Vineyards / SOREC Summer Deployment
 
 Author: Cameron Clonch
