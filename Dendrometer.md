@@ -20,7 +20,7 @@ Increasing agricultural demand for freshwater in the face of a changing climate 
 
 The Dendrometer created at the OPEnS Lab - tailored for grapevines and other woody perennials - alleviates these key failure points using zero-thermal expansion carbon fiber, spring tension, and a linear magnetic encoder. The device achieves 0.5-micron resolution, and thermal fluctuations are less than 1 micron over diurnal swings of 25° C. The cost of the device varies with build quantity, ranging from $225 to $450 per part, and assembly requires 4 to 6 hours per system. Dendrometers are currently being deployed with telemetry based on LoRa and WiFi, both under evaluation. Without solar charging and telemetry, the battery can power the device for over two years of operation. Mass deployment of dendrometers has the potential to provide a continuous record of water stress-driven changes in the dimensions of stems, providing valuable decision support for irrigation management. 
 
-Working with Dr. Alexander Levin, the base modular system is being developed to measure the radial trunk fluctuations for a grapevine with a diameter between 25 and 50 mm. 
+The dendrometer is currently undergoing revisions for improvements after feedback from the 2023 summer growing season. 
 
 | Specification  | Sensor| Accuracy Range |  | Full Range |  |
 | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |
