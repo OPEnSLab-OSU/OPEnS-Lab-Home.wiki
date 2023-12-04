@@ -13,7 +13,9 @@ Project Members: **Nicholas Le** - leni@oregonstate.edu | **Lars Rasmussen** - r
 ## Overview of Novel Linear Magnetic Sensor Design
 
 <p align="center">
- <img  src="https://user-images.githubusercontent.com/63613841/135795033-d910980f-abd4-4de4-ba5f-271c66d4e8f6.jpg" width="550">   
+ 
+<img  src="https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/assets/131207716/9bd3e5e6-d879-4103-a098-b8aa009a7038" width="400">
+
 </p>
 
 Increasing agricultural demand for freshwater in the face of a changing climate requires improved irrigation management solutions to maximize resource efficiency. Soil water deficits can significantly reduce plant growth and development, which dictates the quantity and quality of the crop. While plant-based measures of water deficits are considered to be the best measures of water stress, current methods for achieving precise stress measurements are time-consuming and inefficient. Dendrometers are one plant-based tool that have shown potential to improve irrigation management in high-value woody perennial crops. High-precision dendrometers continuously measure small fluctuations (± 10 microns) in stem diameter throughout the day, which directly correlates to water stress. However, currently available dendrometers are expensive, have mechanical hysteresis, and are subject to issues such as material expansion; weather and animal disruptions; and bulky, invasive design. 
