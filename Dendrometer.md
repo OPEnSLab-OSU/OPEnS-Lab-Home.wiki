@@ -6,9 +6,9 @@ Recommended Due Date for 2024 Season orders: **February 14 2024**
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5126776.svg)](https://doi.org/10.5281/zenodo.5126776)
 
-Project Lead: **Jordan Porter** - porterj2@oregonstate.edu 
+Project Lead: **Nicholas Le** - leni@oregonstate.edu
 
-Project Members: **Nicholas Le** - leni@oregonstate.edu | **Lars Rasmussen** - rasmusla@oregonstate.edu
+Project Members:   **Lars Rasmussen** - rasmusla@oregonstate.edu
 
 ## Overview of Novel Linear Magnetic Sensor Design
 
