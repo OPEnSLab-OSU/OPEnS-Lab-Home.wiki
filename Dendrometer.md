@@ -90,6 +90,9 @@ The Slider on the dendrometer is removable and can be adjusted for use on stems 
 ### Deployment at Southern Oregon Research and Extension Center (June-October 2023)
 <details>
 <summary>Show More</summary>
+<img width="636" alt="Screenshot 2023-11-27 at 1 36 25 PM" src="https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/assets/131207716/6eae4d8e-7169-484c-93c9-1fcf2d578655">
+
+
 Figure 1: Data from a dendrometer that was deployed at OSU’s Southern Oregon Research Extension. The data was taken from a grapevine at DANCIN Vineyards, over the course of the 2023 growing season from June to October.
 </details>
 
