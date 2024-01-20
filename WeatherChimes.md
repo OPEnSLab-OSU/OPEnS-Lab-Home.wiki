@@ -127,7 +127,9 @@ MQTT brokers work by utilizing a publish/subscribe paradigm, this paradigm works
 ## Resource List
 * [HardwareX Article](https://www.sciencedirect.com/science/article/pii/S2468067223000093)
 
-* [Bill of Materials](https://docs.google.com/spreadsheets/d/1MVfcaWf-ngQtx6M30O72baVwdPBAdmcui0FpqLowZek/edit#gid=700197844)
+* [Bill of Materials](https://docs.google.com/spreadsheets/d/1MVfcaWf-ngQtx6M30O72baVwdPBAdmcui0FpqLowZek/edit#gid=808282285)
+
+* [Parts/Component Inventory](https://docs.google.com/spreadsheets/d/1999-wx8rNSv8NlW3qBlyQJq_wSDkVzyCC59rTPeyobA/edit#gid=0)
 
 * [Build Guide](https://docs.google.com/document/d/1GEz6TniiCkyVJEQ1pW2CY4VUsa4j7f_cYcETQBzS96c/edit?usp=sharing)
 
