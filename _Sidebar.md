@@ -38,7 +38,7 @@
 * [Spool](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Spool)
 * [WeatherChimes](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/WeatherChimes)
 * [Weed Warden](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/WeedWarden)
-* [Weed Warden](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Wisp)
+* [Wisp](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Wisp)
 * [Archived Project Blogs](http://agsci-labs.oregonstate.edu/openslab/)
 
 ### Resources
