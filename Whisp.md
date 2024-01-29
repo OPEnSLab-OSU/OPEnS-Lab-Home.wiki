@@ -1,4 +1,4 @@
-# Wisp | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/WeatherChimes-Updates) | [Github](https://github.com/OPEnSLab-OSU/WeatherChimes)
+# Whisp | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/WeatherChimes-Updates) | [Github](https://github.com/OPEnSLab-OSU/Whisp)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.7328528.svg)](https://doi.org/10.5281/zenodo.7328528)
 
