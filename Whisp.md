@@ -22,8 +22,8 @@ Whisp is an open-source air quality monitoring system, low-cost hardware and sof
 | Particulate Matter 2.5 |SEN55| ±5 |ug/m^3| ±5|ug/m^3 | 0 - 1000|ug/m^3|
 | Particulate Matter 4 |SEN55| ±25 |ug/m^3| ±25|ug/m^3 | 0 - 1000|ug/m^3|
 | Particulate Matter 10 |SEN55| ±25 |ug/m^3| ±25|ug/m^3 | 0 - 1000|ug/m^3|
-| Senses Electrical Conductivity |GS3| ±0.03 |%| ±10| % |0 - 23 |dS/m|
-| Senses Luminosity | TSL2591||||| 188 - 8.8*10<sup>10</sup>|uLux |
+| Volatile Organic Compounds |SEN55| ±5 |VOC index points| ±5| VOC index points |1 - 500 |VOC index points|
+| Nitrogen Oxides Index |SEN55| ±10 |NOx index points| ±10| NOx index points |1 - 500 |NOx index points|
 | Senses Pressure   |MS580302|30 - 110|kPa|±0.15|kPa
 | 6 Watt Solar Panel|        |||||||
 | Data Collection Frequency | |  | | ||15| Minutes|
