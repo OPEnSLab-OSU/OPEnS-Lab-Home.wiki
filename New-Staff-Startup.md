@@ -29,7 +29,7 @@ Only begin this step on or after your start date. Note that time spent on safety
 
 6. Lastly, orient yourself with our specific [Shop Safety Rules](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Shop-Safety-Rules).
 
-If you have any questions about the safety training, contact Cara at cara.walter@oregonstate.edu
+If you have any questions about the safety training, contact Ann at gaidosma@oregonstate.edu
 
 ## Step 3: Get Oriented with OPEnS
 * After you are hired and have completed all of your safety training, send Cara a message at cara.walter@oregonstate.edu to get physical access to the lab via your OSU ID.
