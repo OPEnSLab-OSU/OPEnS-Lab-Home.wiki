@@ -18,7 +18,7 @@ Whisp is an open-source air quality monitoring system, low-cost hardware and sof
 |  | | **Value**|**Metric**| **Value** | **Metric**|  **Value** | **Metric**|
 | Senses Ambient Temperature| SHT30| 0.01| ℃| ±0.3 | ℃| -40 - 125 |℃|
 | Senses Humidity |SHT30| 0.015|%RH| ±3|%RH|  0 - 100 |%RH|
-| Particulate Matter 1.0 (PM) |SEN55| ±5 |ug/m^3| ±5|ug/m^3 | 0 - 1000|ug/m^3|
+|---| Particulate Matter 1.0 (PM) |SEN55| ±5 |ug/m^3| ±5|ug/m^3 | 0 - 1000|ug/m^3|
 | Particulate Matter 2.5.0 (PM) |SEN55| ±5 |ug/m^3| ±5|ug/m^3 | 0 - 1000|ug/m^3|
 | Particulate Matter 4 (PM) |SEN55| ±25 |ug/m^3| ±25|ug/m^3 | 0 - 1000|ug/m^3|
 | Particulate Matter 10 (PM) |SEN55| ±25 |ug/m^3| ±25|ug/m^3 | 0 - 1000|ug/m^3|
