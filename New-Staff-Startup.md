@@ -32,7 +32,7 @@ Only begin this step on or after your start date. Note that time spent on safety
 If you have any questions about the safety training, contact Ann at gaidosma@oregonstate.edu
 
 ## Step 3: Get Oriented with OPEnS
-* After you are hired and have completed all of your safety training, send Cara a message at cara.walter@oregonstate.edu to get physical access to the lab via your OSU ID.
+* After you are hired and have completed all of your safety training, send Ann a message at gaidosma@oregonstate.edu to get physical access to the lab via your OSU ID.
 
  * Take a peek at the [project wiki pages](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki) to familiarize yourself with all the projects being worked on at the lab.
 
