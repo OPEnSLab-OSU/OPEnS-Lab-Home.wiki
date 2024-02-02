@@ -1,7 +1,7 @@
 # New Staff Startup
 Welcome new OPEnS Lab staff member! We are excited to have you join our team. Follow these steps to be fully integrated as a lab employee.
 
-If you have any questions about the steps below, feel free to contact the lab manager: Cara Walter (cara.walter@oregonstate.edu) 
+If you have any questions about the steps below, feel free to contact the lab manager: Ann Gaidos-Morgan (gaidosma@oregonstate.edu) 
 
 ## Step 1: Become an Employee
 Before we can get you in the lab and working on a project, you need to become an OSU employee. You should receive an email from Dr. Chet Udell that will connect you with Jennifer Cohen (Administrative Manager for BEE) who will send your information to OSU's HR. You will then receive correspondence from HR to get hired. It could take up to a week for them to send you an email.
