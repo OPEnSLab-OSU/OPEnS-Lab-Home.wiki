@@ -54,6 +54,7 @@ nto musical, visual, and other artistic representations of the environment.
 The Pelican case has three holes drilled on the side to accommodate for the PG7 cable glands and waterproof cable set. This allows for the [SHT30](https://www.adafruit.com/product/4099) and [GS3](http://library.metergroup.com/Manuals/20429_GS3_Web.pdf) sensor to be swapped out easily. Inside the case, a custom 3D printed base plate holds the Featherwing doubler, LTE cellular board,  and batteries securely in place. A Feather M0 WiFi and [Hypnos](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos) v3.3 board are used to store data collected by a particulate matter sensor (SEN55) and temperature & humidity sensor (SHT30). The v3.3 Hypnos board turns peripherals on and off to preserve power, wake up at intervals using the embedded DS3231 RTC, transmit data via cellular LTE and store data onboard a microSD card.
 
 <p align="center">
+<img width="361" alt="Whisp v0 brd Picture" src="https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/assets/105105069/7bdb389b-5b91-42b9-ae72-26ed21451b91">
 <img src="https://user-images.githubusercontent.com/86391366/168912400-d5cba36d-2503-4fcb-b135-b2932a9f886b.png" width = "400">
 
 <p>
@@ -99,12 +100,13 @@ Figure 3: Block diagram of WeatherChimes electronics
 </p>
 
 The most relevant features of the electronics system are the following:
-* Measures soil dielectric (volumetric water content), electrical conductivity, temperature
+* Measures Particulate Matter 1/2.5/5/10, volatile organic compounds, and nitrogen oxides
 * Measures air temperature and humidity
-* Measures infrared, full spectrum, and visible light
 * Saves data to SD
 * Onboard RTC and power switching relays for power savings
+* Cellular LTE access to upload data to the MongoDB server
 * WiFi access to upload data to MongoDB server
+
 
 
 ## Current Draw Test
