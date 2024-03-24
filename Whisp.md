@@ -51,7 +51,7 @@ nto musical, visual, and other artistic representations of the environment.
 ## Hardware Description
 **Version 1**
 \
-The Pelican case has three holes drilled on the side to accommodate for the PG7 cable glands and waterproof cable set. This allows for the [SHT30](https://www.adafruit.com/product/4099) and [GS3](http://library.metergroup.com/Manuals/20429_GS3_Web.pdf) sensor to be swapped out easily. Inside the case, a custom 3D printed base plate holds the Featherwing doubler, LTE cellular board,  and batteries securely in place. A Feather M0 WiFi and [Hypnos](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos) v3.3 board are used to store data collected by a particulate matter sensor (SEN55) and temperature & humidity sensor (SHT30). The v3.3 Hypnos board turns peripherals on and off to preserve power, wake up at intervals using the embedded DS3231 RTC, transmit data via cellular LTE and store data onboard a microSD card.
+The Pelican case has three holes drilled on the side to accommodate for the PG7 cable glands and waterproof cable set. This allows for the [SHT30](https://www.adafruit.com/product/4099) and [GS3](http://library.metergroup.com/Manuals/20429_GS3_Web.pdf) sensor to be swapped out easily. Inside the case, a custom 3D printed base plate holds the Featherwing doubler, LTE cellular board,  and batteries securely in place. A Feather M0 WiFi and [Hypnos](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos) v3.3 board are used to store data collected by a particulate matter sensor (SEN55) and temperature & humidity sensor (SHT30). The v3.3 Hypnos board turns peripherals on and off to preserve power, wake up at intervals using the embedded DS3231 RTC, transmit data via cellular LTE and store data onboard a microSD card. In order to enable 4G capabilities the use of components such as the [SARA-R4 4G board](https://www.sparkfun.com/products/14997) for 4G cellular connectivity, solar charger and 6 Watt solar panel is implemented. 
 
 <p align="center">
 <img width="361" alt="Whisp v0 brd Picture" src="https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/assets/105105069/7bdb389b-5b91-42b9-ae72-26ed21451b91">
@@ -63,31 +63,17 @@ The Pelican case has three holes drilled on the side to accommodate for the PG7 
 Figure 1: Whisp v1 PCB with footprints for analog, digital, I2C, and other serial sensors
 </p>
 
- Other I2C and SDI12 sensors may also be connected as long as there is relevant code to handle requesting data on the Feather M0. There are footprints for other components included on the PCB for future utility including a push button, audio jack, and 3-pin JST receptacles for analog signals. These are not used in this version of the project.
+ Other I2C sensors may also be connected as long as there is relevant code to handle requesting data on the Feather M0.
 
 
 
-**Version 2**
-\
-With the next iteration of WeatherChimes, the use of components such as the [SARA-R4 4G board](https://www.sparkfun.com/products/14997) for 4G cellular connectivity, solar charger and 6 Watt solar panel is implemented.
 
 <p>&nbsp;</p>
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/86391366/211128052-06c3cc1f-2016-45e7-a550-5e60b2416697.png" width="400" >
   <img src="https://user-images.githubusercontent.com/86391366/196842799-3aeaa9b8-f0f1-409d-9717-922774ac002a.png" width="400" > 
 </p>
 <p align="center">
 Figure 2: WeatherChimes PCB with footprints for solar charger, pressure sensor and LTE board / Fully built WeatherChimes device 
-<p>
-
-**Version 3**
-\
-The size of the PCB was changed, with the solar charger footprint integrated directly on the PCB. By consolidating the size of our PCB, the Pelican 1050 can be used instead of the Pelican 1060. Screw terminals replaced the JST connectors for better mechanical reliability. 
-<p>&nbsp;</p>
-<p align="center">
-<img src="https://github.com/OPEnSLab-OSU/Loom-V4/assets/86391366/5beb038d-7474-45c2-969a-5cfec3323bfb.png" width = "400">
-</p>
-
 
 ## Electronics
 
