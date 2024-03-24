@@ -41,11 +41,7 @@ Each *Whisp* can measure Particulate Matter 10.0|4.0|2.5|1.0, Volatile Organic C
 The integration of particulate matter data into a centralized cloud database by the Whisp unit enables the aggregation and analysis of air quality data on a broader scale. By centralizing this data, researchers can more effectively identify trends and patterns in air quality over time. This approach not only facilitates the detection of emerging environmental trends but also enhances the understanding of the impact of various factors on air quality.
 
 \
-The Whisp device produced at the OPEnS Lab aims to collect environmental data. Data is streamed in real time via a local server to MongoDB, an online database. Computer applications can subscribe to these data stream feeds and translate i
-
-nto musical, visual, and other artistic representations of the environment. 
-
-
+The Whisp device produced at the OPEnS Lab aims to collect environmental data. Data is streamed in real time via a local server to MongoDB, an online database. Computer applications can subscribe to these data stream feeds and data analysis can be conducted based 
 
 
 ## Hardware Description
