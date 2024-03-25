@@ -73,6 +73,8 @@ Figure 2: Fully built Whisp device
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/86391366/210273450-46d1da98-d1b9-467a-98f1-c0fd3ebece9b.PNG" width = "400">
+<img width="500" alt="image" src="https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/assets/105105069/00871e87-b122-4b99-ac3b-c0f6e6f89bd9">
+
 <p>
 
 <p align = "center">
