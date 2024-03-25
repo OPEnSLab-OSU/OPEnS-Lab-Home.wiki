@@ -63,7 +63,7 @@ Figure 1: Whisp v1 PCB with footprints for analog, digital, I2C, and other seria
 
 <p>&nbsp;</p>
 <p align="center">
-  <img src="https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/assets/105105069/f0d42f72-34d2-4a11-b81a-b97e0d22e1aa" width="400" > 
+  <img src="https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/assets/105105069/f0d42f72-34d2-4a11-b81a-b97e0d22e1aa" width="600" > 
 
 </p>
 <p align="center">
