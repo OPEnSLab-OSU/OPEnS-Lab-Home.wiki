@@ -123,7 +123,8 @@ MQTT brokers work by utilizing a publish/subscribe paradigm, this paradigm works
 
 * [Power Budget](https://docs.google.com/spreadsheets/d/1JvEoA3bKAHnuwdlADwK3NVbHGGMLVKzisJuQMVjQb0Y/edit?usp=sharing)
 
-* [PCB v2.6 Files](https://drive.google.com/drive/u/1/folders/1z8xhNTEyYCRwclVFDMOIhYSsXmt_TG_Y)
+* [Whisp PCB v0.zip](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/files/14748869/Whisp.PCB.v0.zip)
+
 
 * [Loom4Max Repository](https://github.com/udellc/Loom4)
 
