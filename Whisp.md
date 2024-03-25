@@ -126,14 +126,12 @@ MQTT brokers work by utilizing a publish/subscribe paradigm, this paradigm works
 * [Whisp PCB v0.zip](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/files/14748869/Whisp.PCB.v0.zip)
 
 
-* [Loom4Max Repository](https://github.com/udellc/Loom4)
-
+* [Loom V4 Repository](https://github.com/OPEnSLab-OSU/Loom-V4)
 
 
 ## Tutorials
 
 *  [MongoDB manual](https://docs.mongodb.com/manual/)
 
-*  [Max](https://cycling74.com/products/max)
 
 
