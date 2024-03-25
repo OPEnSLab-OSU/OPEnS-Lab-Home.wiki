@@ -111,19 +111,14 @@ MQTT brokers work by utilizing a publish/subscribe paradigm, this paradigm works
 
 
 ## Resource List
-* [HardwareX Article](https://www.sciencedirect.com/science/article/pii/S2468067223000093)
 
-* [Bill of Materials](https://docs.google.com/spreadsheets/d/1MVfcaWf-ngQtx6M30O72baVwdPBAdmcui0FpqLowZek/edit#gid=808282285)
+* [Bill of Materials] https://docs.google.com/spreadsheets/d/13oa5u93MhcqooUcmy1VRU9iUPKT63fNZ0G9CzINLz3U/edit?usp=sharing
 
 * [Parts/Component Inventory](https://docs.google.com/spreadsheets/d/1999-wx8rNSv8NlW3qBlyQJq_wSDkVzyCC59rTPeyobA/edit#gid=0)
 
 * [Build Guide](https://docs.google.com/document/d/1GEz6TniiCkyVJEQ1pW2CY4VUsa4j7f_cYcETQBzS96c/edit?usp=sharing)
 
-* [Power Budget](https://docs.google.com/spreadsheets/d/1JvEoA3bKAHnuwdlADwK3NVbHGGMLVKzisJuQMVjQb0Y/edit?usp=sharing)
-
-* [PCB v2.6 Files](https://drive.google.com/drive/u/1/folders/1z8xhNTEyYCRwclVFDMOIhYSsXmt_TG_Y)
-
-* [Audio Files](https://drive.google.com/drive/folders/1hzXO7Sh4tXNVu2spRAyJIuAItRm4qF3K?usp=share_link)
+* [Whisp PCB v0.zip](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/files/14747484/Whisp_PCB_v03_25_2024_v0.zip)
 
 * [Loom4Max Repository](https://github.com/udellc/Loom4Max)
 
@@ -133,8 +128,7 @@ MQTT brokers work by utilizing a publish/subscribe paradigm, this paradigm works
 
 *  [MongoDB manual](https://docs.mongodb.com/manual/)
 
-*  [Max](https://cycling74.com/products/max)
 
 ## References
-[1]  Polli, Andrea. "Atmospherics/Weather Works : A Spatialized Meteorological Data Sonification Project." Leonardo, vol. 38 no. 1, 2005, Project MUSE
+
 
