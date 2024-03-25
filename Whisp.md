@@ -100,9 +100,7 @@ The Chime device draws 107.5 mA when initializing and 108.9 mA during WiFi. It s
 
 Each sample cycle is triggered by RTC alarm to wake from a low-power sleep mode, the Feather M0 requests data from each of the sensors with the Loom Measure code and formats the data according to each logging platform: comma separated for local storage on microSD and JSON for telemetry. After all sensor information has been collected and formatted, the Feather will initiate a message over WiFi to a remote MQTT (Message Queueing Telemetry Transport) broker which is being run on an OSU server. 
 
-<p align="center">
-<img width="282" alt="image" src="https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/assets/105105069/8f8d1924-2f08-42cd-b0ee-842b4d074a74" width="800">
-<p>
+<img src="https://user-images.githubusercontent.com/86391366/197929365-be600fcc-4041-4b7c-9415-00b3615b0d02.png" width="800">
 
 <p align = "center">
 Figure 4: Data-flow handling chart
