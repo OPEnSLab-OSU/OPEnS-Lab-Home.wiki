@@ -72,7 +72,6 @@ Figure 2: Fully built Whisp device
 ## Electronics
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/86391366/210273450-46d1da98-d1b9-467a-98f1-c0fd3ebece9b.PNG" width = "400">
 <img width="500" alt="image" src="https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/assets/105105069/00871e87-b122-4b99-ac3b-c0f6e6f89bd9">
 
 <p>
@@ -112,7 +111,6 @@ MQTT brokers work by utilizing a publish/subscribe paradigm, this paradigm works
 
 
 ## Resource List
-* [HardwareX Article](https://www.sciencedirect.com/science/article/pii/S2468067223000093)
 
 * [Bill of Materials](https://docs.google.com/spreadsheets/d/1MVfcaWf-ngQtx6M30O72baVwdPBAdmcui0FpqLowZek/edit#gid=808282285)
 
@@ -124,9 +122,7 @@ MQTT brokers work by utilizing a publish/subscribe paradigm, this paradigm works
 
 * [PCB v2.6 Files](https://drive.google.com/drive/u/1/folders/1z8xhNTEyYCRwclVFDMOIhYSsXmt_TG_Y)
 
-* [Audio Files](https://drive.google.com/drive/folders/1hzXO7Sh4tXNVu2spRAyJIuAItRm4qF3K?usp=share_link)
-
-* [Loom4Max Repository](https://github.com/udellc/Loom4Max)
+* [Loom4Max Repository](https://github.com/udellc/Loom4)
 
 
 
@@ -136,6 +132,4 @@ MQTT brokers work by utilizing a publish/subscribe paradigm, this paradigm works
 
 *  [Max](https://cycling74.com/products/max)
 
-## References
-[1]  Polli, Andrea. "Atmospherics/Weather Works : A Spatialized Meteorological Data Sonification Project." Leonardo, vol. 38 no. 1, 2005, Project MUSE
 
