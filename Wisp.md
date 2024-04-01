@@ -32,7 +32,7 @@ Whisp is an open-source air quality monitoring system, low-cost hardware and sof
 | 6 Watt Solar Panel|        |||||||
 | Data Collection Frequency | |  | | ||5| Minutes|
 | Battery life (Up to 3 10050 mAh batteries)	|  |  |||| 25 | Days|
-| Project Cost |  |  |  |||<800 | $|
+| Project Cost |  |  |  |||<500 | $|
 | Logs Data to SD |  |  | | ||Time | date/hour/min |	
 | SD and USB are easily accessible |		
 
