@@ -60,9 +60,10 @@ Photo: Rain Collector: The siphon draws water from 20 mm above the floor of the 
 The Evaporometer circuit consists of a 2 kg load cell, a custom PCB, analog to digital converter - ADS1232, feather MO microcontroller, Hypnos board for logging data to SD and sleep function, solar panel, 5V solar manager, and the battery to power the circuit. The load cell measures the weight of the rain collection container at 5 minute interval to measure rainfall and evaporation, and store the data into SD.  
 
 <p align="center">
-<img width = "750" src = "https://github.com/garysekhon09/Images/blob/main/Evaporometer-Schematic-2.png">
+<img width = "750" src = "https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/assets/118778784/7f3c6d88-7947-4ec0-bdee-e41db906080c">
 <p align = "left">
-Photo: Schematic of Evaporometer Circuit  
+Photo: Schematic of Evaporometer Circuit
+
 
 ## Field Test Measurements  
 **_The Evaporometer circuit measures the weight increases due to rainfall and weight loss due to evaporation with respect to time as shown in figures below:_**  
