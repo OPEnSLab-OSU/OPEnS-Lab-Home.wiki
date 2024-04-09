@@ -69,7 +69,10 @@ Photo: Schematic of Evaporometer Circuit
 **_The Evaporometer circuit measures the weight increases due to rainfall and weight loss due to evaporation with respect to time as shown in figures below:_**  
 <p align="center">
 <img width = "750" src = "https://github.com/garysekhon09/Images/blob/main/Evaporometer%20rainfall%20and%20evapo%20measurement.png">    
- 
+
+
+
+
 <p align="center">
 <img width = "1000" src = "https://github.com/garysekhon09/Images/blob/main/Rainfall%20and%20Siphon-new.drawio.png">   
 
