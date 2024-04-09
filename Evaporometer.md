@@ -1,7 +1,12 @@
 # Evaporometer | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Evaporometer-updates) | [Github](https://github.com/OPEnSLab-OSU/Evaporometer)
 
-**Electrical**: Gurpreet Singh
-**Mechanical**: Colin Hale-Brown, Emily Pannell
+**Electrical:** Evan Hockert
+
+**Mechanical:** Dylan Nguyen
+
+**Data Processing:** Marat Muzafffarov
+
+**Past Team Members** Gurpreet Singh, Colin Hale-Brown, Emily Pannell
 
 # Overview  
 **The Evaporometer: a rain gauge that is** 
