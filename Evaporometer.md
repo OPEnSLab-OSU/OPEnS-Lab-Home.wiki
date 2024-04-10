@@ -67,12 +67,19 @@ Photo: Schematic of Evaporometer Circuit
 # SDI-12 Functionality
 Evaporometer has the option to interface with dataloggers using SDI-12.
 
-Implementation [here](https://github.com/OPEnSLab-OSU/Evaporometer/blob/master/field_code/sdi12slave.ino)
+Software implementation [here](https://github.com/OPEnSLab-OSU/Evaporometer/blob/master/field_code/sdi12slave.ino)
 
-Using this feature gives the option to use power from the datalogger, but requires a logic level shifter from 5v (SDI-12) to 3.3v (Feather GPIO)
+Using this feature requires a logic level shifter from 5v (SDI-12) to 3.3v (Feather GPIO)
+
+<p align="center">
+<img width = "700" src = "https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/assets/118778784/0303ce00-63db-48c2-bd7a-083f997f1625">
+
+Photo: SDI-12 Compatable Circuit
 
 <p align="center">
 <img width = "500" src = "https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/assets/118778784/88ebd997-737f-4022-b018-acbcedf215bc">
+
+Photo: Evaporometer connected to SDI-12 bus from Stevens Water Steelhead Datalogger
 
 
 ## Field Test Measurements  
