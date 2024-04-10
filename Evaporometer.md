@@ -51,6 +51,14 @@ The Evaporometer's mechanical hardware includes a SLA 3D printed rain collection
 <p align = "left">
 Photo: Rain Collector: The siphon draws water from 20 mm above the floor of the container and initiates draining when the free water surface is 30 mm from the top of the container  
   
+### Windscreen (Underdevelopment)
+We are developing a screen around the rain collection bucket to minimize the wind effect on the weight measurment. The windscreen has been designed to allow the siphoning of water from the bucket.
+
+<p align="center">
+<img width = "500" src ="https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/assets/118778784/757890cd-7021-4f8b-880a-2a40e8bf51da">
+
+Photo: Windscreen prototype
+
 
     
 # Electronics
