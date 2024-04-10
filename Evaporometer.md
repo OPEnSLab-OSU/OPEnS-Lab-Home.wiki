@@ -32,8 +32,6 @@ At the OPEnS lab, we developed a modern low-cost, open-source load cell based ra
 <p align = "center">Photo: Evaporometer installed at Hyslop Farms for field testing  
 
 
-    
-## Description  
 ### Specifications  
 **Load Cell:** 0-2 Kg ± 0.03% (resolution: 0.001g)      
 **Temperature Sensor:** -40°C - 125°C ± 0.2°C (resolution: 0.001°C)  
@@ -44,7 +42,7 @@ At the OPEnS lab, we developed a modern low-cost, open-source load cell based ra
 _The Evaporometer resolves 0.1 mm of rainfall with stores water sufficient to supply 100 mm of evaporation._  
 _Using the siphon, we can measure unlimited depth with less than 5% error measuring rainfall rates to 40 mm/hr._ 
 
-## Mechanical Components
+# Mechanical Components
 
 The Evaporometer's mechanical hardware includes a SLA 3D printed rain collection container, a cut-to-size fiberglass rope "wick" that is housed within the rain collection container, a siphon that is included in the aforementioned container, spacers for mounting, and an electronics box for housing the circuitry components. The top container collects rain water, and the weight of that container is monitored by the load cell, which records the weight data over time. The siphon and wick help maintain the accuracy of the system by preventing overflows and debris collection respectively. The top container is mounted onto the load cell with is itself mounted to the electronics box. The whole system is deployed using a bracket mounting system that connects the electronics box to a 1 1/4" pipe.  
 
@@ -55,7 +53,7 @@ Photo: Rain Collector: The siphon draws water from 20 mm above the floor of the 
   
 
     
-## Electronics
+# Electronics
 
 The Evaporometer circuit consists of a 2 kg load cell, a custom PCB, analog to digital converter - ADS1232, feather MO microcontroller, Hypnos board for logging data to SD and sleep function, solar panel, 5V solar manager, and the battery to power the circuit. The load cell measures the weight of the rain collection container at 5 minute interval to measure rainfall and evaporation, and store the data into SD.  
 
@@ -64,12 +62,13 @@ The Evaporometer circuit consists of a 2 kg load cell, a custom PCB, analog to d
 <p align = "left">
 Photo: Schematic of Evaporometer Circuit
 
-# SDI-12 Functionality
+## SDI-12 Functionality
 Evaporometer has the option to interface with dataloggers using SDI-12.
 
 Software implementation [here](https://github.com/OPEnSLab-OSU/Evaporometer/blob/master/field_code/sdi12slave.ino)
 
-Using this feature requires a logic level shifter from 5v (SDI-12) to 3.3v (Feather GPIO)
+Using this feature requires a logic level shifter from 5v (SDI-12) to 3.3v (Feather GPIO).
+Also, using this feature allows for Evaporometer to be powered via the 12v line from the SDI-12 bus (not shown in image). We used a TRACO TSR1-2450 DC-DC Converter Switching Regulator to drop from 12v to 5v
 
 <p align="center">
 <img width = "700" src = "https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/assets/118778784/0303ce00-63db-48c2-bd7a-083f997f1625">
@@ -82,7 +81,7 @@ Photo: SDI-12 Compatable Circuit
 Photo: Evaporometer connected to SDI-12 bus from Stevens Water Steelhead Datalogger
 
 
-## Field Test Measurements  
+# Field Test Measurements  
 **_The Evaporometer circuit measures the weight increases due to rainfall and weight loss due to evaporation with respect to time as shown in figures below:_**  
 <p align="center">
 <img width = "500" src = "https://github.com/garysekhon09/Images/blob/main/Evaporometer%20rainfall%20and%20evapo%20measurement.png">    
