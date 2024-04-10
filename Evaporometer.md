@@ -4,7 +4,7 @@
 
 **Mechanical:** Dylan Nguyen
 
-**Data Processing:** Marat Muzafffarov
+**Data Processing:** Marat Muzaffarov
 
 **Past Team Members** Gurpreet Singh, Colin Hale-Brown, Emily Pannell
 
