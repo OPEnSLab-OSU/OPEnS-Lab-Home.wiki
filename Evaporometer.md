@@ -92,10 +92,9 @@ Photo: Evaporometer connected to SDI-12 bus from Stevens Water Steelhead Datalog
 # Field Test Measurements  
 **_The Evaporometer circuit measures the weight increases due to rainfall and weight loss due to evaporation with respect to time as shown in figures below:_**  
 <p align="center">
-<img width = "500" src = "https://github.com/garysekhon09/Images/blob/main/Evaporometer%20rainfall%20and%20evapo%20measurement.png">    
+<img width = "1000" src = "https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/assets/118778784/63681b0f-a235-4d70-beba-e804faf49b1f">    
 
-
-
+Photo: Recorded weight from Novemeber 2023
 
 <p align="center">
 <img width = "1000" src = "https://github.com/garysekhon09/Images/blob/main/Rainfall%20and%20Siphon-new.drawio.png">   
