@@ -22,6 +22,7 @@
 * [FloDar](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/FloDar)
 * [HyperRail](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/HyperRail)
 * [Hypnos](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos)
+* [Isotopic Sampler](//github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Isotopic Sampler)
 * [Lilypad](https://github.com/OPEnSLab-OSU/Lilypad/wiki)
 * [Loom](https://github.com/OPEnSLab-OSU/Loom-V4)
 * [Micro-Aggregating Sewer Sampler](https://github.com/OPEnSLab-OSU/Micro-aggregating_sewer_sampler)
