@@ -1,8 +1,12 @@
 # Project Name | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/update-template) | [Github](https://github.com/OPEnSLab-OSU/)
-Project Leads: Benjamin Howe and ___
+Current Project Leads: Cyrus Vania
+Previous Project Leads: Benjamin Howe
 
 ## Abstract
-_Context/Purpose: One to two sentences explaining why this project exists and what is significant about it. Do other hardware solutions exist? How does your project add to existing knowledge/hardware?
+_Context/Purpose: We aim to develop a collar that can conveniently dispense seeds in a known manner as a cow grazes. We hope to add additional technologies to help better understand how a cow's grazing impacts the dispersal of seeds. 
+
+
+One to two sentences explaining why this project exists and what is significant about it. Do other hardware solutions exist? How does your project add to existing knowledge/hardware?
 Major components: One to two sentences outlining the major components you used to create your system.
 Outcomes: Three to four sentences about what your system accomplishes._
 
