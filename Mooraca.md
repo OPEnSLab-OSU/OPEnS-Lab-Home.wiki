@@ -1,6 +1,6 @@
 # Project Name | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/update-template) | [Github](https://github.com/OPEnSLab-OSU/)
 Current Project Leads: Cyrus Vania
-_Previous Project Leads: Benjamin Howe
+Previous Project Leads: Benjamin Howe
 
 ## Abstract
 _Context/Purpose: We aim to develop a collar that can conveniently dispense seeds in a known manner as a cow grazes. We hope to add additional technologies to help better understand how a cow's grazing impacts the dispersal of seeds. 
