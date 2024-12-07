@@ -8,9 +8,9 @@ Previous Project Leads: Benjamin Howe
 Purpose: We aim to develop a collar that can conveniently dispense seeds in a manner known as a cow graze. We want to add additional technologies to help better understand how a cow's grazing impacts the dispersal of seeds. 
 
 Major components:
-- The Hopper: Holds and dispenses seeds. 
-- The Accelerometer: Measures the movement of the caddle. 
-- The Collar: Holds everything together. 
+- **The Hopper:** Holds and dispenses seeds. 
+- **The Accelerometer:** Measures the movement of the caddle. 
+- **The Collar:** Holds everything together. 
 
 
 Outcomes: 
