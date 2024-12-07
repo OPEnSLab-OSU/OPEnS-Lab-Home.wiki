@@ -5,12 +5,17 @@ Current Project Leads: Cyrus Vania
 Previous Project Leads: Benjamin Howe
 
 ## Abstract
-_Context/Purpose: We aim to develop a collar that can conveniently dispense seeds in a known manner as a cow grazes. We hope to add additional technologies to help better understand how a cow's grazing impacts the dispersal of seeds. 
+_Context/Purpose: We aim to develop a collar that can conveniently dispense seeds in a manner known as a cow graze. We want to add additional technologies to help better understand how a cow's grazing impacts the dispersal of seeds. 
 
+Major components:
+- The Dispenser: 
+- The Accelerometer: 
+- The Collar: 
+One to two sentences outlining the major components you used to create your system.
 
-One to two sentences explaining why this project exists and what is significant about it. Do other hardware solutions exist? How does your project add to existing knowledge/hardware?
-Major components: One to two sentences outlining the major components you used to create your system.
-Outcomes: Three to four sentences about what your system accomplishes._
+Outcomes: 
+The objective of the Passive Seeder project is to produce an effective method of seed spreading using livestock. This seeder should allow for seeds to be released as livestock roam but not spread during the animals resting periods. This design should be more efficient than current seed spreading methods and reduce manual labor needed for current seed spreading methods._
+a
 
 ## Keywords
 
