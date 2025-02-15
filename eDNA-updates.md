@@ -1,4 +1,24 @@
 ## eDNA - PolyWAG Updates
+### April 2024 - Alaska Expedition Update  
+Author: Marc Belinga
+
+Hendy and Mark traveled to Alaska for a week with two samplers. One sampler was left at the Chilkoot River during the trip while the other was used in different rivers every day. Overall, the trip was considered a success as an average of 600 ml of water was sampled, with the largest volume accuracy error being 13%.
+
+### Summer 2024 - Ethanol Replacement  
+Author: Marc Belinga
+
+Due to traveling restrictions, ethanol proved difficult to use and an alternative was sought. Longmire was chosen as its replacement.
+
+### January 2025 - Longmire Testing and Cross Contamination  
+Author: Marc Belinga
+
+After several months of testing, Longmire was found not to be a viable alternative because it left residue in the system, potentially leading to cross contamination. A subsequent test conducted with ethanol still revealed cross contamination, possibly due to the filter housing not being properly cleared of all Longmire residue from the previous sampling.
+
+### February 2025 - Tipping Bucket Implementation  
+Author: Marc Belinga
+
+The tipping bucket implementation was conducted successfully and performed well above the capabilities of the flowmeter, achieving an average margin of error of 3% when tracking volume. The team has now shifted focus to developing the mount that will secure it in place.
+
 ### Jan 2, 2021 - Un-expected wake up from sleep
 Author: Bao Nguyen
   * eDNA logic board will wake up with a gentle tap on the acrylic case
