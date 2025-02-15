@@ -11,6 +11,9 @@ The performance of the existing flowmeter in tracking water volume was suboptima
 **Solution:**  
 A tipping bucket system was implemented as an alternative, and it performed significantly better—achieving an average margin of error of just 3% in volume tracking. The next step is to develop and secure a mount that will ensure the system remains firmly in place during operation.
 
+</details>
+
+---------------------------------
 
 
 ### January 2025 - Longmire Testing and Cross Contamination: Problem and Solution  
@@ -38,6 +41,9 @@ Ethanol was initially used as the sampling reagent, but its usage became problem
 **Solution:**  
 To address these logistical challenges, Longmire was selected as an alternative. However, testing revealed that Longmire left residue in the system, leading to potential cross contamination. A follow-up test with ethanol confirmed the persistence of contamination, likely due to residual Longmire not being fully cleared from the filter housing. This situation has prompted a reassessment of our cleaning protocols.
 
+</details>
+
+---------------------------------
 ### Jan 2, 2021 - Un-expected wake up from sleep
 Author: Bao Nguyen
   * eDNA logic board will wake up with a gentle tap on the acrylic case
