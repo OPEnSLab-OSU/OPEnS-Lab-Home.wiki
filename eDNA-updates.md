@@ -28,6 +28,9 @@ After several months of field testing, it became apparent that Longmire was not 
 **Solution:**  
 The team conducted additional tests by reverting to ethanol; however, cross contamination issues persisted. The evidence suggests that residual Longmire remained in the filter housing from previous tests. This finding has led us to focus on revising our cleaning procedures to ensure complete removal of any residues and to maintain the integrity of the sampling system.
 
+</details>
+
+---------------------------------
 ### Summer 2024 - Ethanol Challenge: Problem and Solution  
 Author: Marc Belinga
  * Ethanol was found to be difficult to transport to Alaska 
