@@ -1,5 +1,30 @@
 ## eDNA - PolyWAG Updates
+### Summer 2024 - Ethanol Challenge: Problem and Solution  
+Author: Marc Belinga
 
+**Problem:**  
+Ethanol was initially used as the sampling reagent, but its usage became problematic due to travel restrictions that hindered its transport and deployment in the field.
+
+**Solution:**  
+To address these logistical challenges, Longmire was selected as an alternative. However, testing revealed that Longmire left residue in the system, leading to potential cross contamination. A follow-up test with ethanol confirmed the persistence of contamination, likely due to residual Longmire not being fully cleared from the filter housing. This situation has prompted a reassessment of our cleaning protocols.
+
+### January 2025 - Longmire Testing and Cross Contamination: Problem and Solution  
+Author: Marc Belinga
+
+**Problem:**  
+After several months of field testing, it became apparent that Longmire was not a viable alternative because it left residue in the system, which posed a risk of cross contamination during water sampling.
+
+**Solution:**  
+The team conducted additional tests by reverting to ethanol; however, cross contamination issues persisted. The evidence suggests that residual Longmire remained in the filter housing from previous tests. This finding has led us to focus on revising our cleaning procedures to ensure complete removal of any residues and to maintain the integrity of the sampling system.
+
+### February 2025 - Tipping Bucket Implementation: Problem and Solution  
+Author: Marc Belinga
+
+**Problem:**  
+The performance of the existing flowmeter in tracking water volume was suboptimal, which affected the accuracy of the sample measurements.
+
+**Solution:**  
+A tipping bucket system was implemented as an alternative, and it performed significantly better—achieving an average margin of error of just 3% in volume tracking. The next step is to develop and secure a mount that will ensure the system remains firmly in place during operation.
 
 ### Jan 2, 2021 - Un-expected wake up from sleep
 Author: Bao Nguyen
