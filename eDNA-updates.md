@@ -1,6 +1,9 @@
 ## eDNA - PolyWAG Updates
 ### February 2025 - Tipping Bucket Implementation: Problem and Solution  
 Author: Marc Belinga
+ * The flowmeter provided inconsistent volume measurements 
+<details>
+<summary>Show More</summary>
 
 **Problem:**  
 The performance of the existing flowmeter in tracking water volume was suboptimal, which affected the accuracy of the sample measurements.
@@ -12,6 +15,9 @@ A tipping bucket system was implemented as an alternative, and it performed sign
 
 ### January 2025 - Longmire Testing and Cross Contamination: Problem and Solution  
 Author: Marc Belinga
+ * Leftover longmire possibly created cross contamination issues
+<details>
+<summary>Show More</summary>
 
 **Problem:**  
 After several months of field testing, it became apparent that Longmire was not a viable alternative because it left residue in the system, which posed a risk of cross contamination during water sampling.
@@ -21,6 +27,10 @@ The team conducted additional tests by reverting to ethanol; however, cross cont
 
 ### Summer 2024 - Ethanol Challenge: Problem and Solution  
 Author: Marc Belinga
+ * Ethanol was found to be difficult to transport to Alaska 
+<details>
+<summary>Show More</summary>
+
 
 **Problem:**  
 Ethanol was initially used as the sampling reagent, but its usage became problematic due to travel restrictions that hindered its transport and deployment in the field.
