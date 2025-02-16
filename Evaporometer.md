@@ -2,7 +2,7 @@
 
 **Electrical:** Evan Hockert
 
-**Mechanical:** Dylan Nguyen
+**Mechanical:** Dylan Nguyen, Zahra Vania
 
 **Data Processing:** Marat Muzaffarov
 
