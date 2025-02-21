@@ -91,18 +91,23 @@ Photo: Evaporometer connected to SDI-12 bus from Stevens Water Steelhead Datalog
 
 # Field Test Measurements  
 ## Raw Measurements ##
-**_The Evaporometer circuit measures the weight increases due to rainfall and weight loss due to evaporation with respect to time as shown in figures below:_**  
+**_The Evaporometer circuit measures the weight increases due to rainfall and weight loss due to evaporation with respect to time as shown in figure below:_**  
 
 <p align="center">
-<img width="1091" alt="Screenshot 2025-02-21 at 2 51 36 PM" src="https://github.com/user-attachments/assets/326690bf-3e22-4836-97da-386e52dbfceb" />
+<img width="600" alt="Screenshot 2025-02-21 at 2 51 36 PM" src="https://github.com/user-attachments/assets/326690bf-3e22-4836-97da-386e52dbfceb" />
 
-Photo: Recorded weight from Novemeber 2023
+Photo: Recorded weight from August to September 2023
+
+Looking at the graph, there are clear rises and falls due to rainfall and evaporation respectively, but when gathering specific values, the noise in the data causes inaccurate values. To try and reduce the noise, we started with BoxCar Mean Filtering.
+
+**_The weight vs time plot after using the BoxCar Mean Filtering method to reduce the noise:_**
 
 <p align="center">
-<img width = "1000" src = "https://github.com/garysekhon09/Images/blob/main/Rainfall%20and%20Siphon-new.drawio.png">   
+<img width="600" alt="Screenshot 2025-02-21 at 3 02 49 PM" src="https://github.com/user-attachments/assets/326e7737-9168-4746-a5d3-57f042e3fe2f" />
 
-<p align="center">
-<img width = "1000" src = "https://github.com/garysekhon09/Images/blob/main/Evaporation_Recording.png">
+Photo: Recorded weight from August, with varying windows for the BoxCar Mean Filtering
+
+By using the BoxCar Method, the noise was indeed reduced, but we still observed slow up and down movements. Additionally, the window size required to reduce noise to the desired level was 1 hour or larger, but this would cause a significant amount of data to be lost, removing the clarity that we want from the Evaporometer. Due to this, we switched to a Median Filtering Method.
 
 ## Additional Logistics
 * [Bill of Materials (as of Feb 9 2022)](https://drive.google.com/file/d/1qqxeediT1JQ7vCGW1PmmkrOZFrVzvSZM/view?usp=sharing)
