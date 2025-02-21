@@ -90,7 +90,6 @@ Photo: Evaporometer connected to SDI-12 bus from Stevens Water Steelhead Datalog
 
 
 # Field Test Measurements  
-## Raw Measurements ##
 **_The Evaporometer circuit measures the weight increases due to rainfall and weight loss due to evaporation with respect to time as shown in figure below:_**  
 
 <p align="center">
@@ -108,6 +107,18 @@ Looking at the graph, there are clear rises and falls due to rainfall and evapor
 Photo: Recorded weight from August, with varying windows for the BoxCar Mean Filtering
 
 By using the BoxCar Method, the noise was indeed reduced, but we still observed slow up and down movements. Additionally, the window size required to reduce noise to the desired level was 1 hour or larger, but this would cause a significant amount of data to be lost, removing the clarity that we want from the Evaporometer. Due to this, we switched to a Median Filtering Method.
+
+**_The weight vs time plot after using Median Filtering method to reduce the noise:_**
+
+<p align="center">
+<img width="600" alt="Screenshot 2025-02-21 at 3 21 08 PM" src="https://github.com/user-attachments/assets/006b5e9f-8e32-450d-b0f4-8b0ae942d028" />
+
+Photo: Recorded weight from August, with varying windows for the Median Filtering
+
+Once again we saw reductions in noise, but we still had the same issues as before. Increasing the size of the window would have helped stabilize the measurements, but once again we would face issues with data being lost in the process. Instead, we decided to tackle the noise directly and try to understand where it was coming from. The first idea was wind.
+
+**_The weight vs time, as well as wind speed measurements for that time period:_**
+
 
 ## Additional Logistics
 * [Bill of Materials (as of Feb 9 2022)](https://drive.google.com/file/d/1qqxeediT1JQ7vCGW1PmmkrOZFrVzvSZM/view?usp=sharing)
