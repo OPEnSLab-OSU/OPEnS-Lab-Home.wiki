@@ -1,14 +1,14 @@
 # Dendrometer | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Dendrometer-Updates) | [Github](https://github.com/OPEnSLab-OSU/Dendrometer)
 
-Recommended Due Date for 2024 Season orders: **February 14 2024**
+Recommended Due Date for 2026 Growing Season orders: **February 14 2026**
 
 ***Changes are actively being made, check updates for current progress***
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5126776.svg)](https://doi.org/10.5281/zenodo.5126776)
 
-Project Lead: **Nicholas Le** - leni@oregonstate.edu
+Project Lead: **Nicholas Le** (Electrical) - leni@oregonstate.edu
 
-Project Members:   **Lars Rasmussen** - rasmusla@oregonstate.edu
+Project Members:   **Lars Rasmussen** (Mechanical) - rasmusla@oregonstate.edu
 
 ## Overview of Novel Linear Magnetic Sensor Design
 
@@ -20,7 +20,7 @@ Project Members:   **Lars Rasmussen** - rasmusla@oregonstate.edu
 
 As agricultural demand for freshwater escalates amid climate change, optimizing irrigation management is paramount for resource efficiency and sustainability. Soil water deficits adversely affect crop yield and quality by impeding plant growth and development. Dendrometers, which measure stem diameter fluctuations, offer potential improvements in irrigation management for high-value woody perennial crops by correlating these fluctuations with traditional water stress metrics. However, traditional methods face precision challenges due to mechanical hysteresis and thermal expansion. 
 
-The OPEnS Lab addresses these issues with a high-precision dendrometer utilizing zero-thermal expansion carbon fiber, a frictionless spring tensioning approach, and a linear magnetic encoder, achieving up to 0.5-micron resolution. Thermal fluctuations are minimized to less than 1 micron over diurnal swings of 25°C. Depending on the build quantity, the device costs between $225 and $450 per unit, with assembly taking 4 to 6 hours. The dendrometers, equipped with LoRa and WiFi telemetry under evaluation, can operate for over two years on battery power without solar charging. Mass deployment promises a continuous record of water stress-induced stem dimension changes, enhancing decision support for irrigation management. 
+The OPEnS Lab addresses these issues with a high-precision dendrometer utilizing zero-thermal expansion carbon fiber, a frictionless spring tensioning approach, and a linear magnetic encoder, achieving up to 0.5-micron resolution. Thermal fluctuations are minimized to less than 1 micron over diurnal swings of 25°C. Depending on the build quantity, the device costs between $250 and $600 per unit, with assembly taking 4 to 6 hours. The dendrometers, equipped with LoRa and WiFi telemetry under evaluation, can operate for over two years on battery power without solar charging. Mass deployment promises a continuous record of water stress-induced stem dimension changes, enhancing decision support for irrigation management. 
 
 In the 2024 growing season, these dendrometers are being tested on various crops, including blueberries at Lewis-Brown Farm, hazelnut trees at the North Willamette Research and Extension Center, and cacao trees at Biosphere 2. New designs used in 2024 informed by ongoing research accommodate larger plant stem sizes with larger wishbones and stability by using 3 springs between the wishbone and frame. This innovative approach integrates advanced field sensing, data management, and decision-support systems, contributing to the sustainability transitions of the agricultural sector.
 
