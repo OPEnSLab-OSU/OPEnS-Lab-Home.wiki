@@ -89,6 +89,23 @@ Another essential advantage of the OPEnS Dendrometer is the frictionless mechani
 The Slider on the dendrometer is removable and can be adjusted for use on stems 25-50mm in diameter. This part of the dendrometer is held against the vine by tension from the spring; as the stem expands and contracts throughout the day, the spring allows the Slider to move with the vine growth. This creates linear motion for the Wishbone, while the Frame remains stationary against the vine. Hence, the magnet, which lies on the underside of the Wishbone, moves back and forth while the AS5311 sensor is held in place by the Frame. The linear movement of the magnet relative to the sensor enables micrometer diurnal fluctuations in stem diameter to be tracked.
 
 ## Outcomes
+### Deployment at Biosphere 2
+<details>
+<summary>Show More</summary>
+
+
+![biosphere1data](https://github.com/user-attachments/assets/303684db-c4c2-47e3-b2e6-36c44e513ba1)
+
+
+Figure 1: Plot of Dendrometer displacement (orange) and VPD (blue) of a cacao tree located at Biosphere 2 from July 12 to July 31 2024. Packets represent measurements taken every 15 minutes.
+
+![IMG_8544](https://github.com/user-attachments/assets/c453ef03-c278-4c58-ac45-9599d8689001)
+
+Figure 2: Dendrometer deployed on a cacao tree at Biosphere 2
+
+
+</details>
+
 ### Deployment at Southern Oregon Research and Extension Center (June-October 2023)
 <details>
 <summary>Show More</summary>
