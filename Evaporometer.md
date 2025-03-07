@@ -56,19 +56,19 @@ We are developing a screen around the rain collection bucket to minimize the win
 
 <p align="center">
 <img width = "500" src ="https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/assets/118778784/757890cd-7021-4f8b-880a-2a40e8bf51da">
-
+<p align="center">
 Photo: Windscreen prototype
 
 
     
 # Electronics
 
-The Evaporometer circuit consists of a 2 kg load cell, a custom PCB, analog to digital converter - ADS1232, feather MO microcontroller, Hypnos board for logging data to SD and sleep function, solar panel, 5V solar manager, and the battery to power the circuit. The load cell measures the weight of the rain collection container at 5 minute interval to measure rainfall and evaporation, and store the data into SD.  
+The Evaporometer circuit consists of a 2 kg load cell, ADS1232 24-bit analog to digital converter, Feather MO microcontroller, Hypnos board for logging data to SD and sleep function, solar panel, 5V solar manager, and the battery to power the circuit. The load cell measures the weight of the rain collection container at 5 minute interval to measure rainfall and evaporation, and store the data into SD.
 
 <p align="center">
-<img width = "750" src = "https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/assets/118778784/7f3c6d88-7947-4ec0-bdee-e41db906080c">
-<p align = "left">
-Photo: Schematic of Evaporometer Circuit
+<img width = "700" src = "https://github.com/user-attachments/assets/763b71b1-6600-47e7-8acf-8a7fd3f21cbe">
+<p align="center">
+Photo: ADC, Loadcell, and Voltage Regulation
 
 ## SDI-12 Functionality
 Evaporometer has the option to interface with dataloggers using SDI-12.
@@ -81,11 +81,12 @@ Also, using this feature allows for Evaporometer to be powered via the 12v line 
 <p align="center">
 <img width = "700" src = "https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/assets/118778784/0303ce00-63db-48c2-bd7a-083f997f1625">
 
+
 Photo: SDI-12 Compatable Circuit
 
 <p align="center">
 <img width = "500" src = "https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/assets/118778784/88ebd997-737f-4022-b018-acbcedf215bc">
-
+<p align="center">
 Photo: Evaporometer connected to SDI-12 bus from Stevens Water Steelhead Datalogger
 
 
