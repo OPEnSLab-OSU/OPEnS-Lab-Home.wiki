@@ -63,12 +63,18 @@ Photo: Windscreen prototype
     
 # Electronics
 
+## Electronics Overview:
 The Evaporometer circuit consists of a 2 kg load cell, ADS1232 24-bit analog to digital converter, Feather MO microcontroller, Hypnos board for logging data to SD and sleep function, solar panel, 5V solar manager, and the battery to power the circuit. The load cell measures the weight of the rain collection container at 5 minute interval to measure rainfall and evaporation, and store the data into SD.
 
 <p align="center">
 <img width = "700" src = "https://github.com/user-attachments/assets/763b71b1-6600-47e7-8acf-8a7fd3f21cbe">
 <p align="center">
 Photo: ADC, Loadcell, and Voltage Regulation
+
+<p align="center">
+<img width = "700" src = "https://github.com/user-attachments/assets/9b6be6b5-0b0f-4c0b-8e90-def524d56e20">
+<p align="center">
+Photo: Solar Charger and Power Managment
 
 ## SDI-12 Functionality
 Evaporometer has the option to interface with dataloggers using SDI-12.
@@ -79,10 +85,9 @@ Using this feature requires a logic level shifter from 5v (SDI-12) to 3.3v (Feat
 Also, using this feature allows for Evaporometer to be powered via the 12v line from the SDI-12 bus (not shown in image). We used a TRACO TSR1-2450 DC-DC Converter Switching Regulator to drop from 12v to 5v
 
 <p align="center">
-<img width = "700" src = "https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/assets/118778784/0303ce00-63db-48c2-bd7a-083f997f1625">
-
-
-Photo: SDI-12 Compatable Circuit
+<img width = "700" src = "https://github.com/user-attachments/assets/d4e8d1b2-5338-4209-a1ce-9947dc1e1b55">
+<p align="center">
+Photo: SDI-12 Interface
 
 <p align="center">
 <img width = "500" src = "https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/assets/118778784/88ebd997-737f-4022-b018-acbcedf215bc">
