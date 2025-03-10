@@ -1,4 +1,19 @@
 ## eDNA - PolyWAG Updates
+### March 2025 - Switching from Ascorbic Acid to Hydrogen Peroxide in Hyperflush: Problem and Potential Solution  
+Author: Jack Jordan
+ * Ascorbic acid is expensive and difficult to source, but hydrogen peroxide may be a viable alternative  
+<details>
+<summary>Show More</summary>
+
+**Problem:**  
+The ascorbic acid used to neutralize the bleach in hyperfush is expensive and not always readily available. Using hydrogen peroxide instead may be viable, but we need to check compatibility with sampler components.
+
+**Potential Solution:**  
+We researched the effect of hydrogen peroxide on the sampler components that it would contact. For polyethylene (thin and thick-walled tubing), one data sheet claims that functionality would not be impaired while another claims limited resistance, meaning slightly reduced tensile strength at yield and elongation at break. Silicone (tubing inside the pump) has good compatibility with hydrogen peroxide as long as it's not soaked in it for a prolonged period. Stainless steel and other metals and plastics have decent compatibility with it. Overall, it seems like hydrogen peroxide will work well with the mechanical components of the sampler, but we are waiting to get cross contamination tests with it back to confirm its viability.
+
+</details>
+
+---------------------------------
 ### February 2025 - Tipping Bucket Implementation: Problem and Solution  
 Author: Marc Belinga
  * The flowmeter provided inconsistent volume measurements 
