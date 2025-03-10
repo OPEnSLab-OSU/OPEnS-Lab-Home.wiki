@@ -1,5 +1,5 @@
 ## eDNA - PolyWAG Updates
-### March 2025 - Switching from Ascorbic Acid to Hydrogen Peroxide in Hyperflush: Problem and Potential Solution  
+### March 2025 - Switching from Ascorbic Acid to Hydrogen Peroxide in Hyperflush
 Author: Jack Jordan
  * Ascorbic acid is expensive and difficult to source, but hydrogen peroxide may be a viable alternative  
 <details>
