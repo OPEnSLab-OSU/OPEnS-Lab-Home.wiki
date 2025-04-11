@@ -76,6 +76,11 @@ Photo: ADC, Loadcell, and Voltage Regulation
 <p align="center">
 Photo: Solar Charger and Power Managment
 
+## Power Consumption
+Power consumption of one measurment cycle is as follows
+20mA for 10 seconds (measurement preiod)
+6mA  for 20 seconds + (sleep period, configurable)
+
 ## SDI-12 Functionality
 Evaporometer has the option to interface with dataloggers using SDI-12.
 
@@ -129,7 +134,6 @@ Once again we saw reductions in noise, but we still had the same issues as befor
 ## Additional Logistics
 * [Bill of Materials (as of Feb 9 2022)](https://drive.google.com/file/d/1qqxeediT1JQ7vCGW1PmmkrOZFrVzvSZM/view?usp=sharing)
 * Inventory (Work in Progress)
-* Power Budget (Work in Progress)
 
 # Future
 Our current goal is to validate the nosie reducing ability of the windscreen.
