@@ -77,9 +77,9 @@ Photo: ADC, Loadcell, and Voltage Regulation
 Photo: Solar Charger and Power Managment
 
 ## Power Consumption
-Power consumption of one measurment cycle is as follows
-20mA for 10 seconds (measurement preiod)
-6mA  for 20 seconds + (sleep period, configurable)
+Power consumption of one measurment cycle is as follows: <br />
+20mA for 10 seconds (measurement preiod) <br />
+6mA  for 20 seconds + (sleep period, configurable) <br />
 
 ## SDI-12 Functionality
 Evaporometer has the option to interface with dataloggers using SDI-12.
