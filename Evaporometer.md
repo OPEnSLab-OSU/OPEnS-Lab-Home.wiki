@@ -132,8 +132,8 @@ Once again we saw reductions in noise, but we still had the same issues as befor
 
 
 ## Additional Logistics
-* [Bill of Materials (as of Feb 9 2022)](https://drive.google.com/file/d/1qqxeediT1JQ7vCGW1PmmkrOZFrVzvSZM/view?usp=sharing)
-* Inventory (Work in Progress)
+* [Bill of Materials](https://docs.google.com/spreadsheets/d/19_fJDW9HlXVOEB7YLZIYtZMJA3-BmyiwupGCAbYYmNw/edit?usp=sharing)
+* [Inventory](https://docs.google.com/spreadsheets/d/13UaVAxAzUVofU0yFY2elcnkAOTXqbVNPmXb-fJ5tTPQ/edit?usp=sharing)
 
 # Future
-Our current goal is to validate the nosie reducing ability of the windscreen.
+Our current goal is to validate the noise-reducing ability of the windscreen.
