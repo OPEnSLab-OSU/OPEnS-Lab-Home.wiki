@@ -1,0 +1,1 @@
+Adjustability has been added to the Rain Guage Calibrator
