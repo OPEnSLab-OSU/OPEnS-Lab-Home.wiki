@@ -30,6 +30,7 @@
 * [OPEnSampler](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnSampler)
 * [Pied Piper](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Pied-Piper)
 * [Rag Guard](https://github.com/OPEnSLab-OSU/RagGuard)
+* [Adjustable Rain Guage Calibrator](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Adjustable-Rain-Guage-Calibrator)
 * [Rain Gauge Calibrator](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Rain-Gauge-Calibrator)
 * [RainSavor](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/RainSavor)
 * [RFID Moisture](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/RFID-Moisture)
