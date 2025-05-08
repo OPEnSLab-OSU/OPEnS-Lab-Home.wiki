@@ -149,6 +149,20 @@ By plotting our 5-minute interval weight change data as a Gaussian distribution,
 **_Temperature vs Weight of data from August 2023_**
 <p align="center">
 <img width="1025" alt="Screenshot 2025-05-08 at 1 32 02 PM" src="https://github.com/user-attachments/assets/59fe4593-92ed-4b63-8e8a-1dc7b16893a0" />
+Photo: Plot of Temperature vs Weight Change for the month of August 2023.
+
+We also wanted to see what the correlation between temperature and weight change was and we found a linear correlation between the two. This correlation was the highest when we moved the temperature 2 hours into the future, meaning temperature changes took around 2 hours to be reflected in the measurements by the weight sensor. However, since this was a fairly noisy correlation, we also wanted to test for hysteresis before moving on to a Gaussian filter.
+
+**_Temperature vs Weight of data from August 2023, separated by Hysteresis_**
+<p align="center">
+<img width="1105" alt="Screenshot 2025-05-08 at 1 53 21 PM" src="https://github.com/user-attachments/assets/0e1ebe01-6d05-4524-bbdd-29c19d6b0250" />
+Photo: Plot of Rising Temperature vs Weight Change for the month of August 2023.
+
+<p align="center">
+<img width="1097" alt="Screenshot 2025-05-08 at 1 53 44 PM" src="https://github.com/user-attachments/assets/75f1b910-7fff-4c86-9879-f06bfe64d5d1" />
+Photo: Plot of Falling Temperature vs Weight Change for the month of August 2023.
+
+By plotting the Temperature vs Weight Change with respect to hysteresis, we found two different linear correlation coefficients, however the noise persisted. One theory that we eventually developed was that this noise and the 2 hour delay was due to the thermistor being outside of the bucket, rather than right next to the weight sensor, which proved to be correct after testing by the team. However, in the meantime, we left temperature correction behind to focus on Gaussian filtering.
 
 
 ## Additional Logistics
