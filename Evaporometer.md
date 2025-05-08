@@ -130,6 +130,26 @@ Once again we saw reductions in noise, but we still had the same issues as befor
 
 **_The weight vs time, as well as wind speed measurements for that time period:_**
 
+<p align="center">
+<img width="971" alt="Screenshot 2025-05-08 at 1 22 22 PM" src="https://github.com/user-attachments/assets/3c31ec3d-ed92-49ec-8ce3-34e09b796703" />
+
+Photo: Recorded weight from March 2023 plotted with average wind speeds for that day.
+
+After plotting the March data with average daily wind speeds, we found that days with a higher average wind speed had more varied and noisy data, as opposed to days with lower wind speeds. We saw a clear correlation and we made the conclusion that the wind was causing the bucket to shake, affecting our measurements. This discovery lead us to pursue a wind screen around the Evaporometer, to try and reduce the noise.
+
+Although this was an important discovery, we found that our data was still noisy on days without very low wind speeds, albeit less so. Thus, we decided to continue finding filtering methods, with the next filtering method being a Gaussian filter and also try and identify another source of noise, temperature.
+
+**_Gaussian Distribution of the Weight Change in August 2023_**
+<p align="center">
+<img width="1388" alt="Screenshot 2025-05-08 at 1 29 37 PM" src="https://github.com/user-attachments/assets/8476a2eb-956c-4fa4-8068-5aea4debf8f9" />
+Photo: Recorded weight change from August 2023 plotted as a Gaussian distribution.
+
+By plotting our 5-minute interval weight change data as a Gaussian distribution, we discovered that it looked very Gaussian, with a mean very close to zero. This meant that we could assume the noise and the rain data followed a Gaussian distribution and see if a Gaussian filter would help correct the noise.
+
+**_Temperature vs Weight of data from August 2023_**
+<p align="center">
+<img width="1025" alt="Screenshot 2025-05-08 at 1 32 02 PM" src="https://github.com/user-attachments/assets/59fe4593-92ed-4b63-8e8a-1dc7b16893a0" />
+
 
 ## Additional Logistics
 * [Bill of Materials](https://docs.google.com/spreadsheets/d/19_fJDW9HlXVOEB7YLZIYtZMJA3-BmyiwupGCAbYYmNw/edit?usp=sharing)
