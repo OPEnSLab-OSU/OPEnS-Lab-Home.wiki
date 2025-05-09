@@ -3,9 +3,14 @@ Project Lead: **Paul Gasper**
 
 ## Overview
 
+The objective of this project was to improve upon the three-rate [Rain Guage Calibrator](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Rain-Gauge-Calibrator) design through the addition of adjustability. Tunability enables the user to adjust the flow rate to account for manufacturing tolerances. We used a set screw to perform adjustment, allowing an Allen key to be used to make fine adjustments to flow rate. 
 
 ### Objectives
 
+- Produce a two-part rain gauge calibrator for space-efficient shipping, consisting of a resin "top" and PETG "base." Mariotte bottle attachment, set screw, and outlet nozzle are contained in the "top" piece. "Base" interfaces with Meter Group [Atmos 41](https://metergroup.com/products/atmos-41/?utm_source=google&utm_medium=cpc&utm_campaign=20852702074&utm_term=weather%20monitoring%20equipment&utm_content=712186570502&creative=712186570502&keyword=weather%20monitoring%20equipment&matchtype=p&network=g&device=c&gad_source=1&gad_campaignid=20852702074&gbraid=0AAAAAqhP4tFsuho-8PRpI9De77y_ZIfD6&gclid=CjwKCAjwz_bABhAGEiwAm-P8YVEqDJMLhidTNtXoWC1s-pZHZiNPG518Pwqm706tsM7GiHRgzzbLMhoCC-YQAvD_BwE#gad_source_1) weather stations, providing support to the assembly. 
+
+- Calibrator must deliver volumetrically precise volumes (<0.1% error) to the rain gauge. 
+- Offer a parametrically versatile design which can be adopted to a variety of rain gauge devices. In this case, the "base" can be easily modified to interface with the geometry of rain gauge devices other than the Atmos 41. 
 
 ## Outcomes
 
