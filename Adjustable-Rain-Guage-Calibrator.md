@@ -23,6 +23,8 @@ Deployed 20 units across Africa, displayed functionality in the field.
 
 ## Conclusion
 
+In progress.
+
 ## Publication
 
 In progress. 
@@ -33,10 +35,13 @@ In progress.
 
 ### Tutorials
 
+In progress.
 
 ## Keywords
 
 Rain Gauge Calibrator, Calibrator, Mariotte Stopper, Fusion360 
 
 ## References
+
+In progress.
 
