@@ -6,8 +6,8 @@ Project Lead: **Paul Gasper**
 The objective of this project was to improve upon the three-rate [Rain Guage Calibrator](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Rain-Gauge-Calibrator) design through the addition of adjustability. Tunability enables the user to adjust the flow rate to account for manufacturing tolerances. We used a set screw to perform adjustment, allowing an Allen key to be used to make fine adjustments to flow rate. 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/139bfecc-fe9f-4cf0-8180-ac7dc0bf75c8" width="600" height="400" style="object-fit: cover; margin-right: 10px;" />
-  <img src="https://github.com/user-attachments/assets/3b4887cf-54b9-4b21-80cd-631fbc3077d7" width="600" height="400" style="object-fit: cover;" />
+  <img src="https://github.com/user-attachments/assets/139bfecc-fe9f-4cf0-8180-ac7dc0bf75c8" width="400" height="265" style="object-fit: cover; margin-right: 10px;" />
+  <img src="https://github.com/user-attachments/assets/3b4887cf-54b9-4b21-80cd-631fbc3077d7" width="400" height="265" style="object-fit: cover;" />
 </p>
 
 ### Objectives
