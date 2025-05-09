@@ -1,4 +1,4 @@
-# Adjustable Rain Guage Calibrator
+# Adjustable Rain Gauge Calibrator
 Project Lead: **Paul Gasper**
 
 ## Overview
