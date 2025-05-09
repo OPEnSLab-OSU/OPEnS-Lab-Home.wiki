@@ -14,6 +14,8 @@ Project Lead: **Paul Gasper**
 
 ## Resource List
 
+[Repository](https://github.com/OPEnSLab-OSU/OPEnS_LTE)
+
 ### Tutorials
 
 ## Keywords
