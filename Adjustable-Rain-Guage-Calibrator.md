@@ -14,12 +14,17 @@ The objective of this project was to improve upon the three-rate [Rain Guage Cal
 
 ## Outcomes
 
+Deployed 20 units across Africa, displayed functionality in the field. 
+
 ## Conclusion
 
 ## Publication
 
+In progress. 
+
 ## Resource List
 
+[CAD files](https://github.com/OPEnSLab-OSU/AdjustableRainGuageCalibrator) ("top" and "base" in various formats). 
 
 ### Tutorials
 
