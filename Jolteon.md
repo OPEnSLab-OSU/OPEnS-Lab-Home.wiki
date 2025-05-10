@@ -8,6 +8,7 @@ Project Lead: ** **
 
 ![Jolteon_bottom](https://github.com/user-attachments/assets/6609daca-81fb-457c-9f10-6668e0f48109)
 
+![Jolteon_bottom](https://github.com/user-attachments/assets/4d80b04a-f87b-432e-9c46-6fe9bf435c1a)
 
 
 ## Overview
