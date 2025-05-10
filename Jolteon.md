@@ -6,6 +6,9 @@ Project Lead: ** **
   <img src="https://github.com/user-attachments/assets/bf6d89d5-af16-4029-aa04-ea503805adc1" width="400" height="400" style="object-fit: cover;" />
 </p>
 
+![Jolteon_bottom](https://github.com/user-attachments/assets/6609daca-81fb-457c-9f10-6668e0f48109)
+
+
 
 ## Overview
 
