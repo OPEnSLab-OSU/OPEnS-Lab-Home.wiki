@@ -1,0 +1,1 @@
+Wiki entry for Jolteon
