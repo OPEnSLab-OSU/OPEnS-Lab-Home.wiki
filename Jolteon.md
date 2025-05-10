@@ -1,6 +1,12 @@
 # Jolteon
 Project Lead: ** **
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ee883f89-8a3e-4513-bae1-7ed8f903205d" width="400" height="400" style="object-fit: cover; margin-right: 10px;" />
+  <img src="https://github.com/user-attachments/assets/bf6d89d5-af16-4029-aa04-ea503805adc1" width="400" height="400" style="object-fit: cover;" />
+</p>
+
+
 ## Overview
 
 ### Objectives
