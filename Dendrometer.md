@@ -204,6 +204,7 @@ Improvements to the protection of the mechanical body and the AS5311 sensor will
 Furthermore, mechanisms for further reducing any possible interference from weather are being developed to improve the overall robustness of the design and ensure a high level of data accuracy.
 
 ## Documentation
+* [User Manual](https://docs.google.com/document/d/1OHKa2jYamG2kPEfxrQMzi3MNHZGgkPIG/)
 * [HardwareX Paper](https://www.sciencedirect.com/science/article/pii/S246806722100078X)
 * [Installation Guide](https://docs.google.com/document/d/1GR2qeMWASApCwk-RbZwvsvWmB1qEz0QU8RcxwjgoDQY/edit?usp=sharing)
 * [Troubleshooting Guide](https://docs.google.com/document/d/1QDNaB-4S5bd0xeSMEKG0BypeyKP9h2yMQe_7OiwiJes/edit?usp=sharing)
