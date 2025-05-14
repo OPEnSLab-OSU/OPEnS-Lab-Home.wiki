@@ -26,6 +26,7 @@
 * [Jolteon](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Jolteon)
 * [Lilypad](https://github.com/OPEnSLab-OSU/Lilypad/wiki)
 * [Loom](https://github.com/OPEnSLab-OSU/Loom-V4)
+* [LTE](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/LTE)
 * [Micro-Aggregating Sewer Sampler](https://github.com/OPEnSLab-OSU/Micro-aggregating_sewer_sampler)
 * [Mooraca](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Mooraca)
 * [OPEnSampler](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnSampler)
