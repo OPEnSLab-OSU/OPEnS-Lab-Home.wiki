@@ -15,6 +15,9 @@
 * **Fully automated**
 * **Maintenance free**
 
+
+
+
 Rain gauges are centuries old tools, with relatively few changes offered in the past 50 years, despite problems seen in most gauges during period of high rainfall, and high maintenance effort needed to keep them functional. Yet, the data is invaluable to the researchers who study weather patterns and measuring precipitation accurately is an important way:  
  
 * _To help farmers grow crops and sustain extremer weather events_
@@ -55,9 +58,9 @@ Photo: Rain Collector: The siphon draws water from 20 mm above the floor of the 
 We are developing a screen around the rain collection bucket to minimize temperature and wind effects on weight measurement. The windscreen has been designed to allow the siphoning of water from the bucket. The windscreen is comprised of an upper and lower section, allowing for easy access to the bucket and load cell. Current field tests show promising results with the implementation of the windscreen. 
 
 <p align="center">
-<img width = "500" src ="https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/assets/118778784/757890cd-7021-4f8b-880a-2a40e8bf51da">
+<img width = "500" src = "https://github.com/user-attachments/assets/2addbde0-f106-42af-a3c4-4a054f707415">
 <p align="center">
-Photo: Windscreen prototype
+Photo: Windscreen prototype as of May 2025
 
 
     
