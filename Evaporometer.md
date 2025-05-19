@@ -52,7 +52,7 @@ The Evaporometer's mechanical hardware includes a SLA 3D printed rain collection
 Photo: Rain Collector: The siphon draws water from 20 mm above the floor of the container and initiates draining when the free water surface is 30 mm from the top of the container  
   
 ### Windscreen (Under development)
-We are developing a screen around the rain collection bucket to minimize the wind effect on the weight measurment. The windscreen has been designed to allow the siphoning of water from the bucket.
+We are developing a screen around the rain collection bucket to minimize temperature and wind effects on weight measurement. The windscreen has been designed to allow the siphoning of water from the bucket. The windscreen is comprised of an upper and lower section, allowing for easy access to the bucket and load cell. Current field tests show promising results with the implementation of the windscreen. 
 
 <p align="center">
 <img width = "500" src ="https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/assets/118778784/757890cd-7021-4f8b-880a-2a40e8bf51da">
@@ -168,6 +168,8 @@ By plotting the Temperature vs Weight Change with respect to hysteresis, we foun
 ## Additional Logistics
 * [Bill of Materials](https://docs.google.com/spreadsheets/d/19_fJDW9HlXVOEB7YLZIYtZMJA3-BmyiwupGCAbYYmNw/edit?usp=sharing)
 * [Inventory](https://docs.google.com/spreadsheets/d/13UaVAxAzUVofU0yFY2elcnkAOTXqbVNPmXb-fJ5tTPQ/edit?usp=sharing)
+* [Assembly Procedures]
+* [Manufacturing Procedures]
 
 # Future
-Our current goal is to validate the noise-reducing ability of the windscreen.
+Our current goal is to validate the noise-reducing ability of the windscreen. We are also reviewing current designs for areas of potential improvement or optimization. 
