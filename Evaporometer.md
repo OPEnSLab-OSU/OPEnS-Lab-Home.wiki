@@ -171,8 +171,8 @@ By plotting the Temperature vs Weight Change with respect to hysteresis, we foun
 ## Additional Logistics
 * [Bill of Materials](https://docs.google.com/spreadsheets/d/19_fJDW9HlXVOEB7YLZIYtZMJA3-BmyiwupGCAbYYmNw/edit?usp=sharing)
 * [Inventory](https://docs.google.com/spreadsheets/d/13UaVAxAzUVofU0yFY2elcnkAOTXqbVNPmXb-fJ5tTPQ/edit?usp=sharing)
-* [Assembly Procedures]
-* [Manufacturing Procedures]
+* [Assembly Procedures](https://docs.google.com/document/d/1b-NUio4DPTh6vAcuhFtXmyc49hPJaClDLR72GjjJyik/edit?tab=t.0#heading=h.tdekozljrf9b)
+* [Manufacturing Procedures](https://docs.google.com/document/d/1czgYGhZ4Laj7NdhphREC500YTv00-7q5TMoIhHQWRbk/edit?usp=sharing)
 
 # Future
 Our current goal is to validate the noise-reducing ability of the windscreen. We are also reviewing current designs for areas of potential improvement or optimization. 
