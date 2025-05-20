@@ -165,7 +165,7 @@ See [Loom Hardware Support](https://github.com/OPEnSLab-OSU/Loom/wiki/Hardware-S
 <details>
 <summary>Show More</summary><br>
 
-* [Get Eagle CAD](https://www.autodesk.com/education/free-software/eagle)
+* [Get Fusion Educational Version](https://www.autodesk.com/education/edu-software/fusion)
 * [Learn Fusion PCB Design](https://www.youtube.com/watch?v=_jgUZeBiusw&list=PLmA_xUT-8UlL80Xm8Gxz98YNum3I9GInr&index=1)
 * [ECAD Lessons](https://www.autodesk.com/learn/ondemand/curated/ecad)
 </details>
@@ -174,6 +174,7 @@ See [Loom Hardware Support](https://github.com/OPEnSLab-OSU/Loom/wiki/Hardware-S
 <details>
 <summary>Show More</summary><br>
 
+* [Eagle CAD Migration guide to Fusion](https://assets.library.io/migrationGuides/migration-guide-EAGLE.pdf)
 * [Get Eagle CAD](https://www.autodesk.com/education/free-software/eagle)
 * [Integrate Fusion 360 and Eagle](https://www.autodesk.com/products/eagle/blog/fusion-360-integration-eagle/)
 * [Setup](https://learn.sparkfun.com/tutorials/how-to-install-and-setup-eagle/all)
