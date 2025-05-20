@@ -161,7 +161,16 @@ See [Loom Hardware Support](https://github.com/OPEnSLab-OSU/Loom/wiki/Hardware-S
 
 ## PCB Design
 
-### Get Started with Eagle CAD
+### Get Started with Fusion360 PCB Design
+<details>
+<summary>Show More</summary><br>
+
+* [Get Eagle CAD](https://www.autodesk.com/education/free-software/eagle)
+* [Learn Fusion PCB Design](https://www.youtube.com/watch?v=_jgUZeBiusw&list=PLmA_xUT-8UlL80Xm8Gxz98YNum3I9GInr&index=1)
+* [ECAD Lessons](https://www.autodesk.com/learn/ondemand/curated/ecad)
+</details>
+
+### Old Phased Out Material: Get Started with Eagle CAD
 <details>
 <summary>Show More</summary><br>
 
