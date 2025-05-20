@@ -159,6 +159,72 @@ See [Loom Hardware Support](https://github.com/OPEnSLab-OSU/Loom/wiki/Hardware-S
   * OPEnS project utilizing the platform: [Slide Sentinel](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Slide-Sentinel)
 </details>
 
+## PCB Design
+
+### Get Started with Eagle CAD
+<details>
+<summary>Show More</summary><br>
+
+* [Get Eagle CAD](https://www.autodesk.com/education/free-software/eagle)
+* [Integrate Fusion 360 and Eagle](https://www.autodesk.com/products/eagle/blog/fusion-360-integration-eagle/)
+* [Setup](https://learn.sparkfun.com/tutorials/how-to-install-and-setup-eagle/all)
+* [Schematic](https://learn.sparkfun.com/tutorials/using-eagle-board-layout/all)
+* [Board and Gerber](https://learn.sparkfun.com/tutorials/using-eagle-board-layout)
+* [Custom logos](https://learn.sparkfun.com/tutorials/importing-custom-images-into-eagle)
+* [Making custom footprints](https://learn.sparkfun.com/tutorials/designing-pcbs-smd-footprints), [Youtube](https://www.youtube.com/watch?v=yvRGmltr_P8&t=399s)
+* [Creating PDFs of your Board profile](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Creating-PDFs-of-your-board-file)
+* [Footprint and 3D package generator](https://www.element14.com/community/events/5368/l/uncovering-the-mysteries-of-the-autodesk-eagle-library-editor)
+* [Best Design Practices](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/PCB-Best-Practices)
+* [Modified Feather M0 Footprint](https://github.com/OPEnSLab-OSU/modifiedFeatherM0)
+</details>
+
+### Troubleshooting
+
+* [Hiding Air Wires](https://www.element14.com/community/thread/34994/l/how-do-i-hide-the-gnd-air-wires?displayFullThread=true)
+</details>
+
+## Reflow Oven 
+
+### Overview
+<details>
+<summary>Show More</summary><br>
+
+The T-962A re-flow oven is the cheapest way to obtain a re-flow oven for delicate surface mount soldering jobs. By adding solder paste to the pads, manually or stenciling, it can be very easy to place and solder components like surface mount logic chips. The oven is not perfect, so [modifications](https://github.com/UnifiedEngineering/T-962-improvements/wiki) were made to bring it up to functionally. It also includes a tool for stenciling, which spreads the solder paste over it. The oven's use should be considered for projects where soldering by hand is too tedious or nearly impossible. Prior to use, verify via specification sheet that all your components can safely withstand the temperature curve being utilized - see [manual](https://drive.google.com/file/d/1B3LeGBjcZwVVwfei0WDS7P2XHAJg7KJO/view?usp=sharing) for how to display the soldering temperature and duration for each curve. 
+
+An alternative method of reflowing is by using a toaster oven. It is less accurate than the T962 oven, but it is much cheaper. Depending on the size and heat distribution, a toaster oven may be able to reflow multiple boards at the same time. Documentation for using the oven can be found [here](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Reflow-using-Toaster-Oven).
+</details>
+
+### Getting started
+<details>
+<summary>Show More</summary><br>
+The re-flow oven can be used for speedy soldering jobs or it can be used to placing delicate components which may require stenciling.
+
+The T962 oven series of ovens are cheaply produced re-flow ovens so they can be bought in the range of hundreds of dollars rather than several thousand. However, the reason they are much cheaper than standard re-flow ovens is that physical, circuitry, and [firmware](https://github.com/UnifiedEngineering/T-962-improvements) updates may be needed dependent upon the specific oven model. More about oven models can be found in from [Unified Engineering](https://github.com/UnifiedEngineering/T-962-improvements/wiki/Hardware-variants) though more variations may exist. 
+</details>
+
+### Usage and best practices
+<details>
+<summary>Show More</summary><br>
+A re-flow oven is designed to run for about 7 minutes with its heat up time and cool down time critical to the quality of the jobs they do on the PCB. Due to the fact the oven needed modifications to be used, the following procedure is recommended: 
+
+* Be aware of what is going to be on the board. If plastic or temperature sensitive (e.g. TE MS5803 pressure sensor) components are going to be placed on the board, attach them AFTER using the oven.
+* Use lead-free (e.g. Sn42/Bi57/Ag1) low temperature (melting point ~138°C) solder paste (e.g. [MG Chemicals 4902P-15G](https://www.mgchemicals.com/products/solder-and-accessories/solder-paste/lead-free-solder-paste/4902p-sn42bi57ag1-low-temperature-solder-paste) ). Note that solder paste should be refrigerated for longest shelf life.
+* [Solder Paste and Stenciling](https://www.sparkfun.com/tutorials/58) is a good guide to get started with stenciling.
+* Remember that stenciling may take a few attempts, so if you need to retry simply clean the stencil with rubbing alcohol (as long as this is safe for components). Do not let the rubbing alcohol stay on for too long.
+* Pick a curve appropriate to the solder paste melting point temperature and maximum temperature/time for soldering of components. For the OPEnS Lab oven, Curve #5, with a maximum temperature of 160°C, is recommended.
+* Place two PCB's on below the PCB being used and place them so they allow maximum airflow below and above the PCB of interest.
+* Stay within sight of the oven when using it.
+* When it is finished, be very careful when removing the PCB as it may be hot. Try using a tool to remove the PCB.
+</details> 
+
+### Safety Considerations
+<details>
+<summary>Show More</summary><br>
+* Be aware of the temperature sensitivity of what is already on the board and what is being soldered onto the board: 1) if there are plastic components soldered on the PCB, then it may not be advisable to use the oven as they may melt and produce fumes; 2) electronic components may have lower heat tolerances than the maximum temperature of the oven for the chosen curve.
+* Do not use the oven repeatedly as it will take time to cool down; allow for 2-3 minutes between each use. 
+* Be aware the oven does not contain all of the heat, so the surrounding area will be very hot as well so be careful not to touch or put things around the oven in use.
+</details>
+
 ## 3D Printing, An Overview
 
 You will need to either 1) Create your own 3D model and export to a .stl file (see below) or 2) Find the model you need on [Thingiverse](https://www.thingiverse.com/) or a similar website, download and export to a .stl file. All prints must be scheduled in advance and usage reported via [our website](https://open-sensing.org/opens/lab-access/schedule-lab-time).
@@ -428,71 +494,6 @@ will adhere to the bed of the printer. An angled face will not work very well.
 *  [Mirror alignment](https://www.youtube.com/watch?time_continue=106&v=rYX0zfWFnIM&feature=emb_title)
 </details>
 
-## PCB Design
-
-### Get Started with Eagle CAD
-<details>
-<summary>Show More</summary><br>
-
-* [Get Eagle CAD](https://www.autodesk.com/education/free-software/eagle)
-* [Integrate Fusion 360 and Eagle](https://www.autodesk.com/products/eagle/blog/fusion-360-integration-eagle/)
-* [Setup](https://learn.sparkfun.com/tutorials/how-to-install-and-setup-eagle/all)
-* [Schematic](https://learn.sparkfun.com/tutorials/using-eagle-board-layout/all)
-* [Board and Gerber](https://learn.sparkfun.com/tutorials/using-eagle-board-layout)
-* [Custom logos](https://learn.sparkfun.com/tutorials/importing-custom-images-into-eagle)
-* [Making custom footprints](https://learn.sparkfun.com/tutorials/designing-pcbs-smd-footprints), [Youtube](https://www.youtube.com/watch?v=yvRGmltr_P8&t=399s)
-* [Creating PDFs of your Board profile](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Creating-PDFs-of-your-board-file)
-* [Footprint and 3D package generator](https://www.element14.com/community/events/5368/l/uncovering-the-mysteries-of-the-autodesk-eagle-library-editor)
-* [Best Design Practices](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/PCB-Best-Practices)
-* [Modified Feather M0 Footprint](https://github.com/OPEnSLab-OSU/modifiedFeatherM0)
-</details>
-
-### Troubleshooting
-
-* [Hiding Air Wires](https://www.element14.com/community/thread/34994/l/how-do-i-hide-the-gnd-air-wires?displayFullThread=true)
-</details>
-
-## Reflow Oven 
-
-### Overview
-<details>
-<summary>Show More</summary><br>
-
-The T-962A re-flow oven is the cheapest way to obtain a re-flow oven for delicate surface mount soldering jobs. By adding solder paste to the pads, manually or stenciling, it can be very easy to place and solder components like surface mount logic chips. The oven is not perfect, so [modifications](https://github.com/UnifiedEngineering/T-962-improvements/wiki) were made to bring it up to functionally. It also includes a tool for stenciling, which spreads the solder paste over it. The oven's use should be considered for projects where soldering by hand is too tedious or nearly impossible. Prior to use, verify via specification sheet that all your components can safely withstand the temperature curve being utilized - see [manual](https://drive.google.com/file/d/1B3LeGBjcZwVVwfei0WDS7P2XHAJg7KJO/view?usp=sharing) for how to display the soldering temperature and duration for each curve. 
-
-An alternative method of reflowing is by using a toaster oven. It is less accurate than the T962 oven, but it is much cheaper. Depending on the size and heat distribution, a toaster oven may be able to reflow multiple boards at the same time. Documentation for using the oven can be found [here](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Reflow-using-Toaster-Oven).
-</details>
-
-### Getting started
-<details>
-<summary>Show More</summary><br>
-The re-flow oven can be used for speedy soldering jobs or it can be used to placing delicate components which may require stenciling.
-
-The T962 oven series of ovens are cheaply produced re-flow ovens so they can be bought in the range of hundreds of dollars rather than several thousand. However, the reason they are much cheaper than standard re-flow ovens is that physical, circuitry, and [firmware](https://github.com/UnifiedEngineering/T-962-improvements) updates may be needed dependent upon the specific oven model. More about oven models can be found in from [Unified Engineering](https://github.com/UnifiedEngineering/T-962-improvements/wiki/Hardware-variants) though more variations may exist. 
-</details>
-
-### Usage and best practices
-<details>
-<summary>Show More</summary><br>
-A re-flow oven is designed to run for about 7 minutes with its heat up time and cool down time critical to the quality of the jobs they do on the PCB. Due to the fact the oven needed modifications to be used, the following procedure is recommended: 
-
-* Be aware of what is going to be on the board. If plastic or temperature sensitive (e.g. TE MS5803 pressure sensor) components are going to be placed on the board, attach them AFTER using the oven.
-* Use lead-free (e.g. Sn42/Bi57/Ag1) low temperature (melting point ~138°C) solder paste (e.g. [MG Chemicals 4902P-15G](https://www.mgchemicals.com/products/solder-and-accessories/solder-paste/lead-free-solder-paste/4902p-sn42bi57ag1-low-temperature-solder-paste) ). Note that solder paste should be refrigerated for longest shelf life.
-* [Solder Paste and Stenciling](https://www.sparkfun.com/tutorials/58) is a good guide to get started with stenciling.
-* Remember that stenciling may take a few attempts, so if you need to retry simply clean the stencil with rubbing alcohol (as long as this is safe for components). Do not let the rubbing alcohol stay on for too long.
-* Pick a curve appropriate to the solder paste melting point temperature and maximum temperature/time for soldering of components. For the OPEnS Lab oven, Curve #5, with a maximum temperature of 160°C, is recommended.
-* Place two PCB's on below the PCB being used and place them so they allow maximum airflow below and above the PCB of interest.
-* Stay within sight of the oven when using it.
-* When it is finished, be very careful when removing the PCB as it may be hot. Try using a tool to remove the PCB.
-</details> 
-
-### Safety Considerations
-<details>
-<summary>Show More</summary><br>
-* Be aware of the temperature sensitivity of what is already on the board and what is being soldered onto the board: 1) if there are plastic components soldered on the PCB, then it may not be advisable to use the oven as they may melt and produce fumes; 2) electronic components may have lower heat tolerances than the maximum temperature of the oven for the chosen curve.
-* Do not use the oven repeatedly as it will take time to cool down; allow for 2-3 minutes between each use. 
-* Be aware the oven does not contain all of the heat, so the surrounding area will be very hot as well so be careful not to touch or put things around the oven in use.
-</details>
 
 
 ## Sensor Potting Guide
