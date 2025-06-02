@@ -1,4 +1,19 @@
 ## eDNA - PolyWAG Updates
+### May 2025 - Adding a Visual Timer to Flush State
+Author: Marc Belinga
+ * Users need a way to monitor remaining flush time to better prepare for sampling transitions
+<details> 
+<summary>Show More</summary>
+
+**Problem:**
+During the Flush state, users may need to perform time-sensitive setup steps—such as installing new filter housings or preparing sample intake lines—before the sampler transitions to the Sample state. Without a clear indication of how much time is left, users may be caught off guard or rush these steps, risking contamination or incomplete setup.
+
+**Potential Solution:**
+A visual countdown timer can be implemented to show the remaining time during the Flush state. This timer could be displayed on the UI. It would start counting down at the beginning of the Flush state and reset or disappear after the state ends. The timer would help users better coordinate setup activities, reduce rushed transitions, and increase sampling reliability. This would be especially useful in field deployments where setup precision is critical and real time awareness of state transitions can improve performance and efficiency.
+
+</details>
+
+---------------------------------
 ### March 2025 - Switching from Ascorbic Acid to Hydrogen Peroxide in Hyperflush
 Author: Jack Jordan
  * Ascorbic acid is expensive and difficult to source, but hydrogen peroxide may be a viable alternative  
