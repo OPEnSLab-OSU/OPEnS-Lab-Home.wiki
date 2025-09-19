@@ -167,6 +167,8 @@ See [Loom Hardware Support](https://github.com/OPEnSLab-OSU/Loom/wiki/Hardware-S
 
 * [Get Fusion Educational Version](https://www.autodesk.com/education/edu-software/fusion)
 * [Learn Fusion PCB Design](https://www.youtube.com/watch?v=_jgUZeBiusw&list=PLmA_xUT-8UlL80Xm8Gxz98YNum3I9GInr&index=1)
+* [Learn Fusion Library and Project Setup!](https://youtu.be/mOeZJleQlGo?si=puf40te3Xja4j49r)
+* Be sure to install the Adafruit and Sparkfun libraries using the above video as a guide!
 * [ECAD Lessons](https://www.autodesk.com/learn/ondemand/curated/ecad)
 </details>
 
