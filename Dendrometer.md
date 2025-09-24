@@ -34,7 +34,7 @@ In the 2025 growing season, these dendrometers are being used on various crops, 
 | Senses Ambient Temperature |SHT30|	0.3 | ℃ | -40-125| ℃ |
 | Senses Humidity |SHT30| 3 | % | 20-80 | %RH |
 | Senses Soil Moisture (Optional) |TEROS10| 0.03 | m<sup>3</sup>/m<sup>3</sup> | 0.00-0.64 | m<sup>3</sup>/m<sup>3</sup> VWC |
-| Data Collection Frequency | |1 | Seconds | 15 | Minutes |
+| Data Collection Frequency | |1 | Seconds | 1second-Any number of days | Minutes |
 | Wishbone Size |  | | | 45-65 | mm | 
 | Larger Wishbone Size |  | | | 70-140 | mm | 
 | Battery life LoRa (6600mAh)	|  |  || 4  | Months |
