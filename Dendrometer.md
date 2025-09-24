@@ -36,7 +36,7 @@ In the 2025 growing season, these dendrometers are being used on various crops, 
 | Senses Soil Moisture (Optional) |TEROS10| 0.03 | m<sup>3</sup>/m<sup>3</sup> | 0.00-0.64 | m<sup>3</sup>/m<sup>3</sup> VWC |
 | Data Collection Frequency | |1 | Seconds | 15 | Minutes |
 | Wishbone Size |  | | | 45-65 | mm | 
-| Larger Wishbone Size |  | | | 70-135 | mm | 
+| Larger Wishbone Size |  | | | 70-140 | mm | 
 | Battery life LoRa (6600mAh)	|  |  || 4  | Months |
 | Battery life LoRa (10050mAh)	|  |  || 6  | Months |
 | Low Cost |  |  | |<300 | $ |
