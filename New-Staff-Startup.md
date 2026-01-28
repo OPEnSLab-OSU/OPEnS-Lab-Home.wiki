@@ -12,7 +12,7 @@ Here are several resources regarding your employment:
 * [Instructions for filling out OSU student worker timesheets](https://mytime.oregonstate.edu/enter-time-student-temp)
 * [Other resources regarding worker timesheets](http://mytime.oregonstate.edu/empcenter-training/student-temps-hourly)
 * [Information on maximum allowable work hours for OSU student workers](https://finance.oregonstate.edu/payroll/student-employee-work-hours)
-* [Information on break periods and leave for OSU student workers](https://fa.oregonstate.edu/stu-manual/800-workplace-expectations-and-conduct/802-break-periods-and-leave)
+* [Information on break periods and leave for OSU student workers](https://hr.oregonstate.edu/student-employment-manual/800-workplace-expectations-and-conduct/802-break-periods-and-leave)
 
 ## Step 2: Safety information/Training
 Only begin this step on or after your start date. Note that time spent on safety training should be logged as working hours.
