@@ -9,7 +9,7 @@ Before we can get you in the lab and working on a project, you need to become an
 **DO NOT move on to step 2 until you have completed this step. You cannot start work until the date HR specifies you are cleared to work.**
 
 Here are several resources regarding your employment:
-* [Instructions for filling out OSU student worker timesheets](https://surplus.oregonstate.edu/sites/fa.oregonstate.edu/files/bc/aabc/documents/student_temp_timesheet_quick_reference_guide.pdf)
+* [Instructions for filling out OSU student worker timesheets](https://mytime.oregonstate.edu/enter-time-student-temp)
 * [Other resources regarding worker timesheets](http://mytime.oregonstate.edu/empcenter-training/student-temps-hourly)
 * [Information on maximum allowable work hours for OSU student workers](https://fa.oregonstate.edu/stu-manual/600-maximum-allowable-work-hours-overtime-and-volunteer-work)
 * [Information on break periods and leave for OSU student workers](https://fa.oregonstate.edu/stu-manual/800-workplace-expectations-and-conduct/802-break-periods-and-leave)
