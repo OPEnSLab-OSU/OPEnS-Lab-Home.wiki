@@ -25,7 +25,7 @@ Only begin this step on or after your start date. Note that time spent on safety
 
 4. Contact Chet at udellc@oregonstate.edu when you have completed all the trainings and need to be walked through the emergency procedures specific to the OPEnS Lab to finish the safety acknowledgement form.
 
-5. Note that all 3D printing and laser cutting must be scheduled and usage reported through our [website](https://open-sensing.org/opens/lab-access/schedule-lab-time). Please schedule an orientation with Gurpreet Singh prior to 3D printing in the lab. A laser practical with senior staff is required prior to laser cutting.
+5. Note that all 3D printing and laser cutting must be scheduled and usage reported through our [website](https://open-sensing.org/opens/lab-access/schedule-lab-time). Please schedule an orientation with Aiden Hosford prior to 3D printing in the lab. A laser practical with senior staff is required prior to laser cutting.
 
 6. Lastly, orient yourself with our specific [Shop Safety Rules](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Shop-Safety-Rules).
 
