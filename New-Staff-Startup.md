@@ -11,7 +11,7 @@ Before we can get you in the lab and working on a project, you need to become an
 Here are several resources regarding your employment:
 * [Instructions for filling out OSU student worker timesheets](https://mytime.oregonstate.edu/enter-time-student-temp)
 * [Other resources regarding worker timesheets](http://mytime.oregonstate.edu/empcenter-training/student-temps-hourly)
-* [Information on maximum allowable work hours for OSU student workers](https://fa.oregonstate.edu/stu-manual/600-maximum-allowable-work-hours-overtime-and-volunteer-work)
+* [Information on maximum allowable work hours for OSU student workers](https://finance.oregonstate.edu/payroll/student-employee-work-hours)
 * [Information on break periods and leave for OSU student workers](https://fa.oregonstate.edu/stu-manual/800-workplace-expectations-and-conduct/802-break-periods-and-leave)
 
 ## Step 2: Safety information/Training
