@@ -6,9 +6,15 @@ Recommended Due Date for 2026 Growing Season orders: **February 14 2026**
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5126776.svg)](https://doi.org/10.5281/zenodo.5126776)
 
-Project Lead: **Nicholas Le** (Electrical) - leni@oregonstate.edu
+Project Members: 
 
-Project Members:   **Lars Rasmussen** (Mechanical) - rasmusla@oregonstate.edu
+**Nicholas Le** (Electrical) - leni@oregonstate.edu
+
+**Lars Rasmussen** (Mechanical) - rasmusla@oregonstate.edu
+
+**Abhishek Polavarapu** (Mechanical) - polavaab@oregonstate.edu
+
+**Nicholas Alexei Shatalov** (Electrical) - shatalon@oregonstate.edu
 
 ## Overview of Novel Linear Magnetic Sensor Design
 
