@@ -30,7 +30,7 @@
 * [Micro-Aggregating Sewer Sampler](https://github.com/OPEnSLab-OSU/Micro-aggregating_sewer_sampler)
 * [Mooraca](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Mooraca)
 * [OPEnSampler](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/POGO)
-* [POGO](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/OPEnSampler)
+* [POGO](https://github.com/OPEnSLab-OSU/POGO.git)
 * [Pied Piper](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Pied-Piper)
 * [Rag Guard](https://github.com/OPEnSLab-OSU/RagGuard)
 * [Adjustable Rain Guage Calibrator](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Adjustable-Rain-Guage-Calibrator)
