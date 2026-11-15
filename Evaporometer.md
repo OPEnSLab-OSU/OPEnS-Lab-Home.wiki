@@ -6,15 +6,17 @@
 
 **Ecological:** Jonah Tebbe
 
-**Past Team Members** Gurpreet Singh, Colin Hale-Brown, Emily Pannell, Evan Hockert, Marat Muzaffarov
+**Past Team Members:** Gurpreet Singh, Colin Hale-Brown, Emily Pannell, Evan Hockert, Marat Muzaffarov
+
 
 # Overview  
+<img align="right" img width="545" height="746" alt="{BC546AF8-2B9B-4252-B89D-7A2B7C59D8EB}" src="https://github.com/user-attachments/assets/448500b4-5ced-4101-b11b-cfaed1d37503" alt="Testing outside Hovland Hall (OSU Corvallis Campus) to validate solar charging" />
+
 **The Evaporometer: a rain gauge that is** 
 * **Affordable (<$1000 with labor)**
 * **Open-sourced**
 * **Fully automated**
 * **Maintenance free**
-
 
 
 
@@ -27,12 +29,6 @@ Rain gauges are centuries old tools, with relatively few changes offered in the 
 * _To prepare for weather-related natural disasters_
      
 At the OPEnS lab, we developed a modern low-cost, open-source load cell based rain gauge system called the Evaporometer for collecting rainfall and evaporation data. There are no moving parts and the Evaporometer is designed to operate with minimal maintenance. As a rain gauge, it will collect the water falling on it and record the change in mass of water collected over time. To measure evaporation, it will record water leaving as the change in mass decreases over time until dry in the similar way as Atmometer (E-T Gauge) measures the Evapotranspiration. [Atmometer(E-T Gauge)](http://cocorahs.blogspot.com/2018/05/evapotranspiration-and-water-balance.html)  
-  
-
-
-<p align = "center">
-<img width = "650" src = "https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/assets/118778784/ff62db34-0932-44fb-b6d8-fc5d4e8c4efd">   
-<p align = "center">Photo: Evaporometer installed at Hyslop Farms for field testing  
 
 
 ### Specifications  
@@ -46,30 +42,25 @@ _The Evaporometer resolves 0.1 mm of rainfall with stores water sufficient to su
 _Using the siphon, we can measure unlimited depth with less than 5% error measuring rainfall rates to 40 mm/hr._ 
 
 # Mechanical Components
+<img align = "right" img width="603" height="425" alt="{75687161-37D0-497F-8512-9A1AFF6019A3}" src="https://github.com/user-attachments/assets/b31b5993-253a-4709-ad8b-afc991a13056" />
 
 The Evaporometer's mechanical hardware includes:
 * SLA or FDM printed rain collection container with siphon
-* a cut-to-size fiberglass rope "wick" that is housed within the rain collection container
+* Fiberglass rope "wick" that is placed within the rain collection container
 * Wind screen assembly to mount and shield components from outside environment
 * Steel electronics box for housing circuitry
+* Custom adjustable mount system for adaptable mounting solutions
 
 The top container collects rain water, and the weight of that container is monitored by the load cell, which records the weight data over time. The siphon and wick help maintain the accuracy of the system by preventing overflows and debris collection respectively. The top container is mounted onto the load cell with is itself mounted to the electronics box. The whole system is deployed using an adjustable bracket mounting system that connects the electronics box to a variety of mounting solutions
 
-<p align = "center">
-<img width = "1200" src = "https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/assets/118778784/4d31b14b-ef87-44b9-b774-c60fae97cfdb">
-<p align = "left">
-Photo: Rain Collector: The siphon draws water from 20 mm above the floor of the container and initiates draining when the free water surface is 30 mm from the top of the container  
   
-### Windscreen (Under development)
-We are developing a screen around the rain collection bucket to minimize temperature and wind effects on weight measurement. The windscreen has been designed to allow the siphoning of water from the bucket. The windscreen is comprised of an upper and lower section, allowing for easy access to the bucket and load cell. Current field tests show promising results with the implementation of the windscreen. 
-
-<p align="center">
-<img width = "500" src = "https://github.com/user-attachments/assets/2addbde0-f106-42af-a3c4-4a054f707415">
-<p align="center">
-Photo: Windscreen prototype as of May 2025
+### Temperature Dampening (Under development)
+As of Fall 2026, we are investigating modifications to the current mechanical design of the Evaporometer to dampen the effects of sun heating that may introduce temperature gradients into the load cell material, causing weight measurement inaccuracies. Modifications include:
+* Redesigning lower mounting ring to eliminate convective and radiative heat transfer using "foam"-like infill structures
+* Placing aluminum tape on surfaces to eliminate radiative heat transfer
+* Using spacers and thread sealing material to eliminate conductive heat transfer between steel case, mounting hardware, and load cell
 
 
-    
 # Electronics
 
 ## Electronics Overview:
