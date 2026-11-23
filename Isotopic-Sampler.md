@@ -11,8 +11,6 @@
 <sup>2</sup> Department of Biological & Ecological Engineering, Oregon State University
 <sup>3</sup> University of Houston
 
-*AGU 2026 poster*
-
 ---
 
 ## Objective
