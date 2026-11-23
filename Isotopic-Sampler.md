@@ -6,6 +6,7 @@ t="Oregon State University" height="90">
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="images/opens-logo.png" alt="OPEnS Lab" height="90">
 </p>
+<img width="400" height="421" alt="osu-logo" src="https://github.com/user-attachments/assets/a5b67232-84f7-4513-84d8-15b03ceb9a37" />
 
 # Isotopic Sampler: Evaporation FREE, oil FREE, rain sampling for isotope analysis with minimal maintenance
 
