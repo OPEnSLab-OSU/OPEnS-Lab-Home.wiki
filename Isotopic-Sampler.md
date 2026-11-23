@@ -1,8 +1,8 @@
 
 <p align="center">
-  <img width="90" height="90" alt="osu-logo" src="https://github.com/user-attachments/assets/85e67b05-f2ef-4911-9508-e131fbb86d58" />
+  <img alt="Oregon State University" height="90" src="https://github.com/user-attachments/assets/85e67b05-f2ef-4911-9508-e131fbb86d58" />
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img width="90" height="90" alt="opens-logo" src="https://github.com/user-attachments/assets/0c4198b9-dc0c-43ee-81ce-e10ed82ba7c3" />
+  <img alt="OPEnS Lab" height="90" src="https://github.com/user-attachments/assets/0c4198b9-dc0c-43ee-81ce-e10ed82ba7c3" />
 </p>
 
 **Aiden Hosford**<sup>1,2</sup>, **Gurpreet Singh**<sup>1,2</sup>, **Colin Hale-Brown**<sup>1</sup>, **Lisabeth N. Arellano**<sup>3</sup>, **Mitchell Nelke**<sup>1</sup>, **John S. Selker**<sup>1,2</sup>
@@ -34,7 +34,7 @@ At the OPEnS Lab, we developed a **low-cost, evaporation-free** rainwater isotop
 <table>
   <tr>
     <td width="40%" valign="top">
-      <img width="1000" height="1333" alt="fig1-deployed-sampler" src="https://github.com/user-attachments/assets/c1bf6bec-43f7-4d16-b125-9b3a35ad2be1" />
+      <img alt="Deployed isotopic sampler, with its parts labeled on the original poster" src="https://github.com/user-attachments/assets/c1bf6bec-43f7-4d16-b125-9b3a35ad2be1" />
       <br><sub><b>Figure 1.</b> Deployed Isotopic Sampler</sub>
     </td>
     <td valign="top">
@@ -65,9 +65,9 @@ As shown in Figures 2 and 3, the sampler components are made using two-part ther
 
 <table>
   <tr>
-    <td><img src="images/fig2a-silicone-mold.jpg" alt="Custom silicone mold, view 1"></td>
-    <td><img src="images/fig2b-silicone-mold.jpg" alt="Custom silicone mold, view 2"></td>
-    <td><img src="images/fig2c-silicone-mold.jpg" alt="Custom silicone mold, view 3"></td>
+    <td><img alt="Custom silicone mold, view 1" src="https://github.com/user-attachments/assets/5afd9910-0ad9-4e8e-8b05-84b5b3cc0f6a" /><td>
+    <td><img alt="Custom silicone mold, view 2" src="https://github.com/user-attachments/assets/568d2d0f-a069-42c4-9130-4f80f2e6c174" /><td>
+    <td><img alt="Custom silicone mold, view 3" src="https://github.com/user-attachments/assets/bcfb2357-3446-4ce7-92f1-2a6a792e579c" /><td>
   </tr>
 </table>
 
@@ -75,28 +75,28 @@ As shown in Figures 2 and 3, the sampler components are made using two-part ther
 
 <table>
   <tr>
-    <td><img src="images/fig3a-epoxy-components.jpg" alt="Cast epoxy resin sampler component, view 1"></td>
-    <td><img src="images/fig3b-epoxy-components.jpg" alt="Cast epoxy resin sampler component, view 2"></td>
-    <td><img src="images/fig3c-epoxy-components.jpg" alt="Cast epoxy resin sampler component, view 3"></td>
+    <td><img alt="Cast epoxy resin sampler component, view 1" src="https://github.com/user-attachments/assets/e3f6d7e2-585e-4be3-b158-2316d61f8fc6" /><td>
+    <td><img alt="Cast epoxy resin sampler component, view 2" src="https://github.com/user-attachments/assets/b8c510ed-e68b-472c-909b-e641da4b59be" /><td>
+    <td><img alt="Cast epoxy resin sampler component, view 3" src="https://github.com/user-attachments/assets/a66353b8-51e0-4d0e-b8c9-914080019776" /><td>
   </tr>
 </table>
 
 <p align="center"><sub><b>Figure 3.</b> Cast Epoxy Resin Sampler Components</sub></p>
 
 <p align="center">
-  <img src="images/fig4-full-assembly.jpg" alt="Full isotopic sampler assembly" width="50%">
+  <img width=50% alt="Full isotopic sampler assembly" src="https://github.com/user-attachments/assets/c77af057-c3b1-4260-aa77-eb8613cb9f37" />
   <br><sub><b>Figure 4.</b> Full Isotopic Sampler Assembly</sub>
 </p>
 
 ## Field Test Results
 
 <p align="center">
-  <img src="images/fig5-evaporation.png" alt="Line chart of cumulative evaporation loss in grams over 30 days for the reference, oil, tube, and OPEnS samplers" width="85%">
+  <img width=85% alt="Line chart of cumulative evaporation loss in grams over 30 days for the reference, oil, tube, and OPEnS samplers" src="https://github.com/user-attachments/assets/1bf5929f-58b3-4f2d-bbdf-48dc34858934" />
   <br><sub><b>Figure 5.</b> Evaporation over Time</sub>
 </p>
 
 <p align="center">
-  <img src="images/fig6-isotope-change.png" alt="Scatter plot of change in δD versus change in δ18O (per mille) for reference and OPEnS samplers" width="85%">
+  <img width=85% alt="Scatter plot of change in δD versus change in δ18O (per mille) for reference and OPEnS samplers" src="https://github.com/user-attachments/assets/a353f85e-8238-45bc-9bfe-ffa5ca6fdc47" />
   <br><sub><b>Figure 6.</b> Isotope Change per Mille</sub>
 </p>
 
@@ -118,5 +118,5 @@ The OPEnS Isotopic Sampler:
 ---
 
 <p align="center">
-  <img src="images/macgyver-sessions-logo.png" alt="MacGyver Sessions" height="110">
+  <img height="110" alt="MacGyver Sessions" src="https://github.com/user-attachments/assets/664c50be-c4c8-454a-a4b8-de0bdb504067" />
 </p>
