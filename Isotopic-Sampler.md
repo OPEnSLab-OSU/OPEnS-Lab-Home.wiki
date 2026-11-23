@@ -5,8 +5,6 @@
   <img width="90" height="90" alt="opens-logo" src="https://github.com/user-attachments/assets/0c4198b9-dc0c-43ee-81ce-e10ed82ba7c3" />
 </p>
 
-# Isotopic Sampler: Evaporation FREE, oil FREE, rain sampling for isotope analysis with minimal maintenance
-
 **Aiden Hosford**<sup>1,2</sup>, **Gurpreet Singh**<sup>1,2</sup>, **Colin Hale-Brown**<sup>1</sup>, **Lisabeth N. Arellano**<sup>3</sup>, **Mitchell Nelke**<sup>1</sup>, **John S. Selker**<sup>1,2</sup>
 
 <sup>1</sup> Openly Published Environmental Sensing Lab (OPEnS Lab)
