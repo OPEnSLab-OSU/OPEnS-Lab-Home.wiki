@@ -1,7 +1,7 @@
 
 <p align="center">
   <img src="" al
-<img width="400" height="421" alt="osu-logo" src="https://github.com/user-attachments/assets/372e4d1d-255e-47b1-ab1a-191f56541978" />
+<img width="400" height="421" alt="osu-logo" "https://github.com/user-attachments/assets/372e4d1d-255e-47b1-ab1a-191f56541978" />
 t="Oregon State University" height="90">
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="images/opens-logo.png" alt="OPEnS Lab" height="90">
