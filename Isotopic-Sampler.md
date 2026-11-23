@@ -34,7 +34,7 @@ At the OPEnS Lab, we developed a **low-cost, evaporation-free** rainwater isotop
 <table>
   <tr>
     <td width="40%" valign="top">
-      <img src="images/fig1-deployed-sampler.jpg" alt="Deployed isotopic sampler, with its parts labeled on the original poster">
+      <img width="1000" height="1333" alt="fig1-deployed-sampler" src="https://github.com/user-attachments/assets/c1bf6bec-43f7-4d16-b125-9b3a35ad2be1" />
       <br><sub><b>Figure 1.</b> Deployed Isotopic Sampler</sub>
     </td>
     <td valign="top">
