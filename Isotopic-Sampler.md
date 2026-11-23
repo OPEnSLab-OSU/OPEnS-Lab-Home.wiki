@@ -1,8 +1,8 @@
 
 <p align="center">
-  <img width="40" height="90" alt="osu-logo" src="https://github.com/user-attachments/assets/85e67b05-f2ef-4911-9508-e131fbb86d58" />
+  <img width="90" height="90" alt="osu-logo" src="https://github.com/user-attachments/assets/85e67b05-f2ef-4911-9508-e131fbb86d58" />
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="images/opens-logo.png" alt="OPEnS Lab" height="90">
+  <img width="90" height="90" alt="opens-logo" src="https://github.com/user-attachments/assets/0c4198b9-dc0c-43ee-81ce-e10ed82ba7c3" />
 </p>
 
 # Isotopic Sampler: Evaporation FREE, oil FREE, rain sampling for isotope analysis with minimal maintenance
