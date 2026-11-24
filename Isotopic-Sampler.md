@@ -1,8 +1,6 @@
 
 <p align="center">
-  <img alt="Oregon State University" height="90" src="https://github.com/user-attachments/assets/85e67b05-f2ef-4911-9508-e131fbb86d58" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img alt="OPEnS Lab" height="90" src="https://github.com/user-attachments/assets/0c4198b9-dc0c-43ee-81ce-e10ed82ba7c3" />
+  <img alt="Oregon State University and OPEnS Lab logos" width="100%" src="https://github.com/user-attachments/assets/80e04076-c035-41f6-ba8b-2b736e476a4f" />
 </p>
 
 **Aiden Hosford**<sup>1,2</sup>, **Gurpreet Singh**<sup>1,2</sup>, **Colin Hale-Brown**<sup>1</sup>, **Lisabeth N. Arellano**<sup>3</sup>, **Mitchell Nelke**<sup>1</sup>, **John S. Selker**<sup>1,2</sup>
