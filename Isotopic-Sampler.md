@@ -31,27 +31,10 @@ At the OPEnS Lab, we developed a **low-cost, evaporation-free** rainwater isotop
 
 ## Design
 
-<table>
-  <tr>
-    <td width="40%" valign="top">
-      <img alt="Deployed isotopic sampler, with its parts labeled on the original poster" src="https://github.com/user-attachments/assets/c1bf6bec-43f7-4d16-b125-9b3a35ad2be1" />
-      <br><sub><b>Figure 1.</b> Deployed Isotopic Sampler</sub>
-    </td>
-    <td valign="top">
-      Labeled components (from top to bottom):
-      <ul>
-        <li>Bird Spikes</li>
-        <li>Funnel</li>
-        <li>Buoy (Ping-pong Ball)</li>
-        <li>Base &amp; Post Attachment</li>
-        <li>QD Couplings</li>
-        <li>Mylar Bag &amp; Adapter</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-Cast epoxy resin rainfall collector Isotopic Sampler:
+<p align="center">
+  <img width="882" height="623" alt="Screenshot 2026-11-23 155916" src="https://github.com/user-attachments/assets/dedadca2-a69a-4b11-bfe9-74f4e66121b5" />
+</p>
+Design Elements:
 
 - A funnel to guide rainwater to the chamber.
 - A buoy (ping pong ball) that seals the lower chamber, preventing evaporation of collected rainfall.
@@ -84,7 +67,7 @@ As shown in Figures 2 and 3, the sampler components are made using two-part ther
 <p align="center"><sub><b>Figure 3.</b> Cast Epoxy Resin Sampler Components</sub></p>
 
 <p align="center">
-  <img width=50% alt="Full isotopic sampler assembly" src="https://github.com/user-attachments/assets/c77af057-c3b1-4260-aa77-eb8613cb9f37" />
+  <img width=50% alt="Full isotopic sampler assembly" src="https://github.com/user-attachments/assets/c77af057-c3b1-4260-aa77-eb8613cb9f37"  />
   <br><sub><b>Figure 4.</b> Full Isotopic Sampler Assembly</sub>
 </p>
 
@@ -110,13 +93,3 @@ The OPEnS Isotopic Sampler:
 - **Is effective at collecting precipitation with minimal evaporation** (five times better than the current standard)
 - **Is easy to deploy at remote locations**
 - **Is easy to maintain for longer periods of use** (captures up to ½ m of rain)
-
-## Contact
-
-**Presenter:** Aiden Hosford ([hosforai@oregonstate.edu](mailto:hosforai@oregonstate.edu))
-
----
-
-<p align="center">
-  <img height="110" alt="MacGyver Sessions" src="https://github.com/user-attachments/assets/664c50be-c4c8-454a-a4b8-de0bdb504067" />
-</p>
