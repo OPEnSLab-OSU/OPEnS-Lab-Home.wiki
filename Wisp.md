@@ -86,7 +86,7 @@ For vineyard deployments, the V2 uses the O₃ (SEN0472), CO (SEN0466), and SO�
 The particulate matter sensor was upgraded from the Sensirion SEN55 to the SEN66, providing readings with much lower noise as well as allowing for measurement of CO₂.
 
 The V2 also features a complete case redesign, using a fully 3D-printed waterproof enclosure that improves access to the SD card.
-The battery capacity is expanded from three 10050 mAh LiPo batteries to five, significantly improving operational runtime.
+The battery capacity is expanded from three 10050 mAh lithium ion batteries to five, significantly improving operational runtime.
 
 Work on the V2 began in 2025 and was completed by the start of the 2026 fire season.
 
