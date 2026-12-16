@@ -27,8 +27,8 @@ To address this, OPEnS Lab has developed Wisp, an Arduino-based air quality moni
 * Open-source software and hardware
 
 <div align="center">
-    <img src="https://github.com/OPEnSLab-OSU/Wisp/tree/main/assets/images/wisp_v2_deployed.jpg" width="45%" height="auto">
-    <img src="https://github.com/OPEnSLab-OSU/Wisp/tree/main/assets/images/wisp_v1_deployed.jpg" width="45%" height="auto">
+    <img src="https://raw.githubusercontent.com/OPEnSLab-OSU/Wisp/main/assets/images/wisp_v2_deployed.jpg" width="45%" height="auto">
+    <img src="https://raw.githubusercontent.com/OPEnSLab-OSU/Wisp/main/assets/images/wisp_v1_deployed.jpg" width="45%" height="auto">
 </div>
 
 <div width="95%" align="center">
@@ -56,7 +56,7 @@ To address this, OPEnS Lab has developed Wisp, an Arduino-based air quality moni
 ## Operation
 
 <div align="center">
-  <img src="https://github.com/OPEnSLab-OSU/Wisp/tree/main/assets/images/wisp_block_diagram.drawio.png"/>
+  <img src="https://raw.githubusercontent.com/OPEnSLab-OSU/Wisp/main/assets/images/wisp_block_diagram.drawio.png"/>
   <p>Figure 3: Wisp block diagram</p>
 </div>
 
@@ -141,7 +141,7 @@ Table 2: Wisp V1 Sensor specifications, '% m.v.' means '% of measured value'.
 </div>
 
 <div align="center">
-  <img width="60%" src="https://github.com/OPEnSLab-OSU/Wisp/tree/main/assets/images/wisp_v1_built.png"/>
+  <img width="60%" src="https://raw.githubusercontent.com/OPEnSLab-OSU/Wisp/main/assets/images/wisp_v1_built.png"/>
   <p>Figure 4: Fully built Wisp V1 device</p>
 </div>
 
@@ -161,12 +161,12 @@ For the past four years, Wisp units have been deployed at 44 vineyards in Washin
 This data is currently being analyzed by researchers at Oregon State University, Washington State University Tri Cities, and University of California Davis.
 
 <div align="center">
-  <img width="60%" src="https://github.com/OPEnSLab-OSU/Wisp/tree/main/assets/images/wisp_v1_graph_pm.png"/>
+  <img width="60%" src="https://raw.githubusercontent.com/OPEnSLab-OSU/Wisp/main/assets/images/wisp_v1_graph_pm.png"/>
   <p>Figure 8: PM 2.5 graph from 6/25/25 - 9/3/25 in Washington</p>
 </div>
 
 <div align="center">
-  <img width="60%" src="assets/images/wisp_v1_graph_voc.png"/>
+  <img width="60%" src="https://raw.githubusercontent.com/OPEnSLab-OSU/Wisp/main/assets/images/wisp_v1_graph_voc.png"/>
   <p>Figure 9: VOC index graph from 6/25/25 - 9/3/25 in Washington</p>
 </div>
 
@@ -195,10 +195,10 @@ This data is currently being analyzed by researchers at Oregon State University,
 
 ### In-House PCB Schematics
 
-* [Hypnos v3.3](https://github.com/OPEnSLab-OSU/Wisp/tree/main/assets/schematics/hypnos_v3.3.pdf)
-* [Wisp V2](https://github.com/OPEnSLab-OSU/Wisp/tree/main/assets/schematics/wisp_v2.pdf)
-* [Wisp V1](https://github.com/OPEnSLab-OSU/Wisp/tree/main/assets/schematics/wisp_v1.pdf)
+* [Hypnos v3.3](https://raw.githubusercontent.com/OPEnSLab-OSU/Wisp/main/assets/schematics/hypnos_v3.3.pdf)
+* [Wisp V2](https://raw.githubusercontent.com/OPEnSLab-OSU/Wisp/main/assets/schematics/wisp_v2.pdf)
+* [Wisp V1](https://raw.githubusercontent.com/OPEnSLab-OSU/Wisp/main/assets/schematics/wisp_v1.pdf)
 
 ### Bill of Materials
 
-* [Wisp V2 Bill of Materials](https://github.com/OPEnSLab-OSU/Wisp/tree/main/docs/WISP_v2_BOM_2026.xlsx)
+* [Wisp V2 Bill of Materials](https://raw.githubusercontent.com/OPEnSLab-OSU/Wisp/main/docs/WISP_v2_BOM_2026.xlsx)
