@@ -160,16 +160,6 @@ A Wisp can operate for approximately one month, transmitting every 6 hours using
 For the past four years, Wisp units have been deployed at 44 vineyards in Washington, Oregon, and California in order to monitor air quality.
 This data is currently being analyzed by researchers at Oregon State University, Washington State University Tri Cities, and University of California Davis.
 
-<div align="center">
-  <img width="60%" src="https://raw.githubusercontent.com/OPEnSLab-OSU/Wisp/main/assets/images/wisp_v1_graph_pm.png"/>
-  <p>Figure 8: PM 2.5 graph from 6/25/25 - 9/3/25 in Washington</p>
-</div>
-
-<div align="center">
-  <img width="60%" src="https://raw.githubusercontent.com/OPEnSLab-OSU/Wisp/main/assets/images/wisp_v1_graph_voc.png"/>
-  <p>Figure 9: VOC index graph from 6/25/25 - 9/3/25 in Washington</p>
-</div>
-
 ## Resource List
 
 * [Loom V4 Repository](https://github.com/OPEnSLab-OSU/Loom-V4)
